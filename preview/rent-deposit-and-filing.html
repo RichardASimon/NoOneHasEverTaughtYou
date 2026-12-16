@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="从首次独立租房到成年后家人代办，签约前都要核对主体、房屋和合同。入住与退租全程留同一套记录，付款、备案、押金、维修按全国通用流程走，地方要求只在文末作差异示例。">
+<title>第一次租房签约、押金与备案怎么做 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>第一次租房签约、押金与备案怎么做</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-10">证据与记录</a>
+<a href="#section-11">情形分支</a>
+<a href="#section-12">常见错版与谣言</a>
+<a href="#section-13">不要做什么</a>
+<a href="#section-14">去哪里求助</a>
+<a href="#section-15">常见问题</a>
+<a href="#section-16">属地示例：只说明差异，不构成通用流程</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">大学</span><span class="chip">居住与出行</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">第一次租房签约、押金与备案怎么做</h1>
+      <p class="lead">从首次独立租房到成年后家人代办，签约前都要核对主体、房屋和合同。入住与退租全程留同一套记录，付款、备案、押金、维修按全国通用流程走，地方要求只在文末作差异示例。</p>
+      <div class="byline"><span>编辑组</span><span>约12分钟</span><span>北京示例</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ol>
+<li>没看房、没核主体前不付款；确认房屋真实存在、出租人有权出租，收款主体能与合同对应。</li>
+<li>先拿完整合同再签字，重点看租期、租金、押金、维修、解约、腾退和争议解决。</li>
+<li>入住当天共同拍照、抄表并签交接单；退租先书面预约验房，保存交钥匙和结算记录。</li>
+</ol>
+<p>遇到暴力、威胁或非法逼迫腾退，先离开现场并拨打110，不争吵、不换锁。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<h2 id="section-2">你会遇到什么</h2>
+<p>第一次租房最容易出问题的，不是“不会算租金”，而是签约前没核清谁有权出租、付款后拿不到对应凭证、入住没留下房屋原状、退租只剩口头争论。</p>
+<p>先判断每笔钱和每次交接能否核对：谁收的、依据什么、对方确认了什么、能否拿出记录。能核对的先协商；核对不了的，先补证，再决定是否投诉、调解、仲裁或诉讼。</p>
+<p>押金应在合同中写明数额、返还时间和扣减情形；除约定扣减情形外，无正当理由不得扣减。按约定或房屋性质正常使用造成的损耗，不当然由承租人赔偿。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup><sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>备案解决的是租赁信息登记，不代替主体核验、合同审查和押金结算；未办理租赁合同登记备案，不影响合同效力。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup><sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<h2 id="section-3">适用边界</h2>
+<p>本指南面向中国大陆城镇国有土地上的住房租赁。保障性住房、集体土地住房、单位宿舍、农村房屋、民宿等另有规则，不直接套用。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>转租链长、多人合租、提前解约、权属复杂、争议金额较大或已收到法律文书时，应结合合同与属地规则咨询执业律师或法律援助机构。本文不承诺退款、减免责任或案件结果。</p>
+<h2 id="section-4">具体怎么做</h2>
+<h3 id="section-5">看房：核主体、核房屋</h3>
+<ul>
+<li><strong>个人房东</strong>：核身份证、不动产权属证书或其他合法出租材料；代理人另看授权范围与期限。出租人应配合出示身份证明和权属或合法出租材料。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>机构或经纪</strong>：核营业执照、合同印章、经办人、收款账户，以及经纪服务合同和住房状况说明等材料。</li>
+<li><strong>合租或转租</strong>：分清主合同、分租合同、保证金和公共费用；转租应先取得出租人同意。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<p>出租住房应符合建筑、消防、燃气、装修等安全要求。厨房、卫生间、阳台、过道、地下储藏室、车库等非居住空间不得<strong>单独</strong>出租用于居住；人数和人均面积按当地标准核对。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<h3 id="section-6">签字前：审合同</h3>
+<div class="table-scroll"><table><thead><tr>
+<th>核对项</th>
+<th>必须写清</th>
+</tr></thead><tbody>
+<tr>
+<td>房屋与人员</td>
+<td>地址、房间、人数、双方姓名或名称</td>
+</tr>
+<tr>
+<td>租期与租金</td>
+<td>起止日、金额、支付日、账户、备注</td>
+</tr>
+<tr>
+<td>押金</td>
+<td>数额、返还时间、扣减情形、结算方式</td>
+</tr>
+<tr>
+<td>使用与费用</td>
+<td>家具家电、水电燃气及物业网络承担</td>
+</tr>
+<tr>
+<td>维修</td>
+<td>报修渠道、双方责任、另行约定</td>
+</tr>
+<tr>
+<td>解约与争议</td>
+<td>通知、腾退、违约责任、解决途径</td>
+</tr>
+</tbody></table></div>
+<p>租期六个月以上应采用书面形式；未书面且无法确定租期的，视为不定期租赁。不留空白，不签与已读版本不同的文件；口头承诺写入双方签字的补充协议。条款效力仍须结合全文判断。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<h3 id="section-7">签约后：付款、备案</h3>
+<p>核账户后付款，备注写明房屋和“租金”或“押金”，保存回单并索取收据。向房屋所在地现行官方渠道问清备案主体、材料和办理时限。出租人应办理备案；出租人未办理时承租人也可办理，备案不收费；通过经纪机构签合同的由经纪机构备案。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>把“谁办理、何时办理、是否已经办理”写进沟通记录。不要默认“先住再说”，也不要把备案当成押金托管或退款保证；未备案不当然使合同无效。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<h3 id="section-8">入住：留痕、报修</h3>
+<p>入住当天按同一顺序拍摄房间、墙面、家具家电、表读数和已有瑕疵，写入交接单并文字发送对方。电子证据保留原图、完整聊天和原始载体；对外提交时遮去不必要的身份证号、手机号、银行卡号和详细住址。</p>
+<p>设施故障先拍照、书面报修，要求合理期限内维修。出租人原则上承担维修义务，双方另有约定或损坏由承租人过错造成的除外；出租人不履行时，承租人可依法自行维修并要求其负担费用，影响使用的相应减租或延长租期。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<h3 id="section-9">退租：验房、结算</h3>
+<p>按合同书面通知退租，确认最后费用。共同验房时拍与入住相同顺序的画面、抄表、签交接记录；无法共同验房，就用可留痕方式预约并记录交钥匙。</p>
+<p>租期届满应返还房屋，状态应符合按约定或房屋性质使用后的状态。分别说明正常损耗与人为损坏，不接受无项目、无依据的扣款。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>押金按合同约定和适用规则结算：先核对扣款项目、金额与证据，再确认应退金额和返还时间。超过约定期限仍未退，书面催告并保存回复，不自行扣押对方财物。</p>
+<h2 id="section-10">证据与记录</h2>
+<p>按<code>主体房源</code>、<code>合同备案</code>、<code>付款</code>、<code>入住交接</code>、<code>报修</code>、<code>退租争议</code>建六个文件夹。争议清单只写“时间—行为—金额—对方回应”，重要文件保留原件、扫描件和备份。不伪造现场、账单或聊天，不公开他人隐私。</p>
+<h2 id="section-11">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>情况</th>
+<th>先做什么</th>
+<th>避免误判</th>
+</tr></thead><tbody>
+<tr>
+<td>房东拒绝备案</td>
+<td>书面询问并问属地主管部门</td>
+<td>未备案不当然使合同无效</td>
+</tr>
+<tr>
+<td>中介催付但合同未看全</td>
+<td>暂停付款，索取完整文本</td>
+<td>优惠不能替代审查</td>
+</tr>
+<tr>
+<td>正常使用后有旧痕</td>
+<td>对照入住照片说明</td>
+<td>正常损耗不当然赔偿</td>
+</tr>
+<tr>
+<td>故障久拖不修</td>
+<td>书面报修、设期限、留使用受损证据</td>
+<td>不自行改结构</td>
+</tr>
+<tr>
+<td>提前退租</td>
+<td>查通知、解约和违约条款再提方案</td>
+<td>不当然全额退押金</td>
+</tr>
+<tr>
+<td>扣款只有总额</td>
+<td>要项目、金额、依据和证据</td>
+<td>不听“行业都这样”</td>
+</tr>
+<tr>
+<td>被逼迫搬离</td>
+<td>先保安全、留证并求助</td>
+<td>不换锁、不扣对方财物</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-12">常见错版与谣言</h2>
+<ul>
+<li><strong>"押金就是提前付的违约金，房东想扣多少扣多少。"</strong> 押金是履约担保，不是罚款。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 扣减要有合同依据，还要有实际损失的凭证；说不清扣在哪儿的，可以要求返还。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>"租房合同签了就行，不用备案。"</strong> 住房租赁合同应按规定备案，备案不只是走形式：办居住证、子女入学、提取公积金都可能要用，起争议时也是最直接的凭证。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 备案现在多数城市能线上办。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+</ul>
+<h2 id="section-13">不要做什么</h2>
+<p>不向合同外账户付款，不交“解冻费”或验证码。不签空白合同，不只凭照片核对权属。不用装修或破坏现场施压，也不拖延争议处理。投诉只是投诉，不等于已经生效的裁判。</p>
+<h2 id="section-14">去哪里求助</h2>
+<ol>
+<li><strong>协商</strong>：书面列出合同依据、证据和明确请求，保存回复。押金返还、维修、腾退等纠纷可先协商；协商不成，可依法选择调解、仲裁或诉讼。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>主管与服务机构</strong>：备案、经纪和租赁管理问题问房屋所在地主管部门；需要法律咨询时，查询当地司法行政部门公布的公共法律服务渠道。咨询不等于已取得法律援助代理资格。</li>
+<li><strong>调解</strong>：人民调解自愿、平等、免费；一方明确拒绝不得强制调解，调解也不阻止其他合法维权途径。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li><strong>仲裁或诉讼</strong>：结合合同约定、争议类型和现行法律选择适当途径；收到法院或仲裁机构文书后，及时核对期限并寻求专业帮助。</li>
+<li><strong>协议与执行</strong>：人民调解协议应写履行方式和期限，具有法律约束力；对内容或履行有争议可起诉。双方必要时可在协议生效之日起30日内共同申请司法确认，确认有效后拒付可申请强制执行。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li><strong>时限</strong>：一般诉讼时效三年，自知道或应当知道权利受损及义务人之日起算，法律另有规定除外；提出履行请求、同意履行、起诉或仲裁等可致中断。个案起算、中止和中断请专业人士核对。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ol>
+<h2 id="section-15">常见问题</h2>
+<p><strong>没有押金收据怎么办？</strong> 用合同、转账备注、支付回单和对方确认相互印证，保留原始记录。</p>
+<p><strong>房东不来验房怎么办？</strong> 书面预约，保存房屋原状、表读数和交钥匙过程，咨询如何补强证据。</p>
+<p><strong>调解后不付钱怎么办？</strong> 核对协议生效和履行期限，咨询起诉或强制执行路径，不自行扣物。</p>
+<h2 id="section-16">属地示例：只说明差异，不构成通用流程</h2>
+<p>以下两则仅帮助理解“全国框架之外还可能有属地要求”。每个期限和渠道只适用于标明的地区与主体，不能套用到其他城市；办理前以当地现行官方口径为准。</p>
+<h3 id="section-17">北京示例一：备案期限与渠道</h3>
+<p>北京要求自住房租赁合同订立之日起30日内完成登记备案。房东直租可通过“京通”小程序房屋租赁入口或北京市房屋租赁服务平台办理；通过经纪机构或住房租赁企业签约的由企业办理。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<h3 id="section-18">北京示例二：住房租赁企业的押金节点</h3>
+<p>北京对住房租赁企业规定：承租人返还住房后，企业应在3个工作日内提出押金退还意见，明细是否扣除及拟扣费用，拟扣除部分外及时退还。该规则不适用于全国所有房东，也不是“3日内必须退全款”。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">住房租赁条例</span><span class="source-meta">国务院 · 现行官方文本</span><span class="source-meta">2025-09-15施行；用于第二条适用范围、第七条居住安全及非居住空间不得单独出租、第八条实名合同与不收费备案、第九条主体核验、第十条押金约定、第十二条腾退边界、第三十五条争议解决等，不承诺个案执行结果。</span><a class="source-url" href="https://www.gov.cn/gongbao/2025/issue_12186/202507/content_7034094.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">中华人民共和国民法典</span><span class="source-meta">国家统计局（转载国家法律法规数据库文本） · 2020-05-28</span><span class="source-meta">已读取租赁合同章第七百零三至七百三十四条及第一百八十八、一百九十五条；用于书面合同、备案与合同效力、正常损耗、维修、返还和诉讼时效。网页发布日期为2025-03-12，不是法律施行日期。</span><a class="source-url" href="https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">贯彻落实《住房租赁条例》 安小居教您搞定住房租赁合同备案</span><span class="source-meta">北京市住房和城乡建设委员会 · 2025-09-15</span><span class="source-meta">仅作北京签约30日内备案及线上/线下办理示例；其他城市时限与入口另核。</span><a class="source-url" href="https://zjw.beijing.gov.cn/bjjs/zwgk46/ywtz/qt72/743957450/index.shtml" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">问：对押金租金退还意见不一致怎么办？</span><span class="source-meta">北京市住房和城乡建设委员会 · 2026-06-04</span><span class="source-meta">仅作北京住房租赁企业退房后3个工作日内提出退还意见的示例；不得全国泛化。</span><a class="source-url" href="https://zjw.beijing.gov.cn/bjjs/fwzlfw84/wsqy/cjwd21/744033566/index.shtml" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">中华人民共和国人民调解法</span><span class="source-meta">上海市发展和改革委员会（法律法规公开文本） · 现行官方文本</span><span class="source-meta">2010-08-28通过、2011-01-01施行；用于自愿平等、不收费、拒绝或终止调解、协议效力、起诉及三十日内共同申请司法确认。发布机构为公开渠道，不将法律制定机关误写为地方机关。</span><a class="source-url" href="http://fgw.sh.gov.cn/ys-syjf-ss-1.1.5-%E2%91%A0/20240407/785ea1a4473141ec8dfd01d28c9e2c3d.html" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">原创转述。本文不替代个案法律意见。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,652个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-10">证据与记录</a>
+<a href="#section-11">情形分支</a>
+<a href="#section-12">常见错版与谣言</a>
+<a href="#section-13">不要做什么</a>
+<a href="#section-14">去哪里求助</a>
+<a href="#section-15">常见问题</a>
+<a href="#section-16">属地示例：只说明差异，不构成通用流程</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

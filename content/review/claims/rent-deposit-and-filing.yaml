@@ -1,0 +1,142 @@
+guide: rent-deposit-and-filing
+claims:
+  - id: c1
+    priority: P0
+    claim: 《住房租赁条例》第二条将适用范围限定为城镇国有土地上的住房租赁活动及监督管理，保障性住房、集体土地住房等另有规则。
+    sources: [src-housing-rental-regulations]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 《住房租赁条例》第七条规定出租住房应符合建筑、消防、燃气、室内装饰装修等安全要求，厨房、卫生间、阳台、过道、地下储藏室、车库等非居住空间不得单独出租用于居住。
+    sources: [src-housing-rental-regulations]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c3
+    priority: P1
+    claim: 单间出租人数上限和人均最低居住面积，由设区的市级以上地方人民政府按当地实际制定。
+    sources: [src-housing-rental-regulations]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 《住房租赁条例》第八条要求实名签订住房租赁合同，由出租人向房屋所在地房产管理部门备案，备案不得收费；出租人未备案时承租人可以办理备案。
+    sources: [src-housing-rental-regulations]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 《住房租赁条例》第十条要求合同约定押金数额、返还时间和扣减情形，除约定情形外无正当理由不得扣减押金。
+    sources: [src-housing-rental-regulations]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 《住房租赁条例》第十二条禁止以暴力、威胁或其他非法方式迫使承租人解除合同或腾退住房，依法解除时应通知并留合理腾退时间。
+    sources: [src-housing-rental-regulations]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: 《住房租赁条例》第二十七条规定通过经纪机构签订住房租赁合同的，由经纪机构备案。
+    sources: [src-housing-rental-regulations]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c8
+    priority: P0
+    claim: 《住房租赁条例》第三十五条规定押金返还、住房设施维修、腾退等纠纷先协商，协商不成可依法申请调解、仲裁或诉讼。
+    sources: [src-housing-rental-regulations]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c9
+    priority: P0
+    claim: 《民法典》第七百零六条规定未办理租赁合同登记备案手续不影响合同效力。
+    sources: [src-civil-code-lease]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c10
+    priority: P1
+    claim: 《民法典》第七百零七条规定租赁期限六个月以上应采用书面形式；未采用书面形式且无法确定租赁期限的，视为不定期租赁。
+    sources: [src-civil-code-lease]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c11
+    priority: P0
+    claim: 《民法典》第七百零八条至第七百一十条规定出租人应交付并保持房屋符合约定用途，承租人应按约定或性质使用；按约定或性质使用造成的损耗不承担赔偿责任。
+    sources: [src-civil-code-lease]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c12
+    priority: P0
+    claim: 《民法典》第七百一十二条、第七百一十三条规定出租人原则上承担维修义务，双方另有约定除外；承租人可要求合理期限内维修，出租人不履行时可自行维修并由出租人负担费用，影响使用的相应减租或延长租期；承租人过错导致的维修除外。
+    sources: [src-civil-code-lease]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c13
+    priority: P1
+    claim: 《民法典》第七百一十六条要求承租人经出租人同意可以转租，未经同意转租的出租人可以解除合同；转租不当然解除原租赁合同关系。
+    sources: [src-civil-code-lease]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c14
+    priority: P0
+    claim: 《民法典》第七百三十三条规定租期届满承租人应返还租赁物，返还状态应符合按约定或房屋性质使用后的状态。
+    sources: [src-civil-code-lease]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c15
+    priority: P1
+    claim: 《民法典》第一百八十八条规定一般诉讼时效为三年，自权利人知道或应当知道权利受损及义务人之日起计算，法律另有规定除外；最长保护期间等例外不能省略。
+    sources: [src-civil-code-lease]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c16
+    priority: P1
+    claim: 《民法典》第一百九十五条规定提出履行请求、义务人同意履行、起诉或申请仲裁等情形使诉讼时效中断，相关程序终结时起重新计算。
+    sources: [src-civil-code-lease]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c17
+    priority: P1
+    claim: 北京要求自住房租赁合同订立之日起30日内完成登记备案，可通过京通小程序或北京市房屋租赁服务平台办理；通过经纪机构或住房租赁企业签约的由企业办理。该内容只作为北京属地示例，不能套用于全国。
+    sources: [src-housing-contract-filing-beijing]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c18
+    priority: P0
+    claim: 北京住房租赁企业应在承租人返还住房后3个工作日内提出押金退还意见并明细拟扣费用，拟扣除部分外及时退还；该规则不适用于全国所有房东，也不表示3日内必须退全款。
+    sources: [src-housing-deposit-qa-beijing]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c20
+    priority: P0
+    claim: 《人民调解法》规定人民调解自愿、平等且不收费，一方明确拒绝不得调解，调解不得阻止依法通过仲裁、行政、司法等途径维权。
+    sources: [src-people-mediation-law]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c21
+    priority: P1
+    claim: 人民调解协议具有法律约束力；对协议内容或履行发生争议可向法院起诉；双方必要时可在协议生效之日起30日内共同申请司法确认，经确认有效而拒绝或未全部履行的可申请强制执行。
+    sources: [src-people-mediation-law]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

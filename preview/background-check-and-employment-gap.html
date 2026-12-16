@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="青年到中年跳槽都会碰上：背调不是查户口，把你的信息交给第三方要单独同意，婚育、妊娠、疾病属于不能查也挡不住的项；空窗期如实说，比包装稳。">
+<title>背景调查与简历空窗期：能查什么，提前问你要什么 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>背景调查与简历空窗期：能查什么，提前问你要什么</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">工作与职业</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">背景调查与简历空窗期：能查什么，提前问你要什么</h1>
+      <p class="lead">青年到中年跳槽都会碰上：背调不是查户口，把你的信息交给第三方要单独同意，婚育、妊娠、疾病属于不能查也挡不住的项；空窗期如实说，比包装稳。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>把投简历、面试、发 offer、入职体检四步分开看。前面只是应聘，后面才谈得上劳动关系。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第七条）</li>
+<li>拿到背调授权书，逐行看四件事：查哪些项目、给谁查、保存多久、谁负责。看不懂就先别签。</li>
+<li>简历上的时间线自己先对齐：每段起止月份、单位全称、岗位名，与社保记录、离职证明三处对得上。</li>
+<li>空窗期先想好一句实话，再加一个能验证的例子，不要临时编。</li>
+<li>面试被问婚育、被要求做妊娠测试，截图留证，这是招录环节明令禁止的。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第四十三条）</li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>"背调"两个字，实际打包了七八件事：学历验证、社保断点核对、前公司人事评价、法院涉诉记录、征信报告、体检指标。这些不是一件事。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>最常见的一句是"就签个字，走个流程"。那张授权书往往写着"授权查询一切与本人相关的信息"。</p>
+<p>签下去，你既不知道自己被查了什么，也不知道这些信息给了谁、留多久。</p>
+<h2 id="section-3">适用边界</h2>
+<ul>
+<li>单位有权了解的是"与劳动合同直接相关的基本情况"：学历、资格证、工作经历、有没有竞业限制。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第八条）</li>
+<li>你的义务是如实说明。编造履历会踩到第二十六条第一项的欺诈，单位可依第三十九条第五项解除。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第二十六条、第三十九条）</li>
+<li>把信息交给第三方背调公司，属于向其他处理者提供，要单独同意，不能靠一纸"打包同意"带过。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十三条）</li>
+<li>医疗健康、行踪轨迹、金融账户、生物识别这类敏感信息，处理要具备特定目的和充分必要性，还要取得单独同意。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十八条、第二十九条）</li>
+<li>招聘平台和人力资源服务机构另有义务：不得泄露、非法出售或非法提供所收集的个人信息，每年至少自查一次。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup>（第二十一条）</li>
+<li>招录环节的红线：婚育问题、妊娠测试、把生育当录用条件，都被禁止。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第四十三条）<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li>用人单位不得以是传染病病原携带者为由拒录，但经医学鉴定在治愈前不能从事法定禁止岗位的除外。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（第三十条）</li>
+</ul>
+<h2 id="section-4">具体怎么做</h2>
+<ol>
+<li><strong>做一份"背调版"履历。</strong> 与简历、社保记录、离职证明三处一致。日期格式统一到月，别一处写三个月一处写半年。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第八条）</li>
+<li><strong>拆开看授权书。</strong> 要求写明查询项目清单、接收方名称与联系方式、保存期限。对婚育、妊娠、疾病项单独划掉并留痕。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十七条、第二十三条）</li>
+<li><strong>敏感项单独授权。</strong> 体检报告里与岗位无关的指标，可以只提交岗位必需的部分。企业要的是能否胜任，不是你的完整病史。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十八条）</li>
+<li><strong>空窗期备一句话。</strong> 例："某年三月到某年八月，家里老人住院，我在家照护，期间做完了某个线上课程。"要能对得上时间。</li>
+<li><strong>被问到婚育，别吵也别答。</strong> 一句"这个问题和岗位要求无关，我先介绍一下我的项目经历"，同时留证。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第四十三条）</li>
+<li><strong>发现被越界查了，书面提要求。</strong> 要求说明信息来源与法律依据；发现信息不准确可要求更正；处理目的已实现、撤回同意等情形可以要求删除。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第四十五条至第四十七条）</li>
+<li><strong>被拒绝录用的，要理由。</strong> 涉及婚育、性别、传染病携带者的，向人社部门投诉，或依第六十二条起诉。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（第六十二条）</li>
+</ol>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的情况</th>
+<th>先做什么</th>
+<th>注意什么</th>
+</tr></thead><tbody>
+<tr>
+<td>授权书写"全权查询"</td>
+<td>要求写明范围与接收方</td>
+<td>单独同意不能一纸打包</td>
+</tr>
+<tr>
+<td>被问婚育、被让测妊娠</td>
+<td>拒答拒检，截图留证</td>
+<td>招录环节明令禁止</td>
+</tr>
+<tr>
+<td>要交全部体检报告</td>
+<td>只交岗位必需项</td>
+<td>医疗健康属敏感个人信息</td>
+</tr>
+<tr>
+<td>简历时间有缺口</td>
+<td>如实说原因</td>
+<td>编造履历可致合同无效</td>
+</tr>
+<tr>
+<td>前同事给了差评</td>
+<td>要求对方举证，保存录用材料</td>
+<td>评价要与劳动合同直接相关</td>
+</tr>
+<tr>
+<td>背调公司查社保</td>
+<td>要求说明信息怎么拿到的</td>
+<td>社保记录属个人信息</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">常见错版与谣言</h2>
+<ul>
+<li>"背调公司觉得有必要就能查，不用我同意。"——向其他处理者提供你的信息，要告知接收方和范围并取得单独同意。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十三条）</li>
+<li>"婚育计划、有没有怀孕、有没有慢性病，背调都得问清楚。"——招录中不得查婚育、不得把妊娠测试列为体检项目。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第四十三条）</li>
+<li>"体检上的病史、用药记录可以随便看。"——医疗健康是敏感个人信息，要特定目的、充分必要性加单独同意。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十八条、第二十九条）</li>
+<li>"空窗期拿段假经历填上就行。"——与劳动合同直接相关的情况要如实说明，欺诈致合同无效，单位可解除。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第八条、第二十六条、第三十九条）</li>
+<li>"背调公司有内部渠道，社保、开房记录都能查。"——人力资源服务机构不得非法向他人提供所收集的个人信息。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup>（第二十一条）</li>
+<li>"招聘平台转卖简历是行业惯例。"——平台不得非法提供所收集的信息，每年至少自查一次，并要有投诉举报渠道。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup>（第二十一条、第二十三条）</li>
+<li>"授权书签了就不能反悔。"——基于同意的处理，个人有权撤回同意；处理目的或方式变了要重新取得同意。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十四条、第十五条）</li>
+</ul>
+<h2 id="section-7">不要做什么</h2>
+<ul>
+<li>不要签"同意查询一切信息"的空白授权或口头授权。</li>
+<li>不要伪造学历、离职证明、社保记录或工作经历。</li>
+<li>不要把身份证原件、银行卡、验证码交给背调人员。</li>
+<li>不要在群里转发前同事的评价截图或他人隐私材料。</li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>简历、岗位公告、面试通知、offer 与背调授权书原件。</li>
+<li>被问婚育、被要求妊娠测试的聊天记录、邮件、录音。</li>
+<li>体检项目清单与提交给企业的材料记录。</li>
+<li>社保缴费记录、离职证明、历份劳动合同、离职交接单。</li>
+<li>与背调公司、招聘平台的沟通记录与账号信息。</li>
+<li>投诉受理编号、书面答复。</li>
+</ul>
+<h2 id="section-9">去哪里求助</h2>
+<ul>
+<li>12333 人社服务热线：投诉招聘环节的歧视行为。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li>网信部门举报渠道：违法处理个人信息。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第六十五条）</li>
+<li>招聘平台内的投诉入口：要求平台记录并处理。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup>（第二十三条）</li>
+<li>妇女维权热线 12338；法律援助 12348。</li>
+<li>向法院起诉：就业歧视可依《就业促进法》第六十二条起诉。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（第六十二条）</li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<ol>
+<li><strong>背调公司打电话到前公司问，算不算合法？</strong></li>
+</ol>
+<p>你授权过且范围写明，才谈得上合法。没授权就查，属于非法处理个人信息。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十三条、第二十三条）</p>
+<ol>
+<li><strong>社保断缴几个月被发现，会怎样？</strong></li>
+</ol>
+<p>断缴本身不是违法，只要简历没造假。背调问的是"你写的对不对"，不是"你必须一直有工作"。</p>
+<ol>
+<li><strong>公司说"我们不用背调公司，自己打电话问问"，还需要同意吗？</strong></li>
+</ol>
+<p>也要有告知与同意基础。面试环节留的联系人信息，最好问过对方能不能提供。</p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中华人民共和国个人信息保护法</span><span class="source-meta">国家互联网信息办公室 · 现行官方文本</span><span class="source-meta">2021-11-01施行；用于知情、决定、查阅复制、更正补充、删除和投诉起诉权利。</span><a class="source-url" href="https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">中华人民共和国劳动合同法</span><span class="source-meta">巴音郭楞蒙古自治州人民政府（官方发布） · 现行官方文本</span><span class="source-meta">用于书面合同、试用期、解除与劳动争议等规则；只转述，不复制条文。</span><a class="source-url" href="https://www.xjbz.gov.cn/xjbz/c101545/201912/e89aadf6896f4e19b1a50e6babd0548a.shtml" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">中华人民共和国妇女权益保障法（2022年修订）</span><span class="source-meta">全国人民代表大会常务委员会 · 2022-10-30</span><span class="source-meta">2022-10-30 第十三届全国人大常委会第三十七次会议修订，2023-01-01 施行。第四十三条招录环节五项禁止：限定男性或男性优先；除个人基本信息外进一步询问或者调查女性求职者婚育情况；将妊娠测试作为入职体检项目；将限制结婚、生育或婚姻、生育状况作为录用条件；其他以性别为由拒绝录用或差别化提高标准。第四十四条录用女职工应签合同、合同应具备女职工特殊保护条款、不得规定限制结婚生育。第四十八条不得因结婚、怀孕、产假、哺乳降低工资和福利待遇、限制晋职晋级、辞退、单方解除；怀孕及产假期间合同期满自动延续至产假结束。第四十九条纳入劳动保障监察。第八十三条违反第四十三条、第四十八条责令改正，拒不改正或情节严重处一万元以上五万元以下罚款。只转述。</span><a class="source-url" href="http://www.npc.gov.cn/c2/c30834/202210/t20221030_320091.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">中华人民共和国就业促进法（2015年修正）</span><span class="source-meta">全国人民代表大会常务委员会 · 2015-04-24</span><span class="source-meta">2007-08-30 通过，2015-04-24 修正，2008-01-01 施行。第三条劳动者依法享有平等就业和自主择业的权利，不因民族、种族、性别、宗教信仰等不同而受歧视；第二十六条用人单位招用人员、职业中介机构从事职业中介活动不得实施就业歧视；第三十条不得以是传染病病原携带者为由拒绝录用，但经医学鉴定在治愈前或排除嫌疑前不得从事法定禁止的易使传染病扩散的工作；第六十二条实施就业歧视的，劳动者可以向人民法院提起诉讼；第三十五条公共就业服务机构免费提供就业服务并办理就业登记、失业登记等事务；第五十二条各级人民政府建立健全就业援助制度、就业困难人员指因身体状况技能水平家庭因素失去土地等原因难以实现就业以及连续失业一定时间仍未实现就业的人员且具体范围由省级政府规定；第五十三条政府投资开发的公益性岗位优先安排就业困难人员并给予岗位补贴；第六十九条施行日期。只转述。</span><a class="source-url" href="https://www.mohrss.gov.cn/wap/zc/fgwj/202011/t20201102_394626.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">网络招聘服务管理规定（人力资源社会保障部令第44号）</span><span class="source-meta">人力资源社会保障部 · 2020-12-18</span><span class="source-meta">2020-12-18 公布，2021-03-01 施行。第十九条经营性人力资源服务机构不得向劳动者收取押金，应明示服务项目与收费标准。第二十一条人力资源服务机构从事网络招聘服务收集、使用用户个人信息应遵守个人信息保护规定；应建立用户信息保护制度，不得泄露、篡改、毁损或者非法出售、非法向他人提供其收集的公民身份号码、年龄、性别、住址、联系方式等信息；每年至少进行一次自查并记录。第二十三条应建立投诉举报制度并公开联系方式。只转述。</span><a class="source-url" href="https://www.mohrss.gov.cn/wap/zc/fgwj/202112/t20211229_431807.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-6"><span class="source-number">6</span><span class="source-title">人力资源社会保障部、教育部等九部门关于进一步规范招聘行为促进妇女就业的通知（人社部发〔2019〕17号）</span><span class="source-meta">人力资源社会保障部、教育部、司法部、国家卫生健康委、国务院国资委、国家医保局、全国总工会、全国妇联、最高人民法院 · 2019-02-18</span><span class="source-meta">2019-02-18 印发。招聘环节“六个不得”：不得限定性别或性别优先；不得以性别为由限制求职就业、拒绝录用；不得询问妇女婚育情况；不得将妊娠测试作为入职体检项目；不得将限制生育作为录用条件；不得差别化提高录用标准。发布含性别歧视招聘信息的，责令改正，拒不改正处1万元以上5万元以下罚款，情节严重的人力资源服务机构吊销许可证并纳入诚信记录。投诉渠道：窗口来访、12333、12338、12351；建立联合约谈、设置平等就业权纠纷案由。只转述。</span><a class="source-url" href="https://www.mohrss.gov.cn/SYrlzyhshbzb/jiuye/zcwj/201902/t20190221_310707.html" rel="noopener noreferrer">官方原文</a></li></ol></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约1,985个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

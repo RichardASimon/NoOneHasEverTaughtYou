@@ -1,0 +1,52 @@
+guide: residence-permit
+claims:
+  - id: c1
+    priority: P0
+    claim: 离开常住户口所在地到其他城市居住半年以上，符合合法稳定就业、合法稳定住所、连续就读条件之一的，可以申领居住证。
+    sources: [src-residence-permit-2015]
+    locator: 第二条
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: “居住半年以上”指在居住地居住并办理暂住登记满半年；暂住登记是申领居住证的基础。
+    sources: [src-residence-permit-police-2015]
+    locator: 通知第一条
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 符合条件的，公安机关自受理之日起 15 日内制作发放；偏远或特殊情况可延长，最长不超过 30 日。
+    sources: [src-residence-permit-2015]
+    locator: 第九条
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 居住证每年签注 1 次，应在居住每满 1 年之日前 1 个月内办理；逾期未签注功能中止，补办后恢复，居住年限自补办之日起连续计算。
+    sources: [src-residence-permit-2015]
+    locator: 第十条
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c5
+    priority: P1
+    claim: 持证人可享受义务教育、基本公共就业服务、基本公共卫生服务等公共服务；首次申领免工本费，签注不收费。
+    sources: [src-residence-permit-2015]
+    locator: 第十二条、第二十一条
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review

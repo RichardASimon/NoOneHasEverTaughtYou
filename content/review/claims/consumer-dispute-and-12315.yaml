@@ -1,0 +1,23 @@
+guide: consumer-dispute-and-12315
+claims:
+  - id: c1
+    priority: P0
+    claim: 七日无理由退货不适用于消费者定作、鲜活易腐、在线下载或拆封的数字化商品、交付的报纸期刊，以及购买时经确认不宜退货的商品；退货商品还应完好。
+    sources: [src-consumer-protection-regulation]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 向市场监管部门投诉应备齐投诉人身份信息和有效联系方式、被投诉人名称地址、具体请求、事实依据和证据。
+    sources: [src-market-regulation-complaint-2026]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 市场监管部门应自收到投诉之日起7个工作日内作出受理或不予受理决定；受理后60日内调解未达成协议的，终止调解。
+    sources: [src-market-regulation-complaint-2026]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

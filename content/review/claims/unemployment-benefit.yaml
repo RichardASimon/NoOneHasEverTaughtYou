@@ -1,0 +1,92 @@
+guide: unemployment-benefit
+claims:
+  - id: c1
+    priority: P0
+    claim: 领取失业保险金须同时满足三个条件：失业前用人单位和本人已缴纳失业保险费满一年；非因本人意愿中断就业；已经进行失业登记，并有求职要求。
+    sources: [src-social-insurance-law]
+    locator: 第四十五条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: “非因本人意愿中断就业”指：终止劳动合同的；被用人单位解除劳动合同的；被用人单位开除、除名和辞退的；依《劳动法》第三十二条第二、三项与用人单位解除劳动合同的；法律、行政法规另有规定的。
+    sources: [src-unemployment-claim-2000, src-unemployment-insurance-1999]
+    locator: 申领发放办法第四条；条例第十四条第二项
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 失业人员失业前累计缴费满一年不足五年的，领取期限最长十二个月；满五年不足十年的最长十八个月；十年以上的最长二十四个月。重新就业后再次失业，缴费时间重新计算，前次应领而未领的期限可合并计算，最长不超过二十四个月。
+    sources: [src-unemployment-insurance-1999, src-social-insurance-law]
+    locator: 条例第十七条；社会保险法第四十六条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 失业保险金标准按照低于当地最低工资标准、高于城市居民最低生活保障标准的水平，由省、自治区、直辖市人民政府确定；社会保险法另规定不得低于城市居民最低生活保障标准。
+    sources: [src-unemployment-insurance-1999, src-social-insurance-law]
+    locator: 条例第十八条；社会保险法第四十七条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 失业人员在领取失业保险金期间参加职工基本医疗保险，享受基本医疗保险待遇；应当缴纳的基本医疗保险费从失业保险基金中支付，个人不缴纳。
+    sources: [src-social-insurance-law]
+    locator: 第四十八条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c6
+    priority: P1
+    claim: 失业人员应在终止或者解除劳动合同之日起 60 日内到受理其单位失业保险业务的经办机构申领失业保险金；经办机构自受理之日起 10 日内审核认定，从办理失业登记之日起计发。
+    sources: [src-unemployment-claim-2000]
+    locator: 第六条、第十四条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: 用人单位应当及时为失业人员出具终止或者解除劳动关系的证明，并将名单自终止或解除劳动关系之日起 7 日内报社会保险经办机构备案；社会保险法规定为 15 日内告知。
+    sources: [src-unemployment-insurance-1999, src-social-insurance-law]
+    locator: 条例第十六条；社会保险法第五十条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 领取期间重新就业、应征服兵役、移居境外、享受基本养老保险待遇、无正当理由拒不接受指定部门介绍的工作或培训的，停止领取失业保险金并停止享受其他失业保险待遇；骗取待遇的责令退回并处骗取金额二倍以上五倍以下罚款。
+    sources: [src-social-insurance-law, src-unemployment-insurance-1999]
+    locator: 社会保险法第五十一条、第八十八条；条例第十五条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c9
+    priority: P0
+    claim: 非因本人意愿中断就业的六种情形包括：用人单位依劳动合同法第三十六条向劳动者提出并协商一致解除；劳动者依劳动合同法第三十八条解除；用人单位依第三十九、四十、四十一条解除；依第四十四条第一、四、五项终止；用人单位提出解除聘用合同或被辞退、除名、开除；法律法规规章规定的其他情形。
+    sources: [src-social-insurance-impl-2011]
+    locator: 实施《中华人民共和国社会保险法》若干规定第十三条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

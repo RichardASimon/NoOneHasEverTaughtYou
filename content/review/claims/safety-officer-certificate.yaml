@@ -1,0 +1,102 @@
+guide: safety-officer-certificate
+claims:
+  - id: c1
+    priority: P0
+    claim: 安全生产考核合格证书有效期3年，在全国范围内有效；有效期届满需延续的，本人通过受聘企业在届满前3个月内向原考核机关申请，准予延续的延续3年；不符合延续条件的应重新考核，不办理延续的证书自动失效。
+    sources: [src-mohurd-safety-officer-2014, src-mohurd-safety-officer-impl-2015]
+    locator: 住房城乡建设部令第17号第九条、第十条；实施意见第七部分
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 安管人员变更受聘企业应与原聘用企业解除劳动关系，并通过新聘用企业到考核机关申请证书变更，考核机关于受理之日起5个工作日内办理完毕；未按规定办理证书变更的，责令限期改正并处1000元以上5000元以下罚款。
+    sources: [src-mohurd-safety-officer-2014]
+    locator: 第十一条、第三十一条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 安管人员涂改、倒卖、出租、出借或者以其他形式非法转让安全生产考核合格证书的，由县级以上地方人民政府住房城乡建设主管部门给予警告，并处1000元以上5000元以下罚款。
+    sources: [src-mohurd-safety-officer-2014]
+    locator: 第二十八条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P1
+    claim: 安管人员隐瞒情况或提供虚假材料申请安全生产考核的1年内不得再次申请；以欺骗、贿赂等不正当手段取得证书的，由原考核机关撤销证书，3年内不得再次申请考核。
+    sources: [src-mohurd-safety-officer-2014]
+    locator: 第二十七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P1
+    claim: 建筑施工企业未配备专职安全生产管理人员，或安管人员未取得安全生产考核合格证书的，责令限期改正，逾期未改正的责令停业整顿并处2万元以下罚款；导致不具备安全生产条件的，依法暂扣或吊销安全生产许可证。
+    sources: [src-mohurd-safety-officer-2014]
+    locator: 第三十条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 安全生产管理机构以及安全生产管理人员履行七项职责：拟订制度规程预案，组织或参与教育培训并如实记录，组织危险源辨识评估，组织或参与应急救援演练，检查安全生产状况及时排查事故隐患，制止和纠正违章指挥、强令冒险作业、违反操作规程，督促落实整改措施；生产经营单位不得因安全生产管理人员依法履行职责而降低其工资、福利等待遇或者解除劳动合同。
+    sources: [src-work-safety-law-2021]
+    locator: 第二十五条、第二十六条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 生产经营单位的其他负责人和安全生产管理人员未履行安全生产管理职责的，责令限期改正处1万元以上3万元以下罚款；导致发生生产安全事故的，暂停或者吊销其与安全生产有关的资格，并处上一年年收入20%以上50%以下罚款；构成犯罪的依法追究刑事责任。
+    sources: [src-work-safety-law-2021]
+    locator: 第九十六条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 专职安全生产管理人员分机械、土建、综合三类：机械类可从事起重机械、土石方机械、桩工机械等安全管理，土建类从事上述以外安全管理，综合类可从事全部；新申请考核只能在三类中选一类；申请条件为年满18周岁未满60周岁、身体健康，中专（含高中、中技、职高）以上学历或初级以上职称，与所在企业确立劳动关系并从事施工管理两年以上，经企业年度安全生产教育培训合格。
+    sources: [src-mohurd-safety-officer-impl-2015]
+    locator: 实施意见第二、三部分
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 专职安全生产管理人员未按规定履行安全生产管理职责导致一般生产安全事故的，暂扣其安全生产考核合格证书6个月以上1年以下；主要负责人、项目负责人和专职安全生产管理人员未按规定履职导致较大及以上生产安全事故的，撤销其安全生产考核合格证书。
+    sources: [src-mohurd-safety-officer-impl-2015]
+    locator: 实施意见第十一部分
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c10
+    priority: P1
+    claim: 临沂市住建局2025年11月通知：住建部依托全国工程质量安全监管信息平台发现当地建筑施工企业安管人员证书存在异常变动4次及以上问题，涉嫌证书挂靠，要求核查涉事人员上下班签到、工资流水发放、工作资料签署，对一年内证书变更3次及以上持证人员核查履职情况。
+    sources: [src-linyi-safety-officer-cert-check-2025]
+    locator: 通知正文
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

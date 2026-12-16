@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="报考公务员和事业单位，卡人的往往不是分数，是年龄、专业、基层经历这三栏。本文面向成年读者，说清规定与当年公告为什么数字不同、基层经历怎么算、专业不符怎么办、事业单位和公务员差在哪。">
+<title>公务员和事业单位：职位表上那几栏小字，比笔试更能决定成败 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>公务员和事业单位：职位表上那几栏小字，比笔试更能决定成败</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">基层工作经历怎么算</a>
+<a href="#section-7">情形分支</a>
+<a href="#section-8">去哪里求助</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-10">不要做什么</a>
+<a href="#section-11">证据与记录</a>
+<a href="#section-12">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">大学</span><span class="chip">工作与职业</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">公务员和事业单位：职位表上那几栏小字，比笔试更能决定成败</h1>
+      <p class="lead">报考公务员和事业单位，卡人的往往不是分数，是年龄、专业、基层经历这三栏。本文面向成年读者，说清规定与当年公告为什么数字不同、基层经历怎么算、专业不符怎么办、事业单位和公务员差在哪。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h1 id="section-1">公务员和事业单位：职位表上那几栏小字，比笔试更能决定成败</h1>
+<h2 id="section-2">先做这一步</h2>
+<p>先别急着刷题。把当年三份文件下载下来：招考公告、招考简章、报考指南。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>然后对着自己的身份证、毕业证、社保缴费记录，把四栏各核一遍：年龄、学历、专业、基层工作经历。有一栏对不上，笔试分数再高，也过不了资格审查这一关，因为资格审查在前，笔试在后。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<h2 id="section-3">你会遇到什么</h2>
+<p>这几栏条件不放在同一个地方。</p>
+<p>年龄在公告正文第一段。基层工作经历怎么算，在公告后面的解释里。专业要求写在每个职位的备注栏。各项资格的截止时间，藏在报考指南的问答里。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>四份材料、四个位置，没人把它们并成一张表发给你。等你考完笔试去查资格，才发现自己从第一天就不符合条件。</p>
+<p>还有一层更容易踩空：<strong>规定和当年公告写的数字不一样</strong>。</p>
+<p>《公务员录用规定》写的是十八周岁以上、三十五周岁以下，但同一条留了一句"经省级以上公务员主管部门批准，可以适当调整"。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>2026 年度国考公告就调整了：一般十八周岁以上、三十八周岁以下。2026 年应届硕士、博士研究生，放宽到四十三周岁以下。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>按老规定卡三十五岁，可能白白放弃一年机会。按三十八岁一概而论，又会撞上年龄上限只有三十岁的警察岗。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 这两头都不是小心能避免的，只能逐岗对。</p>
+<h2 id="section-4">适用边界</h2>
+<p>本文讲国考和事业单位公开招聘的通用规则。</p>
+<p>省考、选调生、军队文职各有单独公告，数字和程序都不套用本文。各地专业目录、资格审查口径也不同，最终以当年公告和招录机关的答复为准。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>涉及涉密岗位、人民警察、司法行政系统一线干警的，年龄和体检另有规定，以报考指南的专门问答为准。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<h2 id="section-5">具体怎么做</h2>
+<ol>
+<li><strong>先算年龄，算到月。</strong> 公告给的是出生年月区间，不是一句"三十八岁以下"。2026 年度国考写的是 1986 年 10 月至 2007 年 10 月期间出生。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 差一个月也报不上。</li>
+</ol>
+<ol>
+<li><strong>再对学历。</strong> 基本门槛是大学专科以上。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 但具体职位会写本科、硕士，甚至写"本科及以上并取得相应学位"，学位和学历是两件事。</li>
+</ol>
+<ol>
+<li><strong>第三栏对专业。</strong> 职位表写"某某类"，就按大类判断；写具体专业名，就只认那一个。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup> 拿不准不要猜，简章上每个职位都附了咨询电话，公告明确说对专业、学历、学位、工作经历有疑问可以直接联系招录机关。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ol>
+<ol>
+<li><strong>第四栏算基层工作经历。</strong> 这一栏最容易算错，单列在下一节。</li>
+</ol>
+<ol>
+<li><strong>查一遍回避。</strong> 不得报考与本人有夫妻关系、直系血亲关系、三代以内旁系血亲关系以及近姻亲关系的人员担任领导成员的用人单位的职位。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ol>
+<ol>
+<li><strong>记住只能报一个职位。</strong> 每次只能选报一个。资格审查前可以改；一旦通过资格审查，就不能再改报其他职位。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+</ol>
+<h2 id="section-6">基层工作经历怎么算</h2>
+<p>公告给了一个范围：在县（市、区、旗）、乡（镇、街道）党政机关工作过，在村（社区）党组织或者村（居）委会工作过，在各类企业、事业单位工作过。参照公务员法管理的事业单位不算在内。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>还有几种"可以视为"的情形，很多人不知道：</p>
+<ul>
+<li>在军队团和相当团以下单位工作的经历；</li>
+<li>退役士兵在军队服现役的经历；</li>
+<li>离校未就业高校毕业生，到高校毕业生实习见习基地参加见习，或者到企事业单位参与项目研究的经历。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<p>报考中央机关的，曾在市（地、州、盟）直属机关工作的经历，也可以视为基层工作经历。直辖市的区（县）机关工作经历，视同为基层工作经历。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>时间怎么截止，公告也写了：2025 年 10 月。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 在校期间的社会实践、实习，一般不算；毕业后正式工作的月份才算。这一条如果算错，等于自己把资格算没了。</p>
+<h2 id="section-7">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的情况</th>
+<th>关键点</th>
+<th>依据</th>
+</tr></thead><tbody>
+<tr>
+<td>应届毕业生</td>
+<td>市（地）级及以下直属机构主要招录应届高校毕业生，这是应届生最大的机会窗口</td>
+<td><sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>有 2 年以上基层经历</td>
+<td>中央机关和省级直属机构，除特殊职位和专业性较强的职位外，主要招录这类人员</td>
+<td><sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>报艰苦边远地区</td>
+<td>可降低学历、专业、年限门槛，但录用后最低服务 5 年，未满 5 年不得交流到上级机关</td>
+<td><sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>报人民警察</td>
+<td>省级以上一般 38 周岁以下；市地级及以下一般 30 周岁以下，特警 25 周岁以下</td>
+<td><sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>报事业单位</td>
+<td>面向社会公开招聘，程序七步：方案、公布、审查、考试考察、体检、公示、订合同</td>
+<td><sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+</tr>
+</tbody></table></div>
+<p>事业单位这一栏要单独说两句。聘用合同期限一般不低于三年；初次就业、合同三年以上的，试用期十二个月。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 在本单位连续工作满十年、且距法定退休年龄不足十年的，提出订立聘用至退休的合同，单位应当订立。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 这三条是事业单位和公务员差别最大的地方，签合同前值得逐条看一遍。</p>
+<h2 id="section-8">去哪里求助</h2>
+<ul>
+<li><strong>职位条件</strong>：招考简章上每个职位附的招录机关电话，专业、学历、经历都以这个答复为准。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>报名系统故障</strong>：专题网站的技术咨询，公告和指南里都列了。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>社保缴费记录</strong>：参保地社保经办机构或当地人社 APP，用来证明工作经历。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>事业单位招聘政策</strong>：当地人社部门事业单位人事管理科，招聘公告一般由主管部门发布。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+</ul>
+<h2 id="section-9">常见错版与谣言</h2>
+<ul>
+<li><strong>"职位表上专业名称跟我毕业证差一个字，就完全不能报。"</strong> 专业条件是按门类、大类、具体专业三层设的，招录单位按当年公告口径审核。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup> 差一个字到底算不算，要打公告上的咨询电话问，别自己对着字面判死或硬报。</li>
+<li><strong>"笔试考第一基本就稳了。"</strong> 后面还有面试、体检、考察、公示，任一环节不合格都不予录用。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 名次只在"能不能进下一环节"这一步起作用。</li>
+</ul>
+<h2 id="section-10">不要做什么</h2>
+<ul>
+<li>不要等报名最后一天再提交。资格审查要时间，被退回时可能已经过了改报截止点。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>不要拿往年分数线判断自己能不能报。分数是结果，条件是门槛，两件事。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>不要相信"内部名额""保过"。公告明确资格审查贯穿全程，提供虚假材料一经查实取消资格。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>不要忽略最低服务年限。艰苦边远地区倾斜录用的，五年内不能往上级机关交流。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>不要用本科专业去报要求研究生专业的岗位。学历、学位、专业三项是分开审的。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-11">证据与记录</h2>
+<p>报名和资格审查会用到这些，提前备成一份电子件：</p>
+<ul>
+<li>身份证正反面，注意有效期覆盖整个招录周期。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>毕业证、学位证，应届生备学信网学籍在线验证报告。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>社保缴费明细或劳动合同，用来证明基层工作经历起止月份。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>报名登记表和报名推荐表，面试前要向招录机关提供纸质件。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>与招录机关沟通的邮件、通话记录，尤其是专业认定的口头答复。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-12">常见问题</h2>
+<p><strong>在读的非应届生能报吗？</strong> 不能。公告明确在读的非应届高校毕业生不能报考。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>已经上班了还能报吗？</strong> 在职公务员和参照公务员法管理的机关工作人员不能报考。企业员工可以，但要留意现单位是否同意报考。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>专业名称和目录不完全一致怎么办？</strong> 先打简章上的招录机关电话确认；报名时在备注栏说明主要课程、研究方向和所学专业，别自己改专业名。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p><strong>事业单位和公务员差在哪？</strong> 公务员是行政编制、走录用；事业单位是聘用合同、走公开招聘。合同期限、试用期、解聘条件都写在《事业单位人事管理条例》里。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p><strong>资格审查通过了还会被取消吗？</strong> 会。资格审查贯穿录用全过程，任何环节发现不符合条件都可以取消资格。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">公务员录用规定</span><span class="source-meta">中共中央组织部 · 2021-01-01</span><span class="source-meta">第十七条招考公告五项内容；第十八条报考条件（18周岁以上35周岁以下、大学专科以上、省级以上可适当调整）；第十九条不得报考情形；第二十条回避要求。国考2026年度公告在此基础上调整了年龄上限。</span><a class="source-url" href="http://bm.scs.gov.cn/pp/gkweb/core/web/ui/business/article/articledetail.html?ArticleId=8a81f3246f8321d0016f87e80cae0002&amp;id=0000000062b7b2b60162bcd13002000c" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">中央机关及其直属机构2026年度考试录用公务员公告</span><span class="source-meta">国家公务员局 · 2025-10-14</span><span class="source-meta">年龄一般为18周岁以上38周岁以下（1986年10月至2007年10月出生），2026年应届硕博放宽到43周岁以下；中央机关及省级直属机构主要招录2年以上基层工作经历人员，市地级及以下主要招录应届高校毕业生；基层工作经历定义与可视同情形；基层经历计算截止2025年10月；艰苦边远地区倾斜政策最低服务5年；每次只能报1个职位；回避情形。</span><a class="source-url" href="http://bm.scs.gov.cn/pp/gkweb/core/web/ui/business/article/articledetail.html?ArticleId=8a81f6d09780e3a20199dd8187330120&amp;eid=0000000062b7b2b60162bccd5860007&amp;id=0000000062b7b2b60162bccd55ec0006" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">中央机关及其直属机构2026年度考试录用公务员报考指南</span><span class="source-meta">国家公务员局 · 2025-10-14</span><span class="source-meta">人民警察职位年龄条件（省级以上38周岁、应届硕博43周岁；市地级及以下30周岁、应届硕博与法医35周岁；特警25周岁）；报考者每次只能报1个职位，资格审查前可改报、通过后不可改；各项资质截止时间为2025年10月，2026届学历学位截止2026年7月；报名登记表与报名推荐表在面试前提供。</span><a class="source-url" href="http://bm.scs.gov.cn/pp/gkweb/core/web/ui/business/article/articledetail.html?ArticleId=8a81f6d09780e3a20199dd916ecf0122&amp;id=0000000062b7b2b60162bccd55ec0006&amp;eid=0000000062b7b2b60162bccdd5860007" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">事业单位人事管理条例（国务院令第652号）</span><span class="source-meta">国务院 · 2014-04-25</span><span class="source-meta">第八条新聘用应当面向社会公开招聘（政策性安置、上级任命、涉密岗位除外）；第九条公开招聘七步程序；第十二条聘用合同期限一般不低于3年；第十三条初次就业且合同3年以上的试用期12个月；第十四条连续工作满10年且距退休不足10年可要求订立至退休合同；第十五条至第十八条解除聘用合同情形。</span><a class="source-url" href="http://www.npc.gov.cn/c2/c183/c12754/201905/t20190521_224479.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">国考专业分类怎么划分：门类、大类与具体专业三层</span><span class="source-meta">华图教育 · 2025-09-26</span><span class="source-meta">三方机构整理，非官方目录。用于说明国考专业要求分学科门类、专业大类、具体专业三层：职位要求写门类则门类下专业与一级学科均可报，写具体专业则只认该专业；名称不完全一致时应联系招录机关确认。具体以当年职位表与官方专业目录为准。</span><a class="source-url" href="https://gs.huatu.com/2025/0926/1834356.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-6"><span class="source-number">6</span><span class="source-title">中央机关及其直属机构2027年度考试录用公务员报考指南</span><span class="source-meta">国家公务员局 · 2026-10-14</span><span class="source-meta">国家统一招生的普通高校毕业生离校时和在择业期内（国家规定择业期为二年）未落实工作单位、户口档案组织关系仍保留在原毕业学校或就业主管部门/人才机构/公共就业机构的，可按应届高校毕业生对待。</span><a class="source-url" href="http://bm.scs.gov.cn/pp/gkweb/core/web/ui/business/article/articledetail.html?ArticleId=8a81f6d8a129c66701a132bae3a70082" rel="noopener noreferrer">官方原文</a></li></ol></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,302个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">基层工作经历怎么算</a>
+<a href="#section-7">情形分支</a>
+<a href="#section-8">去哪里求助</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-10">不要做什么</a>
+<a href="#section-11">证据与记录</a>
+<a href="#section-12">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

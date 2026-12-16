@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="单位欠缴、个人断缴、到龄年限不够，是三种完全不同的补缴。本文跨青年到退休，写清谁能补、谁补不了、滞纳金谁出、要留哪些证据。">
+<title>社保补缴：单位欠的能追，自己断的补不上 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>社保补缴：单位欠的能追，自己断的补不上</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">情形分支</a>
+<a href="#section-7">去哪里求助</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">金钱与消费</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">社保补缴：单位欠的能追，自己断的补不上</h1>
+      <p class="lead">单位欠缴、个人断缴、到龄年限不够，是三种完全不同的补缴。本文跨青年到退休，写清谁能补、谁补不了、滞纳金谁出、要留哪些证据。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h1 id="section-1">社保补缴：单位欠的能追，自己断的补不上</h1>
+<h2 id="section-2">先做这一步</h2>
+<ul>
+<li>先分清是谁欠的。单位该缴没缴，可以追；你自己以灵活就业身份断掉的年份，补不回来。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>把缴费明细导出来。电子社保卡、当地人社 APP 或经办窗口都能查，看清算哪个月、哪个险种、按什么基数缴的。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>别等离职再动手。劳动合同、工资流水、考勤、工牌、工作群记录，离职后越来越难找。</li>
+<li>单位拒不补缴，向参保地社保经办机构或负责征收的税务部门投诉，由征收机构责令限期缴纳或者补足。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-3">你会遇到什么</h2>
+<p>社保补缴常被问成一件事。拆开看，它是三条互不相通的线：单位欠缴、个人断缴、到龄年限不够。</p>
+<p><strong>单位欠缴，追得回来。</strong> 用人单位应当自行申报、按时足额缴纳社会保险费，非因不可抗力等法定事由不得缓缴、减免。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 欠了，征收机构责令限期缴纳或者补足，并自欠缴之日起按日加收万分之五的滞纳金。逾期仍不缴纳的，可处欠缴数额一倍以上三倍以下罚款。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>滞纳金不该你出。</strong> 职工应当缴纳的部分由用人单位代扣代缴。单位未依法代扣代缴的，滞纳金向单位加收，用人单位不得要求职工承担。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>个人断缴，补不了。</strong> 城镇个体工商户和灵活就业人员不得以事后追补缴费的方式增加缴费年限。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 换工作空档的那几个月，多数情况下只能认，往后接着缴。</p>
+<p><strong>到龄年限不够，是另一条线。</strong> 达到法定退休年龄累计缴费不足十五年的，可以延长缴费至满十五年。只有社会保险法实施前参保、延长缴费五年后仍不足十五年的，才可以一次性缴费至满十五年。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>医保单独一套。</strong> 转移接续前中断缴费三个月以内（含）的，可以补缴；补缴后不设待遇享受等待期，中断期间的待遇可追溯。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 超过三个月的，按各统筹地区规定办。</p>
+<h2 id="section-4">适用边界</h2>
+<p>本文讲三种补缴：单位欠缴的追补、医保中断的补缴、到龄年限不足的延缴与一次性缴费。</p>
+<p>落地口径各地不同。养老、失业、工伤多由人社部门经办，医保由医保部门管，征收环节多数地方已划转税务。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 能补到哪一年、基数怎么核定、滞纳金怎么算，以参保地答复为准。</p>
+<p>2011 年 7 月 1 日之前发生的欠缴，按国家和地方有关规定执行。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>不涉及挂靠代缴和虚构劳动关系的“补缴”。那属于违法，另有专篇。</p>
+<h2 id="section-5">具体怎么做</h2>
+<ol>
+<li><strong>查明细。</strong> 查历年缴费记录，标出欠缴月份、险种和缴费基数。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>分性质。</strong> 是单位该缴没缴，还是你自己没有单位时的断档。前者追补，后者只能续缴。</li>
+<li><strong>备证据。</strong> 劳动合同、工资流水、考勤、工牌；有裁决或判决的，一并带上。</li>
+<li><strong>递投诉。</strong> 向参保地社保经办机构或负责征收的税务部门反映，要求核查并责令补缴。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>盯住责令与强制。</strong> 征收机构会责令限期缴纳或者补足。逾期仍不缴的，可查询存款账户并申请划拨；未足额缴纳又未提供担保的，可申请人民法院扣押、查封、拍卖财产。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>补到账后核对。</strong> 看缴费年限是否累计、基数是否按实际工资核定；医保补缴的，确认待遇是否恢复。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>谈不拢走争议程序。</strong> 可以申请调解、仲裁，或者提起诉讼；也可以要求社会保险行政部门或征收机构依法处理。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>到龄不够的选路径。</strong> 能延缴就延缴；2011 年 7 月 1 日前参保、延缴五年后仍不足十五年的，再考虑一次性缴至满十五年。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ol>
+<h2 id="section-6">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的情况</th>
+<th>找谁</th>
+<th>结果</th>
+</tr></thead><tbody>
+<tr>
+<td>单位有几个月没缴</td>
+<td>参保地社保经办机构或征收的税务部门</td>
+<td>责令补缴，并按日加收万分之五滞纳金<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>单位按低基数申报</td>
+<td>同上，带上工资流水</td>
+<td>由征收机构核定应缴数额，补足差额<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>灵活就业期间自己断缴</td>
+<td>没有补缴通道</td>
+<td>不得事后追补增加缴费年限<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>医保断缴两个月</td>
+<td>参保地医保经办机构</td>
+<td>三个月以内可补缴，不设等待期，待遇可追溯<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+</tr>
+<tr>
+<td>到退休年龄还差三年</td>
+<td>参保地社保经办机构</td>
+<td>延缴至满十五年；2011 年 7 月 1 日前参保、延缴五年后仍不足的可一次性缴费<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>单位否认那几年有劳动关系</td>
+<td>仲裁或法院，再找征收机构</td>
+<td>先确认劳动关系，再谈补缴<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+</tbody></table></div>
+<h2 id="section-7">去哪里求助</h2>
+<ul>
+<li><strong>参保地社保经办机构</strong>：查缴费明细、问补缴口径、要稽核流程。社保服务热线 12333。</li>
+<li><strong>社保费征收机构</strong>：多数地方为税务部门，服务热线 12366。</li>
+<li><strong>参保地医保经办机构</strong>：医保中断补缴与待遇恢复，多地已开通 12393。</li>
+<li><strong>劳动保障监察窗口</strong>：投诉举报单位未依法缴纳社会保险费。</li>
+<li><strong>劳动人事争议仲裁委员会</strong>：确认劳动关系，或与单位就社保发生争议。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>社会保险行政部门</strong>：单位对劳动关系提出异议的，可要求其依法查明事实后继续处理。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>劳动合同、入职登记表、工牌、考勤记录、排班表。</li>
+<li>工资银行流水、工资条、个税记录，用来对应缴费基数。</li>
+<li>社保缴费明细，标出欠缴月份与险种。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>投诉受理回执、稽核结论、责令改正或补缴通知。</li>
+<li>仲裁裁决书、法院判决书等确认劳动关系的法律文书。</li>
+<li>补缴到账后的缴费记录，核对年限与基数。</li>
+</ul>
+<p>找中介代办“补缴”，走的往往是虚构劳动关系。国家层面已明确，不得以一次性缴费方式把不符合条件的人纳入参保范围。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<h2 id="section-9">常见错版与谣言</h2>
+<ul>
+<li><strong>“断掉的那几年，自己掏钱补上就行。”</strong> 城镇个体工商户和灵活就业人员不得以事后追补缴费的方式增加缴费年限。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 个人身份补不了以往年度，能补的是单位欠缴那部分。</li>
+<li><strong>“补缴的滞纳金得自己扛。”</strong> 滞纳金自欠缴之日起按日万分之五加收，向单位加收，用人单位不得要求职工承担。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>“医保断了，补上还要再等等待期。”</strong> 转移接续前中断缴费三个月以内（含）的，补缴后不设待遇享受等待期，中断期间待遇可追溯。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>“补缴不用证明劳动关系，交钱就行。”</strong> 单位欠缴的补缴以那段时间存在劳动关系为前提；对劳动关系有异议的，行政部门查明后继续处理。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>“到了退休年龄年限不够，一次性补齐就行。”</strong> 只能先延缴；只有 2011 年 7 月 1 日前参保、延缴五年后仍不足十五年的，才可以一次性缴费至满十五年。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>“花点钱找中介，就能把断缴的补上。”</strong> 虚构劳动关系挂靠参保不在合法路径里；不得以一次性缴费方式将不符合条件人员纳入参保范围。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+</ul><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中华人民共和国社会保险法（2018年修正）</span><span class="source-meta">全国人民代表大会常务委员会 · 2018-12-29</span><span class="source-meta">第十条职工应当参加基本养老保险，无雇工个体工商户、非全日制从业人员及其他灵活就业人员可以参加、由个人缴费；第十六条达到法定退休年龄累计缴费满15年按月领取，不足15年可缴至满15年；第十九条个人跨统筹地区就业基本养老保险关系随本人转移、缴费年限累计计算、分段计算统一支付；第二十三条职工应当参加职工基本医疗保险、由用人单位和职工共同缴纳，无雇工个体工商户、非全日制从业人员及其他灵活就业人员可以个人缴费参加；第二十七条退休时累计缴费达到国家规定年限的，退休后不再缴纳基本医疗保险费；第二十八条符合基本医疗保险药品目录、诊疗项目、医疗服务设施标准以及急诊、抢救的医疗费用按规定从基金支付；第二十九条应由基金支付的部分由经办机构与医疗机构、药品经营单位直接结算，行政部门应建立异地就医医疗费用结算制度；第三十条四类费用不纳入基金支付（应从工伤保险基金支付、应由第三人负担、应由公共卫生负担、在境外就医），第三人负担部分第三人不支付或无法确定时基金先行支付并有权追偿；第三十二条基本医疗保险关系随本人转移、缴费年限累计计算；第五十二条失业保险关系随本人转移、缴费年限累计计算；另核第二十三条灵活就业人员可参加职工基本医疗保险、第四十八条领取失业保险金期间职工基本医保费从失业保险基金支付、第五十条用人单位十五日内告知名单且失业人员凭解除证明办理失业登记并凭登记证明申领失业金、失业保险金领取期限自办理失业登记之日起计算、第六十条用人单位自行申报按时足额缴费且职工部分由单位代扣代缴、第六十三条未按时足额缴纳的责令限期缴纳或补足及逾期查询账户划拨与申请法院扣押查封拍卖、第七十四条用人单位和个人可免费查询核对缴费与待遇记录、第八十二条任何组织或个人有权举报投诉且不属于本部门职责的书面通知并移交、第八十六条按日加收万分之五滞纳金且逾期可处欠缴数额一倍以上三倍以下罚款。只转述。</span><a class="source-url" href="http://www.npc.gov.cn/npc///c2/c30834/201905/t20190521_296659.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">实施《中华人民共和国社会保险法》若干规定（人力资源和社会保障部令第13号）</span><span class="source-meta">人力资源和社会保障部 · 2011-06-29</span><span class="source-meta">2011-06-29 公布，2011-07-01 施行。第十三条 非因本人意愿中断就业包括六种情形：依劳动合同法第四十四条第一、四、五项终止劳动合同；用人单位依第三十九、四十、四十一条解除；用人单位依第三十六条向劳动者提出解除并协商一致；用人单位提出解除聘用合同或被辞退、除名、开除；劳动者依第三十八条解除；法律、法规、规章规定的其他情形。第十四条 领金后重新就业再次失业的缴费时间重新计算；当期不符合领金条件的，原有缴费时间保留，重新就业并参保后累计计算。第十九条 用人单位在终止或解除劳动合同时拒不向职工出具证明，导致职工无法享受社会保险待遇的，应依法承担赔偿责任。第二十条 用人单位未依法代扣代缴的，责令限期代缴，自欠缴之日起按日加收万分之五滞纳金，用人单位不得要求职工承担。第二十七条 职工与用人单位发生社会保险争议，可申请调解、仲裁、提起诉讼；也可要求社保行政部门或征收机构依法处理，对劳动关系有异议的查明后继续处理。只转述。</span><a class="source-url" href="https://www.mohrss.gov.cn/ghcws/GHCWSzhengcewenjian/201106/t20110629_83606.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">人力资源社会保障部对十二届全国人大五次会议第4377号建议的答复（引人社部发〔2016〕132号）</span><span class="source-meta">人力资源和社会保障部 · 2017-11-07</span><span class="source-meta">答复中引述《人力资源社会保障部 财政部关于进一步加强企业职工基本养老保险基金收支管理的通知》（人社部发〔2016〕132号，2016-12-28 印发）：各地不得违反国家规定采取一次性缴费的方式将超过法定退休年龄等不符合条件人员纳入职工基本养老保险范围；对城镇个体工商户和灵活就业人员不得以事后追补缴费的方式增加缴费年限；对符合国家规定补缴养老保险费的，应按社会保险法规定缴纳滞纳金。并说明一次性补缴不符合社会保险法按时足额缴费的要求。只转述。</span><a class="source-url" href="https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/zhgl/jytabl/jydf/201711/t20171107_280919.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">基本医疗保险关系转移接续暂行办法（医保办发〔2021〕43号）</span><span class="source-meta">国家医保局办公室、财政部办公厅 · 2021-11-26</span><span class="source-meta">第十条可线上或窗口申请、通过医保信息平台查询进度；第十一条转移接续前中断缴费3个月（含）以内可补缴，补缴后不设待遇享受等待期、缴费当月享受、中断期间待遇可追溯；中断3个月以上按各统筹地区规定，等待期原则上不超过6个月；连续参保2年以上在职工医保与居民医保间切换、中断3个月以内同样处理；第十二条职工医保缴费年限累计计算，退休人员医保待遇不得与当地按月领取养老金绑定；第十三条转出地保存信息、暂停关系；办理时限转出地10个工作日、转入地5个工作日。</span><a class="source-url" href="https://www.nhsa.gov.cn/art/2021/11/26/art_53_7411.html" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">本文为原创转述，具体补缴口径以参保地答复为准。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约1,946个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">情形分支</a>
+<a href="#section-7">去哪里求助</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="个人账户里的钱可以给家人用，卡不能借给家人用——这条界线清楚的人不多。本文跨 16 至 120 岁，讲清能给谁、能付什么、不能付什么，以及出借凭证被查到的后果。">
+<title>医保个人账户给家人用：钱能共济，卡不能共用 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>医保个人账户给家人用：钱能共济，卡不能共用</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">证据与记录</a>
+<a href="#section-7">情形分支</a>
+<a href="#section-8">去哪里求助</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">金钱与消费</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">医保个人账户给家人用：钱能共济，卡不能共用</h1>
+      <p class="lead">个人账户里的钱可以给家人用，卡不能借给家人用——这条界线清楚的人不多。本文跨 16 至 120 岁，讲清能给谁、能付什么、不能付什么，以及出借凭证被查到的后果。</p>
+      <div class="byline"><span>编辑组</span><span>约6分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h1 id="section-1">医保个人账户给家人用：钱能共济，卡不能共用</h1>
+<h2 id="section-2">先做这一步</h2>
+<ul>
+<li>先分清两件事：账户里的钱可以共济，医保凭证只能本人用。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 这两件事混在一起，是这条政策被误解最多的地方。</li>
+<li>共济对象原来是配偶、父母、子女。2024 年 8 月起扩到近亲属，加上兄弟姐妹、祖父母、外祖父母、孙子女、外孙子女。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>先办绑定，再用。多数地方在国家医保服务平台 APP 或参保地医保公众号里有"家庭共济"入口。</li>
+<li>家里有人根本没参保，共济帮不上。共济是花账户里的钱，不是给人上保险。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-3">你会遇到什么</h2>
+<p>在职职工的个人账户，现在只计入个人缴的那部分，标准原则上控制在本人缴费基数的 2%；单位缴的费全部进统筹基金。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 退休人员由统筹基金按定额划入，额度逐步调整到当地改革当年基本养老金平均水平的 2% 左右。</p>
+<p>账户进账少了，不是钱被没收。同一份文件把普通门诊纳入统筹，政策范围内支付比例从 50% 起步，并向退休人员倾斜。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 账户薄了，门诊报销厚了，这是同一笔改革的两面。</p>
+<p>能付什么写得很具体：本人在定点医疗机构就医的个人负担费用，在定点药店买药品、医疗器械、医用耗材的个人负担费用。家人的同类费用也可以，前提是已经绑定共济关系。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>不能付的同样具体：公共卫生费用、体育健身、养生保健消费，这些不属于基本医保保障范围，不能从账户里出。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>真正要命的是那条红线。国家医保局在官方案例里写得很直白：符合条件的近亲属，个人账户的钱可以共济，但卡不能共用。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 案例里，一个人把卡借给没参保的亲戚看病，基金损失两万五千多元，两人被责令退回并处涉案金额 2 倍罚款，出借人被暂停联网结算 6 个月。</p>
+<p>这个界限用一句话能记住：<strong>共济是授权花账户里的钱，冒名是让人顶替你的身份看病。</strong> 前者在政策里，后者在条例第四十一条，属于将本人医疗保障凭证交由他人冒名使用，可暂停联网结算 3 至 12 个月。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<h2 id="section-4">适用边界</h2>
+<p>本文讲职工医保个人账户。居民医保没有个人账户，不适用这套规则。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>共济对象限于近亲属，朋友、同事、保姆不在范围内。用别人的账户给自己付钱，无论对方同不同意，都不属于共济。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>跨省共济还在推进，不是全国都已开通。文件说的是"探索跨省个账家庭共济"，各地进度不同。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 家人在外省参保的，先问参保地能不能跨省绑定。</p>
+<h2 id="section-5">具体怎么做</h2>
+<ol>
+<li><strong>查双方参保状态。</strong> 在国家医保服务平台 APP 查自己的账户余额和划入记录，也确认家人在职工医保或居民医保正常参保。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>办绑定。</strong> 在 APP、参保地医保公众号或经办窗口找"家庭共济""个人账户共济"，按提示填家人身份信息和关系。各地材料不同，以当地要求为准。</li>
+<li><strong>就医时用本人的凭证。</strong> 家人挂号、就诊、结算都出示自己的医保码或社保卡，付款环节选择"个人账户共济支付"。</li>
+<li><strong>核对扣款。</strong> 结算单上会显示统筹支付、个人账户支付、现金支付三段。对不上就当场找医院医保办。</li>
+<li><strong>代买药要带证明。</strong> 因特殊原因委托他人购药的，应提供委托人和受托人的身份证明。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>帮家人缴居民医保。</strong> 文件支持用个人账户支付近亲属参加居民医保的个人缴费，具体入口看当地是否已开通。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ol>
+<h2 id="section-6">证据与记录</h2>
+<p>保存共济绑定记录、结算单和购药发票。结算单上应当有个人账户支付一栏，帮家人代缴居民医保的另存缴费回执。扣款异常时，先核对绑定关系和结算明细，再向经办机构申诉。</p>
+<h2 id="section-7">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>如果你的情况是……</th>
+<th>先做什么</th>
+<th>注意什么</th>
+</tr></thead><tbody>
+<tr>
+<td>父母在老家参保，账户有余额</td>
+<td>问参保地能否跨省绑定</td>
+<td>跨省共济仍在推进，不是都已开通<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>孩子看门诊要付自付部分</td>
+<td>绑定后用自己的凭证结算</td>
+<td>孩子也要正常参保<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>想给没参保的亲戚用卡</td>
+<td>停手，先让他参保</td>
+<td>出借凭证属违规，可暂停结算<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+</tr>
+<tr>
+<td>想用账户买保健品</td>
+<td>不行</td>
+<td>养生保健消费不在保障范围<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>家人参加居民医保要缴费</td>
+<td>查当地是否支持账户代缴</td>
+<td>政策支持，入口各地不同<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>家人住院，想用自己的卡结算</td>
+<td>不行</td>
+<td>冒名就医按条例第四十一条处理<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+</tr>
+</tbody></table></div>
+<h2 id="section-8">去哪里求助</h2>
+<ul>
+<li><strong>参保地医保经办机构</strong>：绑定入口、材料、跨省共济是否开通，只有这里能给准答复。</li>
+<li><strong>国家医保服务平台 APP</strong>：查账户、查参保状态、办理家庭共济。</li>
+<li><strong>医院或药店医保窗口</strong>：结算类别选错、扣款对不上，当场处理最快。</li>
+<li><strong>医保服务热线</strong>：多地已开通 12393，也可拨 12345 转医保。</li>
+<li><strong>被误判或对处罚有异议</strong>：向作出处理的医保行政部门陈述申辩，或依法申请行政复议。</li>
+</ul>
+<h2 id="section-9">常见错版与谣言</h2>
+<ul>
+<li><strong>"医保卡可以给爸妈刷，反正是一家人。"</strong> 能共济的是个人账户里的钱，卡不能共用。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 国家医保局 2024 年 8 月的案例解析里，原话就是"钱可以共济，卡不能共用"。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>"账户里打进来的钱变少了，是被扣走了。"</strong> 在职职工个人账户只计入个人缴纳部分，单位缴费全部进统筹基金。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 同时普通门诊纳入统筹报销，这是同一笔改革的两面：账户薄了，门诊报销厚了。</li>
+<li><strong>"绑定共济了，家人拿我的卡去就行。"</strong> 共济是授权支付账户资金，就诊仍要用就诊人本人的凭证。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 拿别人的卡挂号，是冒名就医，不是共济。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">国务院办公厅关于建立健全职工基本医疗保险门诊共济保障机制的指导意见</span><span class="source-meta">国务院办公厅 · 2021-04-13</span><span class="source-meta">国办发〔2021〕14号。二（三）普通门诊统筹覆盖职工医保全体参保人员、政策范围内支付比例从50%起步、可向退休人员倾斜；门诊慢特病逐步扩大病种范围，适合门诊开展且比住院更经济方便的特殊治疗可参照住院待遇；支持外配处方在定点零售药店结算配药，探索“互联网+”医疗服务纳入保障；二（四）在职职工个人账户只计入个人缴纳的基本医疗保险费、标准原则上控制在本人参保缴费基数2%，单位缴纳部分全部计入统筹基金，退休人员个人账户由统筹基金按定额划入、额度逐步调整到改革当年基本养老金平均水平2%左右；二（五）个人账户用于本人及配偶、父母、子女在定点医疗机构就医的个人负担费用，及在定点零售药店购买药品、医疗器械、医用耗材的个人负担费用，探索用于配偶父母子女参加居民医保的个人缴费，不得用于公共卫生费用、体育健身或养生保健消费等不属于基本医保保障范围的支出；二（九）各省2021年12月底前出台实施办法，可设3年左右过渡期。</span><a class="source-url" href="https://www.gov.cn/zhengce/content/2021-04/22/content_5601280.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">国务院办公厅关于健全基本医疗保险参保长效机制的指导意见</span><span class="source-meta">国务院办公厅 · 2024-08-01</span><span class="source-meta">国办发〔2024〕38号。二（二）职工医保个人账户可用于支付参保人员近亲属参加居民医保的个人缴费及已参保近亲属在定点医药机构就医购药的个人自付费用，共济范围由配偶父母子女扩至近亲属；放开放宽参保户籍限制，推动外地户籍中小学生、学龄前儿童在常住地参加居民医保；二（三）自2025年起对断保人员再参保可降低大病保险最高支付限额，连续参加居民医保满4年后每连续参保1年可提高限额、当年零报销次年可提高限额，每次提高原则上不低于1000元、累计不超过所在统筹地区大病保险原封顶线20%，断保后再参保连续参保年数重新计算；自2025年起除新生儿等特殊群体外，未在集中参保期参保或未连续参保的设置固定待遇等待期3个月，未连续参保的每多断保1年增加变动等待期1个月，可缴费修复（每多缴1年减1个月），连续断缴4年及以上修复后两项之和原则上不少于6个月，等待期内费用不予报销，缴费参照当年参保地个人缴费标准，具体标准由各省份确定；政策自2024年缴费参加2025年基本医保起算。</span><a class="source-url" href="https://www.gov.cn/zhengce/content/202408/content_6965741.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">出借医保凭证“助人为乐”？罚！（国家医保局典型案例解析）</span><span class="source-meta">国家医疗保障局 · 2024-08-30</span><span class="source-meta">杭州余杭案例：谭某将社保卡借给未参保表弟李某冒名就医，医保基金损失25459.94元；责令二人退回基金并处涉案金额2倍罚款，谭某被暂停联网结算6个月，李某移送公安。文末明确“对于符合条件的近亲属，职工医保个人账户的钱可以共济，但卡不能共用”，医保凭证仅限本人使用，转借他人就医或持他人凭证冒名就医均属欺诈骗保，情节严重可按诈骗罪论处。用于区分“账户资金共济”与“凭证冒名使用”。</span><a class="source-url" href="https://www.nhsa.gov.cn/art/2024/8/30/art_52_13698.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">医疗保障基金使用监督管理条例</span><span class="source-meta">国务院 · 2021-01-15</span><span class="source-meta">国务院令第735号，2021-05-01 施行。第十七条参保人员应持本人医疗保障凭证就医购药并主动出示接受查验，妥善保管凭证防止他人冒名使用，委托他人代为购药应提供委托人和受托人身份证明，不得重复享受待遇；第十九条不得利用享受待遇机会转卖药品、接受返还现金实物或其他非法利益；第二十条不得伪造变造隐匿涂改销毁医学文书等资料或虚构医药服务项目骗取基金；第四十一条个人将本人医疗保障凭证交由他人冒名使用、重复享受待遇、利用待遇机会转卖药品的，责令改正、造成损失责令退回，属参保人员的暂停医疗费用联网结算3个月至12个月；使用他人凭证冒名就医购药或以骗取基金为目的实施前列行为的，另处骗取金额2倍以上5倍以下罚款；第三十条参保人员涉嫌骗保且拒不配合调查的，可要求经办机构暂停联网结算，期间费用个人全额垫付。</span><a class="source-url" href="https://www.gov.cn/gongbao/content/2021/content_5591403.htm" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">本文为原创转述。绑定入口与跨省进度以参保地现行规定为准。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约1,645个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">证据与记录</a>
+<a href="#section-7">情形分支</a>
+<a href="#section-8">去哪里求助</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

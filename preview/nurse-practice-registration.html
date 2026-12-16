@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="护考通过只是第一步，要在3年内申请执业注册，取得护士执业证书才能上岗。注册有效期5年，届满前30日申请延续；换执业地点要报告，医院用无证护士也要被罚，从毕业到中年跨阶段都用得上。">
+<title>护士执业注册：护考通过只是第一步，注册后五年一延续 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>护士执业注册：护考通过只是第一步，注册后五年一延续</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">工作与职业</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">护士执业注册：护考通过只是第一步，注册后五年一延续</h1>
+      <p class="lead">护考通过只是第一步，要在3年内申请执业注册，取得护士执业证书才能上岗。注册有效期5年，届满前30日申请延续；换执业地点要报告，医院用无证护士也要被罚，从毕业到中年跨阶段都用得上。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>记住时间点。注册申请要自通过护士执业资格考试之日起3年内提出。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第七条）</li>
+<li>分清考试和注册。护考通过拿成绩合格证明；执业还要注册拿《护士执业证书》。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二、七条）</li>
+<li>留意有效期。注册有效期5年，届满前30日申请延续。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第八、十条）</li>
+<li>换单位先报告。变更执业地点要向拟执业地主管部门报告，7个工作日内办变更。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第九条）</li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>"护考过了就是护士"——通过护士执业资格考试只是条件之一。还要经执业注册取得护士执业证书，才能按照注册的执业地点从事护理工作。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二、七条）<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第二条）</p>
+<p>"考完拖着不注册也没事"——注册申请要在考试通过之日起3年内提出。超过3年的，还要在符合条件的机构接受3个月临床护理培训并考核合格。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第七条）<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十一条）</p>
+<p>"证拿到手就不用管了"——证上写着注册有效期5年。到期继续执业要先办延续，没延续却继续排班的，医院也要被处罚。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第八、十、二十一条）</p>
+<p>"换医院上班带着证去就行"——执业注册有效期内变更执业地点的，要向拟执业地卫生健康主管部门报告。收到报告后7个工作日内办理变更手续。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第九条）</p>
+<h2 id="section-3">适用边界</h2>
+<ul>
+<li><strong>注册二十个工作日办结。</strong> 卫生健康主管部门自受理之日起20个工作日内作出决定，准予注册的发护士执业证书。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第八条）</li>
+<li><strong>延续也要审核。</strong> 延续注册由注册部门在20个工作日内审核；不符合健康标准或被处暂停执业活动处罚期限未满的，不予延续。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十二、十五条）</li>
+<li><strong>健康标准是硬条件。</strong> 要求无精神病史，无色盲、色弱、双耳听力障碍，无影响履行护理职责的疾病、残疾或功能障碍。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第七条）</li>
+<li><strong>医院用无证护士，双方都可能被罚。</strong> 医疗机构不得允许未取得护士执业证书的人员、未办理执业地点变更手续的护士、有效期届满未延续的护士从事护理活动。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十一条）</li>
+<li><strong>吊销后两年内不得再申请注册。</strong> 自证书被吊销之日起2年内不得申请执业注册。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十二条）</li>
+<li><strong>部分外出执业不用变更。</strong> 经批准参加卫生支援、进修、学术交流、政府交办任务、义诊，以及签订帮扶或托管协议机构内执业、机构派出的上门护理，不需办理执业地点变更。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十八条）</li>
+</ul>
+<h2 id="section-4">具体怎么做</h2>
+<ol>
+<li><strong>先确认考试通过时间。</strong> 从通过考试那天起算，3年内提出注册申请。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第七条）</li>
+<li><strong>找对申请机关。</strong> 向批准设立拟执业医疗机构或者为该医疗机构备案的卫生健康主管部门申请。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第八条）<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>备齐四样材料。</strong> 注册申请审核表、身份证明、学历证书及专业学习中的临床实习证明、医疗卫生机构拟聘用的相关材料。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第九条）</li>
+<li><strong>超过三年先补培训。</strong> 逾期申请的，还要提交3个月临床护理培训并考核合格的证明。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第七条）</li>
+<li><strong>到期前三十日申请延续。</strong> 向批准设立执业医疗机构或为该机构备案的主管部门提交延续申请审核表和护士执业证书。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十二条）<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>换执业地点及时报告。</strong> 提交变更注册申请审核表和护士执业证书，7个工作日内办完变更；跨省变更的，接收地通报原注册部门。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第九条）</li>
+<li><strong>被吊销或过期未延续的，按重新注册办。</strong> 注册有效期届满未延续的，或者吊销满2年拟执业时，要重新申请注册；中断护理执业超过3年的，还要补3个月培训。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十七条）</li>
+</ol>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的情况</th>
+<th>先做什么</th>
+<th>注意什么</th>
+</tr></thead><tbody>
+<tr>
+<td>刚通过护考</td>
+<td>3年内找工作并申请首次注册</td>
+<td>逾期要补3个月临床护理培训</td>
+</tr>
+<tr>
+<td>注册快到期了</td>
+<td>届满前30日申请延续</td>
+<td>过期未延续要继续执业得重新注册</td>
+</tr>
+<tr>
+<td>换到外市医院</td>
+<td>向新执业地主管部门报告变更</td>
+<td>7个工作日办完，跨省要通报</td>
+</tr>
+<tr>
+<td>医院安排无证同事顶班</td>
+<td>不接无证排班，留排班表</td>
+<td>医院可被核减诊疗科目或暂停执业</td>
+</tr>
+<tr>
+<td>参加支援或义诊</td>
+<td>属于无需变更的情形</td>
+<td>保留批准文件或派出证明</td>
+</tr>
+<tr>
+<td>被吊销护士执业证书</td>
+<td>2年后才能申请注册</td>
+<td>重新注册按首次材料提交</td>
+</tr>
+<tr>
+<td>中断护理超过3年</td>
+<td>补3个月临床护理培训</td>
+<td>培训要在规定教学或综合医院完成</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">常见错版与谣言</h2>
+<ul>
+<li>"护考过了就是护士，可以直接上班。"——护士执业要经执业注册取得护士执业证书。未经注册不得从事诊疗技术规范规定的护理活动。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二、七条）</li>
+<li>"护考成绩一直有效，想什么时候注册都行。"——申请要在考试通过之日起3年内提出，逾期还要补3个月临床护理培训并考核合格。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第七条）</li>
+<li>"护士证注册一次管一辈子。"——注册有效期5年。届满前30日申请延续，延续有效期也是5年。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第八、十条）</li>
+<li>"护士换个城市上班，带着证去就行。"——变更执业地点要向拟执业地主管部门报告，7个工作日内办变更。跨省变更还要通报原注册部门。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第九条）</li>
+<li>"医院让无证护士顶班，罚的是护士自己。"——医疗机构允许无证、未变更、未延续护士从事护理活动的，责令限期改正、警告；逾期不改正的核减诊疗科目或暂停6个月以上1年以下执业活动。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十一、二十八条）</li>
+<li>"护士被吊销证，过两年就能重新注册。"——吊销之日起2年内不得申请执业注册。满2年后拟执业，要重新申请注册。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十二条）<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十七条）</li>
+<li>"体检就是走个形式，小毛病都能注册。"——健康标准要求无精神病史，无色盲、色弱、双耳听力障碍，无影响护理职责的疾病、残疾或功能障碍。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第七条）</li>
+</ul>
+<h2 id="section-7">不要做什么</h2>
+<ul>
+<li>不要拿护考成绩合格证明当护士执业证书交给医院。</li>
+<li>不要在全日制学习期间独立顶护理岗。</li>
+<li>不要到期不延续却继续排班。</li>
+<li>不要跨省换工作只口头告知不办变更。</li>
+<li>不要买假证或借用他人执业证书。</li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>护士执业资格考试成绩合格证明、护士执业证书</li>
+<li>注册申请审核表、身份证明、学历证书、临床实习证明</li>
+<li>聘用合同或拟聘用材料</li>
+<li>延续注册申请回执、变更注册回执</li>
+<li>培训考核合格证明、排班表、科室交接记录</li>
+</ul>
+<h2 id="section-9">去哪里求助</h2>
+<ul>
+<li>属地卫生健康委政务服务窗口</li>
+<li>护士电子化注册信息系统</li>
+<li>12345 政务服务热线转卫生健康部门</li>
+<li>被处罚时，按处罚告知书载明的期限陈述、申辩、申请听证或复议</li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<ol>
+<li><strong>注册要多久？</strong> 卫生健康主管部门自受理之日起20个工作日内作出决定。不予注册的，书面说明理由。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第八条）</li>
+<li><strong>注册有效期到了没延续，还能上班吗？</strong> 不能。医疗机构不得允许有效期届满未延续执业注册的护士从事护理活动。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十一条）</li>
+<li><strong>中止护理三年以上，重新注册要补什么？</strong> 除规定材料外，还要提交3个月临床护理培训并考核合格的证明。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十七条）</li>
+</ol><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">护士条例（国务院令第517号）</span><span class="source-meta">国务院 · 2008-01-31</span><span class="source-meta">2008-01-31 公布，2008-05-12 施行；2020-03-27 国务院令第726号修改部分条文（主管部门表述与第八至十条文字）。第二条护士为经执业注册取得护士执业证书的卫生技术人员；第七条执业注册条件四项及3年内提出申请、逾期需3个月临床护理培训；第八条20个工作日内作出决定、注册有效期5年；第九条变更执业地点7个工作日内办理；第十条届满前30日申请延续、延续有效期5年；第二十一条医疗机构不得允许未取得护士执业证书人员、未办理执业地点变更手续护士、有效期届满未延续护士从事护理活动；第二十八条医疗机构罚则；第三十一条护士罚则；第三十二条被吊销证书之日起2年内不得申请执业注册。只转述。</span><a class="source-url" href="http://www.npc.gov.cn/npc/c2/c188/c217/201905/t20190522_80365.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">护士执业注册管理办法（2021年修订）</span><span class="source-meta">国家卫生健康委员会 · 2021-01-08</span><span class="source-meta">2008-05-06 卫生部令第59号发布，2008-05-12 施行；根据 2021-01-08 国家卫生健康委员会令第7号决定修订。第二条经执业注册取得护士执业证书后方可从事护理工作；第六条注册条件（完全民事行为能力、全日制3年以上护理助产专业课程、8个月以上临床实习、护士执业资格考试、健康标准）；第七条健康标准；第八条向批准设立拟执业医疗机构或备案的卫生健康主管部门申请；第九条申请材料四项；第十条20个工作日审核发证；第十一条考试合格3年内提出申请，逾期需3个月临床护理培训；第十二条有效期5年、届满前30日申请延续；第十五条不予延续两种情形；第十七条重新注册情形；第十八条变更注册及无需变更的情形。只转述。</span><a class="source-url" href="https://www.nhc.gov.cn/wjw/c100221/202201/924b1bc5efd7489e8041f98799e06037/files/%E6%8A%A4%E5%A3%AB%E6%89%A7%E4%B8%9A%E6%B3%A8%E5%86%8C%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95.pdf" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">护士执业注册（集体注册）办事指南（国家政务服务平台）</span><span class="source-meta">国家政务服务平台 · 2026-12-16</span><span class="source-meta">国家政务服务平台护士执业注册（集体注册）事项指南，引《护士条例》（国务院令第517号）与《护士执业注册管理办法》（卫生部令第59号）条文：第八条向批准设立拟执业医疗机构或为该医疗机构备案的卫生健康主管部门申请；第九条申请材料四项；第十条20个工作日审核发证；第十一条考试合格3年内提出申请；变更注册7个工作日办理，部分情形不需办理变更。只转述。</span><a class="source-url" href="https://gjzwfw.www.gov.cn/fwmh/item/v3/item_11310000076478684Q200012301400005.do" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">《护士执业注册管理办法》已修订（陕西卫生监督网）</span><span class="source-meta">陕西省卫生健康监督中心 · 2021-01-29</span><span class="source-meta">2021-01-29 国家卫生健康委公布关于修改和废止3件部门规章的决定，对《护士执业注册管理办法》修订：&quot;卫生部&quot;改为&quot;国家卫生健康委&quot;，增加护士电子化注册管理，注册受理部门改为批准设立拟执业医疗机构或为该医疗机构备案的卫生健康主管部门，删除部分材料要求。只转述。</span><a class="source-url" href="http://www.shaanxiwj.cn/xwxx/tzgg/4515.htm" rel="noopener noreferrer">官方原文</a></li></ol></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,053个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+title: 没人教过你的事
+subtitle: 从 0 岁到 120 岁，把每个年龄该知道、却没人系统讲的事说清楚
+edition: 2026.12-alpha
+volumes:
+  - id: early-childhood
+    title: 第 1 卷 · 婴幼儿与学前（0–5 岁）
+    stages: [prenatal, infant, toddler, preschool]
+  - id: school-age
+    title: 第 2 卷 · 学龄与青春期（6–17 岁）
+    stages: [primary, middle, high]
+  - id: emerging-adult
+    title: 第 3 卷 · 初入社会（18–29 岁）
+    stages: [college, early-career]
+  - id: adult
+    title: 第 4 卷 · 成家与中年（30–59 岁）
+    stages: [building, midlife]
+  - id: later-life
+    title: 第 5 卷 · 晚年（60–120 岁）
+    stages: [retirement, senior, longevity]
+volume_structure:
+  - stage_intro
+  - age_cards
+  - guides_by_domain
+  - checklists
+back_matter:
+  - glossary
+  - sources
+  - colophon
+exclude:
+  - status: draft
+  - status: review
+  - age_status: seed

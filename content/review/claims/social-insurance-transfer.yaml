@@ -1,0 +1,102 @@
+guide: social-insurance-transfer
+claims:
+  - id: c1
+    priority: P0
+    claim: 无雇工的个体工商户、未在用人单位参加基本养老保险的非全日制从业人员以及其他灵活就业人员，可以参加基本养老保险，由个人缴纳基本养老保险费；上述人员同样可以参加职工基本医疗保险，由个人按规定缴纳。
+    sources: [src-social-insurance-law]
+    locator: 第十条第二款、第二十三条第二款
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 个人跨统筹地区就业的，基本养老保险关系随本人转移，缴费年限累计计算；达到法定退休年龄时，基本养老金分段计算、统一支付。基本医疗保险关系、失业保险关系同样随本人转移，缴费年限累计计算。
+    sources: [src-social-insurance-law]
+    locator: 第十九条、第三十二条、第五十二条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 参保人员跨省流动就业的，由原参保地社保经办机构开具参保缴费凭证，基本养老保险关系随同转移到新参保地；达到待遇领取条件时各地缴费年限合并计算、个人账户储存额累计计算；未达到待遇领取年龄前，不得终止基本养老保险关系并办理退保手续。
+    sources: [src-pension-transfer-2009]
+    locator: 第三条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 参保人员未返回户籍所在地就业参保的，由新参保地经办机构办理接续；但对男性年满 50 周岁和女性年满 40 周岁的，应在原参保地继续保留基本养老保险关系，同时在新参保地建立临时基本养老保险缴费账户，记录单位和个人全部缴费；再次跨省流动或在新参保地达到待遇领取条件时，临时账户全部缴费本息转移归集到原参保地或待遇领取地。
+    sources: [src-pension-transfer-2009]
+    locator: 第五条第二项
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 经县级以上党委组织部门、人力资源社会保障行政部门批准调动，且与调入单位建立劳动关系并缴纳基本养老保险费的，不受男 50 周岁、女 40 周岁的年龄规定限制，应在调入地及时办理转移接续手续。
+    sources: [src-pension-transfer-2009]
+    locator: 第五条第三项
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 待遇领取地按四条规则确定：关系在户籍地的由户籍地办理；关系不在户籍地但在关系所在地累计缴费满 10 年的在该地办理；不满 10 年的转回上一个缴费满 10 年的原参保地办理；在每个参保地累计缴费均不满 10 年的归集到户籍所在地办理。
+    sources: [src-pension-transfer-2009]
+    locator: 第六条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 办理转移接续的职工医保参保人员，转移接续前中断缴费 3 个月（含）以内的，可按转入地规定补缴，补缴后不设待遇享受等待期，缴费当月即可享受待遇，中断期间待遇可按规定追溯；中断缴费 3 个月以上的，按各统筹地区规定执行，原则上待遇享受等待期不超过 6 个月。
+    sources: [src-medical-insurance-transfer-2021]
+    locator: 第十一条第一款
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c8
+    priority: P0
+    claim: 已连续 2 年（含）以上参加基本医疗保险的人员，因就业等个人状态变化在职工医保和居民医保间切换参保关系，且中断缴费 3 个月（含）以内的，可按转入地规定补缴，补缴后不设等待期，缴费当月享受待遇，中断期间待遇可追溯；超过 3 个月的按各统筹地区规定，等待期原则上不超过 6 个月。
+    sources: [src-medical-insurance-transfer-2021]
+    locator: 第十一条第二款
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 职工基本医疗保险关系转移接续时，缴费年限累计计算；达到法定退休年龄时享受退休人员医保待遇的缴费年限按各地规定执行；各地不得将办理职工医保退休人员待遇与在当地按月领取基本养老金绑定。
+    sources: [src-medical-insurance-transfer-2021]
+    locator: 第十二条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c10
+    priority: P1
+    claim: 医保关系转移接续中，转出地经办机构 10 个工作日内完成转出并划转个人账户余额，转入地经办机构 5 个工作日内完成转入；参保人可通过医保信息平台查询办理进度。
+    sources: [src-medical-insurance-transfer-2021]
+    locator: 第十条及附件办理流程说明
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review

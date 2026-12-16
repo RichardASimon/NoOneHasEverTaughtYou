@@ -1,0 +1,30 @@
+guide: home-fire-and-gas-safety
+claims:
+  - id: c1
+    priority: P0
+    claim: 发现火灾应立即拨打119，先撤离、不贪恋财物、不返回火场、不乘普通电梯。
+    sources: [src-fire-safety-spring-festival-2025, src-small-fire-warning]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 燃气泄漏应在确保安全时关阀、开窗，不触动电器开关、不在室内打电话，撤到室外安全处后联系燃气公司抢修或拨打119。
+    sources: [src-fire-safety-spring-festival-2025]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 高层建筑着火时，处于着火层下方且室外烟雾较少可快速向楼下安全地带转移；处于着火层上方时盲目向下跑可能穿过更大烟雾，若向下路线烟雾大，可选择在家避险等待救援，实际路线应按现场指引判断。
+    sources: [src-high-rise-fire-escape-mem-2024]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 《高层民用建筑消防安全管理规定》在其法定适用范围内要求，电动自行车不停放在疏散通道、楼梯间、安全出口，也不在这些区域充电。
+    sources: [src-high-rise-fire-rules]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

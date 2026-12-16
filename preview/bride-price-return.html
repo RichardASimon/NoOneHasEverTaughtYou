@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="青年到中年都用得上。领了证不一定不退，没领证不一定全退；节日红包不算彩礼，父母可以作为诉讼当事人，返还比例看共同生活、孕育和过错。">
+<title>彩礼返还：领没领证都不是唯一分界线 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>彩礼返还：领没领证都不是唯一分界线</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">证据与记录</a>
+<a href="#section-7">情形分支</a>
+<a href="#section-8">去哪里求助</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">成家立业</span><span class="chip">关系、性与家庭</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">彩礼返还：领没领证都不是唯一分界线</h1>
+      <p class="lead">青年到中年都用得上。领了证不一定不退，没领证不一定全退；节日红包不算彩礼，父母可以作为诉讼当事人，返还比例看共同生活、孕育和过错。</p>
+      <div class="byline"><span>编辑组</span><span>约9分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h1 id="section-1">彩礼返还：领没领证都不是唯一分界线</h1>
+<h2 id="section-2">先做这一步</h2>
+<ul>
+<li>先把给出去的东西列一张清单：现金、首饰、房子、车子、酒席钱，分开写。彩礼范围要先认定。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>想一想哪些是节日礼物、日常消费。这些不属于彩礼，不用列进返还请求。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>查明有没有共同生活、共同生活多久、有没有怀孕或生育。这几项直接进比例。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>留好转账记录、聊天记录、媒人证言。现金给付的，把取现记录和交付场合记清楚。</li>
+</ul>
+<h2 id="section-3">你会遇到什么</h2>
+<p>先记住一条底线：法律禁止借婚姻索取财物。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 以彩礼为名借婚姻索取的，另一方要求返还，法院支持。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>过去只认三种情形。双方未办理结婚登记；已登记但确未共同生活；婚前给付导致给付人生活困难。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 后两种要以双方离婚为条件。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>2024 年 2 月 1 日起，规则补了两块。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 第一块是领了证、也共同生活的。离婚时一方请求返还，法院一般不支持。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 但共同生活时间较短且彩礼数额过高的，可以判返一部分。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>这时候看的东西很多：彩礼实际使用及嫁妆情况，彩礼数额，共同生活及孕育情况，双方过错，还有当地习俗。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 数额高不高，看给付方所在地居民人均可支配收入、给付方家庭经济情况和当地习俗。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>第二块是没领证、但已经共同生活的。法院按彩礼实际使用及嫁妆情况，综合共同生活及孕育情况、双方过错，结合当地习俗，定还不还、还多少。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 不是一律全退，也不是一律不退。</p>
+<p>哪些钱算彩礼，也有边界。法院按给付目的，综合当地习俗、给付时间方式、财物价值、给付人和接收人来认定。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 节日、生日等时点给的、价值不大的礼物礼金不算。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 为表达或增进感情的日常消费性支出不算，其他价值不大的财物也不算。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>谁来告、告谁，也写清楚了。婚约财产纠纷里，婚约一方和实际给付彩礼的父母，可以作共同原告。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 另一方和实际接收彩礼的父母，可以作共同被告。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 但在离婚纠纷里提出返还彩礼，当事人仍然是夫妻双方。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>最高法 2025 年 2 月发布的第二批典型案例，把几个场景走了一遍。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 赵某与孙某登记结婚、彩礼 8.6 万元，婚后共同生活不到一个月。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 法院查明孙某近四年里另有两次婚姻，分别收彩礼 8 万元和 18 万元，婚后都很快回娘家。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 最终认定借婚姻索取财物，判返还全部 8.6 万元。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>另一个案子是恋爱期索财。李某以房租、首饰、生活消费为由向王某要了 12 万余元，一直异地，从未回赠，还说“给够钱才领证”。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 法院认定借婚姻索取财物，判全部返还。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>还有未登记、未共同生活的情况。吴某给了 22.8 万元彩礼，因他隐瞒不能生育的重大疾病，婚没结成。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 法院认为他对未登记存在过错，经调解返还 20 万元。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>同一批案例里还有婚介机构。收 17 万元“闪婚”服务费，小两口一个多月就离了，法院判婚介退 15 万元。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 这笔钱不是彩礼，走的是服务合同。</p>
+<h2 id="section-4">适用边界</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>情形</th>
+<th>怎么处理</th>
+<th>依据</th>
+</tr></thead><tbody>
+<tr>
+<td>未登记、未共同生活</td>
+<td>一般应返还；给付方有过错可酌减。</td>
+<td>解释一第 5 条第一项<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>未登记、已共同生活</td>
+<td>按彩礼使用、嫁妆、共同生活、孕育、过错定。</td>
+<td>彩礼规定第 6 条<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>已登记、未共同生活</td>
+<td>离婚时可请求返还。</td>
+<td>解释一第 5 条第二项<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>已登记、共同生活</td>
+<td>一般不支持；时间短且数额过高可返还部分。</td>
+<td>彩礼规定第 5 条<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>借婚姻索取财物</td>
+<td>支持返还，领了证也可全退。</td>
+<td>彩礼规定第 2 条<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>婚前给付导致生活困难</td>
+<td>离婚时可请求返还。</td>
+<td>解释一第 5 条第三项<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+</tbody></table></div>
+<h2 id="section-5">具体怎么做</h2>
+<ol>
+<li><strong>列清单。</strong> 按时间顺序写清每笔给付：日期、金额、方式、在场人、用途。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>先分范围。</strong> 把节日红包、日常消费剔出去，只留按习俗为结婚给的财物。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>固定共同生活事实。</strong> 租房合同、居住登记、聊天记录、孕检或出生证明。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>算清嫁妆去向。</strong> 嫁妆已经共同消费或添附到房屋、家电上的，返还时要扣减。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>看对方有没有过错。</strong> 隐瞒重大疾病、借婚姻索财、挥霍彩礼，都会写进裁判理由。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>定诉讼主体。</strong> 未登记的走婚约财产纠纷，可把实际收付的父母列上；已登记的离婚时一并提。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>先调解。</strong> 典型案例里 22.8 万元的纠纷就是调解结案，返还 20 万元。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>在离婚时一并主张。</strong> 解释一第 5 条第二项、第三项都以离婚为条件。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ol>
+<h2 id="section-6">证据与记录</h2>
+<ul>
+<li>银行转账、微信或支付宝记录，备注里写明彩礼、订婚礼金等字样。</li>
+<li>现金给付的取现凭证、收条、彩礼清单。</li>
+<li>媒人、介绍人、双方父母的证人证言与聊天记录。</li>
+<li>共同生活的证据：同居地址、租房合同、水电缴费、照片视频。</li>
+<li>孕育情况的医疗记录。</li>
+<li>嫁妆购买发票、转账记录及现在的位置。</li>
+<li>酒席、婚庆合同与付款凭证，用来区分消费与彩礼。</li>
+<li>对方索要财物的聊天记录、通话录音。</li>
+</ul>
+<h2 id="section-7">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>如果情况是……</th>
+<th>先做什么</th>
+<th>注意什么</th>
+</tr></thead><tbody>
+<tr>
+<td>刚订婚、还没登记</td>
+<td>保留每笔给付凭证</td>
+<td>未共同生活的，一般应返还<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>办了婚礼、没领证</td>
+<td>收集共同生活证据<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+<td>不是一律全退，按比例定</td>
+</tr>
+<tr>
+<td>领证不久就想离</td>
+<td>证明共同生活时间短<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+<td>数额过高才可能判返</td>
+</tr>
+<tr>
+<td>已领证共同生活多年</td>
+<td>准备共同生活与生育证据</td>
+<td>一般不予支持返还<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>怀疑对方只想要钱</td>
+<td>收集闪婚闪离、多次索财的线索<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+<td>可主张借婚姻索取财物，请求全返</td>
+</tr>
+<tr>
+<td>钱是父母转的</td>
+<td>把父母列为共同原告或被告<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+<td>婚约纠纷可列，离婚纠纷不行</td>
+</tr>
+<tr>
+<td>对方隐瞒重大疾病</td>
+<td>留存病历与沟通记录<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+<td>可能被认定有过错，返还额酌减</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-8">去哪里求助</h2>
+<ul>
+<li><strong>人民法院诉讼服务中心</strong>：婚约财产纠纷、离婚纠纷立案；管辖看被告住所地。</li>
+<li><strong>12348 公共法律服务热线</strong>：起诉状、证据清单、法律援助咨询。</li>
+<li><strong>当地妇联 12338 热线</strong>：涉及妇女权益的咨询与转介。</li>
+<li><strong>村（居）民委员会、人民调解委员会</strong>：诉前调解，典型案例中也有调解结案的。</li>
+<li><strong>婚姻登记机关</strong>：查询婚姻登记记录，确认是否办理过登记。</li>
+</ul>
+<h2 id="section-9">常见错版与谣言</h2>
+<ul>
+<li><strong>“没领证，彩礼就得一分不少全退。”</strong> 未登记但已共同生活的，按彩礼使用、嫁妆、共同生活、孕育、过错定要不要退、退多少；22.8 万元的案例因给付方过错只返还 20 万元。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第 6 条）<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（案例四）</li>
+<li><strong>“领了证、一起住过，就不用退。”</strong> 共同生活时间较短且彩礼数额过高的，法院可判返还部分。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第 5 条）</li>
+<li><strong>“领了证就受保护，借结婚要钱也不用还。”</strong> 以彩礼为名借婚姻索取财物的应返还，四年三次闪婚的孙某领了证也被判还全部 8.6 万元。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第 2 条）<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（案例一）</li>
+<li><strong>“恋爱转账、节日红包都算彩礼。”</strong> 价值不大的节日生日礼物礼金、日常消费性支出、其他价值不大财物不属于彩礼。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第 3 条）</li>
+<li><strong>“只能告新娘，或者只能找她退。”</strong> 婚约财产纠纷中，实际给付和实际接收彩礼的父母可作共同原告或共同被告。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第 4 条）</li>
+<li><strong>“怀过孕、生过孩子，不影响退多少。”</strong> 共同生活及孕育情况是确定是否返还及比例的法定考量因素。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第 5 条、第 6 条）</li>
+<li><strong>“没登记就只有三种情形能要回。”</strong> 解释一列了三种；2024 年规定又补了已登记短婚高额与未登记已共同生活两类规则。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第 5 条）<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第 5 条、第 6 条）</li>
+</ul><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中华人民共和国民法典</span><span class="source-meta">国家统计局（转载国家法律法规数据库文本） · 2020-05-28</span><span class="source-meta">2021-01-01 施行。物权编第二百七十一条业主专有部分所有权与共有部分共有和共同管理权；第二百七十八条业主共同决定九项事项，须专有部分面积和人数各三分之二以上业主参与表决；筹集维修资金、改建重建、改变共有部分用途或利用共有部分经营（第六至八项）须参与表决面积和人数各四分之三以上同意，使用维修资金等其他事项为参与表决的双过半；第二百八十一条维修资金属业主共有，经业主共同决定可用于电梯屋顶外墙无障碍设施等共有部分维修更新改造，筹集使用情况应定期公布，紧急情况下业主大会或业主委员会可依法申请使用；第二百八十四条业主可自行管理或委托物业服务企业；合同编第五百八十六条定金担保、数额不得超过主合同标的额 20%、超过部分不产生定金效力；第五百八十七条定金罚则（给付方违约无权请求返还、收受方违约双倍返还）；婚姻家庭编第一千零七十六条协议离婚应签书面协议并亲自申请；第一千零七十七条三十日冷静期内任何一方可撤回、期满后三十日内双方应亲自申请发证、未申请视为撤回；第一千零七十八条查明自愿并已协商一致予以登记；继承编第一千一百二十三条法定继承与遗嘱继承遗赠扶养协议的顺位；第一千一百二十七条法定继承顺序（第一顺序配偶子女父母，第二顺序兄弟姐妹祖父母外祖父母）；第一千一百二十九条尽主要赡养义务的丧偶儿媳女婿为第一顺序继承人；第一千一百三十条同一顺序一般均等及照顾多分少分规则；第一千一百四十一条必留份；第一千一百四十五条遗产管理人产生顺序；第一千一百五十五条胎儿预留份；第一千一百五十九条分割遗产应清偿税款债务并为双无继承人保留必要遗产；第一千一百六十一条以所得遗产实际价值为限清偿。网页发布日期为 2025-03-12，不是法律施行日期。</span><a class="source-url" href="https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">最高人民法院关于适用《中华人民共和国民法典》婚姻家庭编的解释（一）（法释〔2020〕22号）</span><span class="source-meta">最高人民法院 · 2020-12-29</span><span class="source-meta">2020-12-25 审判委员会第1825次会议通过，2021-01-01 施行。第五条彩礼返还三种情形（未办理结婚登记；已登记但确未共同生活；婚前给付并导致给付人生活困难；后两项以离婚为条件）。第二十五条婚姻关系存续期间实际取得或应当取得的住房补贴、住房公积金及基本养老金等属共同财产。第二十六条一方个人财产婚后收益除孳息和自然增值外为共同财产。第二十九条婚前父母为双方购置房屋出资为对自己子女个人的赠与（明确表示赠与双方除外）；婚后父母出资依照约定，无约定按第一千零六十二条第一款第四项。第三十一条第一千零六十三条个人财产不因婚姻关系延续转化为夫妻共同财产（另有约定除外）。第三十二条婚前或婚内约定将一方房产赠与另一方或共有，变更登记前撤销赠与按第六百五十八条处理。第七十八条婚前签不动产买卖合同、个人财产付首付并贷款、婚后共同还贷、登记于首付方名下，离婚协议处理；不能达成协议的可判归登记一方，未还贷款为个人债务，共同还贷款项及对应增值由登记一方按第一千零八十七条第一款原则补偿另一方。第八十条离婚时一方尚未退休不符合领取养老金条件的，另一方请求分割基本养老金不支持；婚内以共同财产缴纳的养老保险费，个人实际缴纳部分及利息可作共同财产分割。只转述。</span><a class="source-url" href="https://www.court.gov.cn/fabu/xiangqing/282071.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">最高人民法院关于审理涉彩礼纠纷案件适用法律若干问题的规定（法释〔2024〕1号）</span><span class="source-meta">最高人民法院 · 2024-01-17</span><span class="source-meta">2023-11-13 审判委员会第1905次会议通过，2024-02-01 施行。第二条禁止借婚姻索取财物，以彩礼为名索取的应返还。第三条按给付目的、习俗、时间方式、价值、给付人及接收人认定彩礼范围；三类不属于彩礼（节日生日等有特殊纪念意义时点给付的价值不大的礼物礼金；为表达或增进感情的日常消费性支出；其他价值不大财物）。第四条婚约财产纠纷中婚约一方及实际给付彩礼的父母可作共同原告、另一方及实际接收父母可作共同被告；离婚纠纷中当事人仍为夫妻双方。第五条已登记且共同生活，离婚时一般不支持返还，但共同生活时间较短且彩礼数额过高的，按彩礼实际使用及嫁妆情况，综合彩礼数额、共同生活及孕育情况、双方过错等，结合习俗确定是否返还及比例；过高考虑给付方所在地居民人均可支配收入、家庭经济情况及当地习俗。第六条未登记但已共同生活，按彩礼实际使用及嫁妆情况，综合共同生活及孕育情况、双方过错等，结合习俗确定是否返还及比例。第七条施行时间与新旧案件衔接。</span><a class="source-url" href="https://www.court.gov.cn/fabu/xiangqing/423442.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">第二批人民法院涉彩礼纠纷典型案例（最高人民法院 2025-02-28 发布）</span><span class="source-meta">最高人民法院 · 2025-02-28</span><span class="source-meta">发布四个案例。案例一赵某诉孙某离婚纠纷：2020-10 登记结婚、彩礼8.6万元、婚后共同生活不超过一个月；查明女方近4年内另有两段婚姻分别收彩礼8万元、18万元，均婚后不久因钱财矛盾回娘家、无夫妻生活；认定以彩礼为名借婚姻索取财物，判解除婚姻关系、返还全部彩礼8.6万元。案例二王某诉李某婚约财产纠纷：异地恋爱期间女方以房租首饰生活消费等索取12万余元、从未回赠、称“给够钱才领证”，认定借婚姻索取财物，判返还全部12万余元。案例三婚介机构“闪婚”服务费17万元判返15万元。案例四吴某诉刘某：未登记未共同生活、彩礼22.8万元，因男方隐瞒不能生育的重大疾病存在过错，调解返还20万元。用于“领证不一定不退”“没领证不一定全退”的真实案例。</span><a class="source-url" href="https://www.court.gov.cn/zixun/xiangqing/456091.html" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">返还比例是个案裁量，本文不设统一比例。本文为原创转述。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,160个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">证据与记录</a>
+<a href="#section-7">情形分支</a>
+<a href="#section-8">去哪里求助</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

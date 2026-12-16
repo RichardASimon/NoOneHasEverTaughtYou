@@ -1,0 +1,178 @@
+guide: public-rental-housing
+claims:
+- id: c1
+  priority: P0
+  claim: 公共租赁住房是限定建设标准和租金水平，面向符合规定条件的城镇中等偏下收入住房困难家庭、新就业无房职工和在城镇稳定就业的外来务工人员出租的保障性住房。
+  sources:
+  - src-mohurd-public-rental-housing-2012
+  locator: 公共租赁住房管理办法第三条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c2
+  priority: P0
+  claim: 申请公共租赁住房应当符合三项条件：在本地无住房或者住房面积低于规定标准；收入、财产低于规定标准；申请人为外来务工人员的，在本地稳定就业达到规定年限。具体条件由直辖市和市、县级住房保障主管部门确定，报本级人民政府批准后实施并向社会公布。
+  sources:
+  - src-mohurd-public-rental-housing-2012
+  locator: 第七条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c3
+  priority: P0
+  claim: 申请材料齐全的应受理并出具书面凭证，不齐全的一次性书面告知需要补正的全部材料；审核后符合条件的公示，无异议或异议不成立的登记为轮候对象并向社会公开；对审核结果有异议可申请复核，住房保障主管部门在 15 个工作日内书面告知复核结果。
+  sources:
+  - src-mohurd-public-rental-housing-2012
+  locator: 第八条、第九条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c4
+  priority: P1
+  claim: 对登记为轮候对象的申请人应当在轮候期内安排公共租赁住房，轮候期由直辖市和市、县级住房保障主管部门合理确定、报本级人民政府批准后实施并向社会公布，轮候期一般不超过 5 年。
+  sources:
+  - src-mohurd-public-rental-housing-2012
+  locator: 第十条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c5
+  priority: P1
+  claim: 配租方案公布后轮候对象可进行意向登记，住房保障主管部门在 15 个工作日内复审；复审通过的轮候对象，可采取综合评分、随机摇号等方式确定配租对象与配租排序，办法、过程和结果向社会公开。
+  sources:
+  - src-mohurd-public-rental-housing-2012
+  locator: 第十一条至第十三条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c6
+  priority: P1
+  claim: 复审通过的轮候对象中，享受国家定期抚恤补助的优抚对象、孤老病残人员等可以优先安排公共租赁住房，优先对象范围和办法由地方确定并公布。
+  sources:
+  - src-mohurd-public-rental-housing-2012
+  locator: 第十五条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c7
+  priority: P0
+  claim: 公共租赁住房租赁期限一般不超过 5 年；合同签订后 30 日内报市、县级人民政府住房保障主管部门备案；签合同前出租方应向承租人明确说明涉及承租人责任的条款和应当退回的情形。
+  sources:
+  - src-mohurd-public-rental-housing-2012
+  locator: 第十六条至第十八条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c8
+  priority: P0
+  claim: 公共租赁住房租金标准按照略低于同地段住房市场租金水平的原则确定，报本级人民政府批准后实施，向社会公布并定期调整。
+  sources:
+  - src-mohurd-public-rental-housing-2012
+  locator: 第十九条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c9
+  priority: P1
+  claim: 承租人收入低于当地规定标准的，可以依照有关规定申请租赁补贴或者减免。
+  sources:
+  - src-mohurd-public-rental-housing-2012
+  locator: 第二十一条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c10
+  priority: P0
+  claim: 承租人有转借、转租或者擅自调换，改变用途，破坏或者擅自装修拒不恢复原状，在房内从事违法活动，无正当理由连续 6 个月以上闲置等情形之一的，应当退回公共租赁住房；拒不退回的，住房保障主管部门可责令限期退回，逾期可依法申请人民法院强制执行。
+  sources:
+  - src-mohurd-public-rental-housing-2012
+  locator: 第二十七条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c11
+  priority: P1
+  claim: 承租人累计 6 个月以上拖欠租金的应当腾退；租赁期届满需要续租的，应在租赁期满 3 个月前提出申请，未按规定申请或经审核不符合条件的，期满应当腾退。
+  sources:
+  - src-mohurd-public-rental-housing-2012
+  locator: 第二十九条、第三十条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c12
+  priority: P1
+  claim: 续租审核不符合条件、通过购买受赠继承等方式获得其他住房、承租或者承购其他保障性住房的，应当腾退公共租赁住房，出租方应安排合理搬迁期。
+  sources:
+  - src-mohurd-public-rental-housing-2012
+  locator: 第三十一条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c13
+  priority: P0
+  claim: 隐瞒情况或提供虚假材料申请的不予受理、给予警告并记入档案；以欺骗等不正当手段登记为轮候对象或承租的，处 1000 元以下罚款、记入档案，取消登记或责令限期退回并按市场价补缴租金，自退回之日起 5 年内不得再次申请；有转借转租等五类行为的，按市场价补缴租金、处 1000 元以下罚款，有违法所得的处违法所得 3 倍以下但不超过 3 万元罚款，5 年内不得再次申请。
+  sources:
+  - src-mohurd-public-rental-housing-2012
+  locator: 第三十五条、第三十六条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c14
+  priority: P1
+  claim: 房地产经纪机构及其经纪人员不得提供公共租赁住房出租、转租、出售等经纪业务。
+  sources:
+  - src-mohurd-public-rental-housing-2012
+  locator: 第三十二条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c15
+  priority: P0
+  claim: 国家对符合规定标准的住房困难的最低生活保障家庭、分散供养的特困人员给予住房救助，通过配租公共租赁住房、发放住房租赁补贴、农村危房改造等方式实施；城镇家庭申请经县级民政部门审核收入、财产状况和住房保障部门审核住房状况并公示后，由住房保障部门优先给予保障。
+  sources:
+  - src-statecouncil-social-assistance-2014
+  locator: 社会救助暂行办法第三十七条、第三十八条、第四十条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c16
+  priority: P1
+  claim: 国家住房保障体系以公租房、保障性租赁住房和共有产权住房为主体。
+  sources:
+  - src-statecouncil-affordable-rental-2021
+  locator: 国办发〔2021〕22号 导语部分
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review

@@ -1,0 +1,30 @@
+guide: edu-student-loan-and-green-channel
+claims:
+  - id: c1
+    priority: P0
+    claim: 生源地信用助学贷款在户籍所在地办理，校园地国家助学贷款在高校办理，两者不能同时申请；生源地贷款通常需要共同借款人，且共同借款人与学生户籍须在同一县（市、区、旗）。
+    sources: [src-student-loan-moe-2026]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 2026年政策说明列明，国家助学贷款本专科生每人每年最高申请2万元、研究生最高2.5万元；这是最高申请额，不是自动发放额。
+    sources: [src-student-loan-moe-2026]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 学生在校期间利息由财政补贴，在校期间不需要偿还本金和利息；贷款期限为学制加15年、最长不超过22年，还本宽限期最长5年且宽限期内只付息。
+    sources: [src-student-loan-moe-2026]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c4
+    priority: P1
+    claim: 办理国家助学贷款的学生及其他未筹齐费用的学生可通过绿色通道入学；中国石油大学（北京）2026年安排将绿色通道落实为暂缓缴纳学费、住宿费且不影响学籍注册和选课，仅作高校操作示例。
+    sources: [src-student-loan-moe-2026, src-student-loan-cup-2026]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

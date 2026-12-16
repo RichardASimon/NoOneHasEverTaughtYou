@@ -1,0 +1,23 @@
+guide: telecom-fraud-first-response
+claims:
+  - id: c1
+    priority: P0
+    claim: 疑似刚被骗后应停止继续转账和共享屏幕，立即拨打110说明转账时间、金额和收款账户，同时通过银行或支付平台官方入口申请止付、账户限制或挂失。
+    sources: [src-telecom-fraud-prevention-xizang, src-telecom-fraud-law]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 96110是全国统一反诈预警劝阻咨询专线，用于劝阻、咨询和举报，属地显示和使用安排可能不同，不能替代110紧急报警。
+    sources: [src-96110-ningde-2024, src-96110-beijing]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 银行卡、支付账户、U盾和密码不得出租、出借或出售；账户限制与解除应按公安及金融机构规定办理，不信“内部关系解冻”。
+    sources: [src-telecom-fraud-law, src-account-safety-pbc-nanchang]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

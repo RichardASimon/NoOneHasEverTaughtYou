@@ -1,0 +1,92 @@
+guide: outsourcing-to-direct-hire
+claims:
+  - id: c1
+    priority: P0
+    claim: 用人单位自用工之日起即与劳动者建立劳动关系；建立劳动关系应当订立书面劳动合同；劳动者与用人单位协商一致，可以解除劳动合同。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 第七条、第十条、第三十六条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 用人单位以承揽、外包等名义，按劳务派遣用工形式使用劳动者的，按照劳务派遣规定处理；用工单位只能在临时性、辅助性、替代性岗位使用被派遣劳动者，被派遣劳动者数量不得超过用工总量10%；跨地区派遣在用工单位所在地参保。
+    sources: [src-labor-dispatch-2014]
+    locator: 第二十七条、第三条、第四条、第十八条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 劳动者非因本人原因从原用人单位被安排到新用人单位工作，原用人单位未支付经济补偿的，在计算支付经济补偿或赔偿金的工作年限时，劳动者请求把在原用人单位的工作年限合并计算为新用人单位工作年限的，人民法院应予支持。
+    sources: [src-labor-dispute-interpretation-2021]
+    locator: 第四十六条第一款
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 属于非因本人原因被安排到新用人单位的情形包括：劳动者仍在原工作场所、工作岗位工作，劳动合同主体由原用人单位变更为新用人单位；用人单位以组织委派或任命形式调动；因合并分立导致调动；用人单位及其关联企业与劳动者轮流订立劳动合同；其他合理情形。
+    sources: [src-labor-dispute-interpretation-2021]
+    locator: 第四十六条第二款
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 劳动者非因本人原因从原用人单位被安排到新用人单位工作的，在原用人单位的工作年限合并计算为新用人单位的工作年限；原用人单位已经向劳动者支付经济补偿的，新用人单位在依法解除、终止劳动合同计算支付经济补偿的工作年限时，不再计算劳动者在原用人单位的工作年限。
+    sources: [src-labor-contract-implement-2008]
+    locator: 第十条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 劳动者非因本人原因仍在原工作场所、工作岗位工作，用人单位变换劳动合同订立主体但继续对劳动者进行劳动管理，合同期限届满的，人民法院应认定为符合劳动合同法第十四条第二款第三项连续订立二次固定期限劳动合同的规定；本解释自2025年9月1日起施行。
+    sources: [src-labor-dispute-interpretation-2-2025]
+    locator: 第十条第三项、第二十一条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 北京三中院贺某案：贺某2020年10月起在某网络科技公司门店任食品加工员，由门店直接管理；公司通过服务合作协议将业务外包给物流公司，贺某与物流公司签劳动合同；法院认定网络科技公司系假外包真派遣，判令其作为用工单位与用人单位物流公司共同支付欠发工资。
+    sources: [src-spc-labor-supervision-cases-2025]
+    locator: 案例一
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P0
+    claim: 王某案：2001年5月入职印刷公司，先后被调至纸制品公司、调回印刷公司、再调至材料公司，2018年3月后2019年1月被口头辞退；仲裁按新单位年限裁决赔偿9470.80元，法院认定非因本人原因被安排、原单位未支付经济补偿，工作年限自2001年5月起算，判付违法解除赔偿金15.048万元。
+    sources: [src-chinajob-work-years-case-2021]
+    locator: 全文
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 劳动争议申请仲裁的时效期间为一年，从当事人知道或者应当知道其权利被侵害之日起计算；仲裁不收费。
+    sources: [src-labor-dispute-arbitration-2007]
+    locator: 第二十七条、第五十三条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

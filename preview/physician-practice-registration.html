@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="考过医师资格考试只拿到资格证，还要注册取得医师执业证书才能行医。注册写明执业地点、类别、范围，多点执业要加机构手续；从毕业到中年跨阶段都得记得延续和变更。">
+<title>医师执业注册：考过医师资格只是第一步，没注册不能行医 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>医师执业注册：考过医师资格只是第一步，没注册不能行医</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">工作与职业</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">医师执业注册：考过医师资格只是第一步，没注册不能行医</h1>
+      <p class="lead">考过医师资格考试只拿到资格证，还要注册取得医师执业证书才能行医。注册写明执业地点、类别、范围，多点执业要加机构手续；从毕业到中年跨阶段都得记得延续和变更。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>分清两个证。考试合格发《医师资格证书》，执业还要注册拿《医师执业证书》。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十二、十三条）</li>
+<li>没注册别上岗。未注册取得医师执业证书，不得从事医师执业活动。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十三条）</li>
+<li>看准注册三项。执业地点、执业类别、执业范围都写在证上。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第七条）</li>
+<li>换城市、换类别、加机构，先办变更或增加执业机构手续。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十、十七、二十条）</li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>"考过医师资格考试就是医生了"——考试合格只拿到医师资格。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十二条）真正能上岗，要凭资格向所在地县级以上地方人民政府卫生健康主管部门申请注册，拿到医师执业证书。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十三条）</p>
+<p>"考完试先忙别的，过几年再注册也一样"——获得医师资格后二年内未注册，或者中止医师执业活动二年以上，申请注册时要提交连续六个月以上培训并考核合格的证明。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十二条）</p>
+<p>"有证就能去任何医院看诊"——证上写着执业地点、执业类别和执业范围，超出范围执业要被罚。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第七、八条）<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第五十七条）</p>
+<p>"去别的医院帮忙坐诊，打个招呼就行"——在两个以上机构定期执业，要定一个主执业机构，其他机构办增加执业机构手续。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十五条）</p>
+<h2 id="section-3">适用边界</h2>
+<ul>
+<li><strong>注册二十个工作日内办结。</strong> 除不予注册情形外，卫生健康主管部门自受理之日起二十个工作日内准予注册，将信息录入国家信息平台。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十三条）</li>
+<li><strong>不予注册的五种情形。</strong> 无民事行为能力或限制民事行为能力人，刑罚执行完毕不满二年，被吊销医师执业证书不满二年，定期考核不合格被注销注册不满一年，以及其他法定情形。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十六条）<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第六条）</li>
+<li><strong>助理医师限制更严。</strong> 执业助理医师只能注册一个执业地点。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十七条）</li>
+<li><strong>培训考核可以扩范围。</strong> 医师经相关专业培训和考核合格，可以增加执业范围。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十四条）</li>
+<li><strong>政策鼓励下基层。</strong> 国家鼓励医师定期定点到县级以下医疗卫生机构提供医疗卫生服务，主执业机构应当支持并提供便利。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十五条）</li>
+<li><strong>证书不能外借。</strong> 医师执业证书不得出借、出租、抵押、转让、涂改和毁损。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十六条）</li>
+</ul>
+<h2 id="section-4">具体怎么做</h2>
+<ol>
+<li><strong>先确认资格证在手里。</strong> 医师资格考试成绩合格，取得执业医师资格或者执业助理医师资格，发给医师资格证书。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十二条）</li>
+<li><strong>找准申请机关。</strong> 拟在医疗、保健机构执业的，向批准该机构执业的卫生健康行政部门申请；拟在预防机构执业的，向该机构的同级卫生健康行政部门申请。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第九条）</li>
+<li><strong>备齐材料。</strong> 注册申请审核表、近六个月二寸白底正面半身照片、聘用证明，以及省级以上部门要求的其他材料。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十二条）</li>
+<li><strong>超过两年没注册，先补培训。</strong> 取得资格后二年内未注册、中止执业二年以上，或者不予注册情形消失后申请注册的，要提交连续六个月以上培训考核合格证明。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十二条）</li>
+<li><strong>多点执业先定主机构。</strong> 确定一个主执业机构，向批准该机构执业的机关申请注册；其他机构办增加执业机构手续，注明机构名称。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十条）</li>
+<li><strong>变更事项走变更注册。</strong> 变更执业地点、执业类别、执业范围等事项，向准予注册的卫生健康主管部门办理变更注册；变更主要执业机构的，按首次注册重新办理。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十八条）<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第二十条）</li>
+<li><strong>离开或中断要报告。</strong> 调离、退休、退职或被辞退、开除的，机构应在办理手续之日起三十日内报注册部门备案，备案满二年未继续执业的予以注销。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十九条）</li>
+</ol>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的情况</th>
+<th>先做什么</th>
+<th>注意什么</th>
+</tr></thead><tbody>
+<tr>
+<td>刚考过医师资格考试</td>
+<td>两年内找到聘用单位就办首次注册</td>
+<td>超过两年要补六个月培训证明</td>
+</tr>
+<tr>
+<td>想去第二家医院定期坐诊</td>
+<td>定主执业机构，另一家办增加执业机构手续</td>
+<td>助理医师只能注册一个执业地点</td>
+</tr>
+<tr>
+<td>想从内科转做外科</td>
+<td>先问培训考核和增加执业范围</td>
+<td>执业范围不能自己改</td>
+</tr>
+<tr>
+<td>被吊销医师执业证书</td>
+<td>等满两年再看能否重新申请</td>
+<td>不满两年不予注册</td>
+</tr>
+<tr>
+<td>证书丢了</td>
+<td>向原发证部门申请补发</td>
+<td>涂改证书可能被注销</td>
+</tr>
+<tr>
+<td>被举报无证行医</td>
+<td>停止执业，保留告知和听证材料</td>
+<td>罚款按违法所得二倍到十倍计算</td>
+</tr>
+<tr>
+<td>退休后被返聘</td>
+<td>看是否要备案，满两年未执业会注销</td>
+<td>注销后要重新注册</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">常见错版与谣言</h2>
+<ul>
+<li>"考过医师资格考试就能当医生了。"——考试合格发的是医师资格证书。还要注册取得医师执业证书，没注册不能从事医师执业活动。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十二、十三条）</li>
+<li>"执业医师证全国通用，去哪看诊都行。"——注册证写明执业地点、执业类别、执业范围。超范围执业会被责令改正、警告、没收违法所得并罚款。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第五十七条）<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第七条）</li>
+<li>"有资格证就能在几个医院随便坐诊。"——多机构定期执业要定一个主执业机构，其他机构办增加执业机构手续。助理医师只能注册一个执业地点。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十五条）<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十、十七条）</li>
+<li>"注册一次管一辈子，不用再管它。"——受刑事处罚、被吊销证书、定期考核再次不合格、中止执业满二年等情形要注销注册，废止医师执业证书。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十七条）<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十八条）</li>
+<li>"证书闲着也是闲着，借给熟人用用没关系。"——证书不得出借、出租、抵押、转让、涂改和毁损。出借、出租、涂改都属注销注册情形。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十六、十八条）</li>
+<li>"没证先干着，被发现顶多批评教育。"——非医师行医要没收违法所得和药品、医疗器械，并按违法所得二倍以上十倍以下罚款，不足一万元的按一万元算。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第五十九条）</li>
+<li>"拿到资格后放几年再注册也没关系。"——超过二年未注册或中止执业二年以上，申请注册要补连续六个月以上培训考核合格证明。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十二条）</li>
+</ul>
+<h2 id="section-7">不要做什么</h2>
+<ul>
+<li>不要只揣医师资格证书就去上岗。</li>
+<li>不要把执业证书借给熟人、诊所或机构"撑场面"。</li>
+<li>不要超出注册的执业类别和范围做项目。</li>
+<li>不要没办增加执业机构手续就固定排班坐诊。</li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>医师资格证书、医师执业证书及注册信息页面</li>
+<li>聘用合同、聘用证明、岗位说明</li>
+<li>变更注册、增加执业机构手续的申请材料与回执</li>
+<li>定期考核结果、培训考核合格证明</li>
+<li>注销注册通知书、行政处罚告知书或决定书</li>
+</ul>
+<h2 id="section-9">去哪里求助</h2>
+<ul>
+<li>属地卫生健康委政务服务窗口</li>
+<li>医师电子化注册信息系统与属地卫生健康委公示</li>
+<li>12345 政务服务热线转卫生健康部门</li>
+<li>收到处罚告知，可按告知期限陈述、申辩、申请听证或行政复议</li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<ol>
+<li><strong>注册要多久？</strong> 卫生健康主管部门应当自受理申请之日起二十个工作日内准予注册；不予注册的，也在二十个工作日内书面通知并说明理由。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十三条、第十六条）</li>
+<li><strong>换了医院就要重新注册吗？</strong> 变更主要执业机构的，按首次注册重新办理。只是变更执业地点等注册事项的，办理变更注册。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第二十条）</li>
+<li><strong>证书借给别人用会怎样？</strong> 出借、出租、抵押、转让、涂改证书属注销注册情形，注册部门可以注销注册、废止证书。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十六、十八条）</li>
+</ol><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中华人民共和国医师法</span><span class="source-meta">全国人民代表大会常务委员会 · 2021-08-20</span><span class="source-meta">2021-08-20 通过，2022-03-01 施行，同时废止执业医师法。第八条国家实行医师资格考试制度，分执业医师资格考试和执业助理医师资格考试；第九条执业医师报考条件（本科以上学历在执业医师指导下实践满一年；专科学历取得执业助理医师执业证书后在医疗卫生机构执业满二年）；第十条执业助理医师报考条件（专科以上学历在执业医师指导下实践满一年）；第十一条中医师承或确有专长考核；第十二条资格证书；第十三条执业注册（受理后20个工作日内准予注册，未注册取得医师执业证书不得从事医师执业活动）；第十四条按注册的执业地点、执业类别、执业范围执业；第十五条两个以上机构定期执业应确定一个主执业机构；第十六条不予注册五种情形；第十七条注销注册六种情形；第十八条变更注册（参加规范化培训、进修、对口支援、会诊等可不办理变更）；第二十条个体行医须执业医师注册后在医疗卫生机构中执业满五年；第三十四条执业助理医师应在执业医师指导下按照注册的执业类别、执业范围执业，在乡、民族乡、镇和村医疗卫生机构以及艰苦边远地区县级医疗卫生机构中执业的执业助理医师可独立从事一般执业活动；第三十八条国家建立健全住院医师规范化培训制度，保障培训期间待遇，严格培训过程管理和结业考核；第四十一条定向培养、委托培训签订协议约定待遇、服务年限、违约责任；第五十七条超范围执业罚则；第五十九条非医师行医罚则。只转述。</span><a class="source-url" href="http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313104.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">医师执业注册管理办法（2026年修订）</span><span class="source-meta">国家卫生健康委员会 · 2026-06-05</span><span class="source-meta">2017-02-28 国家卫生计生委令第13号公布，2017-04-01 施行；根据 2026-06-05 国家卫生健康委员会令第15号决定修订。第二条执业应经注册取得医师执业证书；第六条不予注册五种情形；第七条注册内容为执业地点、执业类别、执业范围；第十条两个以上机构定期执业应确定主执业机构并办理增加执业机构手续；第十二条申请材料，取得资格后二年内未注册或中止执业二年以上应接受连续6个月以上培训并考核合格；第十三条20个工作日审核；第十六条证书不得出借、出租、抵押、转让、涂改、毁损；第十七条跨执业地点增加执业机构申请增加注册，助理医师只能注册一个执业地点；第十八条注销注册情形；第二十条变更注册；第二十一条20个工作日办理变更。只转述。</span><a class="source-url" href="https://www.nhc.gov.cn/wjw/c100221/202606/d1a756104c4d4bf3b7601faf09d648f3.shtml" rel="noopener noreferrer">官方原文</a></li></ol></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,175个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

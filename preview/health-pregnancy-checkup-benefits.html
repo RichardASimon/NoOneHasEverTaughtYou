@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="从备孕优生检查、孕期保健手册到生育津贴，给出跨备孕到产后的查询顺序；各地条件、天数和金额须按属地核实。">
+<title>孕前检查、孕期建档与生育津贴怎么查 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>孕前检查、孕期建档与生育津贴怎么查</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">去哪里求助</a>
+<a href="#section-7">证据与记录</a>
+<a href="#section-8">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">成家立业</span><span class="chip">健康与就医</span><span class="chip">简短指南</span></div>
+      <h1 id="article-title">孕前检查、孕期建档与生育津贴怎么查</h1>
+      <p class="lead">从备孕优生检查、孕期保健手册到生育津贴，给出跨备孕到产后的查询顺序；各地条件、天数和金额须按属地核实。</p>
+      <div class="byline"><span>编辑组</span><span>约4分钟</span><span>重庆、安徽示例</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>准备怀孕：向常住地妇幼保健机构或社区卫生服务机构询问免费孕前优生健康检查。</li>
+<li>已怀孕：尽快联系拟产检医院或居住地社区卫生服务机构，确认建册地点、时间和材料。</li>
+<li>生育前后：登录国家医保服务平台或参保地医保渠道，查询生育津贴申报入口，不照搬他人的天数或金额。</li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>备孕检查、孕期建档和生育津贴是三件事：健康风险评估、连续孕产期保健记录、生育保险待遇。重庆高新区的服务指南把孕前优生检查对象、项目和随访流程写得很具体，但常住、生育政策和再次享受条件属于当地口径，不能直接套到全国。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>孕期建档也有地方差异。亳州市将首次建册和产前检查安排在孕13周前，由居住地的乡镇卫生院、社区卫生服务中心和妇幼保健机构承担；这只是“尽早咨询”的示例，不是全国统一截止线。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<h2 id="section-3">适用边界</h2>
+<p><code>sex_relevance: sex-specific</code> 基于怀孕、分娩等生理条件及生育保险政策适用分支，不表示读者的性别认同；备孕咨询和家属陪检也可使用本文。</p>
+<p>本文不替代产科诊疗。阴道出血、明显腹痛、胎动异常、持续剧烈头痛或视物异常等，应及时就医；危急情况拨打120。生育津贴不是人人同额：参保类型、缴费、生育情形、计发基数和假期规定都需属地核实。国家医保局2026年2月信息显示，全国已实现生育津贴按程序直接发放至个人，但资格、材料和到账时间仍可能不同。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<h2 id="section-4">具体怎么做</h2>
+<ol>
+<li><strong>列一张时间表</strong>：分别记录孕优检查预约、首次产检、建册、筛查和产后复查日期。</li>
+<li><strong>电话确认材料</strong>：问清身份证件、婚姻或生育登记材料、既往检查报告是否需要；不要按网传清单反复复印。</li>
+<li><strong>完成建册并连续产检</strong>：保存孕产妇保健手册、化验单和转诊记录，异地就医前确认医院资质与医保备案要求。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>查询津贴口径</strong>：通过国家医保服务平台“地方专区”、参保地医保网上服务或经办窗口，查申报条件、材料、进度和发放方式。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>核对单位与个人衔接</strong>：向单位人事确认工资、生育保险缴费和申报分工；材料有冲突时向医保经办机构核实。</li>
+<li><strong>保留凭证</strong>：保存受理回执、审核状态、费用清单和到账记录，不向私人账户支付“加急费”。</li>
+</ol>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>如果你的情况是……</th>
+<th>先做什么</th>
+<th>注意什么</th>
+</tr></thead><tbody>
+<tr>
+<td>计划近期怀孕</td>
+<td>查常住地孕优检查机构和预约条件</td>
+<td>免费次数、对象以当地规定为准<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>刚确认怀孕</td>
+<td>联系居住地社区卫生机构或妇幼院</td>
+<td>不要等出现不适才建册</td>
+</tr>
+<tr>
+<td>已过13周仍未建档</td>
+<td>尽快预约产科评估并补建档</td>
+<td>不视为不能建档，也不承诺与早建档流程相同<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>异地工作或生育</td>
+<td>问清参保地和就医地备案</td>
+<td>津贴通常与参保地政策衔接，按官方答复准备</td>
+</tr>
+<tr>
+<td>津贴未到账</td>
+<td>查申报状态，再问医保经办机构</td>
+<td>不把江西页面的天数和时限全国化<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">去哪里求助</h2>
+<ul>
+<li><strong>紧急情况</strong>：120。</li>
+<li><strong>孕优检查与孕期保健</strong>：常住地妇幼保健院、社区卫生服务中心、乡镇卫生院；医院产科门诊。</li>
+<li><strong>津贴资格与进度</strong>：参保地医保经办机构、国家医保服务平台；单位人事协助核对缴费。</li>
+<li><strong>劳动权益疑问</strong>：向单位工会或属地人社部门咨询；不轻信“内部渠道包到账”。</li>
+</ul>
+<h2 id="section-7">证据与记录</h2>
+<p>保存孕产妇保健手册、产检与筛查报告、转诊记录、生育保险参保与缴费记录、津贴申报回执、审核状态和到账记录。单位与个人对申报分工有分歧时，保留双方书面答复。</p>
+<h2 id="section-8">常见错版与谣言</h2>
+<ul>
+<li><strong>"婚检、孕检全都免费，医院不该收钱。"</strong> 免费的是清单内的项目，比如国家基本公共卫生服务里的孕前优生健康检查。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 超出清单的检查自费，各地清单也不一样，做之前问一句"这项在免费范围里吗"。</li>
+<li><strong>"生育津贴按我自己的工资算。"</strong> 按用人单位上年度职工月平均工资计发。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 所以同一家公司，工资高低不同的人领到的津贴可能一样；工资高于单位平均数的差额，按当地规定由单位补。</li>
+</ul><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">国家基本公共卫生服务项目免费孕前优生健康检查</span><span class="source-meta">重庆高新区公共服务局 · 2026-05-12</span><span class="source-meta">仅作免费孕优检查项目与查询路径示例；对象、次数和机构按属地当年政策。</span><a class="source-url" href="https://gxq.cq.gov.cn/zwgk_202/jczwgkbzml/wsjkly/fwzn/fyfw/202605/t20260512_15669529.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">亳州市孕产期保健服务内容与流程</span><span class="source-meta">亳州市妇幼保健院 · 2026-06-25</span><span class="source-meta">用于孕产妇保健手册、产检和高危孕妇管理路径；具体产检安排遵医嘱。</span><a class="source-url" href="https://www.bozhou.gov.cn/OpennessContent/show/2058554.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">全国实现生育津贴直接发放至个人</span><span class="source-meta">国家医疗保障局 · 2026-02-06</span><span class="source-meta">用于津贴发放渠道；申领条件、天数、金额和到账时间按参保地政策。</span><a class="source-url" href="https://www.nhsa.gov.cn/art/2026/2/6/art_14_19607.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">生育津贴怎么领、能领多少？</span><span class="source-meta">国家医疗保障局 · 2025-08-09</span><span class="source-meta">文中江西示例的连续缴费月数、天数和报销比例不得全国泛化。</span><a class="source-url" href="https://www.nhsa.gov.cn/art/2025/8/9/art_14_17534.html" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">本文为原创转述；各地资格、天数和金额以属地现行规定为准。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>简短指南<br>约1,251个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">去哪里求助</a>
+<a href="#section-7">证据与记录</a>
+<a href="#section-8">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

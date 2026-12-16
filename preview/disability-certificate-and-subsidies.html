@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="残疾人证按国家标准评残疾类别和等级，拿病历换不来。两项补贴看低保、残疾等级和照护需求。本文跨青年到退休，也写给替家人代办的子女，写清办证、换证、跨省通办和补贴衔接。">
+<title>残疾人证不是病历：怎么评、怎么办、两项补贴怎么领 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>残疾人证不是病历：怎么评、怎么办、两项补贴怎么领</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">情形分支</a>
+<a href="#section-7">去哪里求助</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">金钱与消费</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">残疾人证不是病历：怎么评、怎么办、两项补贴怎么领</h1>
+      <p class="lead">残疾人证按国家标准评残疾类别和等级，拿病历换不来。两项补贴看低保、残疾等级和照护需求。本文跨青年到退休，也写给替家人代办的子女，写清办证、换证、跨省通办和补贴衔接。</p>
+      <div class="byline"><span>编辑组</span><span>约9分钟</span><span>CN-mainland示例</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h1 id="section-1">残疾人证不是病历：怎么评、怎么办、两项补贴怎么领</h1>
+<h2 id="section-2">先做这一步</h2>
+<ul>
+<li>先分清两件事：残疾人证是认定残疾类别和等级的证件；两项补贴是按低保和残疾等级发的钱。有证不等于自动有补贴，有补贴也不能不要证。</li>
+<li>找对评定机构。不是随便哪家医院，是省级卫生健康部门和残联指定的医院或专业机构。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>材料备齐：身份证、户口本、3 张两寸白底彩照，填申请表和评定表。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 智力、精神类别和未成年人办证，要带法定监护人的证明材料。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>人在外地、不想回户籍地的，先办经常居住地的有效居住证，再走跨省通办。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>办完证别就走。拿证当月就去问民政窗口两项补贴，有的地方对低保家庭和低保边缘家庭会主动告知。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+</ul>
+<h2 id="section-3">你会遇到什么</h2>
+<p><strong>证不是诊断书换的。</strong> 残疾人是指在心理、生理、人体结构上，某种组织、功能丧失或者不正常，全部或部分丧失以正常方式从事某种活动能力的人，残疾标准由国务院规定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 残疾人证按国家标准《残疾人残疾分类和分级》评定，由指定机构给出残疾类别和等级结论。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>程序有五步。</strong> 申请、受理、评定、审核批准、发放存档。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 评定结论符合标准的，要在申请人所在村（社区）公示 5 个工作日，未成年人原则上不公示。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 县级残联在 10 个工作日内审核完毕。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>办证不收工本费。</strong> 评定残疾类别、等级的费用和照片费，原则上由申请人自理；有条件的地方财政补贴，困难申请人可以协调减免。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>证有期限，也会失效。</strong> 残疾人证有效期十年，期满可到批准残联免费换领，原证交回。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 遗失的要报告发证残联、声明作废后补发，补发编号在原编号后加 B1、B2。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 证面没有批准残联钢印或公章的无效，私自涂改作废。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>状况变了要重新评。</strong> 残疾类别或等级发生变化的，本人申请、经批准残联同意后重新评定。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 残联也会定期核查，无正当理由拒不重新评定超过半年的，可以强制注销。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>两项补贴是两笔钱。</strong> 困难残疾人生活补贴补的是额外生活支出，对象是低保家庭中的残疾人。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 重度残疾人护理补贴补的是额外长期照护支出，对象是残疾等级一级、二级且需要长期照护的重度残疾人。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 符合条件的两项可以同时领。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p><strong>有几处不能重复拿。</strong> 既符合两项补贴、又符合老年、因公致残、离休等福利性生活补贴或护理补贴条件的，择高申领其中一类。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 享受孤儿基本生活保障的残疾儿童不享受生活补贴，可以享受护理补贴。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 纳入特困供养、领取工伤保险生活护理费的，两项都不享受。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 两项补贴不计入低保家庭收入。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p><strong>跨省通办管六件事。</strong> 2021 年 6 月 28 日起，残疾人证新办、换领、迁移、挂失补办、注销、残疾类别等级变更都可以在经常居住地申请。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 除了当地要的材料，还要提交经常居住地的有效居住证。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 补贴资格认定申请也能跨省通办，受理窗口 3 个工作日内推到业务属地，属地在 10 个工作日内认定。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<h2 id="section-4">适用边界</h2>
+<ul>
+<li>本文讲成人办证和两项补贴的通用规则。未成年人办证由监护人代办，程序相同但公示环节原则上不做。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>补贴标准、扩面范围由省级政府定。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 有的省把生活补贴扩到低保边缘家庭，有的省把护理补贴扩到三四级智力、精神残疾人，具体看当地文件。</li>
+<li>跨省通办只覆盖残疾人证六项事项和补贴资格认定申请，补贴资金仍由原户籍地发放。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>领居住证有门槛：离开常住户口所在地、到其他城市居住半年以上，并符合合法稳定就业、合法稳定住所、连续就读条件之一。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li>因工致残、残疾军人等另有专门保障，不和本文的两项补贴叠加享受。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li>办证和补贴都不收代办费。收钱包过的“代办”不在合法路径里。</li>
+</ul>
+<h2 id="section-5">具体怎么做</h2>
+<ol>
+<li><strong>确定自己属于哪类残疾。</strong> 对照国家标准看视力、听力、言语、肢体、智力、精神、多重七类，别自己猜等级。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>问指定评定机构。</strong> 到户籍地或经常居住地县级残联，问清本地指定医院、评定时间和要带的检查资料。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>交申请。</strong> 带身份证、户口本、3 张两寸白底彩照，现场填申请表和评定表。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>去评定。</strong> 指定机构按国家标准作出类别和等级结论，并在评定表上盖章。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>等公示和审核。</strong> 公示 5 个工作日，县级残联 10 个工作日内审核。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 不符合标准的不予办理。</li>
+<li><strong>拿证后查两件事。</strong> 看证面有没有钢印和公章；看证件编号是不是 20 位编码。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>申请两项补贴。</strong> 到乡镇（街道）窗口申请，或由窗口把申请录入全国残疾人两项补贴信息系统。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup> 低保家庭的生活补贴、一级二级的护理补贴，对号入座。</li>
+<li><strong>证到期前换证。</strong> 有效期十年，期满前到批准残联免费换领，交回旧证。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>不服评定结论的，十日内申请复评。</strong> 对评定结论有异议，10 个工作日内向市级残联申请重新评定；仍有异议的，由省级残疾评定专家委员会评定，结论为最终结论。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ol>
+<h2 id="section-6">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的情况</th>
+<th>找谁</th>
+<th>结果</th>
+</tr></thead><tbody>
+<tr>
+<td>刚出院，想拿诊断办证</td>
+<td>户籍地县级残联</td>
+<td>先到指定机构做残疾评定，诊断不能直接换证<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>低保家庭里有持证残疾人</td>
+<td>乡镇（街道）窗口</td>
+<td>可申请困难残疾人生活补贴<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+</tr>
+<tr>
+<td>持证一级、二级且需长期照护</td>
+<td>乡镇（街道）窗口</td>
+<td>可申请重度残疾人护理补贴<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+</tr>
+<tr>
+<td>既是低保家庭又是重度残疾</td>
+<td>同一窗口</td>
+<td>两项补贴可同时申领<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+</tr>
+<tr>
+<td>已纳入特困供养</td>
+<td>——</td>
+<td>不享受两项补贴<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+</tr>
+<tr>
+<td>在外省长期居住、要换证</td>
+<td>经常居住地县级残联</td>
+<td>跨省通办，要带当地有效居住证<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>证丢了</td>
+<td>发证残联</td>
+<td>声明作废后补发，编号加 B1 等后缀<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>觉得评低了</td>
+<td>市级残联</td>
+<td>10 个工作日内申请重新评定<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+</tbody></table></div>
+<h2 id="section-7">去哪里求助</h2>
+<ul>
+<li><strong>县级残联</strong>：办证、换证、评定机构名单、复评申请。全国残联服务热线 12385。</li>
+<li><strong>乡镇（街道）民生服务窗口</strong>：两项补贴申请与资格初审。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li><strong>县级民政部门</strong>：低保、低保边缘家庭认定，补贴标准与发放。民政服务热线 12349。</li>
+<li><strong>省级残联与卫生健康部门</strong>：对市级复评仍有异议时的最终评定。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>公安派出所与居住证办理窗口</strong>：办经常居住地居住证。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li><strong>本地政务服务热线 12345</strong>：问当地两项补贴标准和申请材料。</li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>身份证、户口本、照片，申请表和评定表。</li>
+<li>指定机构的检查报告、诊断证明和评定表原件。</li>
+<li>残疾人证原件及复印件，记下 20 位证件编号。</li>
+<li>低保或低保边缘家庭的认定材料、低保证明。</li>
+<li>补贴申请回执、审批结果、发放到账记录。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>跨省通办时的居住证、受理回执和快递单号。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>对评定结论申请复评的书面申请和答复。</li>
+</ul>
+<h2 id="section-9">常见错版与谣言</h2>
+<ul>
+<li><strong>“拿着医院诊断和病历就能直接办残疾人证。”</strong> 残疾人证按国家标准评定，由指定机构做残疾评定。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 诊断和病历是申请材料，不是发证依据。</li>
+<li><strong>“残疾证办下来就一直有效，不用管它。”</strong> 有效期十年，期满免费换领；遗失补发、污损换领，残疾状况变化要重新评定。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>“两项补贴只能领一项，选了生活补贴就没护理补贴。”</strong> 符合条件的两项可以同时申领；纳入特困供养或领工伤保险生活护理费的，两项都不享受。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>“只要有一二级残疾证，就能领重度残疾人护理补贴。”</strong> 还要属于一级、二级且需要长期照护的重度残疾人，扩面范围看当地规定。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>“低保家庭谁都能领生活补贴，不看有没有残疾证。”</strong> 生活补贴对象是低保家庭中的残疾人，要持残疾人证。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>“两项补贴算进低保家庭收入，领了补贴低保就保不住。”</strong> 两项补贴不计入城乡最低生活保障家庭收入。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>“在外地打工，残疾证和补贴都得回老家才能办。”</strong> 残疾人证六项事项可跨省通办，要提交经常居住地有效居住证。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>“补贴跨省办不了，必须本人回户籍地申请。”</strong> 补贴资格认定申请已跨省通办，受理窗口 3 个工作日内推送，属地 10 个工作日内认定。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+</ul><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中华人民共和国残疾人保障法（2018年修正）</span><span class="source-meta">全国人民代表大会常务委员会 · 2008-04-24</span><span class="source-meta">1990-12-28 通过，2008-04-24 修订，2018-10-26 修正。第二条 残疾人定义与类别（视力、听力、言语、肢体、智力、精神、多重及其他），残疾标准由国务院规定；第三十三条 按比例安排残疾人就业；第四十七条 对生活确有困难的残疾人给予社会保险补贴；第四十八条 各级人民政府对生活确有困难的残疾人给予生活、教育、住房和其他社会救助，对生活不能自理的残疾人由地方各级人民政府根据情况给予护理补贴；第四十九条 对无劳动能力、无扶养人或扶养人不具有扶养能力、无生活来源的残疾人按规定予以供养。只转述。</span><a class="source-url" href="https://www.gov.cn/gongbao/content/2018/content_5401504.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">中国残疾人联合会 国家卫生和计划生育委员会关于印发《中华人民共和国残疾人证管理办法》的通知（残联发〔2017〕34号）</span><span class="source-meta">中国残疾人联合会、国家卫生和计划生育委员会 · 2017-05-27</span><span class="source-meta">残联发〔2017〕34号，2017-05-27 印发，2018-01-01 施行。第二条 残疾人证是认定残疾人及残疾类别、等级的合法凭证，评定标准为国家标准《残疾人残疾分类和分级》（GB/T26341-2010）；第三条 申领自愿、属地管理；第七条 县级残联受理核发，按省级卫生计生委与残联指定的医院或专业机构评定结论核发；第九条 程序：申请（身份证、户口本、3 张两寸白底彩照；智力精神类和未成年人须监护人证明）、受理、评定、公示 5 个工作日（未成年人原则上不公示）、县级残联 10 个工作日内审核、发放存档；第十七条 不收工本费，评定费和照片费原则上个人自理，有条件地方补贴、困难申请人协调减免；第十九条 有效期十年，期满免费换领；第二十条 遗失报告后声明作废补发，编号后加 B1、B2；第二十一条 污损免费换领；第二十二条 类别等级变化可重新评定；第二十三条 户口迁移须办迁移，超半年未办可标注冻结；第二十四条 注销后一年内不得重新申请；第二十五条 对评定结论有异议可在 10 个工作日内向市级残联申请重新评定，仍有异议由省级残疾评定专家委员会评定为最终结论；第二十六条 动态核查，无正当理由拒不重新评定超半年可强制注销。只转述。</span><a class="source-url" href="https://www.cdpf.org.cn/ztzl/zxzt1/2024/cjrqybzflfggzxxgkxt/gfxwj/051a42fc1f70440c9236124e85e65a29.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">中国残联办公厅关于全面开展残疾人证“跨省通办”工作的通知（残联厅发〔2021〕10号）</span><span class="source-meta">中国残疾人联合会办公厅 · 2021-06-15</span><span class="source-meta">残联厅发〔2021〕10号，2021-06-15 印发。自 2021-06-28 起，残疾人证新办、换领、迁移、挂失补办、注销、残疾类别/等级变更 6 项事项跨省通办，申请人可在经常居住地向县级残联提出申请，除当地要求材料外还应提交经常居住地有效居住证；经常居住地负责受理、残疾评定与公示，户籍地残联审核批准并打印证件、邮寄；评定结果异地互认；对经常居住地评定结论有异议按经常居住地规定申请复评，评定费用原则上个人承担。只转述。</span><a class="source-url" href="https://www.gov.cn/zhuanti/2021-06/22/content_5650823.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">国务院关于全面建立困难残疾人生活补贴和重度残疾人护理补贴制度的意见（国发〔2015〕52号）</span><span class="source-meta">国务院 · 2015-09-22</span><span class="source-meta">国发〔2015〕52号，2015-09-22。困难残疾人生活补贴补助因残疾产生的额外生活支出，对象为低保家庭中的残疾人，有条件地方逐步扩大到低收入残疾人及其他困难残疾人；重度残疾人护理补贴补助因残疾产生的额外长期照护支出，对象为残疾等级评定为一级、二级且需要长期照护的重度残疾人，有条件地方可扩大到非重度智力、精神残疾人或其他残疾人；政策衔接：符合条件的可同时申领两项补贴；与老年、因公致残、离休等福利性生活补贴（津贴）、护理补贴（津贴）择高申领其中一类；享受孤儿基本生活保障政策的残疾儿童不享受困难残疾人生活补贴、可享受护理补贴；两项补贴不计入城乡最低生活保障家庭收入；领取工伤保险生活护理费、纳入特困人员供养保障的残疾人不享受两项补贴。只转述。</span><a class="source-url" href="https://www.gov.cn/gongbao/content/2015/content_2946694.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">民政部 财政部 中国残联关于进一步完善困难残疾人生活补贴和重度残疾人护理补贴制度的意见（民发〔2021〕70号）</span><span class="source-meta">民政部、财政部、中国残疾人联合会 · 2021-08-26</span><span class="source-meta">民发〔2021〕70号。5. 细化自愿申请，允许异地申请补贴资格、不受户籍地限制，补贴仍由原户籍地审核发放；新纳入低保或低保边缘家庭的残疾人、新领证的残疾人，应一次性告知，知晓政策未申请的视为自愿放弃，再次申请应及时受理；6. 有条件地方可将审核审定权限下放乡镇（街道），县级民政与残联每季度至少比对一次数据；7. 补贴申请受理跨省通办，依托全国残疾人两项补贴信息系统，受理窗口 3 个工作日内推送至业务属地，属地 10 个工作日内作出认定；8. 定期复核与动态管理；补贴按月、及时、足额发放。只转述。</span><a class="source-url" href="https://www.mca.gov.cn/gdnps/pc/content.jsp?id=1662004999980008052" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-6"><span class="source-number">6</span><span class="source-title">居住证暂行条例（国务院令第663号）</span><span class="source-meta">国务院 · 2015-11-26</span><span class="source-meta">第二条离开常住户口所在地到其他城市居住半年以上且符合合法稳定就业/住所/连续就读之一可申领；第九条材料与15日内发放（最长30日）；第十条每年签注1次、满1年前1个月内办理，逾期功能中止、补办后居住年限自补办之日起连续计算；第十二条义务教育等公共服务；第十六条落户条件。</span><a class="source-url" href="https://www.gov.cn/zhengce/content/2015-12/12/content_10398.htm" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">本文为原创转述，补贴标准与扩面范围以当地残联、民政部门答复为准。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,424个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">情形分支</a>
+<a href="#section-7">去哪里求助</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

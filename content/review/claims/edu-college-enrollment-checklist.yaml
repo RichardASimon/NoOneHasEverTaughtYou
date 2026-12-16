@@ -1,0 +1,16 @@
+guide: edu-college-enrollment-checklist
+claims:
+  - id: c1
+    priority: P0
+    claim: 国家助学贷款学生及其他未筹齐费用的学生，报到时可通过绿色通道入学，缓收学费和住宿费。
+    sources: [src-student-loan-moe-2026]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P1
+    claim: 学信网“关于我们”页面仅用于确认官方学籍查询入口，不证明某个学生的具体学籍状态。
+    sources: [src-chsi-about]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

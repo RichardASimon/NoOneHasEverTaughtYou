@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="初级会计是职称入门，考过要每年继续教育，至少90学分、当年有效不结转。注册会计师是执业资格，单科成绩5年有效，全科合格后还要注册、加入事务所才能执业，从在校到中年跨阶段都用得上。">
+<title>会计证书：继续教育不是走过场，注册会计师还要注册才能执业 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>会计证书：继续教育不是走过场，注册会计师还要注册才能执业</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">大学</span><span class="chip">工作与职业</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">会计证书：继续教育不是走过场，注册会计师还要注册才能执业</h1>
+      <p class="lead">初级会计是职称入门，考过要每年继续教育，至少90学分、当年有效不结转。注册会计师是执业资格，单科成绩5年有效，全科合格后还要注册、加入事务所才能执业，从在校到中年跨阶段都用得上。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>先说清手里的证是哪类：初级、中级、高级是会计专业技术资格；注册会计师是执业资格。</li>
+<li>有会计专业技术资格，或者在干会计工作的人，先查今年继续教育学分够不够。</li>
+<li>考完注会的人，确认自己拿的是专业阶段合格证还是全科合格证，再决定要不要申请注册。</li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>会计法把会计人员的能力要求写进了法律。会计人员要具备从事会计工作所需要的专业能力；担任单位会计机构负责人（会计主管人员），要具备会计师以上专业技术职务资格，或者从事会计工作三年以上。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>会计专业技术资格分初级、中级、高级。2026 年初级的报名条件，除基本条件外，还要具备高中毕业（含高中、中专、职高和技校）及以上学历。初级要在 1 个考试年度内通过 2 科；中级要在连续 2 个考试年度内通过 3 科；高级达到国家合格标准后，成绩 3 年内参加评审有效。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>拿到会计专业技术资格，不是一劳永逸。继续教育从取得资格的次年开始，每年不少于 90 学分，专业科目一般不少于总学分的三分之二。学分当年度有效，不结转以后年度。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>注册会计师是另一条线。注册会计师是依法取得注册会计师证书、接受委托从事审计和会计咨询、会计服务业务的执业人员；执行业务应当加入会计师事务所。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<h2 id="section-3">适用边界</h2>
+<p>本文讲会计专业技术资格的考试与继续教育，以及注册会计师的考试、注册和执业边界。各省级财政部门可能把继续教育学时与中级报考审核、职称评审挂钩，具体以本地通知为准。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<h2 id="section-4">具体怎么做</h2>
+<p>第一步，确认继续教育义务。具有会计专业技术资格的人员，从取得资格的次年开始参加继续教育；没有资格但在做会计工作的，从从事会计工作的次年开始参加。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>第二步，算学分。每年不少于 90 学分，其中专业科目一般不少于三分之二；参加会计类考试、会议等，可按地方规定折算。学分当年度有效，不能挪到明年。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 有地方财政厅答复明确，年度学时年度完成，不可补学；报考中级时的资格审查，相应年度继续教育学时也要达标。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>第三步，考注会的人记住时间线。专业阶段考 6 科，单科合格成绩 5 年内有效；连续 5 个年度取得全部科目合格成绩，发专业阶段合格证电子证书。综合阶段考试合格，发全科合格证电子证书。<sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></p>
+<p>第四步，从考过到注册。参加注册会计师全国统一考试成绩合格，并从事审计业务工作二年以上，可以向省级注册会计师协会申请注册。申请通过所在会计师事务所提交，由省级注协办理。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup><sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></p>
+<p>第五步，守住执业底线。注册会计师协会对注册会计师的任职资格和执业情况进行年度检查；自行停止执行注册会计师业务满一年，注销或者撤销注册、收回证书。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>情形</th>
+<th>怎么处理</th>
+</tr></thead><tbody>
+<tr>
+<td>今年忘了继续教育</td>
+<td>学分当年有效，多地不能补学；尽快核对本地财政厅年度通知</td>
+</tr>
+<tr>
+<td>初级考过，还没做会计</td>
+<td>从取得资格的次年起就要继续教育，与是否上岗无关</td>
+</tr>
+<tr>
+<td>只有注会全科合格证</td>
+<td>还不是注册会计师；要在事务所从事审计业务满 2 年并申请注册</td>
+</tr>
+<tr>
+<td>在事务所工作想转企业</td>
+<td>离开事务所、停止执行注册会计师业务满 1 年，会被注销或撤销注册</td>
+</tr>
+<tr>
+<td>收到代刷学分广告</td>
+<td>继续教育可自愿选择形式，但虚假学时不能当作合格记录</td>
+</tr>
+<tr>
+<td>因做假账被追刑责</td>
+<td>不得再从事会计工作；情节严重的会计人员五年内不得从事会计工作</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">常见错版与谣言</h2>
+<ul>
+<li>"初级会计考过就永久有效，不用再管。" 证书本身不设失效，但具有会计专业技术资格的人从次年起要参加继续教育，每年不少于 90 学分。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>"继续教育是走过场，不学也没影响。" 继续教育情况作为参加会计资格考试或评审、先进会计工作者评选、高端会计人才选拔等依据之一，并纳入信用信息档案。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>"今年学时不够，明年补上就行。" 学分当年度有效，不得结转；地方答复明确年度学时年度完成、不可补学。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup><sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li>"注册会计师考过全科就是注册会计师。" 注册会计师是依法取得注册会计师证书的执业人员；还要从事审计业务满 2 年并申请注册、加入事务所。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>"拿到注会全科合格证就能签字出报告。" 执行审计业务、出具报告，要由在会计师事务所执业的注册会计师完成；未注册、不在事务所不能以注册会计师名义执业。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup><sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li>"初级会计谁都能报。" 初级除基本条件外，还要高中毕业（含高中、中专、职高和技校）及以上学历。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>"会计主管随便找个有证的人当。" 担任单位会计机构负责人（会计主管人员），要具备会计师以上专业技术职务资格，或者从事会计工作三年以上经历。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-7">不要做什么</h2>
+<ul>
+<li>不要买继续教育学时，不要找代刷。继续教育记录与考试评审挂钩，虚假记录会影响信用。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>不要在未取得注册会计师证书时，以注册会计师名义承揽审计业务。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>不要同时在两个以上会计师事务所执业，也不要允许他人以本人名义执行业务。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>因提供虚假财务会计报告、做假账、隐匿或者故意销毁会计资料、贪污挪用等被追究刑责的，不得再从事会计工作。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>会计专业技术资格证书、考试成绩单。</li>
+<li>继续教育平台年度学分记录和电子合格证。</li>
+<li>注会专业阶段合格证、全科合格证电子证书。<sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></li>
+<li>注会注册证书、会计师事务所劳动合同、社保缴费记录。</li>
+</ul>
+<h2 id="section-9">去哪里求助</h2>
+<ul>
+<li>会计资格考试与继续教育：全国会计人员统一服务管理平台、省级财政厅会计管理机构。</li>
+<li>注会考试：中国注册会计师协会及省级注协，报名系统为 cpaexam.cicpa.org.cn。<sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></li>
+<li>注会注册与年检：拟执业地省级注册会计师协会。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<p>问：不做会计工作，只拿着初级证，也要继续教育吗？<br>答：要。具有会计专业技术资格的人员，从取得资格的次年起参加继续教育，与是否上岗无关。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>问：注会免试怎么申请？<br>答：具有高级会计师、高级审计师、高级经济师、高级统计师，或者相关学科副教授、副研究员以上职称，可申请免试专业阶段 1 个专长科目，在当年度考试开始前办理。<sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></p>
+<p>问：注会考试能找机构保过吗？<br>答：中注协不举办或者参与考前培训，也不委托任何机构培训，并提醒防范保过、真题、改分等骗局。<sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中华人民共和国会计法（2024年修正）</span><span class="source-meta">全国人民代表大会常务委员会 · 2024-06-28</span><span class="source-meta">1985-01-21 通过，1993、1999、2017、2024 年修订或修正；2024-06-28 第三次修正。第三十六条会计人员应当具备从事会计工作所需要的专业能力，担任单位会计机构负责人（会计主管人员）应当具备会计师以上专业技术职务资格或者从事会计工作三年以上经历；第三十七条会计人员应当遵守职业道德、提高业务素质，对会计人员的教育和培训工作应当加强；第三十八条因提供虚假财务会计报告、做假账、隐匿或故意销毁会计凭证账簿报告、贪污、挪用公款、职务侵占等与会计职务有关违法行为被依法追究刑事责任的人员，不得再从事会计工作；第四十条会计人员有第一款所列行为之一情节严重的五年内不得从事会计工作。只转述。</span><a class="source-url" href="https://kjs.mof.gov.cn/zhengcefabu/202408/t20240812_3941615.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">会计专业技术人员继续教育规定（财会〔2018〕10号）</span><span class="source-meta">财政部、人力资源社会保障部 · 2018-05-19</span><span class="source-meta">2018-05-19 印发。第二条适用单位为具有会计专业技术资格的人员，或不具有资格但从事会计工作的人员；第六条具有会计专业技术资格的人员自取得资格的次年开始参加继续教育，不具有资格但从事会计工作的人员自从事会计工作的次年开始参加继续教育；第九条内容分公需科目和专业科目；第十二条学分制管理，每年不少于90学分，专业科目一般不少于总学分的三分之二，当年度有效不得结转以后年度；第二十一条继续教育情况作为参加会计专业技术资格考试或评审、先进会计工作者评选、高端会计人才选拔等依据之一，并纳入信用信息档案。只转述。</span><a class="source-url" href="https://www.mohrss.gov.cn/SYrlzyhshbzb/rencairenshi/gzdt/201805/t20180524_294503.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">关于2026年度全国会计专业技术资格考试考务日程安排及有关事项的通知（会考〔2025〕2号）</span><span class="source-meta">财政部、人力资源社会保障部全国会计专业技术资格考试领导小组办公室 · 2025-11-27</span><span class="source-meta">2025-11-27 发布。报名基本条件三项；初级须具备高中毕业（含高中、中专、职高和技校）及以上学历；中级须专科满5年、本科满4年、第二学士学位或研究生班满2年、硕士满1年、博士，或取得经济、统计、审计中级资格；高级须取得会计师职称后按学历满2年至10年；会计硕士、博士专业学位报中级可免试财务管理；初级1个考试年度内通过全部2科，中级连续2个考试年度内通过3科，高级达到国家合格标准3年内参加评审有效；2026年初级报名1月5日至27日、考试5月16日至18日、成绩6月26日公布；中级报名6月12日至7月2日、考试9月5日至6日。只转述。</span><a class="source-url" href="https://kjs.mof.gov.cn/gongzuotongzhi/202511/t20251127_3977584.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">能否补学会计继续教育（青海省财政厅厅长信箱答复）</span><span class="source-meta">青海省财政厅 · 2025-11-25</span><span class="source-meta">2025-11-25 财政厅答复。引财会〔2018〕10号第五、六、十二、二十一条，财会〔2018〕33号《会计人员管理办法》第三条会计人员从事会计工作应当按照国家有关规定参加继续教育；答复称会计专业技术人员参加继续教育的学时当年度有效，不得结转、顺延下年度；年度学时年度完成，不可补学；报考中级会计资格考试资格审查条件不仅要求工作年限，相应年度继续教育学时须同时达到要求。只转述。</span><a class="source-url" href="https://czt.qinghai.gov.cn/gzcy/box/query/202511251955343911.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">中华人民共和国注册会计师法（2026年修正）</span><span class="source-meta">全国人民代表大会常务委员会 · 2026-06-26</span><span class="source-meta">1993-10-31 通过，2014 第一次修正，2026-06-26 第十四届全国人大常委会第二十三次会议第二次修正，自2027-01-01 起施行。第三条注册会计师是依法取得注册会计师证书并接受委托从事审计和会计咨询、会计服务业务的执业人员；第四条执行业务应当加入会计师事务所；第十条具有高等专科以上学校毕业学历或会计、相关专业中级以上技术职称可参加注册会计师全国统一考试；第十一条参加全国统一考试成绩合格，并从事审计业务工作二年以上，可以向省级注册会计师协会申请注册；第十二条不予注册六种情形（不具有完全民事行为能力、受刑事处罚执行完毕不满五年、因经济管理工作中严重错误受行政处罚撤职以上处分不满二年、受吊销注册会计师证书处罚不满五年、被处以终身禁止从事注册会计师业务处罚等）；第十五条注销或撤销注册五种情形（完全丧失民事行为能力、受刑事处罚、严重错误受处罚、自行停止执行注册会计师业务满一年等）；第四十条注册会计师协会应当对注册会计师任职资格和执业情况进行年度检查；第四十七条、第四十八条注册会计师违反规定可被暂停执行业务一至十二个月直至吊销证书，构成故意犯罪终身不得从事注册会计师业务。只转述。</span><a class="source-url" href="https://kjs.mof.gov.cn/zhengcefabu/202608/t20260810_3995181.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-6"><span class="source-number">6</span><span class="source-title">注册会计师注册（财政部政务服务平台行政许可事项实施规范）</span><span class="source-meta">财政部 · 2019-08-02</span><span class="source-meta">实施机关为省级注册会计师协会；设定依据注册会计师法，实施依据注册会计师法、《注册会计师注册办法》（财政部令第99号）；准予注册条件为参加注册会计师全国统一考试成绩合格，或经依法认定或考核具有注册会计师资格，并在中国境内从事审计业务工作2年以上；申请人通过所在会计师事务所向事务所所在地省级注协提交注册申请表；监管措施为每年对注册会计师任职资格和执业情况进行监督检查。只转述。</span><a class="source-url" href="https://zwfw.mof.gov.cn/webfile/mlqd/2019-08-02/60.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-7"><span class="source-number">7</span><span class="source-title">重庆市2026年注册会计师全国统一考试报名简章</span><span class="source-meta">重庆市注册会计师协会 · 2026-03-31</span><span class="source-meta">2026-03-31。专业阶段报名条件为完全民事行为能力，具有高等专科以上学校毕业学历或会计、相关专业中级以上技术职称；综合阶段须已取得专业阶段考试合格证；不得报名情形包括被吊销注册会计师证书不满5年、违规禁考期未满、已报名欧洲考区、已取得全科合格或经认定具有注册会计师资格；专业阶段6科，单科合格成绩5年内有效，连续5个年度全部科目合格颁发专业阶段合格证电子证书；综合阶段合格颁发全科合格证电子证书；具有高级会计师、高级审计师、高级经济师、高级统计师或相关学科副教授、副研究员以上职称可申请免试1个专长科目；中注协不举办或参与考前培训班，不委托任何机构培训，提醒防范保过、真题、改分等骗局。只转述。</span><a class="source-url" href="https://cpaexam.cicpa.org.cn/files/articlehtml/statichtml/03/0000019D428DD3BBB0042EDE223CDEFF.html" rel="noopener noreferrer">官方原文</a></li></ol></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,000个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

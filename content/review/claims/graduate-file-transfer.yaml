@@ -1,0 +1,52 @@
+guide: graduate-file-transfer
+claims:
+  - id: c1
+    priority: P0
+    claim: 2023 年起不再发放就业报到证，取消补办、改派和离校后到公共就业人才服务机构报到的环节，报到证不再作为档案接收转递的必需材料。
+    sources: [src-report-card-abolition-2023, src-graduate-file-transfer-2023]
+    locator: 五部门衔接通知第一条；人社厅发〔2023〕20号第一条
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 毕业生档案去向分为三类：机关/国企/定向单位、非公单位/灵活就业/自主创业、离校未就业（户籍地机构或高校保留两年）。
+    sources: [src-mohrss-file-transfer-2026]
+    locator: 人社部 2026 年毕业季档案转递问答“档案转递到哪里”
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 严禁个人保管本人或他人人事档案；转递应通过机要通信、专人送取或邮政特快专递等给据邮件方式，严禁个人自带。
+    sources: [src-personnel-file-2021]
+    locator: 第六条；第二十条第（三）项
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 原档案机构接到转档手续材料后，符合条件的应在 15 个工作日内转递；接收时实行告知承诺制，缺关键材料一次性告知。
+    sources: [src-personnel-file-2021]
+    locator: 第二十条第（二）项、第（四）项
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c5
+    priority: P1
+    claim: 流动人员人事档案基本公共服务免费，不得收取保管费、查阅费、证明费、转递费。
+    sources: [src-personnel-file-2021]
+    locator: 第八条
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review

@@ -1,0 +1,92 @@
+guide: work-eldercare-leave
+claims:
+  - id: c1
+    priority: P0
+    claim: 赡养人应当履行对老年人经济上供养、生活上照料和精神上慰藉的义务；与老年人分开居住的家庭成员，应当经常看望或者问候老年人。
+    sources: [src-elderly-rights-law-2012]
+    locator: 第二章第十四条、第十八条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 六十周岁以上老人患病住院的，山东省给予独生子女每年累计十日、非独生子女每年累计七日的护理假；国家法定节假日、休息日不计入护理假。
+    sources: [src-shandong-eldercare-leave-2026]
+    locator: 一、（一）严格执行婚育假期规定
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 护理假期间视为出勤，工资照发，福利待遇不变。
+    sources: [src-shandong-eldercare-leave-2026]
+    locator: 一、（二）严格落实休假待遇保障
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 用人单位仅可要求提供与所请假种直接相关的必要证明材料，护理假凭职工父母患病住院等证明，不得增设附加审批条件，应即申即批。
+    sources: [src-shandong-eldercare-leave-2026]
+    locator: 一、（三）简化休假审批流程
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 失能半失能、长期卧床或住养老院的六十岁以上老人，其子女不能享受护理假，因为患病住院指患病到医院住院治疗。
+    sources: [src-linyi-leave-faq-2022]
+    locator: 第11问
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c6
+    priority: P1
+    claim: 护理假可以根据父母患病住院情况分开休，但不能结转到下一年休。
+    sources: [src-linyi-leave-faq-2022]
+    locator: 第10问
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 河南省规定，国家提倡一对夫妻生育一个子女期间获得《独生子女父母光荣证》的夫妻，年满六十周岁后住院治疗期间，给予其子女每年累计不超过二十日的护理假，护理假期间视为出勤。
+    sources: [src-henan-population-regulation-2021]
+    locator: 第五章第三十二条第二项
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 用人单位不得变相降低职工工资和福利待遇，不得将职工休假与年度考核挂钩影响评优评先、职称晋升、提拔使用，不得暗示职工自愿放弃休假或诱导职工缩短休假时长。
+    sources: [src-shandong-eldercare-leave-2026]
+    locator: 一、（二）（三）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 护理假不含国家法定节假日和休息日。
+    sources: [src-shandong-eldercare-leave-2026, src-linyi-leave-faq-2022]
+    locator: 鲁卫发〔2026〕2号 一、（一）；临沂答疑第7问
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review

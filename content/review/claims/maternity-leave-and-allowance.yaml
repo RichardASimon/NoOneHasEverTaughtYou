@@ -1,0 +1,92 @@
+guide: maternity-leave-and-allowance
+claims:
+  - id: c1
+    priority: P0
+    claim: 女职工生育享受 98 天产假，其中产前可以休假 15 天；难产的增加 15 天；生育多胞胎的，每多生育 1 个婴儿增加 15 天；怀孕未满 4 个月流产的享受 15 天产假，怀孕满 4 个月流产的享受 42 天产假。
+    sources: [src-maternity-protection-2012]
+    locator: 第七条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 女职工产假期间的生育津贴，已参加生育保险的按用人单位上年度职工月平均工资的标准由生育保险基金支付；未参加生育保险的按女职工产假前工资的标准由用人单位支付。
+    sources: [src-maternity-protection-2012]
+    locator: 第八条第一款
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 生育津贴按照职工所在用人单位上年度职工月平均工资计发。
+    sources: [src-social-insurance-law]
+    locator: 第五十六条第二款
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 女职工生育或者流产的医疗费用，按生育保险规定的项目和标准，已参加生育保险的由生育保险基金支付，未参加的由用人单位支付；生育医疗费用包括生育的医疗费用、计划生育的医疗费用和法律、法规规定的其他项目费用。
+    sources: [src-maternity-protection-2012, src-social-insurance-law]
+    locator: 规定第八条第二款；社会保险法第五十五条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 用人单位已经缴纳生育保险费的，其职工享受生育保险待遇；职工未就业配偶按照国家规定享受生育医疗费用待遇，所需资金从生育保险基金中支付。
+    sources: [src-social-insurance-law]
+    locator: 第五十四条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 用人单位不得因女职工怀孕、生育、哺乳降低其工资、予以辞退、与其解除劳动或者聘用合同；怀孕女职工在劳动时间内进行产前检查，所需时间计入劳动时间；对怀孕 7 个月以上的女职工不得延长劳动时间或安排夜班劳动。
+    sources: [src-maternity-protection-2012]
+    locator: 第五条、第六条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: 对哺乳未满 1 周岁婴儿的女职工，用人单位不得延长劳动时间或者安排夜班劳动；应在每天劳动时间内安排 1 小时哺乳时间，生育多胞胎的每多哺乳 1 个婴儿每天增加 1 小时。
+    sources: [src-maternity-protection-2012]
+    locator: 第九条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 山东省规定符合规定生育子女的夫妻，除国家规定产假外女职工增加六十日产假，配偶享受不少于十五日陪产假，三周岁以下婴幼儿父母各享受每年累计不少于十日育儿假，期间工资照发、福利待遇不变。该条仅适用于山东，属省级奖励假示例。
+    sources: [src-shandong-population-2025]
+    locator: 第二十六条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c9
+    priority: P0
+    claim: 2026 年 2 月国家医保局宣布，全国范围内已实现生育津贴按程序直接发放至个人；此前多数统筹区已有基础，贵州、广西自 2026 年 1 月 1 日起全面落实，新疆自 2026 年 2 月 1 日起推行，北京自 2026 年 1 月 31 日起调整发放方式。
+    sources: [src-fertility-allowance-nhsa-2026]
+    locator: 正文第一至三段
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review

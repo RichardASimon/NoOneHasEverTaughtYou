@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="在省外长住、临时出差看病、转诊去大医院，三种身份对应三套备案和两档降幅。本文跨 16 至 120 岁，写清长期居住与临时外出的区别、没备案怎么补、双向待遇和手工报销的边界。">
+<title>跨省异地就医：先备案，还是先看病 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>跨省异地就医：先备案，还是先看病</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">情形分支</a>
+<a href="#section-7">去哪里求助</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">健康与就医</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">跨省异地就医：先备案，还是先看病</h1>
+      <p class="lead">在省外长住、临时出差看病、转诊去大医院，三种身份对应三套备案和两档降幅。本文跨 16 至 120 岁，写清长期居住与临时外出的区别、没备案怎么补、双向待遇和手工报销的边界。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h1 id="section-1">跨省异地就医：先备案，还是先看病</h1>
+<h2 id="section-2">先做这一步</h2>
+<ul>
+<li>先分清你是哪一种：在省外长期住或长期工作，还是临时出去看一次病。两种备案，规则不同。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>长期居住的，备案一次长期有效。临时外出的，备案有效期原则上不少于 6 个月，期内可以多次就诊。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>出发前查两件事：就医地有没有开通跨省联网，你要去的那家医院在不在名单里。</li>
+<li>急症不用等备案。急诊抢救视同已备案，先救人，结算时按医院的急诊标识认定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-3">你会遇到什么</h2>
+<p>医保是属地管理。跨省看病时，两套规则同时在场：能报什么，按就医地的药品目录、诊疗项目和医用耗材范围；报多少，按参保地的起付线、支付比例和最高限额。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 这句话听着像公文，落到账单上很具体——同一个手术，在两地可能一个报一个不报。</p>
+<p>备案是第一个闸门。它不是"通过或不通过"，而是决定你按哪一档比例结算。异地转诊和异地急诊抢救，支付比例的降幅不超过 10 个百分点。非急诊、又没有转诊手续的其他临时外出，降幅上限是 20 个百分点。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 十个百分点放在一台几万元的手术上，就是几千块。</p>
+<p>第二个闸门是时间。很多人以为备案要提前几天办，其实出院结算前补办都来得及，补办后可以直接结算。已经自费结账出院的，也能补办手续，回参保地申请手工报销。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 钱不会凭空消失，但要你自己跑一趟。</p>
+<p>第三个容易漏掉：长期居住人员可以双向享受待遇。备案在省外，回参保地看病仍能结算，原则上不低于参保地跨省转诊转院的待遇水平。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 这一条对随子女迁居的老人很实用，不必为了回老家看病先取消备案。</p>
+<p>2024 年起又明确一层：长期居住类备案原则上按材料办理，材料暂时拿不出的，可以签个人承诺书先办，之后再补齐。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 没在承诺期限内补齐的，备案按其他临时外出就医人员对待，报销比例随之降一档。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 同时，长期居住备案的有效期由本人设定，但六个月内不得取消；临时外出备案有效期 6 个月，可随时取消。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<h2 id="section-4">适用边界</h2>
+<p>本文讲跨省。省内跨市就医按各省自己规定，有的已经免备案，有的仍要办。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>不适用的情况要说清。应当从工伤保险基金支付的、应当由第三人负担的、应当由公共卫生负担的、在境外就医的，这四类不纳入基本医保基金支付。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 有第三方赔偿的交通事故、境外看病、认定下来的工伤，都不走这条通道。</p>
+<p>本文不承诺报销比例和金额。起付标准、支付比例、最高支付限额、门诊慢特病病种范围全部由参保地确定，且可能逐年调整。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 这里只给判断顺序和办理路径。</p>
+<h2 id="section-5">具体怎么做</h2>
+<ol>
+<li><strong>归类。</strong> 异地安置退休、异地长期居住、常驻异地工作，属长期居住；异地转诊、异地急诊抢救、其他临时外出，属临时就医。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 归类错了，备案类型和后续比例都会错。</li>
+<li><strong>问清材料。</strong> 四类人员要交的证明不同，不少地方已允许用个人承诺书替代。以承诺方式备案的，之后要补齐材料才能完整享受双向待遇。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 补材料有期限，逾期未补齐就按其他临时外出就医人员结算。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 打参保地电话问，别照抄外地清单。</li>
+<li><strong>选渠道备案。</strong> 国家医保服务平台 APP、国家异地就医备案小程序、国务院客户端小程序，或参保地经办机构窗口，都能办。备案直接备到就医地市或直辖市。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 线下备案即时办结，线上备案在 2 个工作日内完成审核。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>查定点。</strong> 住院只要在备案地开通跨省联网的定点医疗机构，都能直接结算；门诊要按参保地规定选择联网定点医药机构。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>就医时亮明身份。</strong> 挂号、就诊、结算各说一句"我是跨省异地就医备案人员"，出示医保电子凭证或社保卡。</li>
+<li><strong>当场结算。</strong> 直接结算只付个人自付部分，基金支付部分由经办机构与医院结算。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>没备案的补办。</strong> 出院结算前补办，当场就能直接结算；已经自费出院的，补办后回参保地手工报销。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>留好一套单据。</strong> 备案回执、费用清单、发票、出院记录、转诊证明，手工报销和后续核查都用得上。</li>
+</ol>
+<h2 id="section-6">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>如果你的情况是……</th>
+<th>先做什么</th>
+<th>注意什么</th>
+</tr></thead><tbody>
+<tr>
+<td>老人随子女迁到外省长住</td>
+<td>办异地长期居住备案，一次长期有效</td>
+<td>回老家看病仍可结算，不必取消备案<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>出差旅游突发急症住院</td>
+<td>直接就医，急诊抢救视同已备案</td>
+<td>结算时按医院急诊标识认定<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>本地医院让转到上级医院</td>
+<td>先开转诊转院证明再备案</td>
+<td>有转诊的降幅不超过 10 个百分点<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>自己跑去外省大医院挂号</td>
+<td>备案时选其他临时外出</td>
+<td>非急诊未转诊，降幅上限 20 个百分点<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>已经自费出院才想起备案</td>
+<td>补办备案，回参保地手工报销</td>
+<td>单据齐全才报得下来<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>单位长期派驻外省</td>
+<td>按常驻异地工作备案</td>
+<td>派出证明、工作合同等可作材料<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>没有居住证，急着在外省住院</td>
+<td>先按个人承诺办理长期居住备案</td>
+<td>承诺书写明的期限内补齐材料，逾期未补按临时外出结算<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>在外省出了无第三方责任的意外</td>
+<td>备案后按外伤费用结算</td>
+<td>有第三方责任的走另一条路<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>长期吃的慢病药要在外省开</td>
+<td>先看参保地病种是否在跨省范围</td>
+<td>见门诊慢特病一篇<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+</tr>
+</tbody></table></div>
+<h2 id="section-7">去哪里求助</h2>
+<ul>
+<li><strong>参保地医保经办机构</strong>：问备案类型、材料清单、报销比例和手工报销要求。这是唯一能给出准数的地方。</li>
+<li><strong>医保服务热线</strong>：多地已开通 12393，也可拨 12345 转医保，以当地公布为准。</li>
+<li><strong>国家医保服务平台 APP</strong>：办理备案、查询联网定点机构、查看备案状态。</li>
+<li><strong>就诊医院医保办</strong>：确认本院是否开通跨省联网、能不能直接结算。</li>
+<li><strong>单位人事</strong>：常驻异地工作的，派出证明和备案可由单位协助办理。</li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<p>备案回执或 APP 截图、医疗费用发票、费用明细清单、出院记录或诊断证明、转诊转院证明、社保卡或医保码使用记录。手工报销的，保存参保地受理回执和拨付记录。</p>
+<p>不伪造居住证明和转诊材料。这类材料造假会被追回费用，还可能暂停联网结算资格。</p>
+<h2 id="section-9">常见错版与谣言</h2>
+<ul>
+<li><strong>"异地看病得先回老家开转诊证明，没有就不给报。"</strong> 2022 年起已经是备案制，转诊只是临时外出就医的情形之一。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 异地急诊抢救视同已备案，不用另交材料。</li>
+<li><strong>"办完备案，就按老家的目录和比例报。"</strong> 一句话记法：能报什么看就医地目录，报多少看参保地政策。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 起付线、支付比例、最高限额和门诊慢特病病种范围，都按参保地执行。</li>
+<li><strong>"没提前备案，这笔钱就只能全自费。"</strong> 出院结算前补办备案，可以直接结算；已经自费出院的，补办后按参保地规定申请手工报销。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 前提是别拖过报销时限。</li>
+<li><strong>"没有居住证硬选长期居住，材料补不齐六个月一到备案就废。"</strong> 六个月内不得取消是锁定期，不是有效期倒计时。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 承诺制没按时补齐材料的，按其他临时外出就医人员待遇结算；补材料的期限写在承诺书上，由参保地定。</li>
+</ul><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">国家医保局 财政部关于进一步做好基本医疗保险跨省异地就医直接结算工作的通知</span><span class="source-meta">国家医疗保障局、财政部 · 2022-07-26</span><span class="source-meta">医保发〔2022〕22号。二（一）就医地目录、参保地政策（起付标准、支付比例、最高支付限额、门诊慢特病病种范围按参保地）；二（二）备案人员范围：长期居住含异地安置退休、异地长期居住、常驻异地工作，临时外出含异地转诊、异地急诊抢救、其他临时外出；二（三）长期居住备案长期有效、参保地可设变更或取消时限原则上不超6个月，临时外出备案有效期原则上不少于6个月；二（四）出院结算前补办备案可直接结算、出院自费结算后补办可手工报销、无第三方责任外伤可纳入；二（五）长期居住人员在备案地和参保地双向享受待遇，个人承诺方式备案须补齐材料；二（六）临时外出降幅：异地转诊与异地急诊抢救不超过10个百分点，非急诊且未转诊的其他临时外出不超过20个百分点；三（一）备案渠道含国家医保服务平台APP、国家异地就医备案小程序、国务院客户端小程序、参保地窗口，备案到就医地市或直辖市；急诊抢救视同已备案无需另交材料；经办机构2个工作日内办结。</span><a class="source-url" href="https://www.gov.cn/zhengce/zhengceku/2022-07/26/content_5702881.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">国家医保局 财政部关于进一步加强异地就医直接结算管理服务的通知</span><span class="source-meta">国家医疗保障局、财政部 · 2024-09-05</span><span class="source-meta">医保发〔2024〕21号，成文 2024-09-05，2024-09-13 发布。一（一）完善备案办理流程，规范备案材料，线上备案告知书须明确备案材料、备案时效、变更时限、补办政策；一（二）强化备案管理，原则上先备案后结算，允许告知承诺和容缺受理的须明确承诺内容、要求与违反承诺的处理办法，并做好事中事后校验核实；二 合理确定差异化结算报销政策，跨省异地转诊与异地急诊抢救支付比例降幅 10 个百分点左右，非急诊且未转诊的其他临时外出就医人员降幅 20 个百分点左右。地方执行口径（内蒙古满洲里 2024-10 公告、湖北 2026 规范、烟台 2025 解读）：线下备案即时办结，线上备案 2 个工作日内完成审核；跨省长期居住人员备案有效期由参保人自行设定、6 个月内不得取消，临时外出就医备案有效期 6 个月、可随时取消；通过承诺书办理长期居住备案未在规定时限内补齐材料的，视同为其他临时外出就医人员备案。只转述。</span><a class="source-url" href="https://www.gov.cn/zhengce/zhengceku/202409/content_6974796.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">中华人民共和国社会保险法（2018年修正）</span><span class="source-meta">全国人民代表大会常务委员会 · 2018-12-29</span><span class="source-meta">第十条职工应当参加基本养老保险，无雇工个体工商户、非全日制从业人员及其他灵活就业人员可以参加、由个人缴费；第十六条达到法定退休年龄累计缴费满15年按月领取，不足15年可缴至满15年；第十九条个人跨统筹地区就业基本养老保险关系随本人转移、缴费年限累计计算、分段计算统一支付；第二十三条职工应当参加职工基本医疗保险、由用人单位和职工共同缴纳，无雇工个体工商户、非全日制从业人员及其他灵活就业人员可以个人缴费参加；第二十七条退休时累计缴费达到国家规定年限的，退休后不再缴纳基本医疗保险费；第二十八条符合基本医疗保险药品目录、诊疗项目、医疗服务设施标准以及急诊、抢救的医疗费用按规定从基金支付；第二十九条应由基金支付的部分由经办机构与医疗机构、药品经营单位直接结算，行政部门应建立异地就医医疗费用结算制度；第三十条四类费用不纳入基金支付（应从工伤保险基金支付、应由第三人负担、应由公共卫生负担、在境外就医），第三人负担部分第三人不支付或无法确定时基金先行支付并有权追偿；第三十二条基本医疗保险关系随本人转移、缴费年限累计计算；第五十二条失业保险关系随本人转移、缴费年限累计计算；另核第二十三条灵活就业人员可参加职工基本医疗保险、第四十八条领取失业保险金期间职工基本医保费从失业保险基金支付、第五十条用人单位十五日内告知名单且失业人员凭解除证明办理失业登记并凭登记证明申领失业金、失业保险金领取期限自办理失业登记之日起计算、第六十条用人单位自行申报按时足额缴费且职工部分由单位代扣代缴、第六十三条未按时足额缴纳的责令限期缴纳或补足及逾期查询账户划拨与申请法院扣押查封拍卖、第七十四条用人单位和个人可免费查询核对缴费与待遇记录、第八十二条任何组织或个人有权举报投诉且不属于本部门职责的书面通知并移交、第八十六条按日加收万分之五滞纳金且逾期可处欠缴数额一倍以上三倍以下罚款。只转述。</span><a class="source-url" href="http://www.npc.gov.cn/npc///c2/c30834/201905/t20190521_296659.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">国家医保局办公室 财政部办公厅关于稳妥有序扩大跨省直接结算门诊慢特病病种范围的通知</span><span class="source-meta">国家医疗保障局办公室、财政部办公厅 · 2024-09-13</span><span class="source-meta">医保办发〔2024〕19号及其政策解读。2021年起试点高血压、糖尿病、恶性肿瘤门诊放化疗、尿毒症透析、器官移植术后抗排异治疗5种门诊慢特病费用跨省直接结算；2024-12-01起全国统一上线新增慢性阻塞性肺疾病、类风湿关节炎、冠心病、病毒性肝炎、强直性脊柱炎5种，合计10种；跨省直接结算只是结算方式变化，不改变参保地原有门诊慢特病保障病种范围——参保地有该病种待遇的方可享受，没有的按普通门诊费用跨省直接结算办理；参保人须先按参保地规定完成门诊慢特病待遇认定；可在国家医保服务平台APP“异地备案”专区“异地就医更多查询”查“门慢特资格”与“门慢特告知书”；就医时在挂号、就诊、结算环节主动告知跨省就医身份和病种待遇；参保地要求选定定点机构或有等级要求的按规定执行。</span><a class="source-url" href="https://www.nhsa.gov.cn/art/2024/9/13/art_105_13860.html" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">本文为原创转述。具体比例、材料和是否开通联网，以参保地答复和医院公示为准。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,163个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">情形分支</a>
+<a href="#section-7">去哪里求助</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

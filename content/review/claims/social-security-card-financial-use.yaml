@@ -1,0 +1,102 @@
+guide: social-security-card-financial-use
+claims:
+  - id: c1
+    priority: P0
+    claim: 社保卡加载金融功能后就是一张普通银行借记卡，能存取、转账、消费，也用于待遇和补贴发放。
+    sources: [src-social-security-card-2026]
+    locator: 人社部口径（黄石市人社局 2026-08-11 转载）社保卡两套功能说明
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P1
+    claim: 金融功能按银行监管规定须本人持有效身份证件和社保卡到卡面标明银行的柜台激活，同一家银行全国网点均可办。
+    sources: [src-social-security-card-2026]
+    locator: 人社部口径（黄石市人社局 2026-08-11 转载）金融功能激活说明
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 社会保障卡密码分为社会保障应用密码和银行账户密码两套。
+    sources: [src-ganzi-social-security-card-2022]
+    locator: 甘孜州人社局《社会保障卡的申领、启用……注销》“密码修改与重置”段
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 社保功能与银行账户要分别挂失：正式挂失须持有效身份证件分别到社保卡服务机构、服务银行网点办理。
+    sources: [src-shangluo-social-security-card-reissue-2026]
+    locator: 商洛市人社局 2026-11-02《社保卡丢失如何补办？这篇教您！》“正式挂失”段
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 办理社保卡注销时，应先注销社会保障应用功能，再办理银行账户销户。
+    sources: [src-ganzi-social-security-card-2022]
+    locator: 甘孜州人社局同文“社会保障卡注销”段
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P1
+    claim: 对社会保障应用功能已注销但银行账户仍有效的卡片，发卡银行按普通银行卡进行管控；持卡人确需继续使用该银行账户的，应注销卡片后重新办理银行卡。
+    sources: [src-ganzi-social-security-card-2022]
+    locator: 甘孜州人社局同文“社会保障卡注销”段
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: 换卡后仍为原服务银行的，原账户资金直接转新卡、需持卡人认证；换为其他银行的，先在原银行转移或取出资金，再注销原账户。
+    sources: [src-shangluo-social-security-card-reissue-2026, src-social-security-card-2026]
+    locator: 商洛市人社局 2026-11-02 同文“补办后需要去原银行网点办理吗”；人社部口径（黄石市人社局 2026-08-11 转载）
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 卡账户长期没有进出，可能被暂停非柜面业务，需本人到网点申请恢复。
+    sources: [src-social-security-card-2026]
+    locator: 人社部口径（黄石市人社局 2026-08-11 转载）社保卡金融账户说明
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 社会保障卡因损坏、遗失、到期等原因不再使用的，列入失效名单，可查询。
+    sources: [src-mohrss-social-security-card-measures-2011]
+    locator: “中华人民共和国社会保障卡”管理办法第十九条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c10
+    priority: P1
+    claim: 实体社保卡过期不影响社保功能，也不影响电子社保卡；卡面标注有效期的，可在期满前 60 日申请换领。
+    sources: [src-social-security-card-2026]
+    locator: 人社部口径（黄石市人社局 2026-08-11 转载）有效期与换领说明
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

@@ -1,0 +1,92 @@
+guide: unemployment-registration
+claims:
+  - id: c1
+    priority: P0
+    claim: 法定劳动年龄内、有劳动能力、有就业要求、处于无业状态的城镇常住人员，可以到常住地的公共就业服务机构进行失业登记。
+    sources: [src-employment-service-regulation-2014]
+    locator: 第六十三条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 登记失业人员凭登记证享受公共就业服务和就业扶持政策，其中符合条件的按规定申领失业保险金；失业登记范围包括七类人员，出现被用人单位录用、从事个体经营、已享受基本养老保险待遇等十种情形的注销失业登记。
+    sources: [src-employment-service-regulation-2014]
+    locator: 第六十四条、第六十五条、第六十六条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 失业登记对象为劳动年龄内、有劳动能力、有就业要求、处于无业状态的城乡劳动者，可在户籍地或常住地办理；劳动者持本人有效身份证件、填写失业人员登记表并提供失业原因并书面承诺真实性；各地可采取书面承诺方式在7个工作日内办结；不得以人户分离、户籍不在本地等为由不予受理。
+    sources: [src-mohrss-unemployment-registration-2020]
+    locator: 一、二、三、八
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 城乡失业人员可在户籍地、常住地、就业地、参保地进行失业登记；全面推行告知承诺制，不得要求除本人身份证件以外证明、不得要求解除劳动关系证明与毕业证学历证技能证档案、不得与是否当地参保挂钩、不得与是否符合领金条件关联，严禁以材料不全未参保不符合领金条件拒绝登记。
+    sources: [src-mohrss-unemployment-registration-service-2020]
+    locator: 一（一）、一（二）
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P1
+    claim: 失业登记应在3个工作日内办结，办结后5个工作日内主动联系，每月开展1次跟踪调查；不能简单以连续3次拒绝公共就业服务、连续6个月无法取得联系为由注销失业登记。
+    sources: [src-mohrss-unemployment-registration-service-2020]
+    locator: 一（三）、一（四）
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 失业人员符合缴费满一年、非因本人意愿中断就业、已办理失业登记并有求职要求三项条件的，从失业保险基金中领取失业保险金；重新就业等情形停止领取。
+    sources: [src-unemployment-insurance-1999]
+    locator: 第十四条、第十五条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 用人单位应及时为失业人员出具终止或解除劳动关系证明并在十五日内将名单告知社保经办机构；失业人员凭解除证明办理失业登记，凭失业登记证明和个人身份证明办理领取失业保险金手续，领取期限自办理失业登记之日起计算。
+    sources: [src-social-insurance-law]
+    locator: 第五十条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 失业人员在领取失业保险金期间参加职工基本医疗保险，应缴纳的基本医疗保险费从失业保险基金中支付，个人不缴纳基本医疗保险费；无雇工个体工商户、非全日制从业人员及其他灵活就业人员可以个人缴费参加职工基本医疗保险。
+    sources: [src-social-insurance-law]
+    locator: 第四十八条、第二十三条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 各级人民政府建立健全就业援助制度，对就业困难人员实行优先扶持和重点帮助；就业困难人员指因身体状况、技能水平、家庭因素、失去土地等原因难以实现就业以及连续失业一定时间仍未实现就业的人员，具体范围由省级政府规定；用人单位和个人可免费向社保经办机构查询、核对缴费和享受待遇记录。
+    sources: [src-employment-promotion-law-2008, src-social-insurance-law]
+    locator: 第五十二条；社会保险法第七十四条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

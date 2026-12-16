@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="乡村医生执业证由县级卫健部门注册，有效期五年，期满前三个月申请再注册；它面向未取得执业医师、助理医师资格的人，和医师资格是两条线。服务期内考核不合格会注销，从入行到中年跨阶段都用得上。">
+<title>乡村医生：执业证五年一续，和医师证不是一回事 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>乡村医生：执业证五年一续，和医师证不是一回事</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">工作与职业</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">乡村医生：执业证五年一续，和医师证不是一回事</h1>
+      <p class="lead">乡村医生执业证由县级卫健部门注册，有效期五年，期满前三个月申请再注册；它面向未取得执业医师、助理医师资格的人，和医师资格是两条线。服务期内考核不合格会注销，从入行到中年跨阶段都用得上。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>先分清你要办的是乡村医生执业注册，还是医师执业注册，两条线不能混。</li>
+<li>查自己属于哪种入口：老村医过渡、新进人员、大学生专项计划。</li>
+<li>记下两个日子：证书到期前三个月申请再注册，每两年一次考核。</li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>乡村医生执业证走的是单独的注册制度。条例只管一类人：还没取得执业医师或执业助理医师资格，经注册在村医疗卫生机构做预防、保健和一般医疗服务的乡村医生。已经考下医师或助理医师资格的人，按医师法管理。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>注册在县级卫生健康部门。申请人拿着村医疗卫生机构出具的拟聘用证明和相关学历、证书，向机构所在地县级部门申请，部门受理后十五日内完成审核。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>证书有效期五年。到期还要继续干的，要在期满前三个月申请再注册；不管变更执业机构还是中止执业一段时间，都要按规定办手续。中止执业满两年，注册会被注销。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>有两件事会让人失去证书。一是考核不合格，六个月内可以申请再次考核，逾期不提或再次考核仍不合格的，注销注册并收回证书。二是以不正当手段取得证书，由发证部门收缴。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>行业里的大方向是让村医向执业助理医师、执业医师转化。国家要求新进入村卫生室的人应当具备执业医师或执业助理医师资格，条件不具备的地区才由省级制定过渡办法。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<h2 id="section-3">适用边界</h2>
+<p>本文讲乡村医生执业注册、考核、收入结构和大学生乡村医生专项计划。它不管医师资格考试报名，也不管护士、药师注册。</p>
+<p>村医证和医师证不是升级关系。乡村医生工作满规定年限、拿到相应学历，可以按国家规定报名参加医师资格考试；考下执业助理医师或执业医师后，按医师法办理执业注册。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>还有一条夹在中间的资格，叫乡村全科执业助理医师。它在执业助理医师资格考试里单独设类别、单独命题，考试合格发证书，但执业地点限定在乡镇卫生院或村卫生室，不是通用执业资格。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<h2 id="section-4">具体怎么做</h2>
+<p>第一步，确认当前身份能不能注册。条例公布前的老村医，取得过县级以上部门颁发的乡村医生证书，并具备中等以上医学专业学历、连续工作二十年以上、经省级培训合格三种条件之一，可以申请注册。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>第二步，新进人员查资格门槛。条例公布之日起进入村医疗卫生机构的人，应当有执业医师或执业助理医师资格。不具备条件的地区，可按省级办法让中等医学专业学历人员、经培训达到同等水平的人员申请注册。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>第三步，医学毕业生看专项计划。已在实施省份的，参加省级统一组织的专项招聘，免试注册为乡村医生到村卫生室服务；岗位信息由省级部门发布，报名前查本省公告。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 这个计划从 2023 年起累计招聘了一万二千余人，规模在扩大。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></p>
+<p>第四步，把证书责任期管起来。期满前三个月申请再注册，执业机构变更要办变更注册；参加培训、接受考核，保留培训记录和考核结论。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>第五步，算清收入组成。基本公共卫生服务补助按承担任务量和考核结果结算，据统计村医承担约四成任务。基本医疗服务收一般诊疗费，各地多为每次五到六元，医保报销八成左右。实施基本药物制度的村卫生室另有定额补助。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<p>第六步，了解养老和编制两条路。入编的大学生乡村医生，按机关事业单位基本养老保险、职工基本医疗保险参保。未入编的，按企业职工基本养老保险或城乡居民基本养老保险参保，医保同样分职工和城乡居民两种。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<p>第七步，想往上走就补学历考资格。上岗后三年内完成一轮培训，各地还通过进修、继续医学教育支持考执业助理医师；考取后可按规定报考临床或中医类别执业医师。<sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></p>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>情形</th>
+<th>怎么处理</th>
+</tr></thead><tbody>
+<tr>
+<td>证书还有三个月到期</td>
+<td>立即向县级卫健部门申请再注册，逾期未注册不能继续执业</td>
+</tr>
+<tr>
+<td>换到另一个村卫生室</td>
+<td>按初次注册程序办理变更注册，不要只跟机构口头交接</td>
+</tr>
+<tr>
+<td>想考乡村全科执业助理医师</td>
+<td>须在乡镇卫生院或村卫生室工作满一年且考核合格，并符合助理医师学历要求</td>
+</tr>
+<tr>
+<td>想考临床或中医类别执业医师</td>
+<td>取得乡村全科资格后，还要学历、专业、注册年限符合规定才能报</td>
+</tr>
+<tr>
+<td>医学大专应届生想下村</td>
+<td>看本省是否在专项计划实施范围，走省级统一招聘和县级注册</td>
+</tr>
+<tr>
+<td>已经入编的大学生村医想调岗</td>
+<td>编制专编专用，空出的编制定向用于后续年度招聘，调动按事业单位规定办</td>
+</tr>
+<tr>
+<td>收到包过拿村医证或挂靠的广告</td>
+<td>以不正当手段取得的证书会被收缴，没注册就执业会被取缔并罚款</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">常见错版与谣言</h2>
+<ul>
+<li>"乡村医生执业证就是医师执业证，拿了能去城里医院上班。" 条例只适用于未取得医师、助理医师资格并在村医疗卫生机构执业的人。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>"村医证考一次终身有效，不用换。" 有效期五年，期满前三个月申请再注册；中止执业满两年或考核不合格会注销。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>"在村卫生室干几年，就自动能考执业医师。" 要考国家医师资格考试；乡村全科执业助理医师还限定执业地点。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup><sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></li>
+<li>"医学毕业生直接当村医，免试注册全国哪都能办。" 专项计划先在十九个省份实施，由省级统一招聘，县级按条例注册，其他地区参照执行。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>"村医就是临时工，没社保没编制。" 大学生专项计划给编制保障，专编专用；其他村医按身份参加职工或城乡居民养老保险。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup><sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>"村医收入靠卖药加价，多开药才挣得多。" 收入来自公卫补助、一般诊疗费和基本药物定额补助，用药限定在基本用药目录内。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>"村医什么病都能看，出了事自己扛。" 村医只做一般医疗服务，超范围或条件不够应当转诊，违规会暂停执业直到吊销证书。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-7">不要做什么</h2>
+<ul>
+<li>不要无证在村医疗卫生机构看病。未经注册执业的会被取缔，没收违法所得和药品器械，并处罚款。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>不要超范围诊疗、使用目录外处方药或做实验性临床医疗。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>不要把执业证书出租、出借或转让，也不要用假材料注册。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>不要停药断培训。每两年一次考核，培训记录和考核结果直接连着注册和补助。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>保存乡村医生执业证书、注册和再注册审核材料、变更注册回执。</li>
+<li>保存聘用证明、劳动合同或服务协议、培训记录、年度考核表。</li>
+<li>保存收入结算单和社保缴费记录，核对公卫补助、诊疗费是否足额到账。</li>
+<li>遇到注册被拒、补助拖欠、被要求挂证，向县级卫健部门或上级卫生行政部门反映。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-9">去哪里求助</h2>
+<ul>
+<li>执业注册、再注册、变更和注销：村医疗卫生机构所在地县级卫生健康局。</li>
+<li>医师资格考试报名：国家医学考试网、考点卫生健康行政部门。<sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></li>
+<li>待遇和社保：县级卫健部门、人社部门和医保经办机构。</li>
+<li>投诉举报：12320 卫生健康热线、12345 政务服务热线；无证行医举报：属地卫生健康监督机构。</li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<p>问：我五十多岁，只有中专学历，还能注册吗？<br>答：条例公布前的老村医，有乡村医生证书并符合三种条件之一的可以申请注册；新进人员要看省级过渡办法，建议直接问县级卫健部门。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>问：乡村全科执业助理医师和执业助理医师一样吗？<br>答：不一样。前者在助理医师考试中单独设类别，执业地点限定乡镇卫生院或村卫生室；两者都不能直接等同于执业医师。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>问：大学生乡村医生有编制吗？<br>答：专项计划明确给编制保障，纳入乡镇卫生院编制管理，专编专用，人事关系在乡镇卫生院、岗位在村卫生室。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>问：村医收入大概是什么水平？<br>答：没有全国统一工资标准。主要由公卫补助、一般诊疗费、基本药物补助构成，各地还设岗位补助、运行补助，村人口多、服务能力强的收入更高。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">乡村医生从业管理条例（国务院令第386号）</span><span class="source-meta">国务院 · 2003-08-05</span><span class="source-meta">2003-08-05公布，自2004-01-01施行。第2条 本条例适用于尚未取得执业医师资格或者执业助理医师资格，经注册在村医疗卫生机构从事预防、保健和一般医疗服务的乡村医生；村医疗卫生机构中的执业医师、执业助理医师依照医师法管理，不适用本条例；第7条 国家鼓励符合条件的乡村医生申请参加国家医师资格考试；第9条 国家实行乡村医生执业注册制度，县级人民政府卫生行政主管部门负责；第10条 条例公布前的乡村医生申请注册的三项条件（中等以上医学专业学历、连续工作20年以上、经省级培训取得合格证书）；第12条 条例公布之日起进入村医疗卫生机构的人员应当具备执业医师或执业助理医师资格；不具备条件的地区可允许中等医学专业学历人员或经培训达到中等医学专业水平的人员申请执业注册，具体办法由省级制定；第13条 持村医疗卫生机构拟聘用证明和相关学历、证书向县级卫生行政主管部门申请，受理之日起15日内完成审核；第14条 不予注册三种情形（不具有完全民事行为能力、受刑事处罚执行完毕之日起不满2年、受吊销证书处罚决定之日起不满2年）；第15条 未经注册取得乡村医生执业证书的不得执业；第16条 证书有效期5年，期满需继续执业的应在期满前3个月申请再注册，县级部门受理后15日内审核；第17条 变更执业村医疗卫生机构应办理变更注册；第18条 注销四种情形（死亡或宣告失踪、受刑事处罚、中止执业活动满2年、考核不合格逾期未提出再次考核申请或再次考核仍不合格）；第27条 超出一般医疗服务范围或限于条件不能诊治的病人应当及时转诊；第28条 不得出具与执业范围无关或不符的医学证明，不得进行实验性临床医疗活动；第29条 应在乡村医生基本用药目录规定范围内用药；第31至33条 保证乡村医生至少每2年接受一次培训；第34至36条 每2年组织一次考核，考核不合格6个月内可申请再次考核，逾期或仍不合格注销注册；第38条 超范围执业、未按规定转诊、使用目录外处方药品、违规出具证明、不按规定报告疫情等，责令改正、警告，逾期不改正责令暂停3个月以上6个月以下执业活动，情节严重的暂扣证书；第39条 实验性临床医疗或重复使用一次性医疗器械和卫生材料，警告并可处1000元以下罚款，情节严重的暂扣或吊销证书；第41条 以不正当手段取得证书的由发证部门收缴；第42条 未经注册在村医疗卫生机构从事医疗活动的予以取缔，没收违法所得和药品、医疗器械，违法所得5000元以上处违法所得1倍以上3倍以下罚款，没有违法所得或不足5000元处1000元以上3000元以下罚款。只转述。</span><a class="source-url" href="https://www.gov.cn/zhengce/zhengceku/2008-03/28/content_6360.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">国务院办公厅关于进一步加强乡村医生队伍建设的实施意见（国办发〔2015〕13号）</span><span class="source-meta">国务院办公厅 · 2015-03-06</span><span class="source-meta">2015-03-06。第4项 原则上按照每千服务人口不少于1名的标准配备乡村医生；第5项 新进入村卫生室从事预防、保健和医疗服务的人员应当具备执业医师或执业助理医师资格，条件不具备的地区按条例由省级制定中等医学专业学历等人员进入的具体办法；第7项 由乡镇卫生院定期考核，考核结果作为执业注册和财政补助的主要依据；第11项 乡村医生每年接受免费培训不少于2次、累计不少于2周，每3至5年免费到县级医疗卫生机构或有条件的中心乡镇卫生院脱产进修、原则上不少于1个月；第13项 建立乡村全科执业助理医师制度：在现行执业助理医师资格考试中增设乡村全科执业助理医师资格考试，统一组织、单独命题，考试合格的发放乡村全科执业助理医师资格证书，限定在乡镇卫生院或村卫生室执业，取得该资格的人员可以按规定参加医师资格考试；第14项 多渠道补偿：基本公共卫生服务通过政府购买服务按核定任务量和考核结果拨付，基本医疗服务通过设立一般诊疗费等由医保基金和个人分担，实施基本药物制度的村卫生室给予定额补助；第16项 养老：支持引导符合条件的乡村医生参加职工基本养老保险，不属于覆盖范围的可在户籍地参加城乡居民基本养老保险，年满60周岁的可采取补助等多种形式提高养老待遇；第17项 建立乡村医生退出机制，确有需要的村卫生室可以返聘；第19项 建立执业风险化解机制，可采取县域内医疗卫生机构整体参加医疗责任保险等方式。只转述。</span><a class="source-url" href="https://www.gov.cn/gongbao/content/2015/content_2843770.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">关于实施大学生乡村医生专项计划的通知（国卫基层发〔2023〕9号）</span><span class="source-meta">国家卫生健康委、中央机构编制委员会办公室、教育部、财政部、人力资源社会保障部 · 2023-04-15</span><span class="source-meta">2023-04-15。十四五期间在部分省份实施大学生乡村医生专项计划，由各省专项招聘医学专业高校毕业生免试注册为乡村医生到村卫生室服务；2020年起经国务院批准在部分省份实施医学专业高校毕业生免试申请乡村医生执业注册政策，已累计有4300名大学生乡村医生进入村卫生室服务；实施范围包括河北、山西、内蒙古、辽宁、山东、湖北、湖南、广东、广西、海南、四川、贵州、云南、西藏、陕西、甘肃、青海、宁夏、新疆19个省份，其他有意愿地区可参照执行；面向符合免试申请乡村医生执业注册条件的医学专业高校毕业生（含尚在择业期内未落实工作单位的毕业生）；向县级卫生健康行政部门申请办理执业注册，注册程序按《乡村医生从业管理条例》办理；由乡镇卫生院与大学生乡村医生签订服务协议、明确服务期限、落实社会保障待遇，期满后经考核合格、本人自愿的按条例继续担任乡村医生；以县为单位每5年动态调整乡镇卫生院人员编制总量，乡镇卫生院应拿出一定数量岗位公开招聘符合条件的优秀大学生乡村医生；确保上岗后3年（含）内完成一轮培训；到中西部、艰苦边远地区、老工业基地村卫生室工作的中央高校应届毕业生服务期3年（含）以上的按规定享受基层就业学费补偿国家助学贷款代偿。只转述。</span><a class="source-url" href="https://www.gov.cn/zhengce/zhengceku/2023-04/22/content_5752646.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">对十四届全国人大三次会议第2822号建议的答复（关于深入推进大学生乡村医生专项计划的建议）</span><span class="source-meta">国家卫生健康委 · 2025-08-06</span><span class="source-meta">2025-08-06发布（落款2025-07-03）。截至2023年底全国乡村医生总量110.8万人，执业（助理）医师50.8万人、占比45.8%；通过大学生乡村医生专项计划招录且实际到岗的按程序纳入乡镇卫生院编制管理，薪酬待遇按在编人员落实；大学生乡村医生作为乡镇卫生院在编人员可参加乡镇卫生院职称评聘；专项计划编制实行专编专用、专门管理，被聘用大学生乡村医生人事关系在乡镇卫生院、工作岗位在村卫生室，交流、解除聘用合同等空出的编制定向用于后续年度大学生乡村医生招聘；超过95%的行政村至少有一个村卫生室纳入医保定点管理。只转述。</span><a class="source-url" href="https://www.nhc.gov.cn/wjw/jiany/202508/57b456f034b94e6089a5508a3767775f.shtml" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">关于政协第十四届全国委员会第三次会议第02347号（医疗卫生类173号）提案答复的函</span><span class="source-meta">国家卫生健康委 · 2025-08-20</span><span class="source-meta">2025-08-20发布（落款2025-07-01）。2023年4月起国家卫健委、中央编办等5部门共同实施大学生乡村医生专项计划和编制保障政策，已累计聘用1.05万名，其中8400余名已落实编制；村卫生室一般诊疗费多数为5至6元/人次，部分省份10元/人次以上，医保报销80%左右；乡村医生承担40%左右基本公共卫生服务任务并按工作量和绩效考核补助，2025年基本公共卫生服务经费人均财政补助标准提高到99元；2025年中央财政基本药物制度补助资金中用于村卫生室的资金为32.77亿元；养老分类：已纳入事业编制的乡村医生按规定参加机关事业单位基本养老保险、职工基本医疗保险等，未纳入的参加企业职工基本养老保险或城乡居民基本养老保险、职工基本医疗保险或城乡居民基本医疗保险；用人单位应按规定为乡村医生缴纳工伤保险费、失业保险费等；安徽、天津对每个村卫生室每年安排5000至10000元运行补助，贵州、云南对乡村医生每人每年3600至4800元岗位补助，新疆、重庆等地对考取执业（助理）医师资格者每人每月增加400元左右补助。只转述。</span><a class="source-url" href="https://www.nhc.gov.cn/wjw/tia/202508/e208643eb80543b086c721dfc207d900.shtml" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-6"><span class="source-number">6</span><span class="source-title">对十四届全国人大四次会议第7573号建议的答复（关于进一步稳定优化乡村医生队伍的建议）</span><span class="source-meta">国家卫生健康委 · 2026-09-03</span><span class="source-meta">2026-09-03发布（落款2026-07-27）。截至2025年全国共有乡镇卫生院3.4万个、村卫生室56.0万个、村卫生室人员113.5万人；乡村医生队伍中执业（助理）医师占比达50.4%，顺利实现十四五规划目标；国家卫健委会同中央编办等4部门实施大学生乡村医生专项计划，由各省专项招聘大专及以上医学专业高校毕业生免试注册为乡村医生到村卫生室工作，并给予编制保障，2023年至今累计招聘1.2万余人；21个省份自主培养6.9万名专科层次订单定向医学生，3.1万人已毕业到岗服务，68.5%纳入事业编制；乡聘村用：湖南、新疆安排乡镇卫生院空缺岗位招聘优秀乡村医生并纳入编制管理，甘肃、河北等地通过签订劳动合同等方式将村医纳入乡镇卫生院管理；截至2025年底培训基层医务人员83.9万人，其中乡村医生57.4万人。只转述。</span><a class="source-url" href="https://www.nhc.gov.cn/wjw/jiany/202609/436b7c9a46864df1900e5bf6d8e673f5.shtml" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-7"><span class="source-number">7</span><span class="source-title">关于2026年医师资格考试网上报名与资格审核确认工作的公告（沧州市卫生健康委员会）</span><span class="source-meta">沧州市卫生健康委员会 · 2026-01-29</span><span class="source-meta">2026-01-29，依据国家卫生健康委医师资格考试委员会公告（2026年第1号）。2026年网上报名时间为2026-01-29 10时至02-11 24时；报考乡村全科执业助理医师须同时满足：已在乡镇卫生院或村卫生室工作满一年且考核合格；符合《医师资格考试报名资格规定（2014版）》中报考临床和中医类别医师资格的学历要求；取得乡村全科执业助理医师资格的人员，在学历、专业、注册年限等符合规定条件下，可以报考临床或中医类别执业医师。只转述。</span><a class="source-url" href="https://wsjkw.cangzhou.gov.cn/wjw/c120173/202601/815b9c67e010452784caef04e0ed65c1.shtml" rel="noopener noreferrer">官方原文</a></li></ol></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,486个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

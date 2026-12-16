@@ -1,0 +1,147 @@
+guide: probation-dismissal
+claims:
+- id: c1
+  priority: P0
+  claim: 在试用期中，除劳动者有劳动合同法第三十九条和第四十条第一项、第二项规定的情形外，用人单位不得解除劳动合同；用人单位在试用期解除劳动合同的，应当向劳动者说明理由。
+  sources:
+  - src-labor-contract-law-xjbz
+  locator: 《中华人民共和国劳动合同法》第二十一条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c2
+  priority: P0
+  claim: 用人单位可即时解除的六种情形：试用期间被证明不符合录用条件、严重违反规章制度、严重失职营私舞弊造成重大损害、同时与其他单位建立劳动关系造成严重影响或拒不改正、因欺诈胁迫乘人之危致合同无效、被依法追究刑事责任；无过失性解除的三种情形为医疗期满不能从事原工作也不能从事另行安排工作、不能胜任经培训或调岗仍不能胜任、客观情况重大变化致合同无法履行且协商变更未果，须提前 30 日书面通知或额外支付一个月工资。
+  sources:
+  - src-labor-contract-law-xjbz
+  locator: 《中华人民共和国劳动合同法》第三十九条、第四十条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c3
+  priority: P0
+  claim: 用人单位应支付经济补偿的情形包括劳动者依第三十八条解除、用人单位依第三十六条提出协商一致解除、依第四十条、第四十一条第一款解除等；依第三十九条解除的，不属于支付经济补偿情形。
+  sources:
+  - src-labor-contract-law-xjbz
+  locator: 《中华人民共和国劳动合同法》第四十六条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c4
+  priority: P0
+  claim: 经济补偿按在本单位工作年限，每满一年支付一个月工资，六个月以上不满一年按一年计算，不满六个月支付半个月工资；月工资高于当地上年度职工月平均工资三倍的按三倍支付、年限最高不超过十二年；月工资指解除或终止前十二个月平均工资。
+  sources:
+  - src-labor-contract-law-xjbz
+  locator: 《中华人民共和国劳动合同法》第四十七条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c5
+  priority: P0
+  claim: 用人单位违法解除或终止劳动合同，劳动者要求继续履行的应当继续履行；不要求继续履行或劳动合同已不能继续履行的，按经济补偿标准的二倍支付赔偿金。
+  sources:
+  - src-labor-contract-law-xjbz
+  locator: 《中华人民共和国劳动合同法》第四十八条、第八十七条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c6
+  priority: P0
+  claim: 用人单位单方解除劳动合同应事先将理由通知工会；建立工会的用人单位依第三十九条、第四十条解除但未按第四十三条事先通知工会，劳动者请求支付违法解除赔偿金的应予支持，但起诉前用人单位已补正程序的除外。
+  sources:
+  - src-labor-contract-law-xjbz
+  - src-labor-dispute-interpretation-1-2020
+  locator: 《劳动合同法》第四十三条；法释〔2020〕26号第四十七条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c7
+  priority: P0
+  claim: 因用人单位作出的开除、除名、辞退、解除劳动合同、减少劳动报酬、计算劳动者工作年限等决定而发生的劳动争议，用人单位负举证责任。
+  sources:
+  - src-labor-dispute-interpretation-1-2020
+  locator: 法释〔2020〕26号第四十四条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c8
+  priority: P0
+  claim: 劳动者与用人单位就解除或终止劳动合同办理手续、支付工资报酬、加班费、经济补偿或赔偿金达成的协议，不违反法律行政法规强制性规定且不存在欺诈、胁迫或乘人之危的，应当认定有效；存在重大误解或显失公平的，可请求撤销。
+  sources:
+  - src-labor-dispute-interpretation-1-2020
+  locator: 法释〔2020〕26号第三十五条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c9
+  priority: P1
+  claim: 通过民主程序制定、不违反法律法规及政策、并已向劳动者公示的规章制度，可以作为确定双方权利义务的依据；规章制度与劳动合同约定不一致，劳动者请求优先适用合同约定的应予支持。
+  sources:
+  - src-labor-dispute-interpretation-1-2020
+  locator: 法释〔2020〕26号第五十条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c10
+  priority: P0
+  claim: 用人单位应在解除或终止劳动合同时出具解除或终止劳动合同的证明，并在 15 日内为劳动者办理档案和社会保险关系转移手续；补偿金在办结工作交接时支付；解除或终止的劳动合同文本至少保存二年。
+  sources:
+  - src-labor-contract-law-xjbz
+  locator: 《中华人民共和国劳动合同法》第五十条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c11
+  priority: P0
+  claim: 解除或终止劳动合同的证明只写四项：劳动合同期限、解除或者终止日期、工作岗位、在本单位的工作年限，不列解除原因、绩效评价或争议情况。
+  sources:
+  - src-labor-contract-implement-2008
+  locator: 《中华人民共和国劳动合同法实施条例》第二十四条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c12
+  priority: P1
+  claim: 试用期上限：合同期限三个月以上不满一年不超过一个月，一年以上不满三年不超过二个月，三年以上固定期限及无固定期限不超过六个月；同一单位与同一劳动者只能约定一次试用期；用工超一个月不满一年未订立书面合同的，应每月支付二倍工资。
+  sources:
+  - src-labor-contract-law-xjbz
+  locator: 《中华人民共和国劳动合同法》第十九条、第八十二条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c13
+  priority: P1
+  claim: 劳动争议仲裁不收费；劳动争议案件由用人单位所在地或劳动合同履行地基层人民法院管辖，仲裁由履行地或单位所在地仲裁委员会管辖。
+  sources:
+  - src-labor-dispute-arbitration-2007
+  - src-labor-dispute-interpretation-1-2020
+  locator: 《劳动争议调解仲裁法》第五十三条；法释〔2020〕26号第三条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review

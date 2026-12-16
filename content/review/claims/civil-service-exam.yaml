@@ -1,0 +1,82 @@
+guide: civil-service-exam
+claims:
+  - id: c1
+    priority: P0
+    claim: 《公务员录用规定》第十八条规定的报考年龄为十八周岁以上、三十五周岁以下，同时规定该条年龄与学历条件经省级以上公务员主管部门批准可以适当调整。
+    sources: [src-civil-servant-recruitment-2021]
+    locator: 第十八条第一款第（二）（七）项、第二款
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 2026 年度国考公告将报考年龄定为一般十八周岁以上、三十八周岁以下（1986 年 10 月至 2007 年 10 月期间出生），2026 年应届硕士、博士研究生放宽到四十三周岁以下。
+    sources: [src-civil-servant-announcement-2026]
+    locator: 一、报考条件第（二）项
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 基层工作经历指在县（市、区、旗）、乡（镇、街道）党政机关，村（社区）党组织或者村（居）委会，以及各类企业、事业单位工作的经历，参照公务员法管理的事业单位不在此列；军队团和相当团以下单位工作经历、退役士兵服现役经历、离校未就业高校毕业生到见习基地见习或到企事业单位参与项目研究的经历可视为基层工作经历；基层工作经历计算截止时间为 2025 年 10 月。
+    sources: [src-civil-servant-announcement-2026]
+    locator: 一、报考条件关于基层工作经历的解释段
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 中央机关及其省级直属机构除部分特殊职位和专业性较强职位外，主要招录具有 2 年以上基层工作经历的人员；市（地）级及以下直属机构主要招录应届高校毕业生。
+    sources: [src-civil-servant-announcement-2026]
+    locator: 一、报考条件关于招录对象的规定
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 报考者每次只能报考 1 个职位；在招录机关资格审查前可以更改，通过资格审查后不可再改报其他职位；未通过资格审查的可在 2025 年 10 月 24 日 18:00 前改报，但不可再次报考原职位。
+    sources: [src-civil-servant-guide-2026]
+    locator: 二、关于报名第 16 问
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 人民警察职位年龄条件：省级及以上公安机关、监狱、强制隔离戒毒管理机关一般为 18 至 38 周岁，2026 年应届硕博放宽到 43 周岁；市（地）级及以下公安机关一般为 30 周岁以下，应届硕博和法医职位放宽到 35 周岁；公安特警职位为 25 周岁以下。
+    sources: [src-civil-servant-guide-2026]
+    locator: 一、关于报考条件第 13 问
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 事业单位新聘用工作人员应当面向社会公开招聘，程序为制定方案、公布岗位与资格条件、审查资格、考试考察、体检、公示拟聘名单、订立聘用合同七步；聘用合同期限一般不低于 3 年，初次就业且合同 3 年以上的试用期为 12 个月；连续工作满 10 年且距法定退休年龄不足 10 年的，提出订立聘用至退休的合同，单位应当订立。
+    sources: [src-public-institution-regulation-2014]
+    locator: 第八条、第九条、第十二条、第十三条、第十四条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 报考者不得报考与本人有夫妻关系、直系血亲关系、三代以内旁系血亲关系以及近姻亲关系的人员担任领导成员的用人单位的职位；现役军人、在读的非应届高校毕业生、在职公务员和参照公务员法管理的机关（单位）工作人员不能报考。
+    sources: [src-civil-servant-announcement-2026]
+    locator: 一、报考条件末段
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review

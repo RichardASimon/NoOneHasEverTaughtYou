@@ -1,0 +1,62 @@
+guide: work-separation-certificate
+claims:
+  - id: c1
+    priority: P0
+    claim: 用人单位应当在解除或者终止劳动合同时出具解除或者终止劳动合同的证明，并在十五日内为劳动者办理档案和社会保险关系转移手续。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 第五十条第一款
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 用人单位出具的解除、终止劳动合同的证明，应当写明劳动合同期限、解除或者终止劳动合同的日期、工作岗位、在本单位的工作年限。
+    sources: [src-labor-contract-implement-2008]
+    locator: 第二十四条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 用人单位未向劳动者出具解除或者终止劳动合同的书面证明，由劳动行政部门责令改正；给劳动者造成损害的，应当承担赔偿责任。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 第八十九条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 用人单位出具的文书内容符合劳动合同法第五十条与实施条例第二十四条要求的，可认定为解除或终止劳动合同的证明；对证明内容有异议的，可以依法申请仲裁、提起诉讼。
+    sources: [src-mohrss-separation-certificate-2022]
+    locator: 答复正文
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c5
+    priority: P1
+    claim: 用人单位对已经解除或者终止的劳动合同的文本，至少保存二年备查。劳动者应当按照双方约定办理工作交接；用人单位依法应当支付经济补偿的，在办结工作交接时支付。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 第五十条第二款、第三款
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c6
+    priority: P1
+    claim: 用人单位违法解除或者终止劳动合同，劳动者要求继续履行的，用人单位应当继续履行；劳动者不要求继续履行或者劳动合同已经不能继续履行的，用人单位应当依照第八十七条规定支付赔偿金。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 第四十八条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review

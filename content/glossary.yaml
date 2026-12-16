@@ -1,0 +1,7618 @@
+- id: green-channel
+  title: 绿色通道
+  aliases:
+  - 高校绿色通道
+  - 入学绿色通道
+  summary: 高校为家庭经济困难新生先办理入学的通道，缓收学费和住宿费，但不等于免学费或贷款到账。
+  definition: 家庭经济特别困难的新生，如果暂时筹不齐学费和住宿费，报到时可以先走高校的绿色通道，把入学手续办下来。入学之后，学校再开展困难认定，按情况给不同的资助。所以它是先放你进门，不是把费用免掉。
+  not_what: 不是所有费用全免，不是助学贷款自动到账，也不代表入学后不用再缴费。
+  why_it_matters: 先保住入学资格，再分开办资助认定、贷款和后续缴费。别因为一时凑不齐钱，就把报到放弃了。
+  applies_to:
+    ages:
+    - 216
+    - 299
+    stages:
+    - college
+    roles:
+    - self
+    - parent
+  related_guides:
+  - edu-college-enrollment-checklist
+  - edu-student-loan-and-green-channel
+  related_terms:
+  - national-student-loan
+  sources:
+  - src-student-loan-moe-2026
+  - src-student-aid-policy-current
+  source_policy: domestic-official-v1
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  review_required:
+  - education
+  - financial
+  last_verified: 2026-12-13
+  review_due: 2027-05-29
+  status: draft
+- id: national-student-loan
+  title: 国家助学贷款
+  aliases:
+  - 助学贷款
+  - 国家助学贷款政策
+  summary: 面向高校家庭经济困难学生的贷款，分生源地与校园地两类，同一学年不能同时申请。
+  definition: 国家助学贷款用来帮家庭经济困难的学生付学费、住宿费等。按办理地点分两种：在户籍地办的是生源地信用助学贷款，到学校办的是校园地国家助学贷款。上学期间利息由财政补贴，毕业之后按合同还款。同一学年，两种只能选一种，不能同时申请。
+  not_what: 不是无偿补助，不是报到当天到账，也不是想借多少就借多少。
+  why_it_matters: 先弄清在哪儿办、能借多少、利息怎么补、毕业后怎么还，再决定借多少。别把它当成不用还的资助。
+  applies_to:
+    ages:
+    - 216
+    - 299
+    stages:
+    - college
+    - early-career
+    roles:
+    - self
+    - parent
+  related_guides:
+  - edu-student-loan-and-green-channel
+  - edu-college-enrollment-checklist
+  related_terms:
+  - origin-place-student-loan
+  - campus-student-loan
+  - green-channel
+  sources:
+  - src-student-loan-policy-2024
+  - src-student-aid-policy-current
+  - src-student-loan-qa-current
+  source_policy: domestic-official-v1
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  review_required:
+  - education
+  - financial
+  last_verified: 2026-12-13
+  review_due: 2027-05-29
+  status: draft
+- id: origin-place-student-loan
+  title: 生源地信用助学贷款
+  aliases:
+  - 生源地贷款
+  - 生源地助学贷款
+  summary: 在户籍所在地县级学生资助管理机构办理的国家助学贷款。
+  definition: 新生接到录取通知后，向户籍所在地县级学生资助管理部门申请生源地信用助学贷款；具体材料、受理时间、回执确认和放款安排按当地当年通知办理。
+  not_what: 不是在学校办理，也不等于开学当天放款。
+  why_it_matters: 办理地点决定材料和时点，错过当地受理窗口会影响入学缴费安排。
+  applies_to:
+    ages:
+    - 216
+    - 299
+    stages:
+    - college
+    roles:
+    - self
+    - parent
+  related_guides:
+  - edu-student-loan-and-green-channel
+  related_terms:
+  - national-student-loan
+  - campus-student-loan
+  sources:
+  - src-student-aid-policy-current
+  - src-student-loan-qa-current
+  source_policy: domestic-official-v1
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  review_required:
+  - education
+  - financial
+  last_verified: 2026-12-13
+  review_due: 2027-05-29
+  status: draft
+- id: campus-student-loan
+  title: 校园地国家助学贷款
+  aliases:
+  - 校园地贷款
+  - 校园地助学贷款
+  summary: 在高校办理的国家助学贷款，新学年开学后按学校规定申请。
+  definition: 校园地国家助学贷款由高校组织办理，新学年开学后通过培养单位向银行提出申请；具体材料、回执确认和放款时间按学校与承办银行通知。贷款额度、利率与还本宽限期按国家助学贷款政策执行，同一学年不能与生源地贷款重复申请。
+  not_what: 不是生源地贷款，也不能与生源地贷款在同一学年同时申请。
+  why_it_matters: 两类贷款的办理地点和时点不同，选错会重复准备材料或错过申请。
+  applies_to:
+    ages:
+    - 216
+    - 299
+    stages:
+    - college
+    roles:
+    - self
+    - parent
+  related_guides:
+  - edu-student-loan-and-green-channel
+  related_terms:
+  - national-student-loan
+  - origin-place-student-loan
+  sources:
+  - src-student-aid-policy-current
+  - src-student-loan-qa-current
+  source_policy: domestic-official-v1
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  review_required:
+  - education
+  - financial
+  last_verified: 2026-12-13
+  review_due: 2027-05-29
+  status: draft
+- id: vocational-internship
+  title: 岗位实习
+  aliases:
+  - 中职岗位实习
+  - 实习三方协议
+  summary: 中职等学校教学中安排的实习，需签三方协议并核对岗位、报酬、保险与指导。
+  definition: 岗位实习是教学环节，不是普通招工；签字前应核对三方协议、专业相关岗位、报酬与保险、指导人员和安全保障，遇到收费或强制指定单位及时申诉。
+  not_what: 不是学校随意安排的无报酬劳动，也不等于就业见习或劳动合同。
+  why_it_matters: 实习协议签错，可能影响报酬、安全和毕业实习认定，事后维权也缺少依据。
+  applies_to:
+    ages:
+    - 192
+    - 215
+    stages:
+    - middle
+    - high
+    roles:
+    - self
+    - parent
+  related_guides:
+  - edu-vocational-internship-agreement
+  - work-internship-vs-employment
+  related_terms:
+  - employment-internship
+  - apprenticeship
+  sources:
+  - src-vocational-internship-rules
+  - src-minors-protection-law
+  source_policy: domestic-official-v1
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - safeguarding
+  review_required:
+  - education
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-05-29
+  status: draft
+- id: apprenticeship
+  title: 企业新型学徒制
+  aliases:
+  - 新型学徒制
+  - 学徒制培训
+  summary: 企业联合院校培养技能人才的培训制度，补贴对象和发放方式按属地政策。
+  definition: 企业新型学徒制由企业联合院校或培训机构开展，面向新招用的职工和转岗职工。培训补贴发给谁、发多少、能不能重复享受，按当地人社部门当年的政策执行。
+  not_what: 不是就业见习，也不是个人随便报名的培训班。
+  why_it_matters: 补贴可能发给企业，不是直接给个人。先分清培训关系和补贴去向，别把学徒制当成给自己发钱。
+  applies_to:
+    ages:
+    - 216
+    - 708
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - work-apprenticeship-and-training-subsidy
+  - work-internship-vs-employment
+  related_terms:
+  - employment-internship
+  sources:
+  - src-apprenticeship-chongqing
+  - src-employment-subsidy-measures-2024
+  source_policy: domestic-official-v1
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  review_required:
+  - education
+  - financial
+  last_verified: 2026-12-13
+  review_due: 2027-05-29
+  status: draft
+- id: employment-internship
+  title: 就业见习
+  aliases:
+  - 就业见习补贴
+  - 见习基地
+  summary: 面向青年等群体的岗位实践项目，与实习、试用期和劳动合同不同。
+  definition: 就业见习通常由人社部门认定的见习单位组织，帮助青年积累岗位经验；见习协议、补贴对象、期限和转正安排按属地政策与见习单位约定执行。见习期间是否参加社会保险、补贴由谁申领，各地规定不同，须以当地人社部门公布的见习政策为准。
+  not_what: 不是劳动合同，也不是学校教学实习，见习期不能直接当成试用期。
+  why_it_matters: 把见习当试用，容易漏掉劳动合同、社保和工资约定，发生争议时关系难以认定。
+  applies_to:
+    ages:
+    - 192
+    - 359
+    stages:
+    - high
+    - college
+    - early-career
+    roles:
+    - self
+  related_guides:
+  - work-internship-vs-employment
+  - work-apprenticeship-and-training-subsidy
+  related_terms:
+  - vocational-internship
+  - probation
+  sources:
+  - src-employment-internship-subsidy-tongcheng
+  - src-labor-relation-genhe
+  source_policy: domestic-official-v1
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-05-29
+  status: draft
+- id: probation
+  title: 试用期
+  aliases:
+  - 试用期期限
+  - 试用期工资
+  summary: 劳动合同中约定的考察期，期限、工资和社保都有法定上限与底线。
+  definition: 试用期是包含在劳动合同期限里的，不是先试用、以后再签合同。同一家单位和同一个人，只能约定一次试用期。试用期多长，按合同期限长短有限制。工资有两个下限：不能低于本单位同岗位最低档工资，或者合同约定工资的八成；同时不能低于当地最低工资标准。
+  not_what: 不是“临时工”，不是可随意延长，也不是不缴社保的理由。
+  why_it_matters: 试用期约定不合规，会直接影响工资、社保和解除合同的赔偿。签字之前就要核对清楚。
+  applies_to:
+    ages:
+    - 216
+    - 708
+    stages:
+    - college
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - work-probation-and-social-insurance
+  - work-first-labor-contract
+  related_terms:
+  - social-insurance
+  sources:
+  - src-labor-contract-law-xjbz
+  - src-social-insurance-law-hubei
+  source_policy: domestic-official-v1
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-05-29
+  status: draft
+- id: social-insurance
+  title: 社会保险
+  aliases:
+  - 社保
+  - 五险
+  summary: 用人单位和劳动者依法参加的社会保险，试用期也应办理登记。
+  definition: 社会保险包括养老、医疗、工伤、失业、生育等险种；用人单位应当自用工之日起三十日内为职工向社会保险经办机构申请办理社会保险登记，试用期不是免缴理由。
+  not_what: 不是商业保险，也不是可以“折现”发给个人的工资。
+  why_it_matters: 社保断缴或未登记会影响医疗、工伤和养老待遇，入职时就要核对参保状态。
+  applies_to:
+    ages:
+    - 216
+    - 708
+    stages:
+    - college
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - work-probation-and-social-insurance
+  related_terms:
+  - probation
+  sources:
+  - src-social-insurance-law-hubei
+  - src-labor-contract-law-xjbz
+  source_policy: domestic-official-v1
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-05-29
+  status: draft
+- id: wage-arrears
+  title: 欠薪
+  aliases:
+  - 拖欠工资
+  - 工资拖欠
+  summary: 用人单位未按约定或法定时间足额支付工资，处理从保存劳动关系和工资证据开始。
+  definition: 欠薪指用人单位未按劳动合同约定或法律规定及时足额支付工资；维权前应整理劳动关系、工资数额和单位信息证据，再选择12333、劳动保障监察、仲裁或诉讼路径。
+  not_what: 不等于所有争议都直接打官司，也不保证投诉后立即拿到工资。
+  why_it_matters: 证据决定能否立案和认定金额，拖到离职后补证据会更难。
+  applies_to:
+    ages:
+    - 216
+    - 708
+    stages:
+    - college
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - work-wage-arrears-help
+  - work-first-labor-contract
+  related_terms: []
+  sources:
+  - src-wage-arrears-bengbu
+  - src-labor-contract-law-xjbz
+  source_policy: domestic-official-v1
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-05-29
+  status: draft
+- id: military-registration
+  title: 兵役登记
+  aliases:
+  - 兵役登记和应征报名区别
+  summary: 适龄男性公民依法办理的登记事项，不等于报名参军。
+  definition: 兵役登记是按法律规定进行的登记，应征报名是表达参军意向并进入征集程序；两者目的、入口、时间节点和后续审查不同，不能把登记成功当成报名成功。
+  not_what: 不是参军报名，也不等于体检政审已经开始。
+  why_it_matters: 把两件事混在一起，容易错过报名窗口或误判自己的征集进度。
+  applies_to:
+    ages:
+    - 216
+    - 299
+    stages:
+    - college
+    - early-career
+    roles:
+    - self
+    - parent
+  related_guides:
+  - mil-enlistment-registration-vs-application
+  - mil-education-eligibility-and-recruitment
+  related_terms:
+  - enlistment-application
+  sources:
+  - src-conscription-registration
+  - src-conscription-application
+  source_policy: domestic-official-v1
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-05-29
+  status: draft
+- id: enlistment-application
+  title: 应征报名
+  aliases:
+  - 参军报名
+  - 应征入伍报名
+  summary: 表达参军意向并进入征集程序的报名，提交成功不等于审查通过。
+  definition: 应征报名是适龄公民表达参军意向、进入征集程序的入口；报名后还要经过学历核验、体检、政审和定兵等环节，具体时间与结果以当地兵役机关通知为准。
+  not_what: 不是兵役登记本身，也不保证一定能入伍。
+  why_it_matters: 报名成功只是进入程序，提前了解后续环节才能安排学业、工作和体检。
+  applies_to:
+    ages:
+    - 216
+    - 299
+    stages:
+    - college
+    - early-career
+    roles:
+    - self
+    - parent
+  related_guides:
+  - mil-enlistment-registration-vs-application
+  - mil-education-eligibility-and-recruitment
+  related_terms:
+  - military-registration
+  sources:
+  - src-conscription-application
+  - src-conscription-2026-inner-mongolia
+  source_policy: domestic-official-v1
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-05-29
+  status: draft
+- id: rental-filing
+  title: 住房租赁备案
+  aliases:
+  - 租房备案
+  - 租赁合同备案
+  summary: 将住房租赁合同向属地主管部门备案，便于办理居住登记、子女入学等事项。
+  definition: 住房租赁备案按属地规定办理，可用于居住登记、子女入学等场景；是否强制、需要哪些材料、线上入口在哪里，因城市而异，应以当地住建部门要求为准。
+  not_what: 不是所有城市都同一套流程，也不等于备案后房东就不能涨租或解约。
+  why_it_matters: 需要居住证、子女入学或报销时，备案往往是前置材料，入住后再补会卡时间。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - college
+    - early-career
+    - building
+    - midlife
+    - retirement
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - rent-deposit-and-filing
+  related_terms:
+  - rental-deposit
+  sources:
+  - src-housing-rental-regulations
+  - src-housing-contract-filing-beijing
+  source_policy: domestic-official-v1
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-05-29
+  status: draft
+- id: rental-deposit
+  title: 押金
+  aliases:
+  - 租房押金
+  - 退租押金
+  summary: 租房时为担保履约支付的款项，退租时应按合同和房屋交接情况结算。
+  definition: 押金不是租金，退租时应依据合同约定、房屋及设施交接记录结算；没有正当理由，出租人不得随意扣留，发生争议可先协商、调解，必要时提起诉讼。入住时对房屋和家电拍照并列清单，退租时按同一份清单交接，是主张返还押金的关键证据。
+  not_what: 不是违约金，也不是房东可以任意扣除的“折旧费”。
+  why_it_matters: 入住和退租没有同一套记录，押金争议时很难证明房屋原状和物品状况。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - college
+    - early-career
+    - building
+    - midlife
+    - retirement
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - rent-deposit-and-filing
+  related_terms:
+  - rental-filing
+  sources:
+  - src-civil-code-lease
+  - src-housing-deposit-qa-beijing
+  source_policy: domestic-official-v1
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-05-29
+  status: draft
+- id: seven-day-return
+  title: 七日无理由退货
+  aliases:
+  - 七天无理由退货
+  - 网购退货
+  summary: 网络购物等远程购物中，消费者在法定例外之外可七日内无理由退货。
+  definition: 用网络、电视、电话、邮购这些方式买东西，消费者有权从收到货那天起七天内退货，而且不用说明理由。但有几类法定商品除外，比如定制的、鲜活易腐的、已经拆封的音像制品。
+  not_what: 不是所有商品都能退，也不是退货就自动免运费或恢复优惠券。
+  why_it_matters: 先确认东西是不是在例外里、包装和赠品齐不齐，再在期限内提交申请。这样不容易扯皮。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - college
+    - early-career
+    - building
+    - midlife
+    - retirement
+    - senior
+    roles:
+    - self
+    - consumer
+  related_guides:
+  - consumer-dispute-and-12315
+  related_terms:
+  - prepaid-card
+  sources:
+  - src-consumer-protection-regulation
+  - src-market-regulation-complaint-2026
+  source_policy: domestic-official-v1
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-05-29
+  status: draft
+- id: prepaid-card
+  title: 预付卡
+  aliases:
+  - 预付消费
+  - 办卡预付
+  summary: 先付款后分次消费的卡券，纠纷时要保存合同、余额与宣传证据。
+  definition: 预付卡是消费者先支付款项、后续分次兑付商品或服务的消费方式；办卡前应看清服务内容、有效期、退款和转让规则，纠纷时保存合同、付款记录、余额和宣传承诺。
+  not_what: 不是存款，也不是商家承诺“随时可退”就等于一定能全额退。
+  why_it_matters: 商家停业、换主体或改变服务时，没有书面规则和余额证据很难维权。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - college
+    - early-career
+    - building
+    - midlife
+    - retirement
+    - senior
+    roles:
+    - self
+    - consumer
+  related_guides:
+  - consumer-dispute-and-12315
+  related_terms:
+  - seven-day-return
+  sources:
+  - src-prepayment-consumption-cases
+  - src-consumer-protection-regulation
+  source_policy: domestic-official-v1
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  review_required:
+  - legal
+  - financial
+  last_verified: 2026-12-13
+  review_due: 2027-05-29
+  status: draft
+- id: telecom-fraud
+  title: 电信网络诈骗
+  aliases:
+  - 电信诈骗
+  - 网络诈骗
+  summary: 通过电话、网络等方式实施的诈骗，发现后先停止转账并报警止损。
+  definition: 电信网络诈骗是通过电话、短信、互联网这些渠道，编造事实或隐瞒真相骗取钱财。发现被骗，先停止转账、停止共享屏幕。然后保存凭证并报警，再联系银行或支付平台申请止付。
+  not_what: 不是普通民事纠纷，也不是“先交保证金就能追回”的退款流程。
+  why_it_matters: 转账后的前几分钟决定能不能拦住。拖一拖，或者继续照对方的指令操作，损失只会扩大。
+  applies_to:
+    ages:
+    - 0
+    - 1440
+    stages:
+    - infant
+    - toddler
+    - preschool
+    - primary
+    - middle
+    - high
+    - college
+    - early-career
+    - building
+    - midlife
+    - retirement
+    - senior
+    - longevity
+    roles:
+    - self
+    - parent
+    - caregiver
+  related_guides:
+  - telecom-fraud-first-response
+  - personal-information-rights
+  related_terms:
+  - stop-payment
+  sources:
+  - src-telecom-fraud-law
+  - src-telecom-fraud-prevention-xizang
+  source_policy: domestic-official-v1
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - security
+  - financial
+  review_required:
+  - legal
+  - security
+  last_verified: 2026-12-13
+  review_due: 2027-05-29
+  status: draft
+- id: stop-payment
+  title: 止付
+  aliases:
+  - 紧急止付
+  - 账户止付
+  summary: 向银行或支付平台申请暂停涉案账户支付，尽量缩小损失，但不保证追回。
+  definition: 发现被骗后，应立即联系银行或支付平台申请止付、冻结或撤销交易；能否拦截取决于转账渠道、时间和机构流程，止付成功也不等于钱款已经追回。
+  not_what: 不是报警的替代，也不是百分之百能拦住转账。
+  why_it_matters: 止付和报警要同时做，只做其中一项会错过最佳处理时间。
+  applies_to:
+    ages:
+    - 0
+    - 1440
+    stages:
+    - infant
+    - toddler
+    - preschool
+    - primary
+    - middle
+    - high
+    - college
+    - early-career
+    - building
+    - midlife
+    - retirement
+    - senior
+    - longevity
+    roles:
+    - self
+    - parent
+    - caregiver
+  related_guides:
+  - telecom-fraud-first-response
+  related_terms:
+  - telecom-fraud
+  sources:
+  - src-account-safety-pbc-nanchang
+  - src-telecom-fraud-law
+  source_policy: domestic-official-v1
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  - security
+  review_required:
+  - financial
+  - security
+  last_verified: 2026-12-13
+  review_due: 2027-05-29
+  status: draft
+- id: personal-information
+  title: 个人信息
+  aliases:
+  - 个人数据
+  - 个人信息保护
+  summary: 可识别到特定自然人的信息，处理需有合法性基础并遵守最小必要。
+  definition: 个人信息是以电子或其他方式记录的、能对应到某个自然人的各种信息。处理这些信息，要遵循合法、正当、必要和诚信的原则。个人享有知情、决定、查阅、复制、更正、删除等权利。
+  not_what: 不是只有姓名和身份证号才算，也不是“App 免费”就可以随意收集。
+  why_it_matters: 过度授权、注销账号又没人管，会带来骚扰、诈骗和隐私泄露。早点留痕，后面更有利。
+  applies_to:
+    ages:
+    - 144
+    - 1440
+    stages:
+    - middle
+    - high
+    - college
+    - early-career
+    - building
+    - midlife
+    - retirement
+    - senior
+    roles:
+    - self
+    - parent
+  related_guides:
+  - personal-information-rights
+  related_terms: []
+  sources:
+  - src-pipl
+  - src-civil-code-spc
+  source_policy: domestic-official-v1
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - privacy
+  review_required:
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-05-29
+  status: draft
+- id: long-term-care-insurance
+  title: 长期护理保险
+  aliases:
+  - 长护险
+  - 护理保险
+  summary: 为失能人员提供护理服务或待遇的社会保险制度，需先确认当地是否开通。
+  definition: 长期护理保险一般要求参保人因为年老、疾病或伤残长期失能，经评估达到规定等级，才享受护理服务或待遇。试点范围、申请材料、评估标准和待遇水平，各地不一样，按当地政策执行。
+  not_what: 不是所有地区都已开通，也不是申请就一定能获得待遇。
+  why_it_matters: 失能家庭的照护开销很大。先确认本地有没有开通、评估怎么走，才好安排护理和人手。
+  applies_to:
+    ages:
+    - 720
+    - 1440
+    stages:
+    - retirement
+    - senior
+    - longevity
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - health-long-term-care-application
+  related_terms: []
+  sources:
+  - src-ltci-press-2026
+  - src-ltci-application-2026
+  source_policy: domestic-official-v1
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  - medical
+  review_required:
+  - medical
+  - financial
+  last_verified: 2026-12-13
+  review_due: 2027-05-29
+  status: draft
+- id: hotline-12356
+  title: 12356 心理援助热线
+  aliases:
+  - '12356'
+  - 心理援助热线
+  - 心理疏导热线
+  summary: 全国统一心理援助热线号码，提供心理健康教育、咨询、疏导和危机干预。
+  definition: 12356 是国家卫生健康委推开的全国统一心理援助热线号码。服务内容包括心理健康教育、心理咨询、心理疏导和心理危机干预。各地几点接通、服务到几点、怎么转介，按属地公布执行。
+  not_what: 不是 24 小时全国统一承诺，也不能替代 110、120 等紧急报警和急救。
+  why_it_matters: 情绪困扰不知道找谁说的时候，先有一个门槛低的入口。真有紧急危险，要直接报警或就医。
+  applies_to:
+    ages:
+    - 144
+    - 1440
+    stages:
+    - middle
+    - high
+    - college
+    - early-career
+    - building
+    - midlife
+    - retirement
+    - senior
+    - longevity
+    roles:
+    - self
+    - parent
+    - caregiver
+  related_guides:
+  - health-mental-hotline-12356
+  related_terms: []
+  sources:
+  - src-mental-hotline-12356
+  - src-mental-hotline-technical-guide-2021
+  source_policy: domestic-official-v1
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - medical
+  review_required:
+  - psychology
+  last_verified: 2026-12-13
+  review_due: 2027-05-29
+  status: draft
+- id: employment-report-card
+  title: 就业报到证
+  aliases:
+  - 报到证
+  - 派遣证
+  - 就业派遣证
+  summary: 高校毕业生就业的旧凭证。2023 年起不再发放，也不再是档案转递的必需材料。
+  definition: 报到证是过去毕业生去单位报到的凭证，用来衔接档案和户口关系。2023 年起，国家不再发放这张证，补办和改派也一并取消。离校后不用再跑公共就业人才服务机构报到。高校和档案接收机构，也不能再以没交报到证为由拒收档案。
+  not_what: 它不是档案本身。2023 年之后办入职，也不用再准备它。
+  why_it_matters: 很多人还在到处找这张证，甚至托人补办，其实是白跑。档案转递和入职手续，现在都不看它。
+  applies_to:
+    ages:
+    - 216
+    - 360
+    stages:
+    - college
+    - early-career
+    roles:
+    - self
+    - parent
+  related_guides:
+  - graduate-file-transfer
+  related_terms:
+  - personnel-file
+  sources:
+  - src-report-card-abolition-2023
+  - src-graduate-file-transfer-2023
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: personnel-file
+  title: 流动人员人事档案
+  aliases:
+  - 人事档案
+  - 个人档案
+  - 学生档案
+  - 档案
+  summary: 记录个人经历的档案。按规定本人不能保管、不能自带，转递走机要或邮政特快，保管不收费。
+  definition: 人事档案记录一个人的履历、学历、职称和党团关系，是办很多事的依据。规定写得很清楚：个人不得保管自己或别人的档案。所以档案留在自己手里这件事，本身就是错的。转递只有几种正规方式：机要通信、专人送取、邮政特快这类有单据的方式，个人自带一律不收。原档案机构接到转档材料，符合条件的要在 15 个工作日内转出。新机构接收时，缺什么材料要一次性告知，不能让申请人反复跑。保管、查阅、开证明、转递这些基本公共服务，都免费。
+  not_what: 它不是能装在包里带走的材料。也不是毕业之后就作废的旧纸。
+  why_it_matters: 自己带着去交，会被直接退回。考录、评职称、算退休年限都要查档，档案断了补起来很慢。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - college
+    - early-career
+    - building
+    - midlife
+    - retirement
+    roles:
+    - self
+    - worker
+  related_guides:
+  - graduate-file-transfer
+  related_terms:
+  - employment-report-card
+  sources:
+  - src-personnel-file-2021
+  - src-graduate-file-transfer-2023
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - privacy
+  review_required:
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: two-year-career-choice-period
+  title: 择业期
+  aliases:
+  - 二年择业期
+  - 应届生择业期
+  - 择业期内
+  summary: 毕业生离校后的两年缓冲期。期间没落实工作、户口档案还在学校的，可以按应届生对待。
+  definition: 择业期是给毕业生的缓冲时间，国考口径定的是两年。条件有三条：国家统一招生的普通高校毕业生；离校时和这两年之内没有落实工作单位；户口、档案、组织关系还在原校或指定机构。这三年限不是全国统一。有的省放宽到离校两年内未就业，有的延长到三年。还有省份明确，有过工作经历、缴过社保，不再作为否定理由。所以报名前要看目标公告写的时间，不能照搬别的省。
+  not_what: 不是所有单位都认这个身份。也不是两年内随便报都不会被拒。
+  why_it_matters: 这两年把户口档案迁走了，或者缴了社保，限应届的岗位可能就报不了。按公告核对，比听经验可靠。
+  applies_to:
+    ages:
+    - 216
+    - 312
+    stages:
+    - college
+    - early-career
+    roles:
+    - self
+  related_guides:
+  - fresh-graduate-status
+  related_terms:
+  - fresh-graduate-identity
+  sources:
+  - src-civil-servant-guide-2027
+  - src-ncss-fresh-graduate-policy
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: fresh-graduate-identity
+  title: 应届高校毕业生身份
+  aliases:
+  - 应届生身份
+  - 应届毕业生
+  - 应届身份
+  summary: 报考限应届岗位时的身份认定。看户口档案去哪、有没有就业、有没有缴社保，各省口径不一样。
+  definition: 国考的认定口径是这样：国家统一招生的普通高校毕业生，离校时和两年择业期内没落实工作单位。户口、档案、组织关系还在原校或指定机构，就能按应届高校毕业生对待。这个身份用来报考限应届高校毕业生的岗位。但各省口径不一样。有的放宽到离校两年内未就业，有的延长到三年。还有省份明确，工作经历和社保不再作为否定项。海关系统严格得多：择业期内签过三方协议或劳动合同、户档关系转走过、已经就业或有就业经历的，都不能报限应届。所以同一个人报不同单位，结果可能不同。
+  not_what: 不是毕业两年内自动保留的身份。也不是缴过社保就一定丢掉。
+  why_it_matters: 身份直接决定能不能报名。凭老经验判断，很容易在资格审核这一步被刷下来。
+  applies_to:
+    ages:
+    - 216
+    - 312
+    stages:
+    - college
+    - early-career
+    roles:
+    - self
+  related_guides:
+  - fresh-graduate-status
+  - selected-graduate-application
+  related_terms:
+  - two-year-career-choice-period
+  sources:
+  - src-civil-servant-guide-2027
+  - src-customs-fresh-graduate-2027
+  - src-ncss-fresh-graduate-policy
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: selected-graduate
+  title: 选调生
+  aliases:
+  - 选调
+  - 定向选调
+  - 普通选调
+  - 选调优秀大学毕业生
+  summary: 各省自己组织的应届优秀毕业生选拔。没有全国统考，高校范围、能填几个志愿、能否兼报省考，各省都不一样。
+  definition: 选调生是各省自己组织的选拔，面向应届毕业生和服务基层项目人员等群体。流程一般是：本人自愿报名，学校审核推荐，组织人事部门考试加考察。各省差别很大。安徽 2026 年度计划选调 700 名，还写明定向生、委培生、专升本、独立学院本科毕业生不在选调范围。河南计划 1268 人，其中普通类 1104 人、法检专项 164 人，最多填 2 个志愿，两类不能交叉报考。河北计划 838 名，男女各占一半，每人只能报一个职位，已经报考本省公务员四级联考的不能同时兼报。
+  not_what: 不是国考的一种。也不能拿外省的公告来准备本省的报名。
+  why_it_matters: 一年通常只发一次公告。志愿数填错、兼报规则看漏，资格就直接没了。
+  applies_to:
+    ages:
+    - 216
+    - 312
+    stages:
+    - college
+    - early-career
+    roles:
+    - self
+  related_guides:
+  - selected-graduate-application
+  related_terms:
+  - fresh-graduate-identity
+  sources:
+  - src-anhui-xuandiao-2026
+  - src-henan-xuandiao-2026
+  - src-hebei-xuandiao-2026
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: title-review
+  title: 职称评审
+  aliases:
+  - 评职称
+  - 职称评定
+  - 职称申报
+  summary: 专业技术人才评职称的程序。分层级逐级申报，单位要公示，评委会投票通过才算。
+  definition: 职称评审面向在职的专业技术人才，企事业单位、社会团体、个体经济组织和自由职业者都包括在内，已经离退休的人不能申报。申报一般按职称层级逐级进行，不能跳过中间层级。有重大贡献、海外高层次、急需紧缺、基层边远这几类人，可以按例外或放宽处理。单位审核完要先在本单位公示，至少 5 个工作日。评委会本身要核准备案，备案有效期不超过 3 年。开评审会时，到场专家不能少于评委会人数的三分之二。同意票达到到场专家三分之二以上才算通过，结果还要再公示 5 个工作日。跨区域、跨单位流动，职称要按权限重新评审或确认，不是自动通用。用虚假材料拿到职称的，职称会被撤销，还会记入诚信档案库 3 年。
+  not_what: 不是单位内部的评优。也不是换个城市就自动被承认。
+  why_it_matters: 材料造假会被撤职称，还留 3 年记录。跨省不确认，岗位聘任和工资待遇都受影响。
+  applies_to:
+    ages:
+    - 264
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - professional-title-review
+  related_terms: []
+  sources:
+  - src-title-review-2019
+  - src-title-reform-2017
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: residence-permit
+  title: 居住证
+  aliases:
+  - 居住证办理
+  - 居住证件
+  summary: 在外地住满半年、有稳定就业、稳定住所或连续就读之一的，可以申领。每年要签注一次，断了会失效。
+  definition: 离开户口所在地，到别的城市住满半年，就具备申请资格。三个条件满足一个就行：合法稳定就业、合法稳定住所、连续就读。这里的住满半年，指的是在当地办过暂住登记并且满半年，不是自己算日子。材料齐全的，公安机关受理后 15 天内发证。偏远地区或有特殊情况可以延长，但最长不超过 30 天。居住证每年签注 1 次，要在住满 1 年前的那个月内办。忘了签注，证件功能会中止。补办后恢复，但居住年限从补办那天重新算。持有期间可以用义务教育、基本公共就业服务、基本公共卫生服务等。首次申领不收工本费，签注也不收费。
+  not_what: 不是暂住登记本身。也不是办一次就长期有效。
+  why_it_matters: 断签期间证件是失效的。补办之后年限重新算，子女入学等按年限排队的事会受影响。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - residence-permit
+  related_terms:
+  - temporary-residence-registration
+  sources:
+  - src-residence-permit-2015
+  - src-residence-permit-police-2015
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: temporary-residence-registration
+  title: 暂住登记
+  aliases:
+  - 居住登记
+  - 暂住登记凭证
+  summary: 到外地后先办的登记。它决定住满半年从哪天开始算，是办居住证的前提。
+  definition: 按公安部的口径，住半年以上指的是在当地办暂住登记满半年。换句话说，登记那天才开始计时。到了新城市就办登记，半年后才够条件申领居住证。等到要用居住证了才去补登记，半年又得从头等。
+  not_what: 不是居住证。也不等于已经拿到居住证附带那些公共服务。
+  why_it_matters: 很多人是办别的事被卡住，才发现自己从来没登记过。时间只能重新等。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - residence-permit
+  related_terms:
+  - residence-permit
+  sources:
+  - src-residence-permit-police-2015
+  - src-residence-permit-2015
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: annual-income-settlement
+  title: 综合所得年度汇算
+  aliases:
+  - 个税年度汇算
+  - 汇算清缴
+  - 年度汇算
+  summary: 一年结束后把各项收入合起来算总账，多退少补。办理时间是次年 3 月 1 日到 6 月 30 日。
+  definition: 年度汇算就是年底算总账：把全年收入合起来，重新算该缴多少税，多退少补。办理窗口固定在次年 3 月 1 日到 6 月 30 日。大病医疗这一项比较特殊，不能由单位按月扣，只能在汇算时自己申报。如果在两处以上拿工资，同一项专项附加扣除（比如子女教育）一年只能选一处扣。换工作后，原单位已经扣掉的额度，不能在新单位再扣一遍。扣除相关的资料，要自汇算期结束后保存五年。填报假信息的，会被责令改正，情节严重的纳入信用系统。
+  not_what: 不是公司财务替你做的年终申报。也不是随便填几个数就能多退税。
+  why_it_matters: 大病医疗必须自己报，漏了就是少退。两处收入重复扣，会被要求更正，还影响信用。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+  related_guides:
+  - tax-annual-settlement
+  related_terms:
+  - special-additional-deduction
+  sources:
+  - src-tax-deduction-2022
+  - src-tax-standard-2023
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: special-additional-deduction
+  title: 专项附加扣除
+  aliases:
+  - 七项专项附加扣除
+  - 附加扣除
+  summary: 算个税时除了基本减除费用，还能再扣的七项支出。每年 12 月要确认，第二年单位才能接着扣。
+  definition: 专项附加扣除一共七项：子女教育、继续教育、大病医疗、住房贷款利息、住房租金、赡养老人、3 岁以下婴幼儿照护。说白了，这七类支出可以在算税前先扣掉，税就少缴一点。想第二年继续由单位按月扣，每年 12 月要在系统里确认一次。没确认的，单位从次年 1 月起就暂停扣除。标准方面，2023 年起，3 岁以下婴幼儿照护和子女教育都是每个子女每月 2000 元。赡养老人每月 3000 元，不是独生子女的每人分摊不超过 1500 元。
+  not_what: 不是每年自动延续的优惠。也不是每一项都能让单位按月扣。
+  why_it_matters: 12 月忘了确认，1 月起就按没扣除预扣，到手工资变少，只能等汇算再退。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+  related_guides:
+  - tax-annual-settlement
+  related_terms:
+  - annual-income-settlement
+  sources:
+  - src-tax-deduction-2022
+  - src-tax-standard-2023
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: statutory-retirement-age
+  title: 法定退休年龄
+  aliases:
+  - 退休年龄
+  - 延迟退休
+  - 渐进式延迟退休
+  summary: 领养老金的年龄门槛。2025 年起按出生时间往后延，男职工到 63 岁，女职工到 58 岁或 55 岁。
+  definition: 2025 年 1 月 1 日起，退休年龄开始往后延，按出生时间一点点推。男职工、以及原来 55 岁退休的女职工，每 4 个月延 1 个月，最后到 63 岁和 58 岁。原来 50 岁退休的女职工，每 2 个月延 1 个月，最后到 55 岁。所以现在不是男的 60 岁、女的 50 或 55 岁一刀切，要按自己的出生年月对表。缴费年限够的，可以自愿提前退，最多提前 3 年，但不能早于原来的法定退休年龄。到了法定年龄，也可以和单位协商晚退，最多晚 3 年。
+  not_what: 不是所有人都一样的年龄。也不是想提前就能提前。
+  why_it_matters: 退休时间按出生年月一个个推，算错会影响什么时候申报、养老金从哪个月开始发。
+  applies_to:
+    ages:
+    - 600
+    - 780
+    stages:
+    - retirement
+    roles:
+    - self
+    - worker
+  related_guides:
+  - retirement-filing
+  related_terms:
+  - flexible-retirement
+  - pension-eligibility
+  sources:
+  - src-retirement-age-decision-2024
+  - src-retirement-filing-cz
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: flexible-retirement
+  title: 弹性退休
+  aliases:
+  - 弹性提前退休
+  - 弹性延迟退休
+  - 提前退休
+  summary: 在法定退休年龄前后各留出最多 3 年的弹性：可以自愿早退，也可以协商晚退。
+  definition: 弹性退休分两头。想早退的：缴费年限够了，可以自愿提前，最多 3 年，但不能早于原来的法定退休年龄。想晚退的：到了法定年龄，和单位协商一致，最多再干 3 年。具体办事时间地方另有要求。比如常州规定，弹性提前退休要至少提前 3 个月书面告知单位。单位或本人提交申请，不晚于选定的退休时间当月。养老金从审核通过的次月开始发。
+  not_what: 不是想什么时候退就什么时候退。也不是单位单方面能定的。
+  why_it_matters: 提前退要书面告知，晚退要双方同意。时点算错，养老金起发月份就往后拖。
+  applies_to:
+    ages:
+    - 600
+    - 780
+    stages:
+    - retirement
+    roles:
+    - self
+    - worker
+  related_guides:
+  - retirement-filing
+  related_terms:
+  - statutory-retirement-age
+  sources:
+  - src-retirement-age-decision-2024
+  - src-retirement-filing-cz
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: pension-eligibility
+  title: 按月领取基本养老金条件
+  aliases:
+  - 退休条件
+  - 养老金领取条件
+  - 最低缴费年限
+  summary: 想按月领养老金，两个条件要同时满足：到法定退休年龄，缴费年限也够。
+  definition: 按月领养老金，要同时满足两条。第一条，达到法定退休年龄。第二条，累计缴费达到最低缴费年限。最低缴费年限 2030 年前按 15 年算，2030 年起逐年提高，每年加 6 个月，最终到 20 年。只到年龄、年限不够的，不能直接领。年限不够能不能补缴、延缴或转出，要问当地社保经办机构。
+  not_what: 不是缴够 15 年就能随时退。也不是到了年龄就自动发钱。
+  why_it_matters: 只算年龄不看年限，到窗口才发现不够，起发月份只能往后挪。
+  applies_to:
+    ages:
+    - 600
+    - 780
+    stages:
+    - retirement
+    roles:
+    - self
+    - worker
+  related_guides:
+  - retirement-filing
+  related_terms:
+  - statutory-retirement-age
+  sources:
+  - src-retirement-age-decision-2024
+  - src-retirement-filing-sz
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  - financial
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: pension-qualification-certification
+  title: 养老金领取资格认证
+  aliases:
+  - 待遇资格认证
+  - 养老金认证
+  - 生存认证
+  summary: 领养老金的人要定期做的一次确认，证明自己还在领。不用交材料，手机上能办，也不收费。
+  definition: 资格认证就是确认领养老金的人还符合领取条件。12333 的口径是：不用交材料，可以网上办，当场办结，不收费。时间上比较宽松，上次认证之后的 12 个自然月里，什么时候办都行。办的渠道有几种：人脸识别、境外用中国领事、行动不便可以申请上门，也有数据比对自动完成的。超过期限没认证，养老金可能暂停发放。补认证之后会恢复，停发的那部分也会补发。
+  not_what: 不是每年固定月份必须去窗口排队。也不是认证一次就永久有效。
+  why_it_matters: 超期会暂停发放。虽然补认证后补上，但那段时间的生活安排会被打乱。
+  applies_to:
+    ages:
+    - 660
+    - 1440
+    stages:
+    - retirement
+    - senior
+    - longevity
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - retirement-filing
+  related_terms:
+  - pension-eligibility
+  sources:
+  - src-retirement-cert-12333
+  - src-mohrss-cert-2023
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: vocational-school-qualification
+  title: 中职招生资质
+  aliases:
+  - 招生资质名录
+  - 中职学校名录
+  - 具备招生资质的学校
+  summary: 一所中职当年能不能招生，看它有没有进当地当年的招生资质名录。没进名录的学校，招了也不算数。
+  definition: 每年各省会公布一份具有招生资质的中职学校名录。只有在名录里的学校，当年才能招生。陕西 2026 年的通知写得很直接：没纳入当年名录的学校，不得招生。所以选中职的第一步不是看宣传册，是查这份名录。名录按省发布，各省的名单、发布单位、查询入口都不一样，只能查你要去的那一地、当年那一份。往年的名录不算数。
+  not_what: 不是学校的办学许可证，也不是全国通用的白名单。
+  why_it_matters: 这一行最容易被包分配、校企合作这类说法带偏。名录是唯一能当场核对的硬凭据，而且只有当年那份才算。等你从别人嘴里听说哪所学校好，报名往往已经结束。
+  applies_to:
+    ages:
+    - 180
+    - 215
+    stages:
+    - middle
+    - high
+    roles:
+    - self
+    - parent
+  related_guides:
+  - edu-vocational-school-selection
+  related_terms: []
+  sources:
+  - src-vocational-school-list-shaanxi-2026
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - general
+  review_required:
+  - education
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: vaccination-certificate
+  title: 预防接种证
+  aliases:
+  - 接种证
+  - 儿童预防接种证
+  - 小绿本
+  summary: 孩子出生后一个月内要办的接种记录本。入托、入学都要查，漏了针也靠它补。
+  definition: 孩子出生后一个月内，监护人要到居住地的接种单位，或者出生医院，办理儿童预防接种证。这些单位不能拒绝办理。孩子入托、入学之前，园校会按规定查验这本证。发现国家免疫规划疫苗有没打完的，园校要对接接种单位，督促补种。集中补种活动结束，也不代表没机会了：宁德市的公开说明写明，活动结束后漏种的孩子全年仍然可以补种。
+  not_what: 不是入学前临时补的一张表，也不是打完针就作废的记录。
+  why_it_matters: 这本小本子平时没人提醒你翻。等到报名那天被拦在门口，才发现有几针是空的，补种还要排期。入托入园的窗口一年就那几个，错过就等下一轮。
+  applies_to:
+    ages:
+    - 0
+    - 215
+    stages:
+    - infant
+    - primary
+    - middle
+    roles:
+    - parent
+    - caregiver
+  related_guides:
+  - health-child-vaccine-record
+  related_terms: []
+  sources:
+  - src-vaccine-law
+  - src-vaccine-catchup-ningde
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - medical
+  - safeguarding
+  review_required:
+  - medical
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: maternity-allowance
+  title: 生育津贴
+  aliases:
+  - 生育津贴申领
+  - 产假工资
+  - 生育待遇
+  summary: 生育保险里的一项待遇，在生育期间发放。2026 年起多地直接发到个人，但能不能领、发多少仍看参保情况。
+  definition: 生育津贴从生育保险里出，在生育期间发放。国家医保局 2026 年 2 月的信息显示，全国已经实现按程序直接发放到个人，不再必须经单位转手。但资格条件、需要哪些材料、多久到账，仍然会因参保类型、缴费情况、属地政策而不同。全国能直发，和你这一笔什么时候到，是两件事。后者要问参保地的医保经办机构。
+  not_what: 不是生完就自动到账的补贴，也不等于单位发的产假工资。
+  why_it_matters: 很多人是休完假才发现津贴走的是单位账户，或者压根没人替她申请。钱卡在哪一环、该谁去申请，得在休假前就问清楚，事后追很费劲。
+  applies_to:
+    ages:
+    - 216
+    - 600
+    stages:
+    - building
+    roles:
+    - self
+    - patient
+  related_guides:
+  - health-pregnancy-checkup-benefits
+  related_terms:
+  - prenatal-first-registration
+  sources:
+  - src-fertility-allowance-nhsa-2026
+  - src-fertility-allowance-guide-nhsa-2025
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  - medical
+  review_required:
+  - medical
+  - financial
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: prenatal-first-registration
+  title: 孕早期建册
+  aliases:
+  - 建册
+  - 孕产妇建册
+  - 早孕建册
+  summary: 怀孕早期在居住地基层医疗机构建立孕产妇保健手册，把这次怀孕的检查记录固定下来。
+  definition: 建册就是到居住地的乡镇卫生院、社区卫生服务中心或者妇幼保健机构，建立孕产妇保健手册。亳州的流程把首次建册和产前检查安排在孕 13 周前，由这几类机构承担。但这是地方流程，不是全国统一的截止线。各地建册时间、要带什么材料、能查到哪些免费项目，以本地妇幼机构公布的为准。
+  not_what: 不是扶贫的建档立卡，也不是在哪家医院生就必须在哪建。
+  why_it_matters: 建册晚了，前面几次检查的记录就是空的。后面转诊、报销、开证明，都要回头补这些空白。而这几周，恰好是身体变化最快的时候。
+  applies_to:
+    ages:
+    - 216
+    - 600
+    stages:
+    - building
+    roles:
+    - self
+    - patient
+  related_guides:
+  - health-pregnancy-checkup-benefits
+  related_terms:
+  - maternity-allowance
+  sources:
+  - src-prenatal-care-bozhou
+  - src-prenatal-checkup-chongqing
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - medical
+  review_required:
+  - medical
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: medication-review
+  title: 用药评估
+  aliases:
+  - 药学门诊
+  - 多重用药评估
+  - 用药清单
+  summary: 由药师把一个人在吃的所有药列成清单，逐项看有没有重复、冲突、该停没停的。二级以上医院多能挂到。
+  definition: 用药评估由药师来做，方式是把患者正在吃的所有药合并成一份清单，逐项核对有没有重复、有没有相互作用、有没有该停没停的。服务内容包括用药评估、用药咨询、用药教育和调整方案建议。2026 年开始的老年合理用药促进行动，鼓励二级及以上医疗机构开设药学门诊，并支持帮老人整理用药清单、开展多重用药评估。
+  not_what: 不是开药窗口，也不是把旧药退掉重开的地方。
+  why_it_matters: 老人吃的药常常分在几个医院、几个科，谁也不知道别人开了什么。没人合并看一遍，真出事时也说不清是哪一种药的问题，只能全停，然后把该吃的也停了。
+  applies_to:
+    ages:
+    - 720
+    - 1440
+    stages:
+    - retirement
+    - senior
+    - longevity
+    roles:
+    - caregiver
+    - patient
+  related_guides:
+  - health-senior-falls-medication
+  related_terms: []
+  sources:
+  - src-rational-medication-2026
+  - src-senior-falls-hunan
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - medical
+  review_required:
+  - medical
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: myopia-screening
+  title: 视力筛查
+  aliases:
+  - 学校视力筛查
+  - 屈光筛查
+  - 视力检查
+  summary: 学校做的视力检查只是发现问题的信号，不等于诊断。是不是近视，要靠散瞳验光等医学检查判断。
+  definition: 学校筛查发现视力下降，只能说明这个孩子需要进一步检查。家长看到孩子凑近看东西、眯眼，或者筛查结果一次比一次差，就应该带到医疗机构做眼科检查。是不是近视、多少度，要结合散瞳验光这类医学检查才能判断。筛查结果不能直接当配镜处方用。
+  not_what: 不是诊断结论，也不能拿着它去配镜。
+  why_it_matters: 筛查单发下来，多数家长看一眼就收进抽屉。真正能干预的是还没近视那几年，等到看不清再查，能做的就少了很多。
+  applies_to:
+    ages:
+    - 12
+    - 215
+    stages:
+    - preschool
+    - primary
+    - high
+    roles:
+    - parent
+    - self
+  related_guides:
+  - health-youth-myopia
+  related_terms: []
+  sources:
+  - src-myopia-core-2023
+  - src-myopia-height-2026
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - medical
+  - developmental
+  review_required:
+  - medical
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: gas-leak-response
+  title: 燃气泄漏处置
+  aliases:
+  - 煤气泄漏
+  - 燃气泄漏
+  - 闻到燃气味
+  summary: 闻到燃气味，先关阀、开窗，别碰电器开关，别在屋里打电话。撤到室外再联系燃气公司或 119。
+  definition: 怀疑燃气泄漏时，能在确保安全的前提下，先把阀门关掉、把窗户打开。这时候不要触动任何电器开关，开灯关灯都不行。也不要在室内打电话。人要撤到室外的安全地方，再联系燃气公司抢修，或者打 119。顺序很关键：在屋里按开关、打电话，都可能产生火花。
+  not_what: 不是先找味道从哪来，也不是先拍照发群里问一句。
+  why_it_matters: 这几步的顺序，平时没人带你演练。真闻到味道那一刻，人是懵的，凭本能做的动作往往正好是危险的那个。这条信息不难，难的是当场想得起来。
+  applies_to:
+    ages:
+    - 0
+    - 1440
+    stages:
+    - infant
+    - early-career
+    - senior
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - home-fire-and-gas-safety
+  related_terms:
+  - high-rise-fire-escape
+  sources:
+  - src-fire-safety-spring-festival-2025
+  - src-small-fire-warning
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - security
+  - safeguarding
+  review_required:
+  - security
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: high-rise-fire-escape
+  title: 高层火灾逃生
+  aliases:
+  - 高层着火
+  - 高层住宅火灾
+  - 楼上着火怎么跑
+  summary: 楼上着火不一定往下冲。先看你在着火层上方还是下方、楼梯间有没有烟，再决定跑还是留在家里等救援。
+  definition: 高层建筑着火，跑不跑要看位置和烟。你在着火层下方，室外烟雾少，可以快速往楼下安全地带转移。你在着火层上方，盲目往下跑，可能要穿过更大的烟雾。这时候如果向下的路线烟大，留在家里避险、等救援，往往更安全。具体走哪条路，要按现场消防指引判断，没有一条万能路线。
+  not_what: 不是一律往下跑，也不是躲进卫生间就安全。
+  why_it_matters: 这一条是反直觉的。真着火时，人的第一反应就是往下冲，而那个决定可能正好把你送进烟里。多数人没机会演练第二次。
+  applies_to:
+    ages:
+    - 0
+    - 1440
+    stages:
+    - infant
+    - early-career
+    - senior
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - home-fire-and-gas-safety
+  related_terms:
+  - gas-leak-response
+  sources:
+  - src-high-rise-fire-escape-mem-2024
+  - src-high-rise-fire-rules
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - security
+  - safeguarding
+  review_required:
+  - security
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: printed-will
+  title: 打印遗嘱
+  aliases:
+  - 打印的遗嘱
+  - 电脑打印遗嘱
+  summary: 用电脑打印的遗嘱，要两个以上见证人在场，遗嘱人和见证人得在每一页签名，还要注明年月日。
+  definition: 打印遗嘱的形式要求很硬。要有两个以上见证人在场见证。遗嘱人和每一位见证人，都要在遗嘱的每一页上签名。年月日要写到日，不能只写个年月。这几项都是形式要件，一项都不能少。见证人也不是谁都能当：继承人、受遗赠人，以及和他们有利害关系的人，都不能做见证人。
+  not_what: 不是打印出来签个字就行，也不是找个亲戚当见证人就可以。
+  why_it_matters: 打印遗嘱现在最常见，也最容易在形式上被挑出毛病。等到人身故、家里开始争，这份纸能不能算数，全看当时那几笔签名。那时候再想补，已经没有机会了。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - building
+    - retirement
+    - longevity
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - legal-will-and-protection-order
+  related_terms:
+  - personal-safety-order
+  sources:
+  - src-printed-will-spc
+  - src-civil-code-cq
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: personal-safety-order
+  title: 人身安全保护令
+  aliases:
+  - 保护令
+  - 反家暴保护令
+  - 人身保护令
+  summary: 遭受家暴或面临现实危险时，可以直接向法院申请的禁令。不用先起诉离婚，也不用等别的官司。
+  definition: 人身安全保护令是法院针对家庭暴力发出的禁令。遭受家庭暴力，或者面临家庭暴力的现实危险，就可以向法院申请。申请不以先提起离婚等民事诉讼为条件，也就是说，不用先打官司再申请保护。需要哪些材料、向哪个法院提、多久出结果，按当地法院的立案指引办。
+  not_what: 不是离婚诉讼的附属品，也不是报警之后自动产生的结果。
+  why_it_matters: 很多人以为要离婚才能申请，于是一直拖着。这一步的门槛比想象中低，而拖着的那段时间，风险是实实在在的。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - building
+    - retirement
+    - longevity
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - legal-will-and-protection-order
+  related_terms:
+  - printed-will
+  sources:
+  - src-personal-safety-order
+  - src-civil-code-cq
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - safeguarding
+  review_required:
+  - legal
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: veteran-reenrollment
+  title: 退役复学
+  aliases:
+  - 退役后复学
+  - 保留学籍
+  - 退役士兵复学
+  summary: 入伍前被高校录取或正在读的，服役期间保留入学资格或学籍，退役后两年内可以入学或复学。
+  definition: 入伍前已经被普通高等学校录取，或者正在高校就读的学生，服现役期间保留入学资格或者学籍。退役之后两年内，允许入学或者复学。复学时还可以按规定转入本校其他专业学习。学费方面另有资助：2024 年秋季学期起，本专科学生每人每年最高不超过 20000 元，研究生每人每年最高不超过 25000 元。这是最高标准，不是人人按上限发放。
+  not_what: 不是退役后随时都能回原来的班，也不是学费全额报销。
+  why_it_matters: 两年这个期限，不会有人专门来提醒你。等到想回去读书，才发现时限已经过了。义务兵服役这两年，正好是和同学拉开距离的两年，回不去的成本比想象中高。
+  applies_to:
+    ages:
+    - 204
+    - 299
+    stages:
+    - high
+    - college
+    roles:
+    - self
+  related_guides:
+  - mil-student-status-and-benefits
+  related_terms: []
+  sources:
+  - src-veterans-protection-law
+  - src-military-student-funding-2024
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-13
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  - financial
+  last_verified: 2026-12-13
+  review_due: 2027-06-13
+  status: draft
+- id: id-card-cross-region-service
+  title: 身份证异地受理
+  aliases:
+  - 异地办身份证
+  - 异地换证
+  - 异地补证
+  summary: 人在外地换领、补领身份证，不用回户籍地。条件是离开户口所在地到其他省合法稳定就业、就学或居住。
+  definition: 离开常住户口所在地，到其他省合法稳定就业、就学、居住的公民，可以在居住地的居民身份证异地受理点申请换领、补领。本人到场，换领交验原证，补领交验户口簿或居住证，凭领证回执领取。时间同样是受理之日起 60 日内发放，交通不便可延长不超过 30 日。相貌变化大、没登记指纹难以确认身份的，或有伪造买卖冒用证件记录、不良信用记录的，不予受理。受理点名单由市县公安机关确定并公布，不是每个派出所都能办。
+  not_what: 不是全国任意派出所都能办，也不是所有情况都能异地办。
+  why_it_matters: 这一行的坑在于“以为要回老家”。真到要用证时才知道有异地受理，人已经在几百公里外，时间是赶不回来的。
+  applies_to:
+    ages:
+    - 192
+    - 720
+    stages:
+    - college
+    - early-career
+    - midlife
+    roles:
+    - self
+    - parent
+  related_guides:
+  - id-card-loss-and-renewal
+  related_terms: []
+  sources:
+  - src-id-card-cross-region-2015
+  - src-id-card-law
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: social-security-card-financial-account
+  title: 社保卡金融账户
+  aliases:
+  - 社保卡激活
+  - 金融功能
+  - 社保卡银行账户
+  summary: 社保卡上那套银行功能，必须本人带证件到卡面银行柜台激活。不激活，社保功能能用，钱进不来。
+  definition: 社保卡加载金融功能后，就是一张普通的银行借记卡，能存取、转账、消费，也用来领待遇和补贴。这套功能叫“激活”，按银行监管规定，要本人持有效身份证件和社保卡，到卡面标明的服务银行柜台办，同一家银行全国网点都能办。多数地区已能在银行窗口一次完成社保功能启用和金融功能激活。只启用社保功能、没激活金融功能的，社保功能正常，银行账户用不了。补换卡之后，两套功能要重新启用和激活。
+  not_what: 不是拿到卡就自动生效，也不是能让人代办的。
+  why_it_matters: 制卡发卡都能代办，唯独激活不行。很多人把卡放着，等第一笔待遇要发才发现账户是休眠的，那时补办要跑一趟柜台。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - early-career
+    - building
+    - retirement
+    roles:
+    - self
+    - parent
+  related_guides:
+  - social-security-card
+  - social-security-card-financial-use
+  - social-security-card-loss-and-reissue
+  related_terms:
+  - social-security-card-cancellation
+  sources:
+  - src-social-security-card-2026
+  - src-social-security-card-km-2024
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: criminal-record-check
+  title: 无犯罪记录证明
+  aliases:
+  - 无犯罪证明
+  - 犯罪记录查询
+  - 无违法犯罪记录
+  summary: 由公安机关出具的查询结果。没被法院判过的都算无记录，单位要查也受从业禁止规定限制。
+  definition: 犯罪记录是国家专门机关对犯罪人员的客观记载。除法院生效裁判文书确认有罪外，其他情况都视为无罪：法院没判、检察院不起诉、办案单位撤案或撤回起诉、终止侦查的，都属于无犯罪记录人员。个人可以查本人，也可以委托有完全民事行为能力的他人代查；单位只能查本单位在职或拟招录人员，且应符合法律、行政法规关于从业禁止的规定。户籍地或居住地派出所都能受理，居住地办要带居住证。能当场办就当场办，否则 3 个工作日内办结。
+  not_what: 不是谁都能查，也不等于“无违法犯罪记录”。
+  why_it_matters: 招聘方张口就要，很多人不知道单位查询本身是有条件的。也有人在被立案、被取保后以为自己有记录，白白放弃了本该报的岗位。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - college
+    - early-career
+    - midlife
+    roles:
+    - self
+  related_guides:
+  - criminal-record-certificate
+  related_terms: []
+  sources:
+  - src-criminal-record-2021
+  - src-criminal-record-ankang
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - privacy
+  review_required:
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: housing-fund-withdrawal
+  title: 公积金提取
+  aliases:
+  - 提取公积金
+  - 公积金取出来
+  - 租房提取
+  summary: 账户里的钱是你个人的，但只有落在九种情形里才能取。2026 年 9 月起，装修和物业费也写进去了。
+  definition: 职工个人缴和单位缴的公积金都属职工个人所有，每人只能有一个账户。2026 年 9 月 20 日起施行的修订把可提取情形由六项扩到九项。住房消费类五项：支付房租，购买、建造、翻建、大修自住住房，偿还购房贷款本息，装修自住住房，支付自住住房物业费。账户退出类三项：离休退休，完全丧失劳动能力并与单位终止劳动关系，出境定居。另有国务院批准的其他住房消费情形兜底。申请不再要单位核实出证，公积金中心受理后 3 日内决定。用假材料提取会被责令退回，3 年内不得再提取或申请贷款。
+  not_what: 不是想取就能取，也不是离职就能全额拿走。
+  why_it_matters: 这笔钱平时没人管，等租房、装修要花钱时才想起来，然后卡在“不在情形里”或“材料不对”。假材料那条更重：一次违规，三年不能动。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - housing-fund
+  related_terms: []
+  sources:
+  - src-housing-fund-2026
+  - src-housing-fund-decision-844
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: grassroots-work-experience
+  title: 基层工作经历
+  aliases:
+  - 基层经历
+  - 两年基层
+  - 基层工作年限
+  summary: 在县乡党政机关、村社区或各类企业事业单位工作过的经历。它决定你能不能报中央和省级的大部分岗位。
+  definition: 按国考公告的口径，基层工作经历指在县（市、区、旗）、乡（镇、街道）党政机关，村（社区）党组织或村（居）委会，以及各类企业、事业单位工作过。参照公务员法管理的事业单位不算在内。还有几种可以视为：军队团和相当团以下单位工作、退役士兵服现役、离校未就业高校毕业生到见习基地见习或到企事业单位参与项目研究。报考中央机关的，市（地、州、盟）直属机关经历也可视为；直辖市的区县机关经历视同。计算截止时间写在当年公告里，2026 年度是 2025 年 10 月。
+  not_what: 不是在校实习和社会实践，也不是随便哪段打工都算。
+  why_it_matters: 中央机关和省级直属机构主要招这类人，没这段经历，很多岗位从报名那一步就关着。而它怎么算、算到哪个月，写在公告的附注里，没人单独告诉你。
+  applies_to:
+    ages:
+    - 216
+    - 480
+    stages:
+    - college
+    - early-career
+    roles:
+    - self
+  related_guides:
+  - civil-service-exam
+  related_terms:
+  - civil-service-major-catalog
+  sources:
+  - src-civil-servant-announcement-2026
+  - src-civil-servant-recruitment-2021
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: civil-service-major-catalog
+  title: 国考专业目录
+  aliases:
+  - 专业分类目录
+  - 专业要求
+  - 专业不符
+  summary: 判断你学的专业能不能报某个职位的依据。职位写大类就按大类算，写具体专业就只认那一个。
+  definition: 国考职位表的专业要求一般分三层：学科门类、专业大类、具体专业。写"某某类"的，该大类下的专业都能报；写具体专业名的，只认那一个。目录以教育部本科专业目录和研究生学科专业目录为基础，招录机关会按需调整。名称不完全对得上的，比如自设专业、境外学历专业，报名时要在备注栏写清主要课程、研究方向和拟授学位门类。拿不准就打简章上那个电话问招录机关，公告明确说可以问。
+  not_what: 不是全国一张统一的表，也不是学校开的专业证明能替代。
+  why_it_matters: 这一栏四个字，卡掉的人比笔试多。专业名差一个字，资格审查就过不去，而改报窗口只有几天。
+  applies_to:
+    ages:
+    - 216
+    - 480
+    stages:
+    - college
+    - early-career
+    roles:
+    - self
+  related_guides:
+  - civil-service-exam
+  related_terms:
+  - grassroots-work-experience
+  sources:
+  - src-civil-servant-major-guide
+  - src-civil-servant-announcement-2026
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: minimum-service-period
+  title: 最低服务年限
+  aliases:
+  - 五年服务期
+  - 最低服务5年
+  - 服务期
+  summary: 通过艰苦边远地区倾斜政策被录用的人，要在当地县乡机关干满五年，期间不能往上级机关调。
+  definition: 对艰苦边远地区的县（区）级及以下直属机构，可以降低学历、专业、年限门槛，也可以单独划线。通过这些倾斜政策录用的人员，应当在报考市（地、州、盟）辖区内的艰苦边远县乡机关最低服务五年，含试用期。未满五年，不得交流或公开遴选到本市上级机关和非艰苦边远地区机关，也不得交流到本省其他市（地、州、盟）和其他省份的机关。
+  not_what: 不是所有岗位都有，也不是签个承诺书就能提前走。
+  why_it_matters: 报考时只看"门槛低"，录用后才发现五年动不了。这五年正好是同龄人换城市、换行业的窗口。
+  applies_to:
+    ages:
+    - 216
+    - 480
+    stages:
+    - college
+    - early-career
+    roles:
+    - self
+  related_guides:
+  - civil-service-exam
+  related_terms:
+  - grassroots-work-experience
+  sources:
+  - src-civil-servant-announcement-2026
+  - src-civil-servant-guide-2026
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: labor-dispatch
+  title: 劳务派遣
+  aliases:
+  - 派遣
+  - 派遣工
+  - 劳务派遣工
+  summary: 合同和派遣公司签、人在另一家单位干活的用工形式。干活的单位叫用工单位，签合同的叫派遣单位。
+  definition: 劳务派遣里有三方：派遣单位、用工单位和劳动者。劳动合同和派遣单位签，社保由派遣单位缴，人在用工单位上班、听用工单位管理。派遣单位应当与劳动者订立二年以上的固定期限书面劳动合同。跨地区派遣的，应当在用工单位所在地参加社会保险、按当地规定缴费。被退回后没有工作期间，派遣单位按不低于当地最低工资标准按月支付报酬。以承揽、外包名义按派遣形式用工的，也按派遣的规定处理。
+  not_what: 不是外包，也不是"先干着、以后再转正"的过渡身份。
+  why_it_matters: 招聘时很少有人主动说这三个字。等到工伤、裁员、社保对不上，才发现合同上的公司和上班的地方不是一家。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - employment-type-and-dispatch
+  related_terms:
+  - three-nature-posts
+  - public-welfare-post
+  sources:
+  - src-labor-dispatch-2014
+  - src-labor-contract-law-xjbz
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: three-nature-posts
+  title: 三性岗位
+  aliases:
+  - 临时性辅助性替代性
+  - 三性
+  - 辅助性岗位
+  summary: 劳务派遣只能用的三类岗位：存续不超过六个月的临时岗、非主营业务的辅助岗、有人休假时顶替的替代岗。
+  definition: 用工单位只能在临时性、辅助性或者替代性岗位上使用被派遣劳动者。临时性指存续时间不超过六个月；辅助性指为主营业务岗位提供服务的非主营业务岗位；替代性指因脱产学习、休假等原因无法工作的一定期间内，可由其他劳动者替代的岗位。辅助性岗位还有一道程序：应经职工代表大会或全体职工讨论，与工会或职工代表平等协商确定，并在单位内公示。另外，被派遣人数不得超过用工总量的百分之十。
+  not_what: 不是单位说"这是辅助岗"就算，也不是长期核心岗位能一直用派遣。
+  why_it_matters: 这三类是派遣合法性的前提。岗位不在这三类里，用工本身就违规，而这一点招聘时没人会主动说明。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - employment-type-and-dispatch
+  related_terms:
+  - labor-dispatch
+  sources:
+  - src-labor-dispatch-2014
+  - src-labor-contract-law-xjbz
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: public-welfare-post
+  title: 公益性岗位
+  aliases:
+  - 公益岗
+  - 公益性岗位安置
+  - 公益岗位
+  summary: 给就业困难人员的过渡性岗位，补贴期限最长三年，距退休不足五年可延到退休，累计安置不超过两次。
+  definition: 公益性岗位用于安置就业困难人员，重点是其中的大龄失业人员和零就业家庭成员。岗位补贴标准参照当地最低工资标准。补贴期限除距法定退休年龄不足五年可延长至退休外，其余人员最长不超过三年，以初次核定享受补贴时的年龄为准。期满仍难通过其他渠道就业的大龄就业困难人员、零就业家庭人员、重度残疾人等，可再次按程序安置，期限重新计算，累计安置次数原则上不超过两次。地方办法还规定一人一岗，不得借调、不得混岗。
+  not_what: 不是编制，也不是可以长期干到退休的正式岗位。
+  why_it_matters: 它是托底，不是跳板。按长期职业规划去签，三年后会发现自己还在原地，而补贴期限已经用完一次。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - employment-type-and-dispatch
+  related_terms:
+  - labor-dispatch
+  sources:
+  - src-public-welfare-post-fund-2023
+  - src-public-welfare-post-sichuan
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  - financial
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: collective-hukou
+  title: 集体户
+  aliases:
+  - 集体户口
+  - 人才集体户
+  - 单位集体户
+  - 公共集体户
+  summary: 户口登记在单位或公共地址上，不是落在具体房号。日常办证不受影响，但地址会影响入学和购房认定。
+  definition: 集体户是把户口登记在单位、人才服务机构或公共地址上的形式，与家庭户的差别只在落户地址。应届生落户一般按这个顺序选：本人或直系亲属有产权住房，落房产地址。政府和单位有产权住房供其居住，落该地址。都没有的，落单位集体户或人力资源市场集体户；再不行，落就业协议或社保缴纳单位注册地所属的公共集体户。落人才市场集体户通常要一份同意落户介绍信，得提前去开。
+  not_what: 不是没户口，也不是有房。
+  why_it_matters: 很多人以为落了户就安顿好了。等到孩子入学、买房核资格，才发现集体户地址在认定上和房产户不一样。
+  applies_to:
+    ages:
+    - 216
+    - 360
+    stages:
+    - college
+    - early-career
+    roles:
+    - self
+  related_guides:
+  - graduate-settlement-and-collective-hukou
+  related_terms:
+  - cross-province-hukou-service
+  - two-year-career-choice-period
+  sources:
+  - src-hukou-graduate-anhui
+  - src-hukou-graduate-guangzhou
+  - src-hukou-graduate-tianjin
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: cross-province-hukou-service
+  title: 户口迁移跨省通办
+  aliases:
+  - 跨省通办
+  - 户口跨省迁移
+  - 一站式迁移
+  summary: 五类户口迁移不用两头跑，向迁入地申请，由两地公安协同办理，在迁入地一次办完。
+  definition: 全国已实现户口迁移跨省通办。纳入的五项是：工作调动户口迁移、大中专院校录取学生户口迁移、大中专学生毕业户口迁移、夫妻投靠户口迁移、父母投靠子女户口迁移。申请人按迁入地政策提交材料，向迁入地公安机关提出申请，迁出地和迁入地协同办理，申请人在迁入地一站式办完。跨省通办解决的是跑腿，不改变迁入地的准入条件。2023 年起城区常住人口三百万以下城市的落户限制基本取消。
+  not_what: 不是所有迁移事项都能通办，也不等于条件放宽。
+  why_it_matters: 过去迁一次户口要跑三趟、跨两个省。不知道这项业务的人，还在按老流程请假买票。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+  related_guides:
+  - graduate-settlement-and-collective-hukou
+  - residence-permit
+  related_terms:
+  - collective-hukou
+  sources:
+  - src-mps-hukou-reform-2024
+  - src-hukou-registration-1958
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: social-insurance-transfer-account
+  title: 社保关系转移接续
+  aliases:
+  - 社保转移
+  - 社保接续
+  - 五险转移
+  summary: 换城市工作时，养老和医保关系随人走，缴费年限累计计算，不用重新开始。
+  definition: 跨省流动就业，由原参保地开具参保缴费凭证，基本养老保险关系随同转移到新参保地。达到待遇领取条件时，各地缴费年限合并计算，个人账户储存额累计计算。未达到领取年龄前，不得终止关系办理退保。医疗保险关系同样随本人转移，缴费年限累计计算。办理时向新参保地提出申请，由两地经办机构协同办理。养老保险没有"断缴清零"，医保则有中断三个月的待遇衔接规则。
+  not_what: 不是每换一次工作都要转，也不是转了就一定在新城市领养老金。
+  why_it_matters: 不转，年限散在各地；转错，待遇领取地可能变。这一进一出，影响的是几十年后每个月拿多少。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - social-insurance-transfer
+  related_terms:
+  - temporary-pension-account
+  - benefit-claiming-place
+  sources:
+  - src-pension-transfer-2009
+  - src-social-insurance-law
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  - legal
+  review_required:
+  - financial
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: temporary-pension-account
+  title: 临时基本养老保险缴费账户
+  aliases:
+  - 临时账户
+  - 临时缴费账户
+  summary: 男性满五十、女性满四十跨省就业时，新参保地建的是临时账户，关系仍留在原参保地。
+  definition: 参保人员未返回户籍所在地就业参保的，一般由新参保地办理接续。但男性年满五十周岁、女性年满四十周岁的，应在原参保地继续保留基本养老保险关系，同时在新参保地建立临时基本养老保险缴费账户，记录单位和个人全部缴费。再次跨省流动，或在新参保地达到待遇领取条件时，临时账户里的全部缴费本息转移归集到原参保地或待遇领取地。经县级以上党委组织部门、人社行政部门批准调动的，不受这个年龄限制。
+  not_what: 不是新开一个可以随便选领取地的账户，也不是缴了就算当地年限。
+  why_it_matters: 四十岁以后跨省换工作的人最容易在这里吃亏。以为在新城市缴了几年就能在当地退休，实际账户性质是临时的。
+  applies_to:
+    ages:
+    - 480
+    - 720
+    stages:
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - social-insurance-transfer
+  related_terms:
+  - benefit-claiming-place
+  sources:
+  - src-pension-transfer-2009
+  - src-social-insurance-law
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: benefit-claiming-place
+  title: 养老金待遇领取地
+  aliases:
+  - 待遇领取地
+  - 在哪领养老金
+  - 退休地
+  summary: 退休后在哪领养老金，按四条规则定：户籍地优先，其次看哪个参保地缴满十年。
+  definition: 待遇领取地按四条规则依次确定。关系在户籍所在地的，由户籍地办理。关系不在户籍地、但在关系所在地累计缴费满十年的，在该地办理。关系不在户籍地、且在关系所在地不满十年的，转回上一个缴费满十年的原参保地办理。关系不在户籍地、且在每个参保地累计缴费都不满十年的，归集到户籍所在地办理。确定领取地后，基本养老金按各年度缴费工资、缴费年限和领取地对应的在岗职工平均工资计算。
+  not_what: 不是最后在哪上班就在哪领，也不是想选哪个城市就选哪个。
+  why_it_matters: 这一条决定退休后每个月按哪个城市的平均工资算钱。差一个城市，可能是几百元的月差，而改不了。
+  applies_to:
+    ages:
+    - 600
+    - 780
+    stages:
+    - retirement
+    roles:
+    - self
+    - worker
+  related_guides:
+  - social-insurance-transfer
+  - retirement-filing
+  related_terms:
+  - temporary-pension-account
+  sources:
+  - src-pension-transfer-2009
+  - src-social-insurance-law
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: non-voluntary-unemployment
+  title: 非因本人意愿中断就业
+  aliases:
+  - 非本人意愿失业
+  - 离职原因怎么写
+  - 被辞退能领失业金吗
+  summary: 失业金三个条件里最容易被卡住的一条。写的是不是你主动走的。
+  definition: 指劳动关系的结束不是劳动者主动提出的。人社部令第 13 号第十三条列了六种情形。第一，单位依劳动合同法第三十九条、第四十条、第四十一条解除。第二，单位依第三十六条提出并协商一致解除。第三，单位提出解除聘用合同或辞退、除名、开除。第四，劳动者依第三十八条被迫解除。第五，依第四十四条第一、四、五项终止。第六，法律法规规章规定的其他情形。个人原因辞职不在其中。
+  not_what: 不是"只要失业就算"，也不是单位说一句"协商解除"就一定成立。
+  why_it_matters: 这一行字写在解除证明上，签的时候没人解释，等去申领才发现不符合条件。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - unemployment-benefit
+  - work-injury-recognition
+  - unemployment-termination-reason
+  related_terms:
+  - social-insurance-transfer-account
+  - stop-insurance-reason
+  sources:
+  - src-unemployment-claim-2000
+  - src-unemployment-insurance-1999
+  - src-social-insurance-impl-2011
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  - legal
+  review_required:
+  - financial
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: deemed-work-injury
+  title: 视同工伤
+  aliases:
+  - 48小时
+  - 突发疾病死亡
+  - 视同工伤三种情形
+  summary: 不完全符合工伤定义，法律照样按工伤对待的三种情形。
+  definition: 三种情形视同工伤：在工作时间和工作岗位突发疾病死亡，或 48 小时内经抢救无效死亡；抢险救灾中受伤；退役军人旧伤复发。它和"认定工伤"走同一套待遇，但前提条件更窄。
+  not_what: 不是在工位上不舒服就算，也不是抢救超过 48 小时还能通融。
+  why_it_matters: 48 小时是一条硬线，跨过去就走不了这条路。家属往往在最乱的那几天错过记录时间点。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - work-injury-recognition
+  related_terms:
+  - work-injury-application-deadline
+  sources:
+  - src-work-injury-2010
+  - src-social-insurance-law
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - medical
+  review_required:
+  - legal
+  - medical
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: work-injury-application-deadline
+  title: 工伤认定申请时限
+  aliases:
+  - 工伤30日
+  - 工伤1年
+  - 工伤申请期限
+  summary: 单位 30 日，个人 1 年。两条钟表，起算点都是事故发生那天。
+  definition: 单位应在事故伤害发生之日起 30 日内提出工伤认定申请，特殊情况经同意可延长。单位不申请的，职工、近亲属或工会可在 1 年内直接申请。单位逾期期间发生的工伤待遇费用，由单位负担。
+  not_what: 不是从出院算，也不是从鉴定伤残那天算。
+  why_it_matters: 1 年看着长，住院、复查、和单位扯皮，很快就过去。过了这道线，认定这条路就关了。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - work-injury-recognition
+  related_terms:
+  - deemed-work-injury
+  - work-injury-proof-burden
+  sources:
+  - src-work-injury-2010
+  - src-social-insurance-law
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: critical-illness-insurance
+  title: 大病保险
+  aliases:
+  - 大病医保
+  - 二次报销
+  - 居民大病保险
+  summary: 基本医保之后自动再报一次的那层，钱从居民医保基金里出，不用单独买。
+  definition: 对参保人患大病发生的高额医疗费用，在基本医保支付后，对个人负担的合规费用再报一次。起付线按上年居民人均可支配收入的 50% 定，支付比例 60%。由商业保险机构承办，结算时自动完成。
+  not_what: 不是商业重疾险，也不是要单独申请才有的补贴。
+  why_it_matters: 它跑在系统里，结算单上只有一行数字。没人解释这一行怎么算，也就没人知道自己还能不能再申请救助。
+  applies_to:
+    ages:
+    - 216
+    - 1080
+    stages:
+    - early-career
+    - midlife
+    - retirement
+    roles:
+    - self
+    - patient
+  related_guides:
+  - critical-illness-insurance-assistance
+  related_terms:
+  - medical-assistance
+  sources:
+  - src-critical-illness-2019
+  - src-critical-illness-2021
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  - medical
+  review_required:
+  - financial
+  - medical
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: medical-assistance
+  title: 医疗救助
+  aliases:
+  - 重特大疾病救助
+  - 因病致贫
+  - 医疗救助申请
+  summary: 三重保障的最后一层。前两层自动跑，这一层要认定身份、要自己开口申请，不问就没人替你把材料递上去。
+  definition: 按先保险后救助的原则，对基本医保、大病保险支付后个人负担仍然较重的困难人员给予救助。对象包括低保、特困、低保边缘家庭、监测户和因病致贫重病患者。低保与特困人员救助比例不低于 70%。
+  not_what: 不是自动发放，也不是只有低保户才能申请。
+  why_it_matters: 前两层自动跑，这一层要开口。不问，就没有人替你把材料递上去。
+  applies_to:
+    ages:
+    - 216
+    - 1080
+    stages:
+    - early-career
+    - midlife
+    - retirement
+    roles:
+    - self
+    - patient
+    - caregiver
+  related_guides:
+  - critical-illness-insurance-assistance
+  related_terms:
+  - critical-illness-insurance
+  sources:
+  - src-critical-illness-2021
+  - src-critical-illness-2019
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: deposit-penalty
+  title: 定金罚则
+  aliases:
+  - 定金能退吗
+  - 定金订金区别
+  - 双倍返还定金
+  summary: 定金交出去之后，谁反悔谁承担后果的那条规则。
+  definition: 定金是法定担保，数额不得超过合同标的额的 20%，超过部分不产生定金效力。交钱的一方反悔，无权要回；收钱的一方反悔，应当双倍返还。订金、认筹金不是定金，不适用这条。
+  not_what: 不是所有先付的钱都叫定金，也不是想退就能退。
+  why_it_matters: 认购书上写"定"还是"订"，一字之差，可能是几万元。签字前看清那一个字，比事后找律师便宜。
+  applies_to:
+    ages:
+    - 312
+    - 660
+    stages:
+    - building
+    - midlife
+    roles:
+    - self
+    - consumer
+  related_guides:
+  - new-home-contract-and-deposit
+  - rent-deposit-and-filing
+  related_terms:
+  - pre-sale-fund-supervision
+  sources:
+  - src-civil-code-full
+  - src-home-sale-2026
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  - financial
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: pre-sale-fund-supervision
+  title: 预售资金监管账户
+  aliases:
+  - 资金监管账户
+  - 购房款打给谁
+  - 预售资金监管
+  summary: 买新房的购房款该打进去的那个专用账户。钱进这里，烂尾时还有退回的路径；打给一般账户，这笔钱就变成普通债权。
+  definition: 2026 年 8 月 28 日起，购房人支付的首付款、个人住房贷款等购房资金应全部存入资金监管账户。项目竣工验收、水电气热等具备交付条件后解除监管。开发企业违约不能按期交房的，购房人可解除合同并要求退还资金。
+  not_what: 不是开发商的公司账户，也不是售楼处指定的收款码。
+  why_it_matters: 钱进了监管账户，烂尾时还有退回的路径；打给一般账户，这笔钱就变成了普通债权。
+  applies_to:
+    ages:
+    - 312
+    - 660
+    stages:
+    - building
+    - midlife
+    roles:
+    - self
+  related_guides:
+  - new-home-contract-and-deposit
+  related_terms:
+  - deposit-penalty
+  sources:
+  - src-home-sale-2026
+  - src-pre-sale-2004
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  - legal
+  review_required:
+  - financial
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: special-maintenance-fund
+  title: 住宅专项维修资金
+  aliases:
+  - 维修资金
+  - 大修基金
+  - 公共维修基金
+  summary: 买房时交的那笔钱，属全体业主共有，专用于大修。
+  definition: 业主按建筑面积交存，首期数额为当地住宅建筑安装工程每平方米造价的 5% 至 8%。它存在专户，属业主共有，只能用于保修期满后共用部位、共用设施设备的维修更新改造，不得挪作他用。余额不足首期 30% 时要续交。
+  not_what: 不是物业公司的钱，也不是物业费的一部分。
+  why_it_matters: 电梯、外墙、屋顶出问题时，靠的就是这笔钱。账目每年应公布，但你不查，就不知道还剩多少。
+  applies_to:
+    ages:
+    - 312
+    - 840
+    stages:
+    - building
+    - midlife
+    - retirement
+    roles:
+    - self
+  related_guides:
+  - property-fee-and-maintenance-fund
+  - new-home-contract-and-deposit
+  related_terms:
+  - owners-assembly
+  sources:
+  - src-maintenance-fund-2007
+  - src-civil-code-full
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  - legal
+  review_required:
+  - financial
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: owners-assembly
+  title: 业主大会
+  aliases:
+  - 业委会
+  - 业主委员会
+  - 业主表决
+  summary: 小区里决定维修资金怎么用、物业怎么选的那套表决机制。
+  definition: 业主共同决定事项，须面积和人数各三分之二以上业主参与表决。使用维修资金等事项需参与表决的双过半同意，筹集维修资金、改建重建需双四分之三同意。业主大会或业委会的决定对业主有约束力。
+  not_what: 不是物业公司召集的座谈会，也不是业委会几个人就能拍板。
+  why_it_matters: 想动用维修资金、换物业，都得走这套票数。不懂规则，业主的票就白投。
+  applies_to:
+    ages:
+    - 312
+    - 840
+    stages:
+    - building
+    - midlife
+    - retirement
+    roles:
+    - self
+  related_guides:
+  - property-fee-and-maintenance-fund
+  related_terms:
+  - special-maintenance-fund
+  sources:
+  - src-civil-code-full
+  - src-property-management-2007
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: premarital-medical-checkup
+  title: 婚前医学检查
+  aliases:
+  - 婚检
+  - 婚前检查
+  - 婚检项目
+  summary: 查三类病的自愿检查。法律写着登记要带证明，登记的清单里却没有。
+  definition: 查严重遗传性疾病、指定传染病、有关精神病三类，由医疗保健机构出具检查证明。患指定传染病在传染期内或有关精神病在发病期内的，应暂缓结婚。2025 年修订的婚姻登记条例，材料清单里只有身份证和声明。
+  not_what: 不是领证的必备材料，也不是查一次管一辈子。
+  why_it_matters: 它是自愿的，所以没人提醒你做。查出问题的处理方式，法律写得很具体，但只在你主动去查之后才用得上。
+  applies_to:
+    ages:
+    - 264
+    - 480
+    stages:
+    - building
+    roles:
+    - self
+  related_guides:
+  - marriage-registration-and-checkup
+  related_terms:
+  - marriage-registration-materials
+  sources:
+  - src-maternal-health-law
+  - src-marriage-registration-2025
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - medical
+  - legal
+  review_required:
+  - medical
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: marriage-registration-materials
+  title: 结婚登记材料
+  aliases:
+  - 领证带什么
+  - 结婚要户口本吗
+  - 全国通办
+  summary: 2025 年起，内地居民领证只带身份证和一份签字声明。
+  definition: 2025 年 5 月 10 日起，内地居民结婚登记只需本人居民身份证，以及现场签署的无配偶、无直系血亲和三代以内旁系血亲关系声明。户口簿不再需要，婚姻登记全国通办，登记不收费。
+  not_what: 不是还要回户籍地，也不是必须带户口簿。
+  why_it_matters: 很多人还在按旧规矩准备材料，跑回老家、翻户口本，其实一张身份证就够。
+  applies_to:
+    ages:
+    - 264
+    - 480
+    stages:
+    - building
+    roles:
+    - self
+  related_guides:
+  - marriage-registration-and-checkup
+  - divorce-cooling-off-period
+  related_terms:
+  - premarital-medical-checkup
+  sources:
+  - src-marriage-registration-2025
+  - src-civil-code-full
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: cooling-off-period
+  title: 离婚冷静期
+  aliases:
+  - 三十天冷静期
+  - 离婚两个三十日
+  - 撤回离婚申请
+  summary: 协议离婚中间的两个三十日，少走一步就得重来。
+  definition: 登记机关收到离婚申请之日起三十日内，任何一方可撤回。期满后三十日内，双方须亲自到场申请发证；未申请视为撤回。两个窗口都不含在"提交申请"那一步里，要自己算。
+  not_what: 不是等满三十天自动离婚，也不适用于诉讼离婚。
+  why_it_matters: 第二个三十日没人提醒。一方不去，前面的程序全部作废，只能重新申请。
+  applies_to:
+    ages:
+    - 300
+    - 720
+    stages:
+    - building
+    - midlife
+    roles:
+    - self
+  related_guides:
+  - divorce-cooling-off-period
+  - marriage-registration-and-checkup
+  related_terms:
+  - marriage-registration-materials
+  sources:
+  - src-civil-code-full
+  - src-marriage-registration-2025
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: statutory-inheritance-order
+  title: 法定继承顺序
+  aliases:
+  - 第一顺序继承人
+  - 继承顺序
+  - 谁有权继承
+  summary: 没有遗嘱时，按配偶子女父母、兄弟姐妹祖父母外祖父母的顺序来。
+  definition: 第一顺序是配偶、子女、父母；第二顺序是兄弟姐妹、祖父母、外祖父母。有第一顺序继承人的，第二顺序不继承。子女包括非婚生、养子女和有扶养关系的继子女。尽主要赡养义务的丧偶儿媳女婿也是第一顺序。
+  not_what: 不是独生子女就全归自己，也不是房本写谁就归谁。
+  why_it_matters: 一套夫妻共有的房，先分一半给配偶，剩下的一半才按顺序分。跳过这一步，后面全是错账。
+  applies_to:
+    ages:
+    - 360
+    - 900
+    stages:
+    - building
+    - midlife
+    - retirement
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - inheritance-and-property-transfer
+  - legal-will-and-protection-order
+  related_terms:
+  - non-notarized-inheritance
+  sources:
+  - src-civil-code-full
+  - src-mnr-inheritance-2018
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: non-notarized-inheritance
+  title: 非公证继承
+  aliases:
+  - 继承不公证
+  - 继承过户材料
+  - 继承权公证必须吗
+  summary: 2016 年之后，继承房产不公证也能过户，但材料要凑齐、人要到场。
+  definition: 因继承取得不动产申请登记，可提交死亡证明、遗嘱或全部法定继承人关于分配的协议、亲属关系材料，也可提交公证书或生效法律文书。公证由当事人自行选择。非公证路径通常要求全部继承人共同到场查验。
+  not_what: 不是不用任何证明，也不是登记机构替你查清家底。
+  why_it_matters: 有人不肯到场、有亲属失联，这条路径就走不通。提前知道，才不会白跑几趟。
+  applies_to:
+    ages:
+    - 360
+    - 900
+    stages:
+    - building
+    - midlife
+    - retirement
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - inheritance-and-property-transfer
+  related_terms:
+  - statutory-inheritance-order
+  sources:
+  - src-mnr-inheritance-2018
+  - src-civil-code-full
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: reward-leave
+  title: 奖励假
+  aliases:
+  - 延长产假
+  - 生育奖励假
+  - 产假158天
+  summary: 国家 98 天之外，各省自己加的那段产假。只按 98 天请假，等于白丢一两个月，具体天数要看本省条例。
+  definition: 各省人口与计划生育条例在国家规定产假之外增加的假期。以山东为例，女职工增加六十日，合计 158 天；配偶陪产假不少于十五日；三周岁以下婴幼儿父母每年各不少于十日育儿假。天数各省不同。
+  not_what: 不是全国统一 158 天，也不是单位可以自行决定给不给。
+  why_it_matters: 只按 98 天请假，等于白丢一两个月。要休多少天，得把国家规定和本省条例两笔账加在一起。
+  applies_to:
+    ages:
+    - 264
+    - 540
+    stages:
+    - building
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - maternity-leave-and-allowance
+  - health-pregnancy-checkup-benefits
+  related_terms:
+  - maternity-allowance
+  sources:
+  - src-shandong-population-2025
+  - src-maternity-protection-2012
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  - financial
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: final-award
+  title: 一裁终局
+  aliases:
+  - 终局裁决
+  - 仲裁终局
+  - 小额仲裁终局
+  summary: 部分劳动争议的仲裁裁决作出即生效，用人单位不能再起诉，只能申请撤销。
+  definition: 两类劳动争议的裁决为终局裁决，裁决书自作出之日起生效。一类是钱：追索劳动报酬、工伤医疗费、经济补偿或赔偿金，金额不超过当地月最低工资标准十二个月。另一类是标准：因执行国家劳动标准在工作时间、休息休假、社会保险方面发生的争议。劳动者不服可在收到裁决书十五日内起诉；用人单位不服不能起诉，只能三十日内向中院申请撤销。
+  not_what: 不是"仲裁说了算、法院不管"，也不是所有劳动争议都终局。
+  why_it_matters: 落在终局范围里，单位拖时间的空间被压缩；但劳动者一方若不起诉，裁决就定死了。
+  applies_to:
+    ages:
+    - 216
+    - 708
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+    - self
+  related_guides:
+  - labor-arbitration-and-next-job
+  - work-wage-arrears-help
+  related_terms:
+  - labor-arbitration-limitation
+  sources:
+  - src-labor-dispute-arbitration-2007
+  - src-labor-contract-law-xjbz
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: labor-arbitration-limitation
+  title: 劳动仲裁时效
+  aliases:
+  - 仲裁时效一年
+  - 劳动争议时效
+  - 欠薪时效
+  summary: 一般争议一年，从知道权利被侵害那天算；欠薪在劳动关系存续期间不受这一年限制。
+  definition: 申请劳动仲裁的时效期间为一年，起算点是当事人知道或应当知道权利被侵害之日。时效会中断：向对方主张权利、向有关部门请求救济、对方同意履行，都重新起算；因不可抗力等正当理由不能申请的，中止后继续计算。拖欠劳动报酬在劳动关系存续期间不受一年限制，关系终止的从终止之日起一年内提出。
+  not_what: 不是从离职那天统一起算，也不是过了几年就彻底没救。
+  why_it_matters: 起算点常比当事人以为的早；中间有没有主张过权利，直接决定还能不能立案。
+  applies_to:
+    ages:
+    - 216
+    - 708
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+    - self
+  related_guides:
+  - labor-arbitration-and-next-job
+  - work-wage-arrears-help
+  related_terms:
+  - final-award
+  sources:
+  - src-labor-dispute-arbitration-2007
+  - src-labor-contract-law-xjbz
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: separation-certificate
+  title: 离职证明
+  aliases:
+  - 解除劳动合同证明
+  - 终止劳动合同证明
+  - 离职证明内容
+  summary: 单位必须开，但法定只写四项；写了仲裁、评价之类内容属超范围，可以要求重开。
+  definition: 用人单位在解除或终止劳动合同时出具的证明，法定写明四项：劳动合同期限、解除或者终止日期、工作岗位、在本单位工作年限。内容符合这四项的文书，可认定为解除或终止劳动合同的证明。证明上多出解除原因、绩效评价或争议情况，属超出法定范围，劳动者可提出异议，并依法申请仲裁或起诉。
+  not_what: 不是单位可以自由发挥的评价信，也不是没有它就不能入职。
+  why_it_matters: 下一家的入职材料、社保和档案转移都要它；内容被写脏，等于把上一段争议带到下一段。
+  applies_to:
+    ages:
+    - 216
+    - 708
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+    - self
+  related_guides:
+  - labor-arbitration-and-next-job
+  - work-first-labor-contract
+  - work-separation-certificate
+  related_terms:
+  - final-award
+  sources:
+  - src-labor-contract-implement-2008
+  - src-mohrss-separation-certificate-2022
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: dishonest-debtor
+  title: 失信被执行人
+  aliases:
+  - 失信名单
+  - 老赖名单
+  - 失信联合惩戒对象
+  summary: 有履行能力却拒不履行生效文书，会被纳入名单并统一向社会公布，还会通报给金融机构和行业协会。
+  definition: 被执行人没履行生效文书确定的义务，又符合六种情形之一，法院就应把他纳入失信名单。六种情形是：有履行能力却拒不履行，伪造证据或暴力抗拒执行，隐匿转移财产规避执行，违反财产报告制度，违反限制消费令，无正当理由拒不履行执行和解协议。名单信息进入最高人民法院名单库，统一向社会公布。同时向政府部门、金融监管机构、金融机构和行业协会通报。
+  not_what: 不是"欠钱就上榜"，也不是终身的；履行完毕或纠正后可以删除。
+  why_it_matters: 这是求职和经营中唯一真正公开可查的负面记录，还会影响招投标、融资和资质认定。
+  applies_to:
+    ages:
+    - 216
+    - 1200
+    stages:
+    - early-career
+    - midlife
+    - retirement
+    roles:
+    - self
+    - worker
+  related_guides:
+  - labor-arbitration-and-next-job
+  related_terms:
+  - final-award
+  sources:
+  - src-dishonest-list-2017
+  - src-civil-servant-law-2018
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: cross-province-medical-filing
+  title: 异地就医备案
+  aliases:
+  - 异地备案
+  - 跨省备案
+  - 异地就医登记
+  summary: 跨省看病前先在参保地登记，决定你按哪一档比例结算。长期居住的备案长期有效，临时外出的不少于六个月。
+  definition: 参保人到参保地以外就医前，通过国家医保服务平台 APP、国家异地就医备案小程序、国务院客户端小程序或经办窗口办理的登记手续。分两类。跨省异地长期居住人员包括异地安置退休、异地长期居住、常驻异地工作，备案长期有效。跨省临时外出就医人员包括异地转诊、异地急诊抢救、其他临时外出，备案有效期原则上不少于六个月。备案决定结算时的支付比例档次，不是能否报销的开关。
+  not_what: 不是备案才给报、不备案就不报，也不是一次备案管终身。急诊抢救视同已备案，无需另交材料。
+  why_it_matters: 转诊和急诊抢救的降幅不超过十个百分点，非急诊又未转诊的降幅上限二十个百分点，差别落在账单上。
+  applies_to:
+    ages:
+    - 0
+    - 1440
+    stages:
+    - early-career
+    - midlife
+    - retirement
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - health-cross-province-medical-settlement
+  - health-outpatient-special-disease
+  related_terms:
+  - medical-catalog-and-policy
+  - medical-insurance-filing-commitment
+  sources:
+  - src-cross-province-medical-2022
+  - src-social-insurance-law
+  - src-nhsa-cross-province-settlement-2024
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - medical
+  - financial
+  review_required:
+  - medical
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: medical-catalog-and-policy
+  title: 就医地目录、参保地政策
+  aliases:
+  - 就医地目录参保地政策
+  - 异地结算规则
+  summary: 跨省结算的一句话规则。能报什么看就医地目录，报多少看参保地标准，两边都不由患者自己挑。
+  definition: 跨省异地就医直接结算的支付规则。支付范围按就医地的药品目录、诊疗项目、医用耗材范围执行。起付标准、支付比例、最高支付限额、门诊慢特病病种范围按参保地政策执行。同一个治疗在不同省份可能一个在目录内、一个在目录外，报销比例也随参保地不同。
+  not_what: 不是全国统一目录、统一比例，也不是在哪儿看病就按哪儿报。
+  why_it_matters: 决定同一笔费用在不同组合下差多少，也解释了异地结算金额为什么和本地估算对不上。
+  applies_to:
+    ages:
+    - 0
+    - 1440
+    stages:
+    - early-career
+    - midlife
+    - retirement
+    roles:
+    - self
+    - patient
+  related_guides:
+  - health-cross-province-medical-settlement
+  related_terms:
+  - cross-province-medical-filing
+  sources:
+  - src-cross-province-medical-2022
+  - src-social-insurance-law
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - medical
+  - financial
+  review_required:
+  - medical
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: outpatient-special-disease
+  title: 门诊慢特病
+  aliases:
+  - 慢特病
+  - 慢病卡
+  - 门诊慢性病
+  - 特殊病种
+  summary: 治疗周期长、费用负担重的病，门诊费用按专门待遇报销。要先在参保地认定，跨省结算只覆盖国家统一的十种。
+  definition: 对治疗周期长、对健康损害大、费用负担重的疾病，在门诊治疗时按专门待遇报销的制度。职工医保和居民医保各有病种目录，由统筹地区确定。跨省直接结算自 2024 年 12 月 1 日起统一到十种。前五种是高血压、糖尿病、恶性肿瘤门诊放化疗、尿毒症透析、器官移植术后抗排异治疗。后五种是慢性阻塞性肺疾病、类风湿关节炎、冠心病、病毒性肝炎、强直性脊柱炎。参保人须先在参保地完成待遇认定。
+  not_what: 不是确诊就自动享受，也不是全国一张病种表。跨省直接结算不改变参保地的病种范围。
+  why_it_matters: 慢特病比例通常高于普通门诊，认定与否直接影响长期用药负担。
+  applies_to:
+    ages:
+    - 0
+    - 1440
+    stages:
+    - midlife
+    - senior
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - health-outpatient-special-disease
+  - health-cross-province-medical-settlement
+  related_terms:
+  - medical-catalog-and-policy
+  sources:
+  - src-outpatient-special-disease-2024
+  - src-outpatient-coinsurance-2021
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - medical
+  - financial
+  review_required:
+  - medical
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: medical-account-family-sharing
+  title: 个人账户家庭共济
+  aliases:
+  - 医保共济
+  - 家庭共济
+  - 个账共济
+  - 医保卡给家人用
+  summary: 职工医保个人账户的钱可以给近亲属用，医保凭证不能借给近亲属用。前者是授权支付，后者是冒名就医。
+  definition: 职工医保个人账户资金可用于支付本人及近亲属在定点医疗机构就医的个人负担费用。也可用于在定点零售药店购买药品、医疗器械、医用耗材的个人负担费用，以及近亲属参加居民医保的个人缴费。共济对象 2021 年为配偶、父母、子女，2024 年 8 月扩至兄弟姐妹、祖父母、外祖父母、孙子女、外孙子女。共济须先办绑定，结算时仍使用就诊人本人的医保凭证。
+  not_what: 不是把卡借给家人刷。出借凭证属于将本人医疗保障凭证交由他人冒名使用，与共济是两件事。
+  why_it_matters: 把资金共济和凭证冒用混为一谈，轻则结算失败，重则被暂停联网结算三至十二个月。
+  applies_to:
+    ages:
+    - 192
+    - 1440
+    stages:
+    - early-career
+    - midlife
+    - retirement
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - money-medical-account-family-sharing
+  related_terms:
+  - medical-voucher-misuse
+  sources:
+  - src-outpatient-coinsurance-2021
+  - src-medical-insurance-longterm-2024
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - medical
+  - financial
+  review_required:
+  - medical
+  - financial
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: medical-voucher-misuse
+  title: 医保凭证冒名使用
+  aliases:
+  - 冒名就医
+  - 借卡看病
+  - 出借医保卡
+  - 冒用医保凭证
+  summary: 拿别人的医保卡或医保码去看病，不是借用，是欺诈骗保。可被暂停联网结算三至十二个月，并处罚款。
+  definition: 参保人员将本人医疗保障凭证交由他人冒名使用，或使用他人凭证冒名就医购药的行为。按《医疗保障基金使用监督管理条例》第四十一条，责令改正、造成基金损失责令退回，属参保人员的暂停医疗费用联网结算三个月至十二个月。以骗取基金为目的，或使用他人凭证冒名就医购药的，另处骗取金额二倍以上五倍以下罚款。
+  not_what: 不是家里人互相用一下没关系，也不是卡里有钱就能替别人付。
+  why_it_matters: 这是钱可共济、卡不可共用的法定界线，也是家庭带老人小孩就医时最容易踩的一条。
+  applies_to:
+    ages:
+    - 192
+    - 1440
+    stages:
+    - early-career
+    - midlife
+    - retirement
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - money-medical-account-family-sharing
+  related_terms:
+  - medical-account-family-sharing
+  sources:
+  - src-medical-fund-regulation-2021
+  - src-nhsa-card-lending-case-2024
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - medical
+  review_required:
+  - legal
+  - medical
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: benefit-waiting-period
+  title: 待遇等待期
+  aliases:
+  - 医保等待期
+  - 固定等待期
+  - 变动等待期
+  - 等待期
+  summary: 参保缴费后要等一段时间才能报销，等待期内的费用自付。居民医保固定三个月，断保越久等得越久。
+  definition: 居民医保参保人未在集中参保期参保或未连续参保时，参保缴费后需经过的一段时间，期内医疗费用医保不予报销。结构是固定待遇等待期三个月，加上按断保年数计算的变动待遇等待期，每多断保一年增加一个月。变动部分可通过多缴费修复，每多缴一年减少一个月；固定三个月不可修复。连续断缴四年及以上的，修复后两项之和原则上不少于六个月。自 2025 年起执行。
+  not_what: 不是缴费次日生效，也不是所有险种通用。职工医保断缴另按统筹地区规定处理。
+  why_it_matters: 决定生病后补缴还来不来得及，也决定换工作和空档期怎么安排就医。
+  applies_to:
+    ages:
+    - 0
+    - 1440
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - self
+    - parent
+  related_guides:
+  - money-medical-insurance-gap-waiting-period
+  related_terms:
+  - continuous-insurance-incentive
+  sources:
+  - src-medical-insurance-longterm-2024
+  - src-social-insurance-law
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - medical
+  - financial
+  review_required:
+  - medical
+  - financial
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: continuous-insurance-incentive
+  title: 连续参保激励
+  aliases:
+  - 连续参保奖励
+  - 零报销激励
+  - 大病保险限额激励
+  summary: 连续缴居民医保满四年，之后每多一年就提高大病保险限额。当年没报销，次年也提高。断保后年数重算。
+  definition: 对居民医保连续参保人员和零报销人员的待遇激励。连续参保满四年后，每连续参保一年可提高大病保险最高支付限额。当年基金零报销的，次年可提高。两项每次提高原则上不低于一千元，累计不超过所在统筹地区大病保险原封顶线的百分之二十。断保后再参保，连续参保年数重新计算。使用奖励额度后，零报销激励额度清零。
+  not_what: 不是现金返还，也不是提高报销比例。提高的是大病保险的最高支付限额。
+  why_it_matters: 断保的代价不止等待期，还包括已积累的激励额度清零。
+  applies_to:
+    ages:
+    - 0
+    - 1440
+    stages:
+    - early-career
+    - midlife
+    - retirement
+    roles:
+    - self
+    - parent
+  related_guides:
+  - money-medical-insurance-gap-waiting-period
+  related_terms:
+  - benefit-waiting-period
+  sources:
+  - src-medical-insurance-longterm-2024
+  - src-social-insurance-law
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - medical
+  - financial
+  review_required:
+  - medical
+  - financial
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: occupational-disease-diagnosis
+  title: 职业病诊断
+  aliases:
+  - 职业病诊断证明书
+  - 职业病诊断机构
+  summary: 由备案机构按目录和诊断标准作出的医学结论，是工伤认定的前提，本身不等于待遇凭证。
+  definition: 劳动者怀疑自己得了法定职业病，到备案开展这项业务的医疗卫生机构做诊断。机构按《职业病分类和目录》和国家职业病诊断标准，结合职业史、危害接触史、工作场所检测结果、临床表现和辅助检查作出结论。诊断证明书由取得诊断资格的医师签署、机构审核盖章。它只解决"是不是职业病"，不解决赔多少。
+  not_what: 不是工伤认定，不是劳动能力鉴定，也不是单位点头才生效的证明。
+  why_it_matters: 没有诊断结论，后面的工伤认定和职业病待遇都无从谈起。举证不利后果主要由单位承担，走这一步没有想象中难。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+    - patient
+  related_guides:
+  - health-occupational-disease-diagnosis
+  - work-injury-recognition
+  related_terms:
+  - occupational-disease-appraisal
+  sources:
+  - src-occupational-disease-law-2018
+  - src-occupational-disease-diagnosis-2021
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - medical
+  review_required:
+  - legal
+  - medical
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: occupational-disease-appraisal
+  title: 职业病诊断鉴定
+  aliases:
+  - 职业病鉴定
+  - 职业病再鉴定
+  - 两级鉴定
+  summary: 对诊断结论不服时的两级救济程序，市级首次鉴定、省级再鉴定，省级那一次是终局。
+  definition: 拿到职业病诊断证明书后不服，三十日内向诊断机构所在地设区的市卫健部门申请首次鉴定。对市级结论还不服，十五日内向省级卫健部门申请再鉴定。两级就结束，省级鉴定是最终鉴定。鉴定由专家库随机抽取的专家组成鉴定委员会作出，办事机构受理后四十日内出鉴定书。它不是在法院打官司，也不是换一家医院重新诊断。
+  not_what: 不是行政诉讼，不是换医院重诊，也不是可以无限往上申诉。
+  why_it_matters: 只有两级，窗口期只有三十日和十五日。算错天数，救济的门就关了。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+    - patient
+  related_guides:
+  - health-occupational-disease-diagnosis
+  related_terms:
+  - occupational-disease-diagnosis
+  sources:
+  - src-occupational-disease-diagnosis-2021
+  - src-occupational-disease-law-2018
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - medical
+  review_required:
+  - legal
+  - medical
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: deemed-contribution-years
+  title: 视同缴费年限
+  aliases:
+  - 视同缴费
+  - 视同缴费年限认定
+  summary: 医保制度建立前符合国家规定的连续工龄，按已缴医保处理，但要档案能证明。
+  definition: 职工医保制度建立之前，你在国有单位、机关事业单位的连续工龄，或者军龄、上山下乡等符合国家规定的工作年限，退休算医保年限时按已缴费处理。它和实际缴费年限相加，构成累计缴费年限。认定靠档案：招工表、转正定级表、调动文件、退役证明。档案缺页，这一段就认不上。
+  not_what: 不是所有工龄都算，不是自己写份说明就能认，也不等于当年真的缴过费。
+  why_it_matters: 退休时差的几年，常常就缺在这一段。退休前不调档案，到窗口才发现少算五年。
+  applies_to:
+    ages:
+    - 480
+    - 900
+    stages:
+    - midlife
+    - retirement
+    roles:
+    - self
+    - worker
+  related_guides:
+  - money-medical-insurance-retirement-years
+  - retirement-filing
+  related_terms:
+  - local-actual-contribution-years
+  - medical-insurance-retirement
+  sources:
+  - src-hebei-medical-retirement-2025
+  - src-hunan-medical-retirement-2025
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  - legal
+  review_required:
+  - financial
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: local-actual-contribution-years
+  title: 本地实际缴费年限
+  aliases:
+  - 本统筹区实际缴费年限
+  - 本省实际缴费年限
+  summary: 在退休地实际缴职工医保的年限，和累计缴费年限是两个门槛，必须同时满足。
+  definition: 在退休地也就是统筹区实际缴纳职工医保费的年限，与累计缴费年限并列成为第二道门槛。河北要求在本统筹区实际缴满十年。湖南要求本省实际缴费不低于十年，并从2023年起每年加一年，2028年提到十五年。在外地缴了很多年，累计数够了，本地实际不够，照样办不了退休医保。
+  not_what: 不是累计年限，不是外地缴费直接顶过来，也不是缴够就自动认定。
+  why_it_matters: 这一条最容易被忽略，跨省流动就业的人最容易卡在这里。
+  applies_to:
+    ages:
+    - 480
+    - 900
+    stages:
+    - midlife
+    - retirement
+    roles:
+    - self
+    - worker
+  related_guides:
+  - money-medical-insurance-retirement-years
+  - social-insurance-transfer
+  related_terms:
+  - deemed-contribution-years
+  - medical-insurance-retirement
+  sources:
+  - src-hebei-medical-retirement-2025
+  - src-hunan-medical-retirement-2025
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  - legal
+  review_required:
+  - financial
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: medical-insurance-retirement
+  title: 职工医保退休待遇
+  aliases:
+  - 医保退休
+  - 医保退休待遇确认
+  - 在职转退休
+  summary: 达到退休年龄并缴够规定年限后，不再缴费、终身享受职工医保待遇的状态，要单独办确认手续。
+  definition: 职工到了法定退休年龄，累计缴费年限和本地实际缴费年限都够了，办理在职转退休确认后，退休后不再缴职工医保费，继续享受职工医保待遇。湖南把条件写成四条：达到退休年龄或领取基本养老金、达到本省最低实际缴费年限、达到累计缴费年限、办理在职转退休确认。四条缺一条，待遇就转不过去。
+  not_what: 不是养老退休自动带来的，不是缴够十五年就行，也不是居民医保能享有的状态。
+  why_it_matters: 很多人办完养老退休就以为结束了，医保没转，报销比例和缴费都还按在职处理。
+  applies_to:
+    ages:
+    - 540
+    - 900
+    stages:
+    - retirement
+    roles:
+    - self
+  related_guides:
+  - money-medical-insurance-retirement-years
+  - retirement-filing
+  related_terms:
+  - deemed-contribution-years
+  - local-actual-contribution-years
+  sources:
+  - src-social-insurance-law
+  - src-hunan-medical-retirement-2025
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  - legal
+  review_required:
+  - financial
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: customized-commercial-medical-insurance
+  title: 城市定制型商业医疗保险
+  aliases:
+  - 惠民保
+  - 普惠健康保
+  - 补充医疗险
+  summary: 地方指导、保险公司承保的一年期商业医疗险，通常要求先参加当地基本医保，不保证续保。
+  definition: 由地方政府部门指导、保险公司承保的城市定制型商业医疗保险，一年一保，保费低、保额高，一般要求投保人已参加当地基本医保。它不是基本医保，也不是财政兜底。监管要求按商业健康保险经营规律运作，条款必须写"不保证续保"，不得使用"自动续保""承诺续保"这类表述。赔付时先扣免赔额，再按比例给付。
+  not_what: 不是第二份医保，不是政府发的福利，不保证续保，同一笔费用不能重复赔。
+  why_it_matters: 一百多块的保费对应的是上万元免赔额。把它当医保用，理赔时就会觉得被骗。
+  applies_to:
+    ages:
+    - 264
+    - 960
+    stages:
+    - early-career
+    - midlife
+    - retirement
+    roles:
+    - consumer
+    - self
+  related_guides:
+  - money-huiminbao-boundary
+  - money-medical-insurance-gap-waiting-period
+  related_terms:
+  - deductible
+  sources:
+  - src-cbirc-customized-medical-insurance-2020
+  - src-cbirc-short-term-health-insurance-2021
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: deductible
+  title: 免赔额
+  aliases:
+  - 起付线
+  - 免赔金额
+  summary: 保险公司开始赔钱之前，要由被保险人自己先承担的那部分费用，决定这份保险什么时候才有用。
+  definition: 保险公司开始赔付之前，由被保险人自己先承担的那部分医疗费用。惠民保一类产品的免赔额常见一万元以上，而且分责任设置：医保内责任一个数，医保外责任另一个数，既往症人群往往更高。超过免赔额的部分才按给付比例报销。所以"保额三百万"和"能赔多少"是两件事。
+  not_what: 不是保费，不是每年攒着能累计使用，也不是所有责任共用一个数。
+  why_it_matters: 先看免赔额，再看保额。顺序反了，就会为一份大概率用不上的保险反复纠结。
+  applies_to:
+    ages:
+    - 264
+    - 960
+    stages:
+    - early-career
+    - midlife
+    - retirement
+    roles:
+    - consumer
+    - self
+  related_guides:
+  - money-huiminbao-boundary
+  related_terms:
+  - customized-commercial-medical-insurance
+  sources:
+  - src-beijing-puhui-plan-2027
+  - src-cbirc-short-term-health-insurance-2021
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: eldercare-leave
+  title: 护理假
+  aliases:
+  - 独生子女护理假
+  - 陪护假
+  - 老人住院护理假
+  summary: 父母满六十岁且患病住院时子女可请的带薪假，写在各省条例里，天数各地差一倍。
+  definition: 独生子女父母年满六十周岁后患病住院期间，子女向单位申请的带薪假期。它由各省人口与计划生育条例设定，国家层面没有统一天数。山东给独生子女每年累计十日、非独生子女七日。河南给独生子女每年累计不超过二十日。假期期间视为出勤、工资照发，不含法定节假日和休息日，一般不结转到下一年。
+  not_what: 不是全国统一假期，不是长期卧床就能请，也不是年休假的一种。
+  why_it_matters: 天数能差一倍，条件只认住院。对象和条件搞错，申请会被直接退回。
+  applies_to:
+    ages:
+    - 360
+    - 720
+    stages:
+    - building
+    - midlife
+    roles:
+    - worker
+    - caregiver
+  related_guides:
+  - work-eldercare-leave
+  - maternity-leave-and-allowance
+  related_terms:
+  - elderly-support-obligation
+  sources:
+  - src-shandong-eldercare-leave-2026
+  - src-henan-population-regulation-2021
+  - src-linyi-leave-faq-2022
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  - financial
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: elderly-support-obligation
+  title: 赡养义务
+  aliases:
+  - 赡养人义务
+  - 探望义务
+  summary: 子女对老人经济供养、生活照料、精神慰藉三项义务，分开居住的还要经常看望问候。
+  definition: 赡养人对老年人承担三项义务：经济上供养、生活上照料、精神上慰藉。老人患病的，要使其及时得到治疗和护理；生活不能自理的，要承担照料责任，实在不能亲自照料的，可以按老人意愿委托他人或养老机构。与老人分开居住的，要经常看望或者问候。这是护理假、探亲假这些假期背后的法定义务。
+  not_what: 不是给钱就完事，不是只对儿子要求，也不因老人再婚而消除。
+  why_it_matters: 假是地方给的，义务是法律定的。先认义务，再谈假期，跟单位沟通时立场才稳。
+  applies_to:
+    ages:
+    - 360
+    - 900
+    stages:
+    - building
+    - midlife
+    - retirement
+    roles:
+    - caregiver
+    - self
+  related_guides:
+  - work-eldercare-leave
+  - legal-will-and-protection-order
+  related_terms:
+  - eldercare-leave
+  sources:
+  - src-elderly-rights-law-2012
+  - src-civil-code-full
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-14
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-14
+  review_due: 2027-06-14
+  status: draft
+- id: non-compete-agreement
+  title: 竞业限制
+  aliases:
+  - 竞业协议
+  - 竞业限制条款
+  - 竞业补偿
+  summary: 离职后一段时间不能去同行上班的约定，只对高管、高级技术人员和其他负保密义务的人生效，期限不超过两年，单位要按月给补偿。
+  definition: 用人单位与高管、高级技术人员和其他负有保密义务的人员约定：离职后的一段时间里，不能去有竞争关系的单位做同类业务，也不能自己开业做同类业务。这段时间从离职后起算，最长两年。单位要在这段时间里按月给经济补偿，劳动者违约要按约定付违约金。
+  not_what: 不是全员都要签，不是保密义务的同义词，也不是单位不给钱就自动失效的纸。
+  why_it_matters: 很多人听到“竞业”就以为不能换工作。先看自己是不是三类人、期限有没有超两年、补偿有没有按月给，才知道这份协议能不能约束你。
+  applies_to:
+    ages:
+    - 252
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+    - self
+  related_guides:
+  - work-non-compete-agreement
+  - work-probation-and-social-insurance
+  related_terms:
+  - labor-dispute-arbitration
+  sources:
+  - src-labor-contract-law-xjbz
+  - src-labor-dispute-interpretation-2021
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-15
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  - financial
+  last_verified: 2026-12-15
+  review_due: 2027-06-15
+  status: draft
+- id: social-insurance-agency
+  title: 社保挂靠代缴
+  aliases:
+  - 挂靠代缴
+  - 社保代缴
+  - 挂靠公司交社保
+  summary: 没有真实劳动关系，找一家公司挂个名替你缴社保。这种操作以虚构用工为前提，查实后缴费记录会被清退，还可能被罚款。
+  definition: 指个人与某家公司没有实际用工，却由该公司以职工名义代为缴纳社保，并收取服务费。合法参保有两种：有单位的由单位缴；无雇工的个体工商户、非全日制从业人员和其他灵活就业人员，可以个人身份参加基本养老和职工基本医疗保险。补缴只认有真实劳动关系期间应缴未缴的时段。
+  not_what: 不是“自由职业者的正规渠道”，也不是把断缴年限买回来的捷径。
+  why_it_matters: 挂靠代缴的钱往往一次性交出去很多，对方跑路就两头落空；即便办成了，查实也属骗保，记录清退还要退回款项。
+  applies_to:
+    ages:
+    - 216
+    - 780
+    stages:
+    - early-career
+    - building
+    - midlife
+    - retirement
+    roles:
+    - worker
+    - self
+  related_guides:
+  - social-insurance-agency-scam
+  - social-insurance-transfer
+  related_terms: []
+  sources:
+  - src-social-insurance-law
+  - src-cctv-social-insurance-scam-2025
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-15
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  - financial
+  last_verified: 2026-12-15
+  review_due: 2027-06-15
+  status: draft
+- id: severance-compensation
+  title: 经济补偿
+  aliases:
+  - 经济补偿金
+  - 辞退补偿
+  - N 补偿
+  summary: 劳动合同解除或终止时，单位按工作年限给劳动者的补偿，常被叫作 N。
+  definition: 用人单位在法定情形下解除或者终止劳动合同时，按劳动者在本单位工作的年限支付的经济补偿。每满一年支付一个月工资；六个月以上不满一年按一年算；不满六个月支付半个月工资。月工资按解除前十二个月平均应得工资计算。
+  not_what: 不是被辞退就一定有，也不是按基本工资算的一笔固定钱。
+  why_it_matters: 很多人把经济补偿当成年终奖式的合计，其实年限、工资口径、封顶规则各在不同条里，算错一笔就少拿一笔。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+    - self
+  related_guides:
+  - work-dismissal-compensation
+  - work-separation-certificate
+  related_terms:
+  - separation-certificate
+  sources:
+  - src-labor-contract-law-xjbz
+  - src-labor-contract-implement-2008
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-15
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  - financial
+  last_verified: 2026-12-15
+  review_due: 2027-06-15
+  status: draft
+- id: unlawful-dismissal-damages
+  title: 违法解除赔偿金
+  aliases:
+  - 2N
+  - 违法辞退赔偿金
+  - 赔偿金
+  summary: 单位违法解除或终止劳动合同时，按经济补偿标准二倍支付的赔偿金。
+  definition: 用人单位违反劳动合同法解除或者终止劳动合同的，按第四十七条经济补偿标准的二倍向劳动者支付赔偿金。赔偿金计算年限自用工之日起计算，支付赔偿金后不再支付经济补偿。劳动者也可以要求继续履行合同。
+  not_what: 不是经济补偿再加一倍，也不是工资以外都能叠加的一笔钱。
+  why_it_matters: 公司说“赔你 2N”时，很多人不知道 N 已含在内，还想要 N+2N；也有人被违法辞退后只拿了半个月。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+    - self
+  related_guides:
+  - work-dismissal-compensation
+  related_terms:
+  - severance-compensation
+  sources:
+  - src-labor-contract-law-xjbz
+  - src-labor-contract-implement-2008
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-15
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  - financial
+  last_verified: 2026-12-15
+  review_due: 2027-06-15
+  status: draft
+- id: labor-capacity-appraisal
+  title: 劳动能力鉴定
+  aliases:
+  - 工伤伤残鉴定
+  - 伤残等级鉴定
+  summary: 工伤后，伤情相对稳定、存在残疾影响劳动能力时，由市级劳动能力鉴定委员会做的等级鉴定。
+  definition: 对工伤职工劳动功能障碍程度和生活自理障碍程度的等级鉴定。劳动功能障碍分十个伤残等级，一级最重、十级最轻；生活自理障碍分三个等级。由用人单位、工伤职工或者其近亲属向设区的市级劳动能力鉴定委员会申请。对市级结论不服，可在 15 日内向省级委员会申请再次鉴定。
+  not_what: 不是医院自己出的诊断，也不是完全治好以后才做。
+  why_it_matters: 伤残等级直接决定一次性伤残补助金、伤残津贴和后续补助的数额，评不上或评级错了，后面每一步都跟着少钱。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+    - self
+  related_guides:
+  - work-injury-disability-benefits
+  - work-injury-recognition
+  related_terms:
+  - work-injury-application-deadline
+  sources:
+  - src-work-injury-2010
+  - src-social-insurance-law
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-15
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - medical
+  review_required:
+  - legal
+  - medical
+  last_verified: 2026-12-15
+  review_due: 2027-06-15
+  status: draft
+- id: credit-report
+  title: 个人信用报告
+  aliases:
+  - 征信报告
+  - 征信记录
+  - 不良征信
+  summary: 征信机构采集的信贷、担保、行政处罚、法院判决等记录的汇总，俗称征信。
+  definition: 征信机构对个人信用信息进行采集、整理、保存、加工后，向信息使用者提供的信用状况报告。不良信息保存期限自不良行为或者事件终止之日起为 5 年，超过 5 年应当删除。信息主体每年有两次免费获取本人信用报告的机会。
+  not_what: 不是法院的失信被执行人名单，也不是花钱就能删掉修改的东西。
+  why_it_matters: 贷款、买房、求职背调都会看它；有人拿“征信修复”当生意，专骗焦虑的人。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - self
+  related_guides:
+  - credit-report-and-repair
+  related_terms:
+  - dishonest-debtor
+  sources:
+  - src-credit-reporting-regulation-2013
+  - src-spp-credit-repair-2023
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-15
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  - financial
+  last_verified: 2026-12-15
+  review_due: 2027-06-15
+  status: draft
+- id: housing-fund-loan
+  title: 公积金贷款
+  aliases:
+  - 公积金房贷
+  - 公积金贷款额度
+  - 公积金贷款利率
+  summary: 缴存职工购买、建造、翻建、大修自住住房时申请的专项贷款。额度看缴存年限、最高限额、首付和还款能力，利率由国务院决定。
+  definition: 缴存住房公积金的职工在购买、建造、翻建、大修自住住房时，可以向住房公积金管理中心申请贷款。中心应自受理之日起 10 日内作出准予或不准的决定。申请人应提供担保，贷款风险由中心承担。利率由国务院决定，贷款条件和额度按缴存地规定执行。
+  not_what: 不是账户余额乘一个倍数，也不是全国统一一个额度。
+  why_it_matters: 同样缴了多年，有人贷到上限，有人被缴存年限和还款能力卡住，差别都在细则里。
+  applies_to:
+    ages:
+    - 264
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+    - self
+  related_guides:
+  - housing-fund-loan-and-offset
+  - housing-fund
+  related_terms:
+  - housing-fund-offset
+  - housing-fund-withdrawal
+  sources:
+  - src-housing-fund-2026
+  - src-beijing-housing-fund-policy-2026
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  - legal
+  review_required:
+  - financial
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: housing-fund-offset
+  title: 公积金冲还贷
+  aliases:
+  - 冲还贷
+  - 公积金对冲
+  - 月冲
+  - 年冲
+  summary: 用公积金账户余额直接偿还公积金贷款的业务。北京的冲抵日是每年 1 月和 7 月的合同约定还款日，签约后原有购房、租房提取自动终止。
+  definition: 借款人申请用本人及共同借款人的住房公积金账户资金直接偿还住房公积金个人住房贷款。北京规定冲抵日为每年 1 月和 7 月合同约定还款日，先从主借款人账户冲抵，再冲共同借款人账户。账户内保留 10 元，余额不足约定还款额时冲抵失败，改从预留还款账户扣划。组合贷款只冲公积金贷款部分。
+  not_what: 不是每月自动用公积金余额扣月供，也不是商贷部分也能冲。
+  why_it_matters: 办对冲要先停掉原有提取，余额不足还会扣到还款卡上。
+  applies_to:
+    ages:
+    - 264
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+    - self
+  related_guides:
+  - housing-fund-loan-and-offset
+  related_terms:
+  - housing-fund-loan
+  - housing-fund-withdrawal
+  sources:
+  - src-beijing-housing-fund-offset-2020
+  - src-housing-fund-2026
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: premarital-property
+  title: 婚前财产
+  aliases:
+  - 婚前房产
+  - 婚前个人财产
+  summary: 一方在结婚登记前取得的财产。婚前财产属个人财产，不因婚姻关系延续而自动转化为夫妻共同财产，另有约定除外。
+  definition: 民法典将一方的婚前财产列为夫妻一方的个人财产。婚前财产不因婚姻关系的延续而转化为夫妻共同财产，但当事人另有约定的除外。婚前个人财产在婚后产生的收益，除孳息和自然增值外，应认定为夫妻共同财产。
+  not_what: 不是结婚满几年就自动变共同财产，也不是婚后一定还归个人。
+  why_it_matters: 离婚分割、加名、共同还贷都绕不开这条线，提前立书面约定比事后争论有用。
+  applies_to:
+    ages:
+    - 264
+    - 720
+    stages:
+    - building
+    - midlife
+    roles:
+    - self
+  related_guides:
+  - premarital-property-and-name-addition
+  related_terms:
+  - name-addition
+  - bride-price
+  sources:
+  - src-civil-code-full
+  - src-marriage-family-interp1-2020
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: name-addition
+  title: 房产加名
+  aliases:
+  - 加名
+  - 婚前房加名
+  - 婚内加名
+  summary: 把配偶名字加到房产证上。属于对个人财产的处分；已登记的离婚时按共同财产分割，但未必一人一半。
+  definition: 婚前或婚内将一方所有的房屋转移登记至另一方或者双方名下。登记前赠与方可撤销赠与。已登记的，婚姻关系存续较短且给予方无重大过错的，法院可判归给予方并确定补偿。婚姻关系存续期间夫妻之间变更权属免征契税。
+  not_what: 不是加了名就一人一半，也不是登记后想撤就撤。
+  why_it_matters: 加名是财产处分，不是感情表态；结婚八年转化、加名平分都是旧说法。
+  applies_to:
+    ages:
+    - 264
+    - 720
+    stages:
+    - building
+    - midlife
+    roles:
+    - self
+  related_guides:
+  - premarital-property-and-name-addition
+  related_terms:
+  - premarital-property
+  - bride-price
+  sources:
+  - src-marriage-family-interp2-2025
+  - src-spc-marriage-family-cases-2025
+  - src-deed-tax-law-2020
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: bride-price
+  title: 彩礼
+  aliases:
+  - 彩礼返还
+  - 婚约财产
+  - 退彩礼
+  summary: 以结婚为目的按习俗给付的财物。没领证不一定全退，领了证也不一定不退，关键看共同生活、孕育、双方过错和彩礼实际使用。
+  definition: 以婚姻为目的、依据习俗给付的彩礼，因返还发生纠纷的适用 2024 年 2 月 1 日起施行的司法解释。节日、生日等时点给付的价值不大的礼物礼金，以及日常消费性支出，不属于彩礼。已登记且共同生活的，离婚时一般不支持返还；共同生活时间较短且彩礼数额过高的，可以判返部分。未登记但已共同生活的，由法院综合确定是否返还及比例。
+  not_what: 不是没过门就全额退，也不是领了证就一笔勾销。
+  why_it_matters: 彩礼纠纷里最伤人的是该退多少没依据，司法解释给的是考量因素，不是统一比例。
+  applies_to:
+    ages:
+    - 264
+    - 720
+    stages:
+    - building
+    - midlife
+    roles:
+    - self
+  related_guides:
+  - bride-price-return
+  related_terms:
+  - premarital-property
+  - name-addition
+  sources:
+  - src-bride-price-interpretation-2024
+  - src-marriage-family-interp1-2020
+  - src-civil-code-full
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: flexible-employment-pension
+  title: 灵活就业人员参保
+  aliases:
+  - 灵活就业参保
+  - 灵活就业社保
+  - 自己交社保
+  summary: 无雇工个体工商户、非全日制从业人员和其他灵活就业人员可以个人身份参加职工基本养老保险和职工基本医疗保险。
+  definition: 灵活就业人员可以参加企业职工基本养老保险，由个人缴费。养老保险缴费比例为 20%，其中 8% 记入个人账户，其余进入统筹基金。缴费基数可在本省全口径城镇单位就业人员平均工资的 60% 至 300% 之间选择。退休后按企业职工基本养老金计发办法计发。
+  not_what: 不是挂靠公司交，也不是交的钱都进个人账户。
+  why_it_matters: 收入不固定的人最需要算清这笔账，交多少、进哪里、要交多少年。
+  applies_to:
+    ages:
+    - 264
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - flexible-employment-social-insurance
+  - social-insurance-transfer
+  related_terms:
+  - flexible-employment-subsidy
+  - occupational-injury-protection
+  sources:
+  - src-social-insurance-law
+  - src-state-council-pension-2005-38
+  - src-state-council-reduce-contribution-2019
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: flexible-employment-subsidy
+  title: 灵活就业社保补贴
+  aliases:
+  - 灵活就业补贴
+  - 4050补贴
+  - 社保补贴
+  summary: 给就业困难人员和离校 2 年内未就业高校毕业生的社保缴费补贴。先缴后补，标准不超过实际缴费的 2/3。
+  definition: 就业补助资金对灵活就业后缴纳社会保险费的就业困难人员和离校 2 年内未就业高校毕业生给予社会保险补贴。补贴标准不超过其实际缴费的 2/3，实行先缴后补。就业困难人员补贴期限最长 3 年，距法定退休年龄不足 5 年的可延长至退休、最长 5 年；高校毕业生最长 2 年。
+  not_what: 不是只要自己交了社保就能领，也不是自动到账。
+  why_it_matters: 钱进了社保再补回一部分，对收入不稳定的人是实打实的减负，但资格要先认定。
+  applies_to:
+    ages:
+    - 264
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - flexible-employment-social-insurance
+  related_terms:
+  - flexible-employment-pension
+  - occupational-injury-protection
+  sources:
+  - src-mof-employment-subsidy-2026
+  - src-yancheng-flexible-employment-2026
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: occupational-injury-protection
+  title: 新就业形态职业伤害保障
+  aliases:
+  - 职业伤害保障
+  - 平台骑手工伤
+  - 新就业形态工伤
+  summary: 针对平台骑手、网约车司机等新就业形态人员的职业伤害保障试点，按单参保，不完全等同工伤保险。
+  definition: 新就业形态就业人员职业伤害保障试点自 2022 年 7 月 1 日启动，首批覆盖北京、上海、江苏、广东、海南、重庆、四川 7 个省市。试点涵盖出行、外卖、即时配送和同城货运 4 个行业。参保人数已超过 1000 万人，下一步从扩省份、增企业、拓行业扩围。
+  not_what: 不是传统工伤保险，也不是所有城市和平台都已覆盖。
+  why_it_matters: 跑单的人出了事故，先要弄清自己有没有被试点覆盖，才能找对赔付口径。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - worker
+    - self
+  related_guides:
+  - flexible-employment-social-insurance
+  related_terms:
+  - flexible-employment-pension
+  - work-injury-application-deadline
+  sources:
+  - src-mohrss-flexible-employment-2025
+  - src-delayed-retirement-decision-2024
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: job-transfer
+  title: 调岗
+  aliases:
+  - 调整工作岗位
+  - 单方调岗
+  - 岗位调整
+  summary: 用人单位调整劳动者工作岗位，属于变更劳动合同内容。要协商一致并写书面，合理调岗在司法实践中也可能被支持。
+  definition: 把劳动者从原岗位调到另一岗位，涉及工作内容与工作地点的变化。按劳动合同法，变更劳动合同约定的内容要双方协商一致，并采用书面形式。单位因经营需要作出的合理调岗，实践中也可能被认定有效；合理性要看经营必要性、目的正当性、新岗位能否胜任、待遇有无不利变更。
+  not_what: 不是公司发一纸通知就生效，也不是只有降薪的调动才算变更。
+  why_it_matters: 很多人把调岗当公司自治，其实它动的是合同条款；调岗又降薪时，两项要分开谈。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+  related_guides:
+  - work-transfer-and-pay-cut
+  - maternity-protection-and-dismissal
+  related_terms:
+  - forced-resignation
+  - severance-compensation
+  sources:
+  - src-labor-contract-law-xjbz
+  - src-chinajob-labor-change-cases-2021
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: forced-resignation
+  title: 被迫解除劳动合同
+  aliases:
+  - 被迫离职
+  - 被迫辞职
+  - 劳动者被迫解除
+  summary: 因单位违法或违约，劳动者据此提出解除并主张经济补偿的路径。理由是哪一条，决定后面拿不拿得到补偿。
+  definition: 单位未按约定提供劳动保护或劳动条件、未及时足额支付劳动报酬、未依法缴纳社保等情形下，劳动者可以解除劳动合同并请求经济补偿。若单位以暴力威胁手段强迫劳动、克扣或无故拖欠工资，迫使劳动者提出解除，还要支付劳动报酬和经济补偿，并可支付赔偿金。
+  not_what: 不是一句我不干了就算被迫解除，也不是先递辞职信再补一个理由。
+  why_it_matters: 解除理由写错，后面很难挽回；同样是走人，写对理由才有经济补偿。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+  related_guides:
+  - work-transfer-and-pay-cut
+  - work-dismissal-compensation
+  related_terms:
+  - severance-compensation
+  - job-transfer
+  sources:
+  - src-labor-contract-law-xjbz
+  - src-labor-dispute-interpretation-2021
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: three-periods
+  title: 三期
+  aliases:
+  - 三期女职工
+  - 孕期产期哺乳期
+  - 三期保护
+  summary: 女职工孕期、产期、哺乳期的合称，法律给予特别劳动保护。它挡的是特定解除理由，不是全部解除理由。
+  definition: 孕期指自怀孕至分娩，产期指产假期间，哺乳期指婴儿未满一周岁。三期内单位不得因结婚、怀孕、产假、哺乳降低工资福利、辞退或单方解除劳动合同，也不得依第四十条、第四十一条解除；合同期满要续延至相应情形消失。孕期不能适应原劳动的，要依医疗机构证明减轻劳动量或另安排岗位。
+  not_what: 不是三期期间绝对不能解除，严重违纪等第三十九条情形仍可解除。
+  why_it_matters: 有人以为三期是免死金牌，也有人不知道它挡的是哪两条，结果该留的证据没留。
+  applies_to:
+    ages:
+    - 216
+    - 540
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - worker
+    - self
+  related_guides:
+  - maternity-protection-and-dismissal
+  - maternity-leave-and-allowance
+  related_terms:
+  - maternity-allowance
+  - reinstatement
+  sources:
+  - src-women-rights-law-2022
+  - src-maternity-protection-2012
+  - src-labor-contract-law-xjbz
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: reinstatement
+  title: 继续履行劳动合同
+  aliases:
+  - 继续履行
+  - 恢复劳动关系
+  summary: 单位违法解除后，劳动者要求恢复劳动关系的一种救济，与拿赔偿金二选一。
+  definition: 用人单位违反规定解除或终止劳动合同，劳动者要求继续履行的，单位应当继续履行；劳动者不要求，或合同已经不能继续履行的，按经济补偿标准的二倍支付赔偿金。选择继续履行，意味着回到原岗位、恢复原待遇，解除期间的工资损失可一并主张。
+  not_what: 不是只能拿钱了事，也不是赔偿金和继续履行可以同时要。
+  why_it_matters: 拿赔偿金还是回去上班，是一道要提前算的题；三期职工常在这两条之间选。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+  related_guides:
+  - maternity-protection-and-dismissal
+  - work-dismissal-compensation
+  related_terms:
+  - unlawful-dismissal-damages
+  - three-periods
+  sources:
+  - src-labor-contract-law-xjbz
+  - src-women-rights-law-2022
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: background-check
+  title: 背景调查
+  aliases:
+  - 背调
+  - 入职背调
+  - 第三方背调
+  summary: 用人单位或委托第三方核验求职者学历、经历等信息的活动。向外提供信息要单独同意，婚育与妊娠不能查。
+  definition: 单位在录用前后核实求职者学历、工作经历、资格证、涉诉记录等情况的程序。用人单位可以了解与劳动合同直接相关的基本情况。把个人信息交给第三方处理，要告知接收方、目的与范围，并取得单独同意。医疗健康等敏感信息还要有特定目的和充分必要性。招录中不得查婚育，不得做妊娠测试。
+  not_what: 不是签了授权书就能查一切，也不是能查到开房记录、通话记录。
+  why_it_matters: 背调授权书常写成"全权查询"，不知道自己授权了什么，被查了也无从追。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+    - self
+  related_guides:
+  - background-check-and-employment-gap
+  - personal-information-rights
+  related_terms:
+  - personal-information
+  - employment-gap
+  sources:
+  - src-pipl
+  - src-mohrss-network-recruitment-2021
+  - src-women-rights-law-2022
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - privacy
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: employment-gap
+  title: 职业空窗期
+  aliases:
+  - 空窗期
+  - 简历空窗期
+  - 职业空白期
+  summary: 两段工作之间或毕业到入职之间没有就业记录的空档。空窗本身不违法，编造经历才可能变成欺诈。
+  definition: 简历上两段工作之间、或毕业到入职之间没有就业记录的时间段。空窗期本身不违法，用人单位可以了解与岗位直接相关的情况，求职者也有如实说明的义务；编造经历属欺诈，可能导致劳动合同无效。备考、照护家人、健康休养这些原因，如实说明并给出可验证的事实即可。
+  not_what: 不是必须解释的污点，也不是可以用假经历填平的空白。
+  why_it_matters: 很多人怕空窗期，反而去编，把一件能解释的事变成了欺诈。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+    - self
+  related_guides:
+  - background-check-and-employment-gap
+  - work-separation-certificate
+  related_terms:
+  - background-check
+  - separation-certificate
+  sources:
+  - src-labor-contract-law-xjbz
+  - src-pipl
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: tripartite-employment-agreement
+  title: 三方协议
+  aliases:
+  - 就业协议
+  - 就业协议书
+  - 三方就业协议
+  summary: 毕业生、用人单位与学校签订的就业协议书，属于民事合同，不建立劳动关系。
+  definition: 全称《全国普通高等学校毕业生就业协议书》，由毕业生、用人单位、学校三方签订，约定报到时间、岗位、档案户口去向与违约责任。它属于民事合同，不是劳动合同，签了不建立劳动关系；报到用工后才建立劳动关系，并要另签书面劳动合同。协议里的违约金条款一般有效，过高可请求法院酌减。
+  not_what: 不是劳动合同，也不是入职保证书，更不产生社保缴费义务。
+  why_it_matters: 把三方协议当劳动合同，会错判社保、工资、违约金三件事。
+  applies_to:
+    ages:
+    - 216
+    - 360
+    stages:
+    - college
+    - early-career
+    roles:
+    - self
+  related_guides:
+  - employment-agreement-penalty
+  - work-first-labor-contract
+  related_terms:
+  - liquidated-damages
+  - probation
+  sources:
+  - src-ganzhou-employment-agreement-case-2024
+  - src-employment-agreement-vs-contract
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: liquidated-damages
+  title: 违约金
+  aliases:
+  - 合同违约金
+  - 违约金条款
+  summary: 合同约定一方违约时向对方支付的钱。过高可请求减少，劳动关系里只限两种情形可对劳动者约定。
+  definition: 当事人可以约定一方违约时向对方支付一定数额的违约金。约定的违约金过分高于造成的损失的，法院或仲裁机构可依请求适当减少；低于损失的，可请求增加。在劳动关系里，除服务期与竞业限制外，不得约定由劳动者承担违约金；三方协议这类民事合同，按民法典处理。
+  not_what: 不是写多少就赔多少，也不是任何场合都能给劳动者设违约金。
+  why_it_matters: 三方协议与劳动合同适用两套规则，弄混了要么白赔，要么放弃索赔。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - college
+    - early-career
+    - midlife
+    roles:
+    - worker
+    - self
+  related_guides:
+  - employment-agreement-penalty
+  - work-non-compete-agreement
+  related_terms:
+  - tripartite-employment-agreement
+  - non-compete-agreement
+  sources:
+  - src-civil-code-full
+  - src-labor-contract-law-xjbz
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: unemployment-registration
+  title: 失业登记
+  aliases:
+  - 失业人员登记
+  - 登记失业
+  - 办理失业登记
+  summary: 公共就业服务的基础登记，与领失业金不是一回事。只要身份证，户籍地、常住地、就业地、参保地都能办。
+  definition: 在法定劳动年龄内、有劳动能力、有就业要求、处于无业状态的城乡劳动者，到公共就业服务机构办理的登记。登记失业人员凭登记证享受公共就业服务和就业扶持政策，其中符合条件的才可申领失业保险金。办理推行告知承诺制，不得以未参保或不符合领金条件为由拒绝。
+  not_what: 不是领失业金的前置审批，也不是必须由单位代办的手续。
+  why_it_matters: 很多人一听不符合领金条件就放弃登记，白白错过就业服务、培训信息和就业援助入口。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - unemployment-registration
+  - unemployment-benefit
+  related_terms:
+  - non-voluntary-unemployment
+  - benefit-claiming-place
+  sources:
+  - src-employment-service-regulation-2014
+  - src-mohrss-unemployment-registration-service-2020
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: labor-outsourcing
+  title: 劳务外包
+  aliases:
+  - 业务外包
+  - 岗位外包
+  - 外包用工
+  - 假外包
+  summary: 把业务交给外包公司，由外包公司组织人员完成。承包方自己管人；按派遣形式用工的，按劳务派遣处理。
+  definition: 企业把部分业务或岗位发包给外包公司，由外包公司自行组织劳动者完成工作成果的用工安排。真正的劳务外包，发包方不直接指挥到个人；若发包方直接排班考核、按人头结算，可能被认定假外包真派遣，按劳务派遣规定处理。外包公司是用人单位，承担发工资、缴社保与工伤保险责任。
+  not_what: 不是换个合同名字就能把劳动关系和责任推给甲方，也不是劳务派遣。
+  why_it_matters: 外包与派遣的边界决定谁缴社保、谁担工伤、工龄怎么算；假外包被拆穿后，甲方要一起担责。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+    - self
+  related_guides:
+  - outsourcing-to-direct-hire
+  - employment-type-and-dispatch
+  related_terms:
+  - labor-dispatch
+  - work-years-continuity
+  sources:
+  - src-labor-dispatch-2014
+  - src-labor-dispute-interpretation-2-2025
+  - src-spc-labor-supervision-cases-2025
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: work-years-continuity
+  title: 工龄连续计算
+  aliases:
+  - 工龄连续
+  - 工作年限合并
+  - 工龄合并
+  summary: 非因本人原因被安排到新单位、原单位没给补偿的，原单位工作年限并入新单位，算补偿和赔偿时一起计算。
+  definition: 劳动者非因本人原因被原单位安排到新单位工作，且原单位未支付经济补偿的，计算补偿或赔偿金时把原单位年限并入新单位。仍在原场所原岗位、仅合同主体变更，组织委派，合并分立，关联企业轮流签合同，都属非因本人原因。原单位已付补偿的，不再重复计算。
+  not_what: 不是换一家公司签合同就自动清零，也不是签了字就算本人原因。
+  why_it_matters: 工龄决定经济补偿年限、赔偿金和年休假；被换壳时少算几年，可能就是几个月工资。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+  related_guides:
+  - outsourcing-to-direct-hire
+  - work-dismissal-compensation
+  related_terms:
+  - labor-outsourcing
+  - severance-compensation
+  sources:
+  - src-labor-dispute-interpretation-2021
+  - src-labor-contract-implement-2008
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: last-place-elimination
+  title: 末位淘汰
+  aliases:
+  - 末位淘汰制
+  - 末尾淘汰
+  - 排名末位淘汰
+  summary: 按考核排名淘汰靠后员工的做法。排名末位不等同不能胜任工作，不能仅凭此单方解除劳动合同。
+  definition: 用人单位通过绩效考核排名，将排名靠后的劳动者解除或迫使其离职的管理做法。最高法指导案例明确，等级考核居于末位不等同于不能胜任工作，不符合单方解除的法定条件。以不能胜任解除必须证明不胜任、经过培训或调岗、仍不能胜任，并提前三十日通知或额外支付一个月工资。
+  not_what: 不是法定的解除理由，也不是写了制度、签了军令状就有效。
+  why_it_matters: 很多公司把排名当淘汰依据；知道它不等于不能胜任，才知道该要哪些证据、该主张什么。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+  related_guides:
+  - last-place-elimination
+  related_terms:
+  - incompetence-dismissal
+  - unlawful-dismissal-damages
+  sources:
+  - src-spc-guiding-case-18
+  - src-labor-contract-law-xjbz
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: incompetence-dismissal
+  title: 不能胜任工作解除
+  aliases:
+  - 不能胜任工作
+  - 不胜任辞退
+  - 培训调岗前置
+  summary: 以不能胜任工作为由解除，要先证明不胜任，再培训或调岗，仍不胜任才能解除并付经济补偿。
+  definition: 劳动合同法第四十条第二项规定的解除路径。劳动者不能胜任工作，经过培训或者调整工作岗位仍不能胜任的，单位可提前三十日书面通知或额外支付一个月工资后解除。解除要付经济补偿。争议中由单位对解除决定负举证责任。规章制度需经民主程序制定并公示。
+  not_what: 不是考核一次不合格就能解除，也不是给了 N+1 就能跳过培训调岗。
+  why_it_matters: 这条常与末位淘汰一起被滥用；分清三个台阶，才看得出解除合不合法。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+  related_guides:
+  - last-place-elimination
+  - work-dismissal-compensation
+  related_terms:
+  - last-place-elimination
+  - severance-compensation
+  sources:
+  - src-labor-contract-law-xjbz
+  - src-labor-dispute-interpretation-2021
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: social-insurance-complaint
+  title: 社保投诉
+  aliases:
+  - 投诉补缴
+  - 劳动监察投诉
+  summary: 劳动者认为单位少缴漏缴社保侵犯自身权益，向劳动保障监察等部门主张补缴或查处的路径。
+  definition: 劳动者认为单位侵犯其劳动保障权益的，可以向劳动保障行政部门投诉。对不按规定缴纳社保费的行为，任何单位和个人也可以举报，经办机构应及时受理并稽核。劳动保障监察对社保缴费情况实施监察。违法行为在二年内未被发现、也未被举报投诉的，不再查处。
+  not_what: 不是举报的另一种叫法，也不是只有骗保才能投诉。
+  why_it_matters: 投诉是主张自己的补缴与待遇，举报是反映违法行为；找错窗口，材料会被转来转去。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+  related_guides:
+  - social-insurance-complaint-vs-audit
+  - social-insurance-transfer
+  related_terms:
+  - social-insurance-audit
+  - social-insurance-back-payment
+  sources:
+  - src-labor-security-supervision-regulation-2004
+  - src-social-insurance-law
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: social-insurance-audit
+  title: 社保稽核
+  aliases:
+  - 稽核
+  - 举报稽核
+  summary: 社保经办机构对缴费情况与待遇领取情况的核查，分日常稽核、重点稽核和举报稽核。
+  definition: 社会保险经办机构依法对用人单位和个人的社保费缴纳情况、待遇领取情况进行核查。稽核可要求提供用人情况、工资收入、财务报表、缴费数据等资料；对不按规定缴费的举报应及时受理并进行稽核。少报瞒报缴费基数或人数的，责令改正，拒不改正报劳动保障行政部门处罚。
+  not_what: 不是只有被举报才启动，也不是对单个员工的一对一调解。
+  why_it_matters: 单位按最低基数缴时，稽核是查实实际工资与缴费差异的正式程序；但它不承诺查全公司每个人。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+  related_guides:
+  - social-insurance-complaint-vs-audit
+  related_terms:
+  - social-insurance-complaint
+  - social-insurance-back-payment
+  sources:
+  - src-social-insurance-audit-2003
+  - src-social-insurance-fund-whistleblowing-2023
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: social-insurance-back-payment
+  title: 社保补缴
+  aliases:
+  - 补缴社保
+  - 补缴
+  summary: 对欠缴少缴的社保费进行补足。单位未按时足额缴纳的，责令限期缴纳或补足并按日加收滞纳金。
+  definition: 用人单位未按时足额缴纳社保费的，由征收机构责令限期缴纳或补足，并自欠缴之日起按日加收万分之五的滞纳金；逾期仍不缴的，可处欠缴数额一倍以上三倍以下罚款。个人应缴部分由单位代扣代缴。能否向前补缴、补多久，各地经办口径不同。城镇个体工商户和灵活就业人员不得以事后追补缴费方式增加缴费年限；到龄不足十五年的先延缴，2011 年 7 月 1 日前参保、延缴五年后仍不足的才可一次性补足。
+  not_what: 不是想补就能补，也不是签了放弃社保协议就不用补。
+  why_it_matters: 断缴影响医保报销、购房落户、子女入学与退休年限；补缴前先问当地口径和时效。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - worker
+  related_guides:
+  - social-insurance-complaint-vs-audit
+  - social-insurance-transfer
+  - social-insurance-backpayment
+  related_terms:
+  - social-insurance-complaint
+  - social-insurance-audit
+  - medical-insurance-filing-commitment
+  sources:
+  - src-social-insurance-law
+  - src-labor-security-supervision-regulation-2004
+  - src-social-insurance-impl-2011
+  - src-mohrss-pension-fund-2016-132
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: teacher-qualification-recognition
+  title: 教师资格认定
+  aliases:
+  - 教资认定
+  summary: 拿到教师资格证的法定环节，考试合格证明只是前提，还要审核学历、普通话、体检和准入查询，通过后才发证。
+  definition: 教师资格认定是教育行政部门依据教师法、教师资格条例实施的行政许可。笔试面试合格取得考试合格证明，只是申请前提。还要具备相应学历，普通话达到二级乙等以上，体检合格。幼儿园、语文等学科对普通话要求更高。认定前还会查性侵违法犯罪信息和教师资格限制库。认定机构受理后30日内作出结论。
+  not_what: 不是考试过了自动发证，也不是任何机构交钱就能办的证。
+  why_it_matters: 考完试不认定，手里只有合格证明；普通话等级、体检和查询卡住的人不在少数，越早核对越省事。
+  applies_to:
+    ages:
+    - 216
+    - 600
+    stages:
+    - college
+    - early-career
+    - building
+    roles:
+    - self
+    - worker
+  related_guides:
+  - teacher-qualification-certification
+  related_terms:
+  - teacher-qualification-periodic-registration
+  - teacher-disqualification-database
+  sources:
+  - src-teacher-qualification-regulation-1995
+  - src-teacher-qualification-impl-2000
+  - src-teacher-exam-registration-2013
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: teacher-qualification-periodic-registration
+  title: 教师资格定期注册
+  aliases:
+  - 教资定期注册
+  summary: 公办在编在岗教师资格每5年一次的定期核查，不在注册范围的不参加，证书长期有效。
+  definition: 中小学教师资格定期注册是对教师入职后从教资格的定期核查，每5年一个注册周期。对象是公办普通中小学、中等职业学校和幼儿园在编在岗教师，省级教育行政部门可结合实际把民办学校教师纳入。首次注册在试用期满后60日内申请，之后每个周期届满前60日内申请；暂缓注册的限期整改，整改后符合条件可重新申请。
+  not_what: 不是所有持证人都要注册，也不影响证书本身的效力。
+  why_it_matters: 在编在岗教师要按规定注册，不在注册对象范围的人不用折腾，别被代办机构吓着交钱。
+  applies_to:
+    ages:
+    - 216
+    - 600
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - worker
+  related_guides:
+  - teacher-qualification-certification
+  related_terms:
+  - teacher-qualification-recognition
+  - teacher-disqualification-database
+  sources:
+  - src-teacher-exam-registration-2013
+  - src-jszg-registration-scope
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: teacher-disqualification-database
+  title: 教师资格限制库
+  aliases:
+  - 教师资格限制库
+  - 教资限制库
+  summary: 教育部门掌握的丧失、撤销教师资格人员名单，学校招聘和认定前都要查询，查到不得录用或认定。
+  definition: 依据教育部2023年推开教职员工准入查询工作的通知，学校招聘教师等员工前要查两类信息。一是性侵违法犯罪信息，二是教师资格限制库中的丧失、撤销教师资格信息。查到不得录用的，不得录用。丧失教师资格的，不能重新取得教师资格。被撤销教师资格的，自撤销之日起5年内不得重新申请认定。
+  not_what: 不是只查新招的人，也不是入职后就不再查。
+  why_it_matters: 有前科或证书被撤销的人想再进学校，会在招聘和认定环节被卡住；学校不查也要担责。
+  applies_to:
+    ages:
+    - 216
+    - 600
+    stages:
+    - early-career
+    - building
+    roles:
+    - worker
+    - self
+  related_guides:
+  - teacher-qualification-certification
+  related_terms:
+  - teacher-qualification-recognition
+  - teacher-qualification-periodic-registration
+  sources:
+  - src-moe-staff-access-check-2023
+  - src-teacher-qualification-regulation-1995
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - safeguarding
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: special-work-operation-certificate
+  title: 特种作业操作证
+  aliases:
+  - 电工证
+  - 特种作业证
+  - 特种作业操作证
+  summary: 应急管理部门核发的特种作业上岗证，2026年6月起改为6年有效期、到期换证，高压证也能从事低压作业。
+  definition: 特种作业操作证是应急管理部门核发的上岗证。依据是特种作业人员安全技术培训考核管理规定。2026年6月1日起施行的新规，把有效期改为6年。电子证照与实体证具有同等效力。换证需在届满前完成理论培训和理论考试，并提前60日申请。延期换证最长2年，延期期间不得作业。高压电工作业证书可覆盖低压电工作业。
+  not_what: 不是一张证走遍所有电工岗位，建筑施工特种作业归住建部门管。
+  why_it_matters: 无证上岗罚单位，个人用假证也会被罚；先分清是应急部门的特种作业操作证还是住建部门的建筑电工证。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - worker
+  related_guides:
+  - electrician-certificates
+  related_terms:
+  - construction-electrician-certificate
+  - vocational-skill-level-certificate
+  sources:
+  - src-mem-special-work-regulation-2026
+  - src-special-work-catalog-2026
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - safety
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: construction-electrician-certificate
+  title: 建筑电工证
+  aliases:
+  - 建筑电工证
+  - 建筑施工特种作业操作资格证
+  summary: 住建部门管的建筑施工特种作业操作资格证，房屋市政工程低压配电要它，和应急部门的电工证不是一张。
+  definition: 建筑电工证是住房城乡建设主管部门核发的建筑施工特种作业操作资格证书。它依据建筑施工特种作业人员管理规定考核发放。适用于房屋建筑和市政工程的低压配电作业。配电电压为220V/380V三相四线。2026年6月1日起新规实行电子证照，有效期3年。期满前30个工作日申请延期。无证作业的，对单位处10万元以下罚款。
+  not_what: 不是应急管理部门发的特种作业操作证，两者不能互相替代。
+  why_it_matters: 干工地配电只揣应急部门的电工证会被认定无证上岗，反向也一样，先看项目归哪个部门管。
+  applies_to:
+    ages:
+    - 216
+    - 660
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - worker
+  related_guides:
+  - electrician-certificates
+  related_terms:
+  - special-work-operation-certificate
+  sources:
+  - src-mohurd-construction-special-work-2025
+  - src-special-work-catalog-2026
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - safety
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: safety-officer-c-certificate
+  title: 安全员C证
+  aliases:
+  - 安全员C证
+  - 安全生产考核合格证书
+  summary: 建筑施工企业专职安全生产管理人员的考核合格证书，有效期3年，挂靠、出租出借会被核查并处罚。
+  definition: 安全员C证是住房城乡建设主管部门对建筑施工企业专职安全生产管理人员颁发的安全生产考核合格证书，分机械、土建、综合三类，有效期3年。须通过受聘企业申请，届满前3个月申请延续；变更受聘企业应通过新单位办理变更。证书不得涂改、倒卖、出租、出借，违规处警告并处1000元以上5000元以下罚款。
+  not_what: 不是企业自己发的上岗证，也不是挂靠收租的资产。
+  why_it_matters: 证书挂靠会被平台监测异常变动并核查考勤、工资流水；出了事故还可能被暂扣或撤销证书。
+  applies_to:
+    ages:
+    - 216
+    - 660
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - worker
+  related_guides:
+  - safety-officer-certificate
+  related_terms:
+  - construction-electrician-certificate
+  sources:
+  - src-mohurd-safety-officer-2014
+  - src-mohurd-safety-officer-impl-2015
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - safety
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: fire-facility-operator
+  title: 消防设施操作员
+  aliases:
+  - 消防设施操作员证
+  - 消控室值班证
+  - 建构筑物消防员
+  summary: 准入类职业资格，消防控制室值班、消防设施维保检测都要它；2026年10月起新版标准取消方向，初级也能值班。
+  definition: 消防设施操作员属于准入类职业资格。消防法要求自动消防系统操作人员持证上岗。高层民用建筑消防控制室每班不少于2名值班人员，值班人员应取得相应等级的资格证。2026年10月1日起施行的2026年版国家职业标准，取消两个职业方向，技能要求下移。依据2019版和2008版取得的证书继续有效。鉴定属于消防救援机构实施的行政许可事项。
+  not_what: 不是注册消防工程师证，也不是培训机构自己发的结业证。
+  why_it_matters: 控制室两人值班少一人持证也算违法，单位会被罚；2026年新标准施行后，初级证书的适用范围放宽了。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - worker
+    - self
+  related_guides:
+  - fire-facility-operator-certificate
+  related_terms:
+  - special-work-operation-certificate
+  sources:
+  - src-fire-protection-law-2021
+  - src-fire-operations-standard-2026
+  - src-fire-rescue-bureau-interp-2026
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - safety
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: vocational-skill-level-certificate
+  title: 职业技能等级证书
+  aliases:
+  - 职业技能等级证书
+  - 技能等级证
+  summary: 水平评价类职业资格退出目录后，由用人单位和社会培训评价组织认定的证书，政府不再颁发，也不作为准入条件。
+  definition: 水平评价类技能人员职业资格退出国家职业资格目录后，由用人单位和社会培训评价组织认定并颁发职业技能等级证书。政府不再颁发。政府改为通过认定机构目录和监管体系进行管理。它不同于准入类职业资格证书，不作为持证上岗的许可条件。
+  not_what: 不是准入类上岗证，也不是国家职业资格证书换了名字。
+  why_it_matters: 电工、消防等岗位要的是准入类证书，拿一张职业技能等级证顶岗会被认定无证上岗。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - worker
+  related_guides:
+  - electrician-certificates
+  related_terms:
+  - special-work-operation-certificate
+  sources:
+  - src-mohrss-skill-level-exit-2020
+  - src-mem-special-work-regulation-2026
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: physician-practice-registration
+  title: 医师执业注册
+  aliases:
+  - 医师注册
+  - 医师执业证书
+  - 执业医师注册
+  summary: 考过医师资格考试只拿到资格证，还要在卫生健康主管部门注册取得医师执业证书，才能按注册的执业地点、类别、范围行医。
+  definition: 医师执业注册是国家实行的执业许可制度。考试合格发给医师资格证书，凭资格向所在地县级以上地方人民政府卫生健康主管部门申请注册。注册写明执业地点、执业类别、执业范围三项。除不予注册情形外，受理后二十个工作日内准予注册并发给医师执业证书。未注册取得医师执业证书的，不得从事医师执业活动。
+  not_what: 不是考试合格自动执业，也不是一张资格证全国随便看诊。
+  why_it_matters: 超范围执业和无证行医都会被罚；多点执业还要办理增加执业机构手续。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - worker
+    - self
+  related_guides:
+  - physician-practice-registration
+  related_terms:
+  - multi-site-practice
+  - nurse-practice-registration
+  sources:
+  - src-physician-law-2021
+  - src-physician-registration-2017
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: multi-site-practice
+  title: 医师多点执业
+  aliases:
+  - 多点执业
+  - 医师多机构执业
+  summary: 医师在两个以上医疗机构定期执业，要确定一个主执业机构，其他机构办理增加执业机构手续；助理医师只能注册一个执业地点。
+  definition: 医师在二个以上医疗卫生机构定期执业的，应当以一个医疗卫生机构为主，向批准该机构执业的卫生健康主管部门申请注册。其他机构办理增加执业机构手续，注明机构名称。变更主要执业机构的，按首次注册重新办理。执业助理医师只能注册一个执业地点。国家鼓励医师定期定点到县级以下医疗卫生机构提供医疗卫生服务。
+  not_what: 不是想在哪家医院坐诊都行，也不等于免备案的会诊、义诊和支援。
+  why_it_matters: 没办手续就固定排班属于超注册范围执业，个人和机构都可能被查。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - worker
+  related_guides:
+  - physician-practice-registration
+  related_terms:
+  - physician-practice-registration
+  sources:
+  - src-physician-law-2021
+  - src-physician-registration-2017
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: nurse-practice-registration
+  title: 护士执业注册
+  aliases:
+  - 护士执业证书
+  - 护士证注册
+  - 护士延续注册
+  summary: 护考通过后要在3年内申请注册，取得护士执业证书才能上岗；注册有效期5年，到期前30日申请延续。
+  definition: 护士执业应当经执业注册取得护士执业证书。注册条件包括完全民事行为能力、全日制三年以上护理或助产专业课程并完成八个月以上临床实习、通过护士执业资格考试、符合健康标准。申请应在考试通过之日起三年内提出，逾期还要补三个月临床护理培训。注册有效期五年，届满前三十日申请延续。
+  not_what: 不是护考通过就自动成为护士，也不是注册一次终身有效。
+  why_it_matters: 医院允许无证、未变更或未延续注册的护士从事护理活动，机构也要被处罚。
+  applies_to:
+    ages:
+    - 216
+    - 660
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - worker
+    - self
+  related_guides:
+  - nurse-practice-registration
+  related_terms:
+  - physician-practice-registration
+  sources:
+  - src-nurse-regulation-2008
+  - src-nurse-registration-2008
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: licensed-pharmacist
+  title: 执业药师注册
+  aliases:
+  - 执业药师
+  - 执业药师证
+  - 药师挂证
+  summary: 执业药师是准入类资格，考下证还要注册才能执业；注册证挂靠会被撤销且3年内不予注册。
+  definition: 执业药师是国家设置的准入类职业资格。考试合格发给执业药师职业资格证书，执业还要向省级药品监督管理部门申请注册，取得执业药师注册证。注册有效期五年，变更事项七个工作日内办结。注册单位与实际工作单位不一致属于挂靠，由发证部门撤销注册证，三年内不予注册。
+  not_what: 不是有资格证就能挂牌上岗，也不是可以租给别人用的本子。
+  why_it_matters: 药店和医疗机构都要按规定配备药师；挂靠被记入个人不良信息，还会影响后续注册。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - worker
+    - self
+  related_guides:
+  - pharmacist-practice-certificate
+  related_terms:
+  - physician-practice-registration
+  sources:
+  - src-pharmacist-qualification-2019
+  - src-pharmacist-registration-2021
+  - src-drug-administration-law-2019
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: legal-profession-qualification
+  title: 法律职业资格
+  aliases:
+  - 法考
+  - 法律职业资格证书
+  - 司法考试
+  summary: 通过国家统一法律职业资格考试取得的资格，分A、B、C三类，是初任法官、检察官和申请律师执业等的前置条件。
+  definition: 国家统一法律职业资格考试是国家统一组织的选拔法律职业人才的考试。成绩合格后可申请授予法律职业资格，由司法部审核认定并颁发证书。证书分A、B、C三类，纸质证书与电子证书具有同等法律效力。证书长期有效，无需年度备案，遗失损毁可申请资格证明书。
+  not_what: 不是通过考试就直接成为律师，也不是每年不备案就作废。
+  why_it_matters: 报名分新人新办法和老人老办法，学历与入学时间决定能不能报；非法学类本科还要看学位或工作年限。
+  applies_to:
+    ages:
+    - 216
+    - 540
+    stages:
+    - college
+    - early-career
+    - building
+    roles:
+    - self
+    - worker
+  related_guides:
+  - legal-profession-qualification
+  related_terms:
+  - teacher-qualification-recognition
+  sources:
+  - src-legal-exam-measures-2018
+  - src-legal-qualification-measures-2021
+  - src-qinghai-legal-qualification-no-filing-2021
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: constructor-registration
+  title: 建造师注册
+  aliases:
+  - 建造师
+  - 一级建造师
+  - 二级建造师
+  - 注册建造师
+  - 一建
+  - 二建
+  summary: 考过建造师拿到的是资格证，受聘于相关单位并注册取得注册证书和执业印章，才能以注册建造师名义执业。
+  definition: 建造师是建筑领域的执业资格，分一级和二级。考试合格取得资格证书后，要受聘于一个相关单位并申请注册，取得注册证书和执业印章。注册证书有效期三年，届满前三十日申请延续。没有注册证书和执业印章，不得担任大中型项目施工单位项目负责人。年龄超过六十五周岁不予注册。
+  not_what: 不是考过就能当项目经理，也不是一张证书终身有效。
+  why_it_matters: 挂证、超范围执业、同时在两个单位注册都会被查；证书失效还影响项目负责人任职。
+  applies_to:
+    ages:
+    - 216
+    - 660
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - worker
+    - self
+  related_guides:
+  - construction-constructor-certificate
+  related_terms:
+  - certificate-hang
+  - safety-officer-c-certificate
+  sources:
+  - src-constructor-regulation-153
+  - src-construction-law-2019
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: certificate-hang
+  title: 证书挂证
+  aliases:
+  - 证书挂证
+  - 建造师挂证
+  - 挂证
+  summary: 把注册证书挂到实际不工作的单位，或者注册单位与社保、公积金单位不一致，都算挂证，会被撤销注册并禁申三年。
+  definition: 证书挂证指注册单位与实际工作单位不一致，或者出租出借注册执业资格证书。二零二四年住建部、人社部专项治理把建造师等列为治理对象，并比对社保缴费和公积金缴存信息。违规挂证人员被撤销注册许可，三年内不得再次申请注册。使用挂证人员的单位会被公开，并纳入资质动态核查。
+  not_what: 不是兼职，也不是把证书借给亲戚公司用。
+  why_it_matters: 社保和公积金一比对就露馅；被撤销注册后三年内不能重新注册，还会影响用人单位资质。
+  applies_to:
+    ages:
+    - 216
+    - 660
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - worker
+  related_guides:
+  - construction-constructor-certificate
+  related_terms:
+  - constructor-registration
+  - safety-officer-c-certificate
+  sources:
+  - src-mohurd-hang-cert-2024
+  - src-constructor-regulation-153
+  - src-mohurd-revoke-2025-42
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: accounting-continuing-education
+  title: 会计继续教育
+  aliases:
+  - 会计继续教育
+  - 会计人员继续教育
+  - 继续教育学分
+  summary: 有会计专业技术资格或从事会计工作的人，从次年起每年要修满九十学分，当年有效、不能结转，不补学影响考试评审。
+  definition: 会计继续教育面向具有会计专业技术资格的人员，以及不具有资格但从事会计工作的人员。从取得资格或从事会计工作的次年开始参加。每年取得学分不少于九十学分，专业科目一般不少于三分之二。学分当年度有效，不得结转以后年度。继续教育情况是参加会计资格考试或评审、先进评选等依据之一，并纳入信用信息档案。
+  not_what: 不是只有上岗会计才要学，也不是今年不够明年能补。
+  why_it_matters: 很多地方把继续教育学时与中级报考审核、职称评审挂钩，断了记录要花时间补。
+  applies_to:
+    ages:
+    - 216
+    - 600
+    stages:
+    - college
+    - early-career
+    - building
+    roles:
+    - self
+    - worker
+  related_guides:
+  - accounting-certificates
+  related_terms:
+  - cpa-registration
+  sources:
+  - src-accounting-continuing-edu-2018
+  - src-qinghai-accounting-continuing-qa-2025
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: cpa-registration
+  title: 注册会计师注册
+  aliases:
+  - 注册会计师
+  - 注会
+  - CPA
+  - 注册会计师注册
+  - 注会注册
+  summary: 注会全科合格只是第一步，还要在事务所从事审计业务满两年，经省级注协注册取得注册会计师证书，才能执业签字。
+  definition: 注册会计师是依法取得注册会计师证书、接受委托从事审计和会计咨询、会计服务业务的执业人员。参加注册会计师全国统一考试成绩合格，并从事审计业务工作二年以上，可以通过所在会计师事务所向省级注册会计师协会申请注册。执行业务应当加入会计师事务所。自行停止执行注册会计师业务满一年，会被注销或者撤销注册。
+  not_what: 不是全科合格就自动成为注册会计师，也不是拿到合格证就能签字。
+  why_it_matters: 没有注册、不在事务所却以注册会计师名义出报告，属于违法执业；离所满一年注册会被收回。
+  applies_to:
+    ages:
+    - 216
+    - 600
+    stages:
+    - college
+    - early-career
+    - building
+    roles:
+    - self
+    - worker
+  related_guides:
+  - accounting-certificates
+  related_terms:
+  - accounting-continuing-education
+  sources:
+  - src-cpa-law-2026
+  - src-cpa-registration-service
+  - src-cpa-exam-notice-2026
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: professional-title-agency-scam
+  title: 职称代评骗局
+  aliases:
+  - 职称代办
+  - 职称代评
+  - 代评职称
+  - 职称包过
+  summary: 号称代评包过、一价全包的职称代办都是骗局，人社部门从未委托第三方代办；用假材料取得职称会被撤销并记入诚信档案三年。
+  definition: 职称代评骗局指中介机构以内部渠道、包过、零材料申报、考试论文专利一价全包等话术收取高额费用，最后办不成或失联。人社部门声明从未与任何第三方代理机构或个人合作开展职称代办。申报人提供虚假材料、剽窃成果或以其他不正当手段取得职称的，撤销职称，记入职称评审诚信档案库，记录期限三年。承诺不实的，三年内不得申报评审职称。
+  not_what: 不是花钱买服务，也不是办不成退钱就没后果。
+  why_it_matters: 交钱拿不到真证，自己还要承担撤销职称、三年禁报的后果；查证书只认一二三三三平台。
+  applies_to:
+    ages:
+    - 264
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - worker
+    - self
+  related_guides:
+  - professional-title-agency-scam
+  related_terms:
+  - title-review
+  sources:
+  - src-mohrss-title-scam-2024
+  - src-title-review-supervision-2024
+  - src-title-review-regulation-40
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: fake-certificate
+  title: 山寨证书
+  aliases:
+  - 山寨证书
+  - 培训合格证
+  - 技能证书骗局
+  summary: 国家职业资格目录之外的机构自发证书，常打着国家、包过、挂靠旗号；培训合格证不是职业资格。
+  definition: 山寨证书指违规使用国家、全国、职业资格、专业技术职务等字样，虚假宣传包过、速成、挂靠、领补贴的证书。二零二二年人社部开展技术技能类山寨证书专项治理，建立培训机构和评价机构黑名单。健康管理师、心理咨询师等已退出目录。这些职业改为由备案的用人单位和社会培训评价组织开展职业技能等级认定。
+  not_what: 不是所有培训机构发的证都算职业资格，也不是退出目录的证书全作废。
+  why_it_matters: 培训证不能当准入证使用；挂靠、包过承诺多为骗钱话术，查到假证还会影响入职。
+  applies_to:
+    ages:
+    - 216
+    - 600
+    stages:
+    - college
+    - early-career
+    - building
+    roles:
+    - self
+    - worker
+  related_guides:
+  - skill-certificate-scam
+  related_terms:
+  - vocational-skill-level-certificate
+  sources:
+  - src-mohrss-shanzhai-2022
+  - src-mohrss-shanzhai-net-2022
+  - src-mohrss-catalog-2021-qa
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: 2026-12-16
+  review_due: 2027-06-16
+  status: draft
+- id: tax-advisor
+  title: 税务师
+  aliases:
+  - 税务师
+  - 税务师考试
+  - 注册税务师
+  - 税务师职业资格
+  summary: 水平评价类职业资格，考五科、连续五年滚动，评的是能力水平，不是涉税业务的上岗证。
+  definition: 税务师是人社部、税务总局设立的水平评价类职业资格，2015 年取代原注册税务师制度。考试设税法一、税法二、涉税服务实务、涉税服务相关法律和财务与会计五科。成绩在连续五个考试年度内滚动有效。证书由全国税务师行业协会登记服务，证明的是职业能力和水平，不是执业许可。
+  not_what: 不是上岗许可证，也不等于注册会计师或者律师资格。
+  why_it_matters: 涉税鉴证、税务合规计划等特定业务要由机构出具，文书由税务师、注册会计师或律师签字；没证也能做一般涉税服务。
+  applies_to:
+    ages:
+    - 216
+    - 600
+    stages:
+    - college
+    - early-career
+    - building
+    roles:
+    - self
+    - worker
+  related_guides:
+  - tax-advisor-qualification
+  - accounting-certificates
+  related_terms:
+  - cpa-registration
+  - accounting-continuing-education
+  sources:
+  - src-tax-advisor-regulation-2015
+  - src-tax-service-measures-2025
+  - src-tax-advisor-exam-2026
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: teacher-post-establishment
+  title: 教师编制
+  aliases:
+  - 教师编制
+  - 考编
+  - 教师考编
+  - 在编教师
+  - 教师招聘
+  summary: 公办学校教师的事业单位岗位。入编要走公开招聘、公示、试用期和聘用合同，改革方向是县管校聘和动态统筹。
+  definition: 教师编制是公办中小学、幼儿园教师占用的教职工事业编制，属于事业单位岗位管理。入编要经过公开招聘、考试考核、体检、公示和签聘用合同。初次就业一般有十二个月试用期。中央文件要求盘活存量、向教师队伍倾斜，严禁挤占挪用。
+  not_what: 不是教师资格证，也不是一入编就终身不被解聘。
+  why_it_matters: 编制关系到岗位、工资、社保、职称和交流轮岗。把编外临聘当成编制，会算错待遇和晋升路径。
+  applies_to:
+    ages:
+    - 216
+    - 600
+    stages:
+    - college
+    - early-career
+    - building
+    roles:
+    - self
+    - worker
+  related_guides:
+  - teacher-post-establishment
+  - teacher-qualification-certification
+  related_terms:
+  - county-managed-teacher
+  - special-post-teacher
+  sources:
+  - src-public-institution-regulation-2014
+  - src-public-institution-recruit-rules-2005
+  - src-teacher-team-reform-2018
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: county-managed-teacher
+  title: 县管校聘
+  aliases:
+  - 县管校聘
+  - 教师交流轮岗
+  - 教师轮岗
+  summary: 县域内教师由学校人变成系统人，编制岗位在县里统筹，学校与教师签聘用合同并负责日常管理。
+  definition: 县管校聘是义务教育教师管理改革，2014 年起由教育部等部门推进。县级教育部门统筹岗位结构比例、公开招聘、聘用管理、培训和考核。教师由学校人变成系统人。学校依法与教师签订聘用合同并负责使用和日常管理。交流轮岗对象是在编在岗教师。
+  not_what: 不是把教师变成临时工，也不是取消编制。
+  why_it_matters: 它决定教师在哪里任教、怎么流动、到期要不要交流轮岗，也决定调动是不是要重新考编。
+  applies_to:
+    ages:
+    - 216
+    - 600
+    stages:
+    - college
+    - early-career
+    - building
+    roles:
+    - self
+    - worker
+  related_guides:
+  - teacher-post-establishment
+  related_terms:
+  - teacher-post-establishment
+  - special-post-teacher
+  sources:
+  - src-moe-county-managed-teacher-2014
+  - src-teacher-team-reform-2018
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: special-post-teacher
+  title: 特岗教师
+  aliases:
+  - 特岗教师
+  - 特岗
+  - 特岗计划
+  - 特设岗位教师
+  summary: 中西部农村义务教育学校的特设岗位教师。三年服务期满、考核合格且愿意留任才入编，不是自动转编。
+  definition: 特岗教师是农村义务教育阶段学校教师特设岗位计划招聘的教师。计划 2006 年起实施，只在指定中西部困难地区设岗。服务期三年，中央财政给工资性补助。期满考核合格且愿意留任的，办聘用手续、签合同、聘为事业单位正式工作人员。入编后连续计算工龄教龄，不再实行试用期。
+  not_what: 不是服务期内就入编，也不是不用考试。
+  why_it_matters: 特岗与普通考编、三支一扶、公费师范生都不同。报错项目会白准备一年。
+  applies_to:
+    ages:
+    - 216
+    - 480
+    stages:
+    - college
+    - early-career
+    - building
+    roles:
+    - self
+    - worker
+  related_guides:
+  - special-post-teacher
+  - teacher-post-establishment
+  related_terms:
+  - teacher-post-establishment
+  - county-managed-teacher
+  sources:
+  - src-special-post-notice-2026
+  - src-special-post-optimize-2026
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: village-doctor
+  title: 乡村医生
+  aliases:
+  - 乡村医生
+  - 村医
+  - 乡村医生执业证
+  - 大学生乡村医生
+  summary: 在村卫生室做预防、保健和一般医疗服务的医生，由县级卫健部门注册，执业证书五年一续。
+  definition: 乡村医生指尚未取得执业医师或执业助理医师资格，经注册在村医疗卫生机构执业的卫生人员。执业证书有效期五年，期满前三个月申请再注册。每两年考核一次，不合格可能注销注册。大学生乡村医生专项计划招医学高校毕业生，免试注册并给编制保障。
+  not_what: 不是执业医师，也不是终身有效的证书。
+  why_it_matters: 村医证、乡村全科执业助理医师证、执业医师证是三套不同资格，工资、编制和执业范围都不一样。
+  applies_to:
+    ages:
+    - 240
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - village-doctor-practice
+  - physician-practice-registration
+  related_terms:
+  - rural-general-practice-assistant
+  - physician-practice-registration
+  sources:
+  - src-village-doctor-regulation-2003
+  - src-village-doctor-implementation-2015
+  - src-nhc-village-doctor-reply-7573
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - medical
+  review_required:
+  - legal
+  - medical
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: rural-general-practice-assistant
+  title: 乡村全科执业助理医师
+  aliases:
+  - 乡村全科执业助理医师
+  - 乡村全科
+  - 乡村全科助理医师
+  summary: 执业助理医师考试中的单独类别，限定在乡镇卫生院或村卫生室执业，不是通用医师资格。
+  definition: 乡村全科执业助理医师是 2015 年设立的资格，在执业助理医师资格考试中单独命题。报考须在乡镇卫生院或村卫生室工作满一年且考核合格，并符合助理医师学历要求。证书限定在乡镇卫生院或村卫生室执业。取得后可按规定参加临床或中医类别执业医师考试。
+  not_what: 不是执业医师资格，也不能跨出乡镇卫生院和村卫生室执业。
+  why_it_matters: 它是村医转向执业资格的主要通道，也是不少培训机构爱拿来混淆的证书。
+  applies_to:
+    ages:
+    - 240
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - village-doctor-practice
+  - physician-practice-registration
+  related_terms:
+  - village-doctor
+  - physician-practice-registration
+  sources:
+  - src-village-doctor-implementation-2015
+  - src-cangzhou-medical-exam-2026
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - medical
+  review_required:
+  - legal
+  - medical
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: physician-qualification-exam
+  title: 医师资格考试
+  aliases:
+  - 医师资格考试
+  - 执业医师资格考试
+  - 执业助理医师考试
+  - 医考
+  summary: 医师资格考试分执业医师和执业助理医师两级，考学历、试用期和专业，医学综合考试采用固定合格分数线。
+  definition: 医师资格考试是国家统一组织的医师准入考试，分执业医师和执业助理医师两级。本科以上考执业医师要实践满一年，专科考执业医师要先取得助理资格并执业满二年。考试分实践技能和医学综合两部分，综合考试执业医师三百六十分、助理一百八十分合格。
+  not_what: 不是职称考试，也不等于拿到执业证书。它只证明资格，执业还要另行注册。
+  why_it_matters: 报考类别必须与医学学历一致，护理学、药学、医学技术等学历不能报临床类别，不少人临到报名才发现报不了。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - college
+    - early-career
+    - building
+    roles:
+    - self
+    - worker
+  related_guides:
+  - physician-exam-eligibility
+  - assistant-to-physician-exam
+  - physician-practice-registration
+  related_terms:
+  - assistant-physician
+  - residency-standardized-training
+  sources:
+  - src-physician-law-2021
+  - src-physician-exam-rules-2014
+  - src-nhc-physician-exam-2026
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - medical
+  review_required:
+  - legal
+  - medical
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: assistant-physician
+  title: 执业助理医师
+  aliases:
+  - 执业助理医师
+  - 助理医师
+  - 执业助理医师资格
+  summary: 医师资格考试中的较低一级，须在执业医师指导下执业，只有在特定基层机构才能独立从事一般执业活动。
+  definition: 执业助理医师是通过执业助理医师资格考试取得的资格，须在执业医师指导下执业。在乡、民族乡、镇和村医疗卫生机构以及艰苦边远地区县级机构执业的，可以独立从事一般执业活动。专科毕业先考助理，注册执业满二年后再考执业医师。
+  not_what: 不是执业医师，不能独立开诊所，也不能随便跨机构独立执业。
+  why_it_matters: 不少乡镇卫生院和村卫生室靠助理医师补位，但执业范围、独立执业地点都有明确限制，误解这些限制会踩到违规执业。
+  applies_to:
+    ages:
+    - 216
+    - 600
+    stages:
+    - college
+    - early-career
+    - building
+    roles:
+    - self
+    - worker
+  related_guides:
+  - assistant-to-physician-exam
+  - physician-exam-eligibility
+  - physician-practice-registration
+  related_terms:
+  - physician-qualification-exam
+  - physician-practice-registration
+  sources:
+  - src-physician-law-2021
+  - src-physician-exam-rules-2014
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - medical
+  review_required:
+  - legal
+  - medical
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: residency-standardized-training
+  title: 住院医师规范化培训
+  aliases:
+  - 住院医师规范化培训
+  - 规培
+  - 住培
+  - 5+3
+  - 规培证
+  summary: 本科及以上临床医师进入岗位后的必经培训，一般三年，考核合格发统一制式合格证书，与职称和执业注册衔接。
+  definition: 住院医师规范化培训是国家建立的临床医师培训制度，本科及以上毕业生走五年医学教育加三年培训的模式，专科走三年加两年。培训基地原则上为三级甲等医院并经省级认定，考核分过程考核和结业考核，合格发合格证书。培训期间签协议或劳动合同，有工资或生活补助。
+  not_what: 不是走形式的轮转，也不是学生实习。培训对象与基地存在协议或劳动关系，考核与执业注册、职称聘用挂钩。
+  why_it_matters: 规培决定能不能独立执业、什么时候能考中级、找工作时算不算应届，是医学生从学校走向临床的关键一段。
+  applies_to:
+    ages:
+    - 222
+    - 600
+    stages:
+    - college
+    - early-career
+    - building
+    roles:
+    - self
+    - worker
+  related_guides:
+  - residency-standardized-training
+  - physician-exam-eligibility
+  related_terms:
+  - two-equal-treatment
+  - physician-qualification-exam
+  sources:
+  - src-physician-law-2021
+  - src-residency-guidance-2013
+  - src-residency-management-2014
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - medical
+  review_required:
+  - legal
+  - medical
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: two-equal-treatment
+  title: 两个同等对待
+  aliases:
+  - 两个同等对待
+  - 同等对待
+  - 住培两个同等对待
+  summary: 住培合格者与应届毕业生、专业学位硕士在就业和待遇上同等对待的政策口径，不是学历本身。
+  definition: 两个同等对待是国务院办公厅二〇二〇年提出的政策。面向社会招收的普通高校应届毕业生，培训合格当年就业，在招聘、派遣、落户上按应届生对待。住培合格的本科学历临床医师，在招聘、职称晋升、岗位聘用、薪酬待遇上与临床医学、中医专业学位硕士研究生同等对待。
+  not_what: 不等于拿到硕士学位，也不等于自动晋升，它只覆盖招聘、职称、岗位、薪酬几个环节。
+  why_it_matters: 很多医院招聘简章写「硕士以上」，这一条是本科住培合格者能不能投、能不能按同等待遇聘用的依据。
+  applies_to:
+    ages:
+    - 252
+    - 480
+    stages:
+    - early-career
+    - building
+    roles:
+    - self
+    - worker
+  related_guides:
+  - residency-standardized-training
+  related_terms:
+  - residency-standardized-training
+  sources:
+  - src-medical-edu-reform-2020
+  - src-nhc-medical-edu-implement-2020
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: childcare-worker
+  title: 保育师
+  aliases:
+  - 保育师
+  - 保育员
+  - 保育员证
+  - 保育师证
+  summary: 原称保育员的职业，2021 年更名，退出国家职业资格目录后改为职业技能等级认定，幼儿园保育员岗位另要学历和培训。
+  definition: 保育师是在托育机构及其他保育场所从事婴幼儿生活照料、安全看护、营养喂养和早期发展工作的人员，原称保育员，设五个等级。该职业已退出国家职业资格目录，改为等级认定。幼儿园保育员要求高中毕业以上学历并受过幼儿保育职业培训。
+  not_what: 不是教师资格，也不是国家职业资格证书。保育员在幼儿园是照料岗位，不是教师岗位。
+  why_it_matters: 市面上仍有人拿「国家发证」招揽报名，弄清它是岗位、职业还是证书，能少花很多冤枉钱。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - childcare-worker-and-nanny-certificate
+  related_terms:
+  - infant-care-worker
+  - vocational-skill-level-certificate
+  sources:
+  - src-preschool-education-law-2024
+  - src-kindergarten-work-rules-2016
+  - src-childcare-worker-standard-2021
+  - src-mohrss-skill-exit-notice-2020
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: infant-care-worker
+  title: 育婴员
+  aliases:
+  - 育婴员
+  - 育婴师
+  - 育儿嫂
+  - 育婴师证
+  summary: 国家职业名称，照护 0 至 3 岁婴幼儿，设三个等级，初中毕业可申报；育婴师、育儿嫂是招聘岗位名，不是国家职业名。
+  definition: 育婴员是在三岁以下婴幼儿家庭从事日常生活照料、护理和辅助早期成长的人员，设五级、四级、三级三个等级。普通受教育程度为初中毕业或相当文化程度。该职业已退出国家职业资格目录，转为职业技能等级认定。
+  not_what: 不是国家职业资格，也不等于育婴师证书。育婴师、育儿嫂是招聘平台上的岗位名称。
+  why_it_matters: 家政和月嫂市场证书名目最杂，认准国家职业名称和可查询的等级证书，才不会被「高级育婴师证」这类名头带偏。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - childcare-worker-and-nanny-certificate
+  related_terms:
+  - childcare-worker
+  - vocational-skill-level-certificate
+  sources:
+  - src-infant-care-worker-standard-2019
+  - src-mohrss-skill-exit-notice-2020
+  - src-chinajob-infant-care-worker-2022
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: housing-fund-intercity-transfer
+  title: 住房公积金异地转移接续
+  aliases:
+  - 公积金异地转移
+  - 公积金转移接续
+  - 异地转入
+  - 异地转出
+  summary: 把原工作地缴存的公积金账户资金转到新工作地账户，通过全国平台办理，向转入地中心申请，账随人走。
+  definition: 住房公积金异地转移接续是指职工跨城市工作后，把原缴存地账户的资金和缴存信息转到现缴存地的业务。职工在转入地中心开户并缴存后提出申请，转入地中心发联系函，转出地中心审核后划转，资金和信息一并转移。
+  not_what: 不是提取，也不是新开一个账户。转移后钱还在公积金账户里，缴存年限连续计算。
+  why_it_matters: 换城市工作最容易吃亏的一步。不转移，账户封存、贷款年限断档，公积金贷款额度会受影响。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - housing-fund-transfer-and-loan
+  - housing-fund
+  related_terms:
+  - housing-fund-intercity-loan
+  sources:
+  - src-housing-fund-2026
+  - src-housing-fund-transfer-platform-2017
+  - src-housing-fund-transfer-procedure-2017
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: housing-fund-intercity-loan
+  title: 住房公积金异地贷款
+  aliases:
+  - 公积金异地贷款
+  - 异地公积金贷款
+  - 缴存使用证明
+  - 异地贷款证明
+  summary: 在缴存地以外买房时，按购房地政策向购房地公积金中心申请的贷款，需缴存地出具缴存使用证明。
+  definition: 住房公积金异地贷款是指缴存职工在缴存地以外地区购房，按购房地公积金贷款政策向购房地中心申请的贷款。缴存地中心负责出具《异地贷款职工住房公积金缴存使用证明》，购房地中心负责审批发放和贷后管理，额度按购房地规则确定。
+  not_what: 不是缴存地中心放款，也不是想贷几次都行。已用过两次及以上公积金贷款的，不再出具证明。
+  why_it_matters: 异地买房能不能用公积金、额度多少，差别就在这份证明和购房地政策上。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - housing-fund-transfer-and-loan
+  - housing-fund
+  related_terms:
+  - housing-fund-intercity-transfer
+  sources:
+  - src-housing-fund-intercity-loan-2015
+  - src-housing-fund-intercity-loan-2016
+  - src-housing-fund-use-efficiency-2015
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: health-insurance-renewal
+  title: 保证续保
+  aliases:
+  - 保证续保
+  - 不保证续保
+  - 自动续保
+  - 承诺续保
+  summary: 保险合同里写明期满投保人申请就必须按原条款和约定费率续保的条款；没有这四个字的短期医疗险不能保证续保。
+  definition: 保证续保条款是指在前一保险期间届满前，投保人提出续保申请，保险公司必须按原条款和约定费率继续承保的合同约定。含保证续保条款的健康险属于长期健康保险；保险期间一年及以下且不含保证续保的，属于短期健康保险。
+  not_what: 不是口头承诺，也不是页面上的“自动续保”“承诺续保”。只有写进条款的才作数。
+  why_it_matters: 医疗险能不能长期保，差别就在这四个字；没有它，理赔过或身体变差后可能续不上。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - commercial-medical-insurance-boundary
+  - money-huiminbao-boundary
+  related_terms:
+  - million-medical-insurance
+  sources:
+  - src-health-insurance-measures-2019
+  - src-cbirc-short-term-health-insurance-2021
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  - legal
+  review_required:
+  - financial
+  - legal
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: million-medical-insurance
+  title: 百万医疗险
+  aliases:
+  - 百万医疗险
+  - 短期百万医疗
+  - 百万医疗险免赔额
+  - 短期健康险
+  summary: 保额几百万元的中低端医疗险，多是一年期短期健康险，有免赔额和赔付比例，费用补偿型不能重复报销。
+  definition: 百万医疗险是市场上对保额高、保费低的个人医疗保险的俗称。多数产品保险期间一年及以下且不含保证续保条款，属短期健康险；赔付遵循费用补偿原则，扣除免赔额后按比例报销，总赔付不超过实际医疗费用。
+  not_what: 不是保额多少就赔多少，也不是长期保证续保。免赔额、赔付比例、是否经医保结算决定到手金额。
+  why_it_matters: 平价医疗险销量最大，误解也最多；搞清免赔额、续保和重复报销，才不会在理赔时才发现差很多。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - commercial-medical-insurance-boundary
+  related_terms:
+  - health-insurance-renewal
+  sources:
+  - src-health-insurance-measures-2019
+  - src-cbirc-short-term-health-insurance-2021
+  - src-insurance-law-2015
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - financial
+  - legal
+  review_required:
+  - financial
+  - legal
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: probation-termination
+  title: 试用期解除劳动合同
+  aliases:
+  - 试用期辞退
+  - 试用期被辞退
+  - 试用期解除
+  - 不符合录用条件
+  summary: 试用期内用人单位解除合同受严格限制，须有法定情形并说明理由，辞退争议由单位举证。
+  definition: 试用期解除劳动合同是指用人单位在试用期内单方解除合同的行为。法律限定为劳动合同法第三十九条和第四十条第一项、第二项情形，并须说明理由；以不符合录用条件解除的，单位要证明事先告知的录用条件、考核依据和结果。
+  not_what: 不是想辞就辞，也不是一律有补偿。依第三十九条第一项解除无经济补偿，依第四十条解除要付经济补偿并提前通知或付代通知金。
+  why_it_matters: 试用期是被辞退的高发期，补偿怎么算、谁来举证、解除证明写什么，决定能不能争回钱。
+  applies_to:
+    ages:
+    - 216
+    - 600
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - probation-dismissal
+  - work-probation-and-social-insurance
+  related_terms: []
+  sources:
+  - src-labor-contract-law-xjbz
+  - src-labor-dispute-interpretation-1-2020
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: tax-record
+  title: 纳税记录
+  aliases:
+  - 纳税记录
+  - 个人所得税纳税记录
+  - 完税证明
+  - 个税完税证明
+  summary: 2019年1月1日起代替个税《税收完税证明》的对外凭证，可由电子税务局、手机APP或大厅开具，带验证服务。
+  definition: 纳税记录是税务机关出具的记录纳税人个人所得税缴退税情况的凭证。2019年1月1日起，税款所属期2019年及以后的个税证明不再开《税收完税证明》（文书式），改开《纳税记录》；2018年及以前仍开完税证明。
+  not_what: 不是手机截图，也不是交税才有的证明。办理过扣缴申报或自行申报的，不论是否实际缴税都可申请开具。
+  why_it_matters: 背调、贷款、落户、签证常要这份证明；弄清怎么开、谁能代开、怎么验证，比截图靠谱。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - individual-tax-app-and-tax-record
+  - tax-annual-settlement
+  related_terms:
+  - tax-objection-appeal
+  sources:
+  - src-tax-record-notice-2018
+  - src-individual-income-tax-law-2018
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: tax-objection-appeal
+  title: 个人所得税异议申诉
+  aliases:
+  - 个税异议申诉
+  - 被任职
+  - 被收入
+  - 被财务
+  - 任职受雇申诉
+  summary: 任职受雇信息、收入纳税明细或办税权限与实际不符时，可在个人所得税APP发起的三类在线申诉。
+  definition: 个人所得税异议申诉是纳税人对任职受雇、收入纳税明细、办税权限等不实信息提出的核实申请。它分被任职、被财务（办税权限）、被收入三类，可在个人所得税APP办理。申诉成功后，不实信息不再显示，不实收入不计入年度汇算。
+  not_what: 不是投诉举报，也不是随便改记录。必须按真实情况选从未在职或曾经在职，乱选会被视为申诉不实。
+  why_it_matters: 身份被冒用列工资、离职后还在被申报收入，都会抬高年度汇算收入，及时申诉能避免多缴税和被审核。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - individual-tax-app-and-tax-record
+  related_terms:
+  - tax-record
+  sources:
+  - src-shanghai-tax-objection-appeal-2025
+  - src-tax-record-notice-2018
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  risk_domains:
+  - legal
+  - privacy
+  review_required:
+  - legal
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- aliases:
+  - 社保卡挂失
+  - 社保卡丢失
+  - 临时挂失
+  - 正式挂失
+  related_terms:
+  - social-security-card-financial-account
+  - social-security-card-replacement
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: &id001 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  last_verified: *id001
+  review_due: 2027-06-16
+  status: draft
+  id: social-security-card-loss-report
+  title: 社保卡挂失
+  summary: 社保卡丢了要先冻结卡上的两套应用。社保功能和银行账户分开挂失，临时挂失会自动解除。
+  definition: 社保卡上的两套应用要分开挂失。社保功能可打 12333、走线上渠道或到服务网点，金融功能找发卡银行。挂失分临时和正式：临时挂失先冻结，有的地方 7 天后自动解除；正式挂失要带身份证分别办理，之后才能补领。
+  not_what: 不是打一个电话就两处全冻，也不是挂失后卡就作废。
+  why_it_matters: 丢卡后最常见的是只挂了一处，另一处还开着；或者以为临时挂失能一直有效。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - early-career
+    - midlife
+    - retirement
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - social-security-card-loss-and-reissue
+  - social-security-card
+  sources:
+  - src-shangluo-social-security-card-reissue-2026
+  - src-nmg-social-security-card-faq-2022
+  - src-ganzi-social-security-card-2022
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+- aliases:
+  - 社保卡补办
+  - 社保卡补卡
+  - 社保卡换卡
+  - 补领社保卡
+  - 社保卡注销后能恢复吗
+  related_terms:
+  - social-security-card-loss-report
+  - social-security-card-cancellation
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: *id001
+    checker: editorial
+    third_party_assets: []
+  last_verified: *id001
+  review_due: 2027-06-16
+  status: draft
+  id: social-security-card-replacement
+  title: 社保卡补换与注销
+  summary: 补卡前要先正式挂失；新卡领到要重新启用和激活。注销不能恢复，补换卡时原卡也会注销。
+  definition: 社保卡丢失、损坏或到期可申请补领、换领。补领要先办正式挂失，再到服务银行网点或线上渠道申请。新卡到手后要重新启用社保功能、激活金融功能。换银行的话，先取走或转走旧账户资金再注销。社保卡注销后不能恢复，补换卡时原卡同步注销。
+  not_what: 不是补一张新卡就自动能用，也不是注销后还能恢复。
+  why_it_matters: 补完卡忘了激活，钱打不进来；一边找卡一边补领，找回来也解不了挂。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - early-career
+    - midlife
+    - retirement
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - social-security-card-loss-and-reissue
+  - social-security-card-financial-use
+  sources:
+  - src-shangluo-social-security-card-reissue-2026
+  - src-ganzi-social-security-card-2022
+  - src-social-security-card-2026
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+- aliases:
+  - 社保卡注销
+  - 社保卡销户
+  - 注销社保卡
+  related_terms:
+  - social-security-card-replacement
+  - social-security-card-financial-account
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: *id001
+    checker: editorial
+    third_party_assets: []
+  last_verified: *id001
+  review_due: 2027-06-16
+  status: draft
+  id: social-security-card-cancellation
+  title: 社保卡注销
+  summary: 不用的社保卡要走注销：先注销社保应用功能，再销银行账户；注销后不能恢复。
+  definition: 不再使用的社会保障卡要办理注销。顺序是先注销社会保障应用功能，再到发卡银行办理银行账户销户。只注销社保功能、不销银行账户的，银行按普通银行卡管控。注销后不能恢复，补换卡时原卡也会注销。
+  not_what: 不是把卡剪了扔掉，也不是注销后还能重新激活。
+  why_it_matters: 只注销一半，旧账户留在那里被管控；以为能恢复，结果只能重新申领。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - early-career
+    - midlife
+    - retirement
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - social-security-card-financial-use
+  - social-security-card-loss-and-reissue
+  sources:
+  - src-ganzi-social-security-card-2022
+  - src-shangluo-social-security-card-reissue-2026
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+- aliases:
+  - 停保原因
+  - 减员原因
+  - 离职原因申报
+  - 停保原因填错
+  related_terms:
+  - non-voluntary-unemployment
+  - separation-certificate
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: *id001
+    checker: editorial
+    third_party_assets: []
+  last_verified: *id001
+  review_due: 2027-06-16
+  status: draft
+  id: stop-insurance-reason
+  title: 停保原因
+  summary: 单位给停保时勾的那一格，决定失业金审核第一步。填错要由单位申请改。
+  definition: 用人单位在社保系统里办理减员、停保时申报的离职原因。失业金审核会看这一格和解除证明是否对得上。单位填错导致领不了的，由单位带材料到参保地失业保险经办机构申请更正，个人不能单方改。对申报有异议，可申请劳动仲裁确认解除原因。
+  not_what: 不是个人在手机上就能改的字段，也不等于离职证明上的那句话。
+  why_it_matters: 签协议时没人提醒这一格，等申领被驳回才发现两个说法对不上。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - unemployment-termination-reason
+  - unemployment-benefit
+  sources:
+  - src-sanya-unemployment-reason-fix-2026
+  - src-social-insurance-impl-2011
+  - src-mohrss-unemployment-smooth-2020
+  risk_domains:
+  - legal
+  - financial
+  review_required:
+  - legal
+  - financial
+- aliases:
+  - 教师资格考试
+  - 教资考试
+  - 教资笔试
+  - 教资面试
+  related_terms:
+  - teacher-qualification-recognition
+  - teacher-qualification-exam-exemption
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: *id001
+    checker: editorial
+    third_party_assets: []
+  last_verified: *id001
+  review_due: 2027-06-16
+  status: draft
+  id: teacher-qualification-exam
+  title: 中小学教师资格考试
+  summary: 笔试加面试的全国统考，分学段考两科或三科。单科成绩 2 年，合格证明 3 年。
+  definition: 评价申请人是否具备教师职业基本素质和能力的全国统一考试，分笔试和面试。笔试按学段考两科或三科，面试走过抽题、备课、回答规定问题、试讲和答辩。笔试单科成绩 2 年有效，笔试面试都合格后发 3 年有效的合格证明，用来申请认定。
+  not_what: 不是考过就发教师资格证，也不等于考上教师编制。
+  why_it_matters: 科目、编码、报名年级和两个期限各管一段，错一处就要重考或错过认定。
+  applies_to:
+    ages:
+    - 216
+    - 480
+    stages:
+    - college
+    - early-career
+    - building
+    roles:
+    - self
+    - worker
+  related_guides:
+  - teacher-qualification-exam
+  - teacher-qualification-certification
+  sources:
+  - src-teacher-exam-registration-2013
+  - src-teacher-law-2009
+  - src-anhui-teacher-exam-2026h2
+  - src-ankang-teacher-exam-2026
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+- aliases:
+  - 免试认定
+  - 师范生免试认定
+  - 教育教学能力考核
+  related_terms:
+  - teacher-qualification-recognition
+  - teacher-qualification-exam
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: *id001
+    checker: editorial
+    third_party_assets: []
+  last_verified: *id001
+  review_due: 2027-06-16
+  status: draft
+  id: teacher-qualification-exam-exemption
+  title: 师范生免试认定
+  summary: 符合条件的师范生可参加学校组织的教育教学能力考核，免国家统考，也可自愿参加统考。
+  definition: 符合条件的师范生，可以参加所在学校组织的教育教学能力考核，凭考核结果申请认定教师资格，不必参加国家中小学教师资格考试；也可以自愿报名统考。试点启动前入学的全日制普通高校师范类专业学生，可持毕业证书直接申请认定。
+  not_what: 不是所有师范生自动拿证，也不是免了考试就不走认定。
+  why_it_matters: 有人白考一轮，有人以为师范毕业就能领证；先问学校自己属不属于免试范围。
+  applies_to:
+    ages:
+    - 216
+    - 480
+    stages:
+    - college
+    - early-career
+    roles:
+    - self
+  related_guides:
+  - teacher-qualification-exam
+  - teacher-qualification-certification
+  sources:
+  - src-anhui-teacher-exam-2026h2
+  - src-teacher-exam-registration-2013
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+- id: medical-insurance-filing-commitment
+  title: 承诺制备案
+  summary: 没有居住证等材料时，可以签个人承诺书先办异地长期居住备案；未按期补齐材料，按临时外出人员待遇结算。
+  definition: 异地长期居住备案原则上按材料办理。材料暂时拿不出时，可以签个人承诺书先行备案，之后在规定期限内补齐居住证、户口簿或单位派出凭证等材料。补材料的期限由参保地定，写在承诺书上。逾期未补齐的，备案视同其他临时外出就医人员备案，报销比例按临时外出执行。长期居住备案有效期由本人设定，六个月内不得取消。
+  not_what: 不是签了承诺书就能一直按长期居住待遇报，也不是六个月一到备案自动作废。
+  why_it_matters: 选错备案类型、错过补材料期限，结算时都会按更低的比例走。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - early-career
+    - midlife
+    - retirement
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - health-cross-province-medical-settlement
+  related_terms:
+  - cross-province-medical-filing
+  sources:
+  - src-cross-province-medical-2022
+  - src-nhsa-cross-province-settlement-2024
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  aliases:
+  - 承诺制备案
+  - 个人承诺备案
+  - 容缺受理备案
+  source_policy: verified-web-v2
+  copyright_check: &id002
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  last_verified: &id003 2026-12-16
+  review_due: &id004 2027-06-16
+  status: draft
+- id: work-injury-proof-burden
+  title: 工伤认定举证责任倒置
+  summary: 单位不认为是工伤的，由单位举证；单位拒不举证的，部门可依职工提供的证据或调查取得的证据作出认定。
+  definition: 职工或者其近亲属认为是工伤、用人单位不认为是工伤的，由用人单位承担举证责任。这不是让职工去证明自己一定对，而是让单位解释为什么不算。用人单位拒不举证的，社会保险行政部门可以根据职工提供的证据或者调查取得的证据，依法作出工伤认定决定。
+  not_what: 不是单位不举证就直接算工伤，也不是职工什么都不用提供。
+  why_it_matters: 单位拖着不申请、也不到场举证，常被误读成只能等；其实认定程序可以照常推进。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - early-career
+    - midlife
+    roles:
+    - self
+    - worker
+  related_guides:
+  - work-injury-recognition
+  related_terms:
+  - work-injury-application-deadline
+  sources:
+  - src-work-injury-2010
+  - src-work-injury-recognition-measures-2010
+  risk_domains:
+  - legal
+  review_required:
+  - legal
+  aliases:
+  - 举证责任倒置
+  - 工伤举证责任
+  - 单位拒不举证
+  source_policy: verified-web-v2
+  copyright_check: *id002
+  last_verified: *id003
+  review_due: *id004
+  status: draft
+- id: survivor-benefits
+  title: 遗属待遇
+  aliases:
+  - 遗属待遇
+  - 丧葬补助金
+  - 抚恤金
+  - 丧葬费抚恤金
+  summary: 参保人因病或非因工死亡，遗属可领丧葬补助金和抚恤金；个人账户余额可以继承。
+  definition: 参加企业职工基本养老保险的人员（含在职和退休）因病或非因工死亡的，遗属可领丧葬补助金和抚恤金，合称遗属待遇，一次性发放。丧葬补助金按死亡时本省上一年度城镇居民月人均可支配收入的 2 倍算。抚恤金按缴费年限定月数，在职最高 24 个月；退休人员每领 1 年养老金减 1 个月，最低 9 个月。另有个人账户余额继承、公积金提取、五万元以内存款简化提取。
+  not_what: 不是按死前工资发，也不是丧葬费和抚恤金二选一，更不是户口注销了才能领。
+  why_it_matters: 家属在丧事期间最容易被“要公证”“要销户”“只能领一样”这些说法误导，跑错窗口或多花公证费。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - early-career
+    - midlife
+    - retirement
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - survivor-benefits
+  related_terms:
+  - social-insurance
+  - statutory-inheritance-order
+  sources:
+  - src-mohrss-survivor-benefits-2021
+  - src-social-insurance-law
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  source_policy: verified-web-v2
+  copyright_check: &id005
+    checked_at: 2026-12-16
+    checker: editorial
+    third_party_assets: []
+  last_verified: &id006 2026-12-16
+  review_due: &id007 2027-06-16
+  status: draft
+- id: disability-certificate
+  title: 残疾人证
+  aliases:
+  - 残疾人证
+  - 残疾证
+  - 残疾评定
+  summary: 残疾人证按国家标准评残疾类别和等级，由指定机构评定，有效期十年，可跨省通办。
+  definition: 残疾人证是认定残疾人及残疾类别、等级的合法凭证，评定标准为国家标准《残疾人残疾分类和分级》。由残联指定的医院或专业机构评定，县级残联受理审核，公示 5 个工作日，10 个工作日内审核完毕。不打工本费，有效期十年，期满免费换领。2021 年 6 月 28 日起新办、换领、迁移、挂失补办、注销、类别等级变更六项可跨省通办。
+  not_what: 不是拿病历和诊断就能换，也不是办一次终身有效。
+  why_it_matters: 证上的类别和等级是两项补贴、辅具、康复、就业帮扶的依据，评错或过期会直接影响待遇。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - early-career
+    - midlife
+    - retirement
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - disability-certificate-and-subsidies
+  related_terms:
+  - disability-two-subsidies
+  - residence-permit
+  sources:
+  - src-cdpf-disability-certificate-2017
+  - src-disability-protection-law-2008
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  source_policy: verified-web-v2
+  copyright_check: *id005
+  last_verified: *id006
+  review_due: *id007
+  status: draft
+- id: disability-two-subsidies
+  title: 残疾人两项补贴
+  aliases:
+  - 两项补贴
+  - 残疾人两项补贴
+  - 困难残疾人生活补贴
+  - 重度残疾人护理补贴
+  summary: 困难残疾人生活补贴看低保，重度残疾人护理补贴看一二级且需长期照护，符合条件可同时领。
+  definition: 残疾人两项补贴指困难残疾人生活补贴和重度残疾人护理补贴。生活补贴对象是低保家庭中的残疾人，有条件地方扩到低收入及其他困难残疾人。护理补贴对象是残疾等级一级、二级且需要长期照护的重度残疾人，有条件地方扩到非重度智力、精神残疾人等。符合条件可同时申领，两项都不计入低保家庭收入；纳入特困供养或领取工伤保险生活护理费的不享受。
+  not_what: 不是有残疾证就自动发钱，也不是两项只能选一项。
+  why_it_matters: 不少家庭只知道其中一项，或者以为补贴会算进低保收入而不敢申请。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - early-career
+    - midlife
+    - retirement
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - disability-certificate-and-subsidies
+  related_terms:
+  - disability-certificate
+  - dibao
+  sources:
+  - src-statecouncil-two-subsidies-2015
+  - src-mca-two-subsidies-2021
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  source_policy: verified-web-v2
+  copyright_check: *id005
+  last_verified: *id006
+  review_due: *id007
+  status: draft
+- id: dibao
+  title: 最低生活保障（低保）
+  aliases:
+  - 低保
+  - 低保申请
+  - 最低生活保障
+  - 低保标准
+  summary: 低保按共同生活家庭成员的人均收入和财产算，差额补助，动态核查，不是终身制。
+  definition: 国家对共同生活的家庭成员人均收入低于当地低保标准、且财产状况符合规定的家庭给予最低生活保障。以家庭为单位向户籍所在地乡镇（街道）申请，经调查、公示 7 天、县级民政部门审核确认，从确认的次月起按月发放。低保金按差额或分档计算。家庭状况变化要告知，乡镇（街道）每年或每半年核查，就业后收入超标可给渐退期。
+  not_what: 不是看有没有工作，也不是吃上就终身不退，更不是按人头发钱。
+  why_it_matters: 申请被拒、被停发，多半卡在共同生活成员认定、收入扣减或财产核对，弄清规则才知道怎么补材料。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - early-career
+    - midlife
+    - retirement
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - dibao-application
+  related_terms:
+  - dibao-marginal-family
+  - extreme-poverty-support
+  - temporary-assistance
+  sources:
+  - src-statecouncil-social-assistance-2014
+  - src-mca-dibao-review-2021
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  source_policy: verified-web-v2
+  copyright_check: *id005
+  last_verified: *id006
+  review_due: *id007
+  status: draft
+- id: dibao-marginal-family
+  title: 低保边缘家庭
+  aliases:
+  - 低保边缘家庭
+  - 低保边缘户
+  summary: 人均收入低于低保标准 1.5 倍、财产合规的家庭；其中的重度残疾人、重病患者可单独申请低保。
+  definition: 低保边缘家庭一般指不符合低保条件，但家庭人均收入低于当地低保标准 1.5 倍，且财产状况符合相关规定的家庭。低保边缘家庭中持残疾人证的一、二级重度残疾人和三级智力、三级精神残疾人，患当地认定重特大疾病的人员，可以单独提出低保申请。两项补贴与低保边缘家庭的衔接按当地规定执行。
+  not_what: 不是“准低保”自动享受低保金，也不是所有成员都能单独申请。
+  why_it_matters: “单人保”是重病重残家庭最常被漏掉的一步，不知道低保边缘家庭这层门槛就申请不了。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - early-career
+    - midlife
+    - retirement
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - dibao-application
+  related_terms:
+  - dibao
+  - disability-two-subsidies
+  sources:
+  - src-mca-dibao-review-2021
+  - src-statecouncil-social-assistance-2014
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  source_policy: verified-web-v2
+  copyright_check: *id005
+  last_verified: *id006
+  review_due: *id007
+  status: draft
+- id: extreme-poverty-support
+  title: 特困人员供养
+  aliases:
+  - 五保户
+  - 特困人员
+  - 特困供养
+  - 特困人员供养
+  summary: 无劳动能力、无生活来源、无义务人或义务人无能力的三无人员，可集中或分散供养，本人自选。
+  definition: 五保户的正式名称是特困人员供养。国家对无劳动能力、无生活来源且无法定赡养、抚养、扶养义务人，或者其法定义务人无履行义务能力的老年人、残疾人及未满 16 周岁未成年人给予供养。供养内容包括基本生活条件、照料、疾病治疗、丧葬事宜。可以在供养服务机构集中供养，也可以在家分散供养，由本人选择。
+  not_what: 不是低保的别名，也不是有子女就一定不符合。
+  why_it_matters: 老人失能又无人照料时，特困供养管的是照料和丧葬，比低保多一层实物服务。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - midlife
+    - retirement
+    - longevity
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - extreme-poverty-and-temporary-assistance
+  related_terms:
+  - dibao
+  - temporary-assistance
+  sources:
+  - src-statecouncil-social-assistance-2014
+  - src-mca-extreme-poverty-recognition-2021
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  source_policy: verified-web-v2
+  copyright_check: *id005
+  last_verified: *id006
+  review_due: *id007
+  status: draft
+- id: temporary-assistance
+  title: 临时救助
+  aliases:
+  - 临时救助
+  - 急难救助
+  summary: 因意外、大病导致基本生活暂时严重困难，可向乡镇（街道）申请临时救助，紧急情况可简化。
+  definition: 国家对因火灾、交通事故等意外事件，家庭成员突发重大疾病等原因，导致基本生活暂时出现严重困难的家庭，给予临时救助。生活必需支出突然增加超出家庭承受能力的最低生活保障家庭，以及其他特殊困难家庭，也在范围内。分急难型与支出型：急难型可先行救助、事后补手续，支出型按完整程序审批。向乡镇（街道）申请，金额较小的可委托乡镇（街道）审批。
+  not_what: 不是低保户专属，也不是长期生活补助。
+  why_it_matters: 急难发生时很多人只想到借钱、筹款，不知道临时救助可以先行救助，是最快的一层兜底。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - midlife
+    - retirement
+    - longevity
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - extreme-poverty-and-temporary-assistance
+  related_terms:
+  - dibao
+  - extreme-poverty-support
+  sources:
+  - src-statecouncil-social-assistance-2014
+  - src-mca-temporary-assistance-2018
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  source_policy: verified-web-v2
+  copyright_check: *id005
+  last_verified: *id006
+  review_due: *id007
+  status: draft
+- id: public-rental-housing
+  title: 公共租赁住房（公租房）
+  aliases:
+  - 公共租赁住房
+  - 公租房
+  - 公租房申请
+  - 公租房轮候
+  summary: 面向城镇住房、收入困难家庭、新就业无房职工和稳定就业外来务工人员的保障房，要审核、公示、轮候和摇号，租金低于市场价。
+  definition: 公共租赁住房是限定建设标准和租金水平，面向符合规定条件的城镇中等偏下收入住房困难家庭、新就业无房职工和在城镇稳定就业的外来务工人员出租的保障性住房。申请要审核并公示，无异议的登记为轮候对象，轮候期一般不超过 5 年。配租可以综合评分或摇号，租赁期限一般不超过 5 年，租金按略低于同地段市场租金确定。转借、转租、闲置等情形应当退回。
+  not_what: 不是先到先得的排队分房，也不是可以转租、出售的产权房。
+  why_it_matters: 租金比市场低、能长期租，是很多家庭在城市落脚的关键一环；不清楚轮候和腾退规则，容易白等或被清退。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - early-career
+    - building
+    - midlife
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - public-rental-housing
+  related_terms:
+  - housing-assistance
+  - affordable-rental-housing
+  sources:
+  - src-mohurd-public-rental-housing-2012
+  - src-statecouncil-social-assistance-2014
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: housing-assistance
+  title: 住房救助
+  aliases:
+  - 住房救助
+  - 住房困难救助
+  summary: 对住房困难的最低生活保障家庭、分散供养的特困人员，通过配租公租房、发放租赁补贴、农村危房改造等方式给予的救助。
+  definition: 国家对住房困难的最低生活保障家庭、分散供养的特困人员给予住房救助。标准要符合当地规定。住房救助的方式有三种。配租公共租赁住房。发放住房租赁补贴。农村危房改造。住房困难标准和救助标准由县级以上地方政府确定并公布。城镇家庭申请可经乡镇（街道）提出，也可直接找县级住房保障部门。民政部门审核家庭收入和财产。住房保障部门审核住房状况并公示。符合条件后，由住房保障部门优先给予保障。
+  not_what: 不是独立于低保之外的现金补贴，也不是自动获得的公租房名额。
+  why_it_matters: 低保家庭、分散供养特困人员住房困难时，住房救助是最直接的实物加补贴路径，很多人只知道低保不知道这一层。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - midlife
+    - retirement
+    - longevity
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - public-rental-housing
+  related_terms:
+  - public-rental-housing
+  - dibao
+  - extreme-poverty-support
+  sources:
+  - src-statecouncil-social-assistance-2014
+  - src-mohurd-public-rental-housing-2012
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: affordable-rental-housing
+  title: 保障性租赁住房
+  aliases:
+  - 保障性租赁住房
+  - 保租房
+  - 保障性租赁房
+  summary: 面向新市民、青年人等群体的小户型保障房，以不超过 70 平方米为主，租金低于同地段同品质市场租金，由城市定准入退出条件。
+  definition: 保障性租赁住房主要解决符合条件的新市民、青年人等群体的住房困难问题。它以建筑面积不超过 70 平方米的小户型为主。租金低于同地段同品质市场租赁住房租金。它由政府给土地、财税、金融等政策支持，坚持谁投资、谁所有，多主体投资、多渠道供给。准入和退出的具体条件、小户型的具体面积由城市人民政府确定。保障性租赁住房不得上市销售或变相销售。
+  not_what: 不是公租房的别名，也不是可以几年后上市卖掉的商品房。
+  why_it_matters: 刚毕业、刚进城的人租金压力最大，弄不清保租房和公租房、长租公寓的区别，容易错过便宜房源或被售后包租话术骗。
+  applies_to:
+    ages:
+    - 216
+    - 720
+    stages:
+    - college
+    - early-career
+    - building
+    roles:
+    - self
+    - worker
+  related_guides:
+  - affordable-rental-housing
+  related_terms:
+  - public-rental-housing
+  sources:
+  - src-statecouncil-affordable-rental-2021
+  - src-mohurd-affordable-rental-supervision-2022
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: veterans-preferential-card
+  title: 优待证
+  aliases:
+  - 优待证
+  - 退役军人优待证
+  - 三属优待证
+  summary: 退役军人事务部制发的荣誉载体和优待凭证，分退役军人优待证、三属优待证两种，以银行借记卡为载体，向户籍地或常住地服务站申请。
+  definition: 优待证分两种。一种是退役军人优待证。另一种是烈士、因公牺牲军人、病故军人遗属优待证。它是持证人彰显荣誉的载体，也是享受优待的凭证。优待证由退役军人事务部联合合作银行制作，以银行借记卡为载体，不具备透支功能。申请人原则上向户籍地乡镇（街道）退役军人服务站提出。不在户籍地常住的，可向常住地提出。首次申领免费。收到后核对证面信息无误，并按有关规定激活金融功能。
+  not_what: 不是全国通用的免费卡，也不是必须先激活金融功能才能享受优待。
+  why_it_matters: 很多退役军人不知道要先建档立卡、也不知道常住地可以申请；误信必须激活否则作废的说法，容易白跑或把金融功能问题当成证件问题。
+  applies_to:
+    ages:
+    - 216
+    - 1440
+    stages:
+    - early-career
+    - midlife
+    - retirement
+    roles:
+    - self
+    - caregiver
+  related_guides:
+  - veterans-preferential-card
+  related_terms:
+  - veteran-reenrollment
+  - residence-permit
+  sources:
+  - src-mva-preferential-card-2021
+  - src-veterans-protection-law
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: orphan
+  title: 孤儿
+  aliases:
+  - 孤儿
+  - 孤儿基本生活费
+  - 孤儿补贴
+  summary: 失去父母、查找不到生父母的未满 18 周岁未成年人，由县级以上民政部门认定，可领孤儿基本生活费。
+  definition: 孤儿是指失去父母、查找不到生父母的未满 18 周岁未成年人。由地方县级以上民政部门依据有关规定和条件认定。国家对孤儿建立基本生活保障制度。省级政府按照不低于当地平均生活水平的原则确定孤儿基本生活最低养育标准。机构抚养标准高于散居标准。孤儿还纳入医疗康复、教育资助等保障范围。
+  not_what: 不是家里穷的孩子都算，也不等于事实无人抚养儿童。
+  why_it_matters: 孤儿基本生活费是长期按月发放的保障，很多监护人不知道可以申请，也不知道和低保能同时衔接。
+  applies_to:
+    ages:
+    - 0
+    - 216
+    stages:
+    - infant
+    - primary
+    - high
+    roles:
+    - parent
+    - caregiver
+  related_guides:
+  - orphan-and-unattended-children
+  related_terms:
+  - de-facto-unattended-children
+  - difficult-children
+  - dibao
+  sources:
+  - src-statecouncil-orphan-2010
+  - src-mca-unattended-children-2019
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: de-facto-unattended-children
+  title: 事实无人抚养儿童
+  aliases:
+  - 事实无人抚养儿童
+  - 事实无人抚养儿童补贴
+  summary: 父母双方或一方符合重残、重病、服刑、强制隔离戒毒、失联等情形的儿童，可领基本生活补贴，认定申请可跨省通办。
+  definition: 事实无人抚养儿童看的是父母情形。父母双方均符合重残、重病、服刑在押、强制隔离戒毒、被执行其他限制人身自由措施、失联情形之一的儿童，属于这一类。父母一方死亡或失踪、另一方符合上述情形之一的，也属于。认定由其监护人或受委托近亲属申请，向儿童户籍地乡镇（街道）提出。查验与确认各需 15 个工作日，从确认次月起纳入保障。补贴标准与当地孤儿保障标准相衔接。已领低保、特困或困难残疾人生活补贴的，补差发放。
+  not_what: 不是孤儿，也不是父母一方生病就算，要看是否达到规定的重残重病等情形。
+  why_it_matters: 父母服刑、失联、重病的家庭常以为没人管，其实符合情形就能领补贴，还能跨省通办。
+  applies_to:
+    ages:
+    - 0
+    - 216
+    stages:
+    - infant
+    - primary
+    - high
+    roles:
+    - parent
+    - caregiver
+  related_guides:
+  - orphan-and-unattended-children
+  related_terms:
+  - orphan
+  - difficult-children
+  - dibao
+  sources:
+  - src-mca-unattended-children-2019
+  - src-mca-orphan-crossprovince-2021
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft
+- id: difficult-children
+  title: 困境儿童
+  aliases:
+  - 困境儿童
+  summary: 因家庭贫困、自身残疾或监护缺失、监护不当而陷入困境的儿童总称，按困难类型分别纳入低保、特困、医疗和教育救助。
+  definition: 困境儿童分三类。因家庭贫困导致生活、就医、就学等困难的儿童是一类。因自身残疾导致康复、照料、护理和社会融入等困难的儿童是第二类。因家庭监护缺失或监护不当遭受虐待、遗弃、意外伤害、不法侵害等，导致人身安全受威胁或侵害的儿童是第三类。对困境儿童实行分类保障。无法定抚养人的纳入孤儿保障。符合低保、特困、临时救助条件的分别纳入相应救助。医疗和教育资助也要衔接。
+  not_what: 不是一项单独的补贴，也不是只有孤儿才算。
+  why_it_matters: 困境儿童是一个政策框架，不是一笔钱；家长知道这个框架，才知道该去民政、医保还是教育部门问。
+  applies_to:
+    ages:
+    - 0
+    - 216
+    stages:
+    - infant
+    - primary
+    - high
+    roles:
+    - parent
+    - caregiver
+  related_guides:
+  - orphan-and-unattended-children
+  related_terms:
+  - orphan
+  - de-facto-unattended-children
+  - dibao
+  sources:
+  - src-statecouncil-difficult-children-2016
+  - src-statecouncil-orphan-2010
+  risk_domains:
+  - financial
+  review_required:
+  - financial
+  source_policy: verified-web-v2
+  copyright_check:
+    checked_at: '2026-12-16'
+    checker: editorial
+    third_party_assets: []
+  last_verified: '2026-12-16'
+  review_due: '2027-06-16'
+  status: draft

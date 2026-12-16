@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="从青年到中年买房都用得上。额度由首付比例、最高限额、缴存年限和还款能力共同决定，利率由国务院决定，冲还贷只在每年 1 月和 7 月冲，组合贷的商贷部分不冲。">
+<title>公积金贷款：能贷多少是四道锁，不是余额乘倍数 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>公积金贷款：能贷多少是四道锁，不是余额乘倍数</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">证据与记录</a>
+<a href="#section-7">情形分支</a>
+<a href="#section-8">去哪里求助</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">金钱与消费</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">公积金贷款：能贷多少是四道锁，不是余额乘倍数</h1>
+      <p class="lead">从青年到中年买房都用得上。额度由首付比例、最高限额、缴存年限和还款能力共同决定，利率由国务院决定，冲还贷只在每年 1 月和 7 月冲，组合贷的商贷部分不冲。</p>
+      <div class="byline"><span>编辑组</span><span>约9分钟</span><span>北京市、阳江市示例</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h1 id="section-1">公积金贷款：能贷多少是四道锁，不是余额乘倍数</h1>
+<h2 id="section-2">先做这一步</h2>
+<ul>
+<li>查缴存状态：连续缴存多久、有没有断缴。北京要求申请时连续缴存半年（含）以上，账户正常。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>查名下有没有未还清的公积金贷款。夫妻名下有一笔没结清，通常就不能再申请。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>拿出购房合同和首付预算，先看首付比例和总价。额度先被首付卡一道。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>用缴存地公积金中心的贷款计算器试算。试算只是参考，最终额度以公积金中心审核为准。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+</ul>
+<h2 id="section-3">你会遇到什么</h2>
+<p>公积金贷款不是按账户余额乘一个倍数。条例只给了资格和执行时限，能贷多少由缴存地公积金管理委员会定最高额度，再一层层往下卡。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>第一道锁是最高限额。北京现行标准：一人缴存，首套最高 120 万元，二套 100 万元。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 夫妻双方都缴存，首套 240 万元，二套 200 万元。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>第二道锁是缴存年限。北京按年算：一人每缴存一年可贷 20 万元，夫妻双方每缴存一年可贷 40 万元。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 核算时取夫妻中缴存年限较长的一方，不是两人相加；不满一年按一年算。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>第三道锁是还款能力。按等额本息算，月均还款额不能超过申请人月收入的 60%。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 北京当前的基本生活费标准是每人每月 1778 元，核定额度时要先把这笔钱留出来。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>第四道锁是期限。北京最长 30 年、最短 1 年，要同时过两关：68 岁减申请人年龄，和二手房剩余使用年限折算出来的年限，取短的。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 买二手房，额度还不能超过最高可抵押价值。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>上浮是例外，不是常态。北京规定：城六区户籍在城六区外买首套，最高上浮 20 万元；买绿色建筑，上浮 40 万元；本市户籍二孩及以上多子女家庭，上浮 40 万元。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 多项可以叠加，上限是一人 60 万元、夫妻 100 万元。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>利率不归地方定。条例写明存、贷利率由国务院决定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 2025 年 5 月 8 日起新发放的贷款，首套 5 年以下 2.1%，5 年以上 2.6%。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 二套分别是 2.525% 和 3.075%。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 此前发放、期限一年以上的存量贷款，2026 年 1 月 1 日起执行新利率。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>公积金中心要在受理之日起 10 日内决定批不批，并通知申请人。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 批了以后由受委托银行办手续，贷款风险由公积金中心承担。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<h2 id="section-4">适用边界</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>事项</th>
+<th>全国规则</th>
+<th>北京（示例）</th>
+<th>阳江（示例）</th>
+</tr></thead><tbody>
+<tr>
+<td>申请条件</td>
+<td>缴存职工购买、建造、翻建、大修自住住房可申请。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+<td>连续缴存半年以上、账户正常，有购房资格。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+<td>连续缴存 6 个月以上，贷款次数最高两次。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></td>
+</tr>
+<tr>
+<td>审批时限</td>
+<td>受理起 10 日内决定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+<td>—</td>
+<td>受理起 10 个工作日内审批。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></td>
+</tr>
+<tr>
+<td>额度（一人缴存）</td>
+<td>最高额度由公积金管委会确定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+<td>首套最高 120 万元，二套 100 万元。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+<td>按还款能力、月缴存额、抵押物价值综合定。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></td>
+</tr>
+<tr>
+<td>额度（双方缴存）</td>
+<td>同上。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+<td>首套 240 万元，二套 200 万元。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+<td>同上。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></td>
+</tr>
+<tr>
+<td>利率</td>
+<td>由国务院决定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+<td>首套 2.1% 和 2.6%。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+<td>按国家公布的各年限利率执行。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></td>
+</tr>
+</tbody></table></div>
+<p>这些是阳江的口径，不是全国统一标准。北京有自己的套数表和认定规则，换城市先查当地办法。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<h2 id="section-5">具体怎么做</h2>
+<ol>
+<li><strong>先对资格。</strong> 连续缴存够不够、账户是不是正常状态、名下有没有未结清贷款，这三项先过。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>算最高额度。</strong> 按缴存年限乘每年额度，再和当地最高限额比，取低的那个。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>算还款能力。</strong> 按等额本息倒推，月还款不能超过月收入 60%，还要留出基本生活费。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>折算年限。</strong> 用 68 岁减年龄；买二手房的，再按剩余使用年限折算，两者取短。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>提交申请。</strong> 带身份、婚姻、住房套数、个人信用报告、购房合同和首付凭证等材料，向受托银行提出。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li><strong>看准审批时限。</strong> 受理起 10 日内出结果；超过时限可以问一句为什么。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>决定要不要签冲还贷。</strong> 签约后原有购房、租房提取自动终止，不再受理新提取。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li><strong>留还款卡余额。</strong> 冲抵日账户余额不足约定还款额，就会从还款卡足额扣划。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+</ol>
+<h2 id="section-6">证据与记录</h2>
+<ul>
+<li>住房公积金缴存明细，证明连续缴存和账户状态。</li>
+<li>购房合同、首付发票或收据、不动产权证或不动产权登记信息。</li>
+<li>个人信用报告；地方办法要求申请人授权查询。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li>公积金贷款申请回执、受理短信，用来核对 10 日审批时限。</li>
+<li>借款合同及补充协议里关于利率调整方式、还款日、冲还贷条件的条款。</li>
+<li>还款卡流水；办理冲还贷的，留存签约回执。</li>
+</ul>
+<h2 id="section-7">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>如果情况是……</th>
+<th>先看什么</th>
+<th>注意什么</th>
+</tr></thead><tbody>
+<tr>
+<td>刚换工作、断缴过</td>
+<td>申请时是否连续缴存满半年<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+<td>断缴要先续上，补缴能否算连续问当地中心</td>
+</tr>
+<tr>
+<td>夫妻只有一方缴存</td>
+<td>按一人缴存人的最高限额算<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+<td>双方都缴存额度更高，但按缴存年限较长一方计算</td>
+</tr>
+<tr>
+<td>买二手房</td>
+<td>剩余使用年限折算贷款期限<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+<td>额度不超最高可抵押价值</td>
+</tr>
+<tr>
+<td>想提前还或用账户余额还</td>
+<td>先看冲还贷签约规则<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></td>
+<td>冲抵日是 1 月和 7 月还款日，不是每月</td>
+</tr>
+<tr>
+<td>组合贷</td>
+<td>公积金部分可冲，商贷部分按银行规定<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></td>
+<td>两段还款规则分开看</td>
+</tr>
+<tr>
+<td>离婚一年内申请</td>
+<td>按二套房政策执行<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+<td>北京以离婚日期 2017-03-24 以后起算</td>
+</tr>
+<tr>
+<td>有未结清公积金贷款</td>
+<td>不能再申请<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></td>
+<td>结清后再买也要看套数和次数</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-8">去哪里求助</h2>
+<ul>
+<li><strong>缴存地住房公积金管理中心</strong>：额度、套数认定、贷款期限、拒绝原因。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>12329 公积金服务热线</strong>：政策咨询、投诉。</li>
+<li><strong>受委托银行网点</strong>：申请材料、放款进度、还款账户。</li>
+<li><strong>当地住建部门</strong>：开发商拒绝公积金贷款、销售行为违规。</li>
+<li><strong>人民银行当地分支机构</strong>：利率执行有疑问时的咨询渠道。</li>
+</ul>
+<h2 id="section-9">常见错版与谣言</h2>
+<ul>
+<li><strong>"账户里有多少钱，就能按余额的倍数贷多少。"</strong> 北京按缴存年限挂钩，一人每缴存一年 20 万元，双方每缴存一年 40 万元；还要过限额、首付和还款能力几道关。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第 15 问）</li>
+<li><strong>"夫妻两人的缴存年限可以加起来算。"</strong> 以双方中缴存年限较长的一方计算，不是相加。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第三部分第二项）</li>
+<li><strong>"公积金贷款利率是各地自己定的。"</strong> 存、贷利率由国务院决定；地方按人民银行通知公告执行。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第六条）<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>"组合贷的商贷部分也能用公积金余额冲还。"</strong> 只冲公积金贷款部分，商贷按商业银行规定。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup>（通知要点第四条）</li>
+<li><strong>"签了冲还贷，卡里没钱也没关系。"</strong> 余额不足冲抵失败，会从预留还款账户足额扣划当月还款。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup>（通知要点第二条）</li>
+<li><strong>"商住两用、第三套房也能贷。"</strong> 阳江办法明确非自住住房、第三套及以上等情形不予贷款。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup>（第十一条）</li>
+<li><strong>"断缴一两个月补上就行。"</strong> 北京要求连续缴存半年以上，阳江要求连续缴存 6 个月以上。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第 1 问）<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup>（第七条）</li>
+</ul><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">住房公积金管理条例（2026年8月10日第三次修订）</span><span class="source-meta">国务院 · 2026-08-10</span><span class="source-meta">第三条个人与单位缴存均属职工个人所有；第六条存贷利率由国务院决定；第十三条每个职工只能有一个账户；第十五条录用30日内缴存登记、终止劳动关系30日内转移或封存；第十八条缴存比例均不得低于5%且不得高于国家规定最高比例；第二十四条九项提取情形（含支付房租、装修自住住房、支付物业费、退休、完全丧失劳动能力、出境定居等）；第二十五条提取3日内决定；第二十六条贷款10日内决定；第三十一条全国互信互认、转移接续与异地贷款；第三十七条查询权与5日内书面答复复核；第三十九条单位不登记逾期处5万至30万元罚款；第四十一条欺诈提取退回并3年内不得提取或贷款、欺诈贷款5年；第四十九条灵活就业人员可自愿缴存。</span><a class="source-url" href="http://gjj.jgswj.zj.gov.cn/art/2025/3/28/art_1229443381_2192087.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">北京市住房和城乡建设委员会等部门关于进一步优化调整本市房地产政策的通知（京建发〔2026〕400号）</span><span class="source-meta">北京市住房和城乡建设委员会、北京市规划和自然资源委员会、北京住房公积金管理中心 · 2026-08-07</span><span class="source-meta">2026-08-07 发布，自印发次日（2026-08-08）起施行。第三部分“加大住房公积金支持力度”：一人缴存首套最高120万元、二套100万元；夫妻双方均缴存首套最高240万元、二套200万元；城六区户籍在城六区外买首套上浮20万元、绿色建筑上浮40万元、本市户籍二孩及以上多子女家庭上浮40万元，可叠加，一人最多上浮60万元、夫妻最多上浮100万元；一人每缴存一年可贷20万元、夫妻双方每缴存一年40万元且按缴存年限较长一方计算，不足一年按一年算；在本市无住房或仅有1套住房的本市缴存人家庭、当前已结清公积金贷款的，再次购房可申请；支持存量房带押过户；装修提取不超过发票金额50%且最高25万元、同产权人同住房再次申请距上次满10年。只转述。</span><a class="source-url" href="https://www.beijing.gov.cn/zhengce/zhengcefagui/202608/t20260807_4814015.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">住房公积金个人住房贷款业务问答（2026-08-07）</span><span class="source-meta">北京住房公积金管理中心 · 2026-08-07</span><span class="source-meta">申请条件：申请时连续缴存住房公积金半年（含）以上且账户正常缴存状态；具有北京市购房资格；夫妻名下没有未还清的公积金贷款（含政策性贴息贷款）；已有贷款记录及本市住房情况符合套数表；离婚日期2017-03-24（含）以后、离婚一年内申请的按二套房政策。第12问：贷款期限最短1年、最长30年，按“68岁减申请人年龄”与二手房剩余使用年限（已完成老旧小区改造按剩余土地使用年限减3年、未完成按砖混50年/钢混60年减已使用年限再减3年）两者取短。第14问：最高额度同京建发〔2026〕400号。第15问：额度综合最低首付比例、最高可贷款额度、贷款期限、缴存年限、还款能力；每缴存一年20万（一人）/40万（双方，按缴存年限较长一方）；等额本息月均还款额不超过申请人月收入60%，基本生活费每人每月1778元；二手房不超过最高可抵押价值。第16问：套数认定；本市户籍二孩及以上多子女家庭购买二套住房在个人住房贷款中认定为首套；离婚一年内按二套。</span><a class="source-url" href="https://gjj.beijing.gov.cn/web/gjjhd/1747335/1747338/743726795/index.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">关于下调个人住房公积金贷款利率的公告</span><span class="source-meta">北京住房公积金管理中心 · 2025-05-08</span><span class="source-meta">根据中国人民银行《关于下调个人住房公积金贷款利率的通知》，2025-05-08（含）之后新发放贷款：5年以下（含5年）和5年以上首套分别为2.1%和2.6%，第二套分别为2.525%和3.075%。2025-05-08（不含）以前发放、期限1年（含）以内的仍执行原利率不分段计息；期限1年以上的先执行原利率，自2026-01-01（含）起执行调整后利率。</span><a class="source-url" href="https://gjj.beijing.gov.cn/web/zwgk61/2024zcwj/436433464/436433467/743903614" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">《关于开通住房公积金冲还贷提取业务的通知》政策解读（京房公积金发〔2020〕37号）</span><span class="source-meta">北京住房公积金管理中心 · 2020-06-30</span><span class="source-meta">2020-07-01（含）起受理的公积金贷款借款人可申请冲还贷，签订借款合同时同步申请或放款后网点办理。冲抵日为每年1月和7月合同约定还款日；夫妻双方均符合条件的先从主借款人账户冲抵再冲共同借款人账户；冲抵下限为约定还款额，约定还款额高于剩余贷款本息罚息之和或最后一期时按剩余本息罚息之和冲抵；账户内保留10元；冲抵失败则按合同从预留还款账户足额扣划。开通后原有其他购房、租房提取事项和约定提取自动终止，不再受理新提取；组合贷款只冲公积金贷款部分，商贷按商业银行规定。只转述。</span><a class="source-url" href="https://gjj.beijing.gov.cn/web/zwgk61/2024zcjd/436439624/index.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-6"><span class="source-number">6</span><span class="source-title">阳江市住房公积金个人住房贷款管理办法（阳金管〔2026〕1号）</span><span class="source-meta">阳江市住房公积金管理委员会 · 2026-03-13</span><span class="source-meta">2026-03-13 印发施行、有效期5年。第七条申请条件：连续按期足额缴存6个月（含）以上、信用良好等。第九条家庭贷款次数最高两次。第十一条不予贷款十二种情形：非自住住房（商铺、商住、商务公寓、服务型公寓、度假公寓）；第三套及以上；与配偶、父母、子女之间买卖；仍有未结清公积金贷款；已使用过两次；不动产权证注明取得时间超过6个月（建造翻建为验收合格证超6个月）；集体土地农村宅基地等不得抵押房产；抵押物难处置；征信3年内单笔贷款或单张贷记卡连续3期（含）以上或累计6期（含）以上逾期；纳入失信被执行人名单；被限制申请；其他。第十七条申请材料含个人信用报告、住房套数佐证材料。第十九条受理之日起10个工作日内完成审批。第三十二条连续停缴超过1年从次年7月起利率加0.1%。第四十条骗贷失信记录3年内限制提取和贷款。只转述。</span><a class="source-url" href="http://www.yangjiang.gov.cn/zwgk/zfgb/2026n/dsq/szfbm/content/post_954628.html" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">北京数字取自 2026 年 8 月 8 日施行的政策，此前受理的贷款按当时政策。本文为原创转述。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约1,931个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">证据与记录</a>
+<a href="#section-7">情形分支</a>
+<a href="#section-8">去哪里求助</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

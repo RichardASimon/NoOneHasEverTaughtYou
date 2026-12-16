@@ -1,0 +1,126 @@
+guide: assistant-to-physician-exam
+claims:
+- id: c1
+  priority: P0
+  claim: 取得执业助理医师执业证书后，在医疗卫生机构中执业满二年，可以参加执业医师资格考试；报考类别应当与助理医师资格类别一致。
+  sources:
+  - src-physician-law-2021
+  - src-physician-exam-rules-2014
+  locator: 《中华人民共和国医师法》第九条；国卫医发〔2014〕11号第五条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c2
+  priority: P0
+  claim: 执业助理医师报考执业医师，须提交《执业助理医师报考执业医师执业期满考核证明》；在多个单位执业的，每个单位出具一份，并附医疗机构执业许可证副本和带教老师执业证书复印件。
+  sources:
+  - src-xingtai-physician-exam-2026
+  locator: 邢台市卫生健康委员会2026-01-28通知
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c3
+  priority: P0
+  claim: 执业年限从取得执业助理医师执业证书并注册执业后起算；因变更注册记录导致考核证明材料无法体现年限的，须提交首次执业注册证明。
+  sources:
+  - src-xingtai-physician-exam-2026
+  locator: 邢台市卫生健康委员会2026-01-28通知
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c4
+  priority: P0
+  claim: 2026 年执业年限截止日各地不同：河北考区为专科 2024-08-20（含）前、中专 2021-08-20（含）前注册；凉山考区为专科 2024-08-31 前、中专 2021-08-31 前注册。
+  sources:
+  - src-xingtai-physician-exam-2026
+  - src-liangshan-physician-exam-2026
+  locator: 邢台市2026-01-28通知；凉山州2026-02-02须知
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c5
+  priority: P0
+  claim: 执业助理医师在执业医师指导下执业；在乡、民族乡、镇和村医疗卫生机构以及艰苦边远地区县级医疗卫生机构执业的助理医师，可以独立从事一般执业活动。
+  sources:
+  - src-physician-law-2021
+  locator: 《中华人民共和国医师法》第三十四条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c6
+  priority: P0
+  claim: 医师个体行医，须经注册后在医疗卫生机构中执业满五年。
+  sources:
+  - src-physician-law-2021
+  locator: 《中华人民共和国医师法》第二十条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c7
+  priority: P0
+  claim: 报名提交虚假材料的，当年考试成绩无效，2 年内不得报考医师资格；替考按刑法修正案（九）处理，终身不得报考。
+  sources:
+  - src-liangshan-physician-exam-2026
+  locator: 凉山州卫生健康委员会2026-02-02须知
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c8
+  priority: P1
+  claim: 助理医师报考执业医师的报名、审核和考试时间与执业医师同一安排：2026 年网上报名 2026-01-29 至 02-11，现场审核 02-27 至 03-12。
+  sources:
+  - src-nhc-physician-exam-2026
+  locator: 国家卫生健康委医师资格考试委员会公告（2026年第1号）
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c9
+  priority: P1
+  claim: 乡村全科执业助理医师限定在乡镇卫生院或村卫生室执业；取得资格后，符合临床或中医类别执业医师报考条件的，可以报考相应类别执业医师。
+  sources:
+  - src-cangzhou-medical-exam-2026
+  - src-xingtai-physician-exam-2026
+  locator: 沧州市2026年报名审核通知；邢台市2026-01-28通知
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c10
+  priority: P1
+  claim: 国家实行医师执业注册制度；取得医师资格的，向所在地县级以上地方人民政府卫生健康主管部门申请注册；未经注册，不得从事医师执业活动。
+  sources:
+  - src-physician-law-2021
+  locator: 《中华人民共和国医师法》第十三条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c11
+  priority: P1
+  claim: 已经取得执业助理医师资格并在医疗卫生机构执业的人员，其执业活动受执业范围和执业地点限制；变更执业地点、执业范围应当办理变更注册。
+  sources:
+  - src-physician-registration-2017
+  locator: 《医师执业注册管理办法》相关规定
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review

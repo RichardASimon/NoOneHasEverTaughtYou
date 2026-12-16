@@ -1,0 +1,189 @@
+guide: veterans-preferential-card
+claims:
+- id: c1
+  priority: P0
+  claim: 优待证分为“中华人民共和国退役军人优待证”和“中华人民共和国烈士、因公牺牲军人、病故军人遗属优待证”两种，分别面向符合条件的退役军人和烈士遗属、因公牺牲军人遗属、病故军人遗属等其他优抚对象发放。
+  sources:
+  - src-mva-preferential-card-2021
+  locator: 优待证管理办法第二条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c2
+  priority: P0
+  claim: 优待证是持证人彰显荣誉的载体、享受优待的凭证；以银行借记卡为载体，不具备透支功能。
+  sources:
+  - src-mva-preferential-card-2021
+  locator: 第三条、第九条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c3
+  priority: P0
+  claim: 安置地人民政府退役军人工作主管部门在接收退役军人时向退役军人发放退役军人优待证；退役军人优待证全国统一制发、统一编号。
+  sources:
+  - src-veterans-protection-law
+  locator: 退役军人保障法第十五条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c4
+  priority: P0
+  claim: 持证人凭优待证按照退役军人保障法和国家有关规定，享受公共交通、文化和旅游等方面的优待服务；国家不断调整基本优待目录清单项目，以优待证为识别认证载体。
+  sources:
+  - src-mva-preferential-card-2021
+  locator: 第十条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c5
+  priority: P0
+  claim: 持证人凭优待证享受发放省份提供的优待服务，鼓励各地将本地提供的优待服务面向全国持证人开放。
+  sources:
+  - src-mva-preferential-card-2021
+  locator: 第十一条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c6
+  priority: P0
+  claim: 退役军人凭退役军人优待证等有效证件享受公共交通、文化和旅游等优待，具体办法由省级人民政府制定。
+  sources:
+  - src-veterans-protection-law
+  locator: 退役军人保障法第五十三条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c7
+  priority: P0
+  claim: 退役军人和烈士遗属、因公牺牲军人遗属、病故军人遗属等其他优抚对象原则上向户籍地乡镇（街道）退役军人服务站提出申请，不在户籍地常住的可向常住地乡镇（街道）退役军人服务站提出申请；无民事行为能力或限制民事行为能力人由监护人提出申请。
+  sources:
+  - src-mva-preferential-card-2021
+  locator: 第十七条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c8
+  priority: P1
+  claim: 两种优待证申领条件均符合的申请人可根据意愿申领其中一种；具有双重或多重身份的对象，相关身份均写入优待证芯片；申请人可申请由户籍地或常住地省份发放优待证，由常住地省份发放的应符合当地规定。
+  sources:
+  - src-mva-preferential-card-2021
+  locator: 第十八条、第十九条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c9
+  priority: P1
+  claim: 申请人提出申请前应建档立卡，完成后可通过互联网线上申请，也可向户籍地或常住地乡镇（街道）退役军人服务站提出申请；本人申请需提供居民身份证、近期 1 寸白底免冠电子相片等，委托他人申请还需受托人居民身份证及委托书。
+  sources:
+  - src-mva-preferential-card-2021
+  locator: 第二十条、第二十一条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c10
+  priority: P1
+  claim: 优待证审核经乡镇（街道）服务站受理、县退役军人服务中心核实、县退役军人事务局初审、市退役军人事务局审核、省级退役军人事务部门备案；初审通过后应在 30 个工作日内完成审核及备案；受理申请的服务站一般应在收到优待证后 10 个工作日内发放。
+  sources:
+  - src-mva-preferential-card-2021
+  locator: 第二十二条、第二十三条、第三十一条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c11
+  priority: P1
+  claim: 服役期间被部队除名、开除军籍，处于被剥夺政治权利期限内，处于服刑、羁押、通缉期间的，审核不予通过；受过刑事处罚、被开除中国共产党党籍、被开除公职或存在严重影响身份荣誉其他情形的，由省级退役军人事务部门综合考虑相关因素审核并报退役军人事务部备案。
+  sources:
+  - src-mva-preferential-card-2021
+  locator: 第二十五条、第二十六条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c12
+  priority: P0
+  claim: 申请人收到优待证核对证面信息无误后，按照有关规定激活金融功能；证面信息有误的应及时联系受理申请的退役军人服务站，交回已领优待证并重新制作。
+  sources:
+  - src-mva-preferential-card-2021
+  locator: 第三十二条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c13
+  priority: P1
+  claim: 优待证遗失后应及时告知受理申请的退役军人服务站并按银行有关规定挂失，正式挂失后可申请补领，补领新证后找回原证的交回原证；首次申领免费，卡片质量问题及信息变更、发放省份变化、变更种类等情形可免费更换，其余按合作银行规定；变更发放省份的应先取消相应银行金融账户并凭取消证明申请更换。
+  sources:
+  - src-mva-preferential-card-2021
+  locator: 第三十三条至第三十八条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c14
+  priority: P0
+  claim: 持证人存在伪造、变造、买卖、出租、出借优待证，使用虚假证明材料骗领，户籍注销，被剥夺政治权利，处于服刑、羁押、通缉期间，被开除中国共产党党籍或者被开除公职，存在严重影响身份荣誉其他情形的，收回其优待证；收回时通知合作银行暂停非柜面业务办理功能。
+  sources:
+  - src-mva-preferential-card-2021
+  locator: 第三十九条、第四十条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c15
+  priority: P1
+  claim: 持证人被收回优待证后相关情形消失、能够主动改正错误并积极消除负面影响的，可以重新申请优待证；用于商业、娱乐活动等不恰当使用优待证的，及时予以制止、督促纠正、批评教育，涉嫌违法犯罪的依法协调相关部门处理。
+  sources:
+  - src-mva-preferential-card-2021
+  locator: 第四十二条、第四十三条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c16
+  priority: P1
+  claim: 军队医疗机构、公立医疗机构应当为退役军人就医提供优待服务，并对参战退役军人、残疾退役军人给予优惠；国家建立退役军人帮扶援助机制，在养老、医疗、住房等方面对生活困难的退役军人给予帮扶援助。
+  sources:
+  - src-veterans-protection-law
+  locator: 退役军人保障法第五十二条、第五十五条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c17
+  priority: P1
+  claim: 各级退役军人事务部门逐步实现通过优待证关联的个人银行账户发放抚恤补助金、慰问金；退役军人事务部适时推出电子优待证。
+  sources:
+  - src-mva-preferential-card-2021
+  locator: 第十四条、第十六条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review

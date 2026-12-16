@@ -1,0 +1,92 @@
+guide: last-place-elimination
+claims:
+  - id: c1
+    priority: P0
+    claim: 劳动者在用人单位等级考核中居于末位等次，不等同于不能胜任工作，不符合单方解除劳动合同的法定条件，用人单位不能据此单方解除劳动合同。
+    sources: [src-spc-guiding-case-18]
+    locator: 裁判要点
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P1
+    claim: 指导案例18号案情：王鹏2005年7月入职中兴通讯（杭州）任销售，基本工资每月3840元；公司称其不能胜任、转岗后仍不能胜任并支付部分经济补偿后解除；仲裁裁决支付违法解除赔偿金余额36596.28元，杭州市滨江区人民法院2011年12月6日判决公司支付赔偿金余额36596.28元。
+    sources: [src-spc-guiding-case-18]
+    locator: 基本案情、裁判结果
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 广州苏某案：苏某2015年9月入职某自动化公司广州办事处任销售经理，签署约定绩效不达标自动离职的三份文件；2021、2022年未完成业绩，2023年9月26日被发解除通知并关停办公系统、邮箱、企业微信；二审认为公司未依第四十条先行培训调岗，相关文书效力不被认可；2024年12月二审判决支持拖欠工资、提成、经济补偿金、报销款，公司支付总计217540.53元。
+    sources: [src-guangzhou-justice-last-place-case-2025]
+    locator: 案件简介、案件办理
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 劳动者不能胜任工作，经过培训或者调整工作岗位，仍不能胜任工作的，用人单位提前三十日以书面形式通知劳动者本人或者额外支付劳动者一个月工资后，可以解除劳动合同；依第四十条解除应支付经济补偿，经济补偿按工作年限每满一年支付一个月工资。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 第四十条第二项、第四十六条第三项、第四十七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 因用人单位作出的开除、除名、辞退、解除劳动合同、减少劳动报酬、计算劳动者工作年限等决定而发生的劳动争议，用人单位负举证责任；用人单位通过民主程序制定、不违反法律行政法规及政策规定并已向劳动者公示的规章制度，可以作为确定双方权利义务的依据。
+    sources: [src-labor-dispute-interpretation-2021]
+    locator: 第四十四条、第五十条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P1
+    claim: 建立了工会组织的用人单位解除劳动合同符合第三十九条、第四十条规定，但未按照第四十三条规定事先通知工会的，劳动者请求支付赔偿金的，人民法院应予支持，但起诉前用人单位已经补正有关程序的除外。
+    sources: [src-labor-dispute-interpretation-2021]
+    locator: 第四十七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 用人单位违反本法规定解除或者终止劳动合同，劳动者要求继续履行的应当继续履行；劳动者不要求继续履行或者劳动合同已经不能继续履行的，应当依照经济补偿标准的二倍支付赔偿金；女职工在孕期、产期、哺乳期的，不得依照第四十条、第四十一条解除劳动合同。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 第四十二条、第四十八条、第八十七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 经济性裁员需符合第四十一条法定情形并履行提前三十日向工会或全体职工说明情况、听取意见、向劳动行政部门报告的程序；劳动合同订立时所依据的客观情况发生重大变化、协商变更未能达成协议的，方可依第四十条第三项解除。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 第四十条第三项、第四十一条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 劳动争议申请仲裁的时效期间为一年，从当事人知道或者应当知道其权利被侵害之日起计算；仲裁不收费。
+    sources: [src-labor-dispute-arbitration-2007]
+    locator: 第二十七条、第五十三条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

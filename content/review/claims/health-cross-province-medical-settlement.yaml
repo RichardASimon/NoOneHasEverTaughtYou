@@ -1,0 +1,156 @@
+guide: health-cross-province-medical-settlement
+claims:
+- id: c1
+  priority: P0
+  claim: 跨省异地就医直接结算执行就医地规定的支付范围（药品、医疗服务项目、医用耗材目录），执行参保地规定的起付标准、支付比例、最高支付限额和门诊慢特病病种范围。
+  sources:
+  - src-cross-province-medical-2022
+  locator: 二（一）
+  opened_at: 2026-12-14
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-14
+  status: pending-professional-review
+- id: c2
+  priority: P0
+  claim: 备案人员分两类。跨省异地长期居住人员包括异地安置退休人员、异地长期居住人员、常驻异地工作人员；跨省临时外出就医人员包括异地转诊就医人员、异地急诊抢救人员和其他跨省临时外出就医人员。
+  sources:
+  - src-cross-province-medical-2022
+  locator: 二（二）
+  opened_at: 2026-12-14
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-14
+  status: pending-professional-review
+- id: c3
+  priority: P0
+  claim: 跨省异地长期居住人员办理登记备案后备案长期有效，参保地可设置变更或取消备案的时限，原则上不超过六个月。
+  sources:
+  - src-cross-province-medical-2022
+  locator: 二（三）
+  opened_at: 2026-12-14
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-14
+  status: pending-professional-review
+- id: c4
+  priority: P0
+  claim: 跨省临时外出就医人员备案有效期原则上不少于六个月，有效期内可在就医地多次就诊并享受直接结算服务。
+  sources:
+  - src-cross-province-medical-2022
+  locator: 二（三）
+  opened_at: 2026-12-14
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-14
+  status: pending-professional-review
+- id: c5
+  priority: P0
+  claim: 异地转诊人员和异地急诊抢救人员支付比例的降幅不超过十个百分点，非急诊且未转诊的其他跨省临时外出就医人员支付比例的降幅不超过二十个百分点。
+  sources:
+  - src-cross-province-medical-2022
+  locator: 二（六）
+  opened_at: 2026-12-14
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-14
+  status: pending-professional-review
+- id: c6
+  priority: P0
+  claim: 异地急诊抢救人员视同已备案，无需额外提交备案材料，由经办机构按定点联网医疗机构的急诊标识认定。
+  sources:
+  - src-cross-province-medical-2022
+  locator: 二（四）、三（一）
+  opened_at: 2026-12-14
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-14
+  status: pending-professional-review
+- id: c7
+  priority: P0
+  claim: 允许补办备案。出院结算前补办的，就医地联网定点医疗机构应办理直接结算；出院自费结算后补办的，可按参保地规定申请手工报销。
+  sources:
+  - src-cross-province-medical-2022
+  locator: 二（四）
+  opened_at: 2026-12-14
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-14
+  status: pending-professional-review
+- id: c8
+  priority: P1
+  claim: 支持跨省异地长期居住人员在备案地和参保地双向享受医保待遇，备案有效期内回参保地就医可结算，原则上不低于参保地跨省转诊转院待遇水平；以个人承诺方式备案的，须补齐材料后方可双向享受。
+  sources:
+  - src-cross-province-medical-2022
+  locator: 二（五）
+  opened_at: 2026-12-14
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-14
+  status: pending-professional-review
+- id: c9
+  priority: P1
+  claim: 备案可通过国家医保服务平台 APP、国家异地就医备案小程序、国务院客户端小程序或参保地经办机构窗口办理，备案到就医地市或直辖市，经办机构应在两个工作日内办结。
+  sources:
+  - src-cross-province-medical-2022
+  locator: 三（一）
+  opened_at: 2026-12-14
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-14
+  status: pending-professional-review
+- id: c10
+  priority: P0
+  claim: 跨省异地就医备案原则上先备案后结算；允许告知承诺和容缺受理的，须明确承诺内容、要求以及违反承诺相应的处理办法，并做好事中事后校验核实。
+  sources:
+  - src-nhsa-cross-province-settlement-2024
+  locator: 一（二）
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c11
+  priority: P0
+  claim: 跨省长期居住人员备案有效期由参保人自行设定，6 个月内不得取消；跨省临时外出就医人员备案有效期为 6 个月，可随时取消；备案有效期内可在备案地多次就诊并享受直接结算服务。
+  sources:
+  - src-nhsa-cross-province-settlement-2024
+  locator: 地方执行口径（满洲里 2024-10 公告转载）
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c12
+  priority: P0
+  claim: 通过承诺书办理的跨省异地长期居住人员备案，未在规定时限内补齐备案材料的，视同为其他跨省临时外出就医人员备案，按临时外出人员待遇结算。
+  sources:
+  - src-nhsa-cross-province-settlement-2024
+  locator: 地方执行口径（满洲里 2024-10 公告转载）
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c13
+  priority: P0
+  claim: 跨省异地就医备案线下办理即时办结，线上办理在 2 个工作日内完成审核。
+  sources:
+  - src-nhsa-cross-province-settlement-2024
+  locator: 地方执行口径（满洲里 2024-10 公告、湖北 2026 规范）
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c14
+  priority: P1
+  claim: 跨省异地转诊人员和异地急诊抢救人员支付比例降幅在 10 个百分点左右；非急诊且未转诊的其他跨省临时外出就医人员降幅在 20 个百分点左右。
+  sources:
+  - src-nhsa-cross-province-settlement-2024
+  locator: 二
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review

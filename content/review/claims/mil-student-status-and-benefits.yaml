@@ -1,0 +1,23 @@
+guide: mil-student-status-and-benefits
+claims:
+  - id: c1
+    priority: P0
+    claim: 自2024年秋季学期起，服兵役高校学生学费补偿、用于学费的国家助学贷款代偿和学费减免标准，相应调整为本专科学生每人每年最高不超过20000元、研究生每人每年最高不超过25000元；最高标准不是人人按上限发放的承诺。
+    sources: [src-military-student-funding-2024]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 《退役军人保障法》第三十五条规定，入伍前已被普通高等学校录取或正在高校就学的学生，服现役期间保留入学资格或学籍，退役后两年内允许入学或复学，并可按规定转入本校其他专业学习。
+    sources: [src-veterans-protection-law]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c3
+    priority: P1
+    claim: 2023年旧标准页面只用于了解政策调整背景，不再作为2024年秋季学期起资助最高金额的当前依据。
+    sources: [src-military-student-benefits-fujian]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

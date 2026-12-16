@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="职称不是单位内部评优，而是按系列和层级走的评审制度。本文说清申报资格、逐级申报、单位公示、评委投票、结果确认和跨省流动后的重新确认。">
+<title>职称评审：谁能评、怎么报、跨省认不认 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>职称评审：谁能评、怎么报、跨省认不认</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">去哪里求助</a>
+<a href="#section-7">常见错版与谣言</a>
+<a href="#section-8">不要做什么</a>
+<a href="#section-9">证据与记录</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">工作与职业</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">职称评审：谁能评、怎么报、跨省认不认</h1>
+      <p class="lead">职称不是单位内部评优，而是按系列和层级走的评审制度。本文说清申报资格、逐级申报、单位公示、评委投票、结果确认和跨省流动后的重新确认。</p>
+      <div class="byline"><span>编辑组</span><span>约6分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>先确认你的专业对应哪个职称系列、哪个层级，不要直接问“能不能评高级”。</li>
+<li>查本系列当年的申报条件：学历、资历、业绩、继续教育、论文或替代成果。</li>
+<li>确认申报通道：本单位有评审权，还是委托行业评委会、人才服务机构或省级评委会。</li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>职称评审不是单位内部发个聘书。它是按评审标准和程序，对专业技术人才的品德、能力、业绩做评议和认定。评审结果还是聘用、考核、晋升的重要依据。企业、事业单位、社会团体、个体经济组织以及自由职业者，都适用这套规定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>职称标准分三级。国家级由国务院人社部门会同行业主管部门制定，地区级由省级人社部门会同行业主管部门制定，单位级由有评审权的用人单位制定。地区和单位的标准不能低于国家标准。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>不是所有人都能申报。申报人应当是本单位在职的专业技术人才，离退休人员不得申报；事业单位工作人员受到记过以上处分的，在受处分期间不得申报。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>申报一般要逐级进行。有三类人可以走例外。取得重大基础研究或前沿技术突破、解决重大工程技术难题、对经济社会发展有重大贡献的，可以直接申报高级职称。引进的海外高层次人才和急需紧缺人才，资历、年限可以合理放宽。长期在艰苦边远地区和基层一线工作的，更看重实际工作业绩。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<h2 id="section-3">适用边界</h2>
+<p>本文讲的是职称评审的通用程序，不替代各系列、各行业的申报条件。工程、卫生、教师、会计、农业、科研等系列，各有各的评价标准。学历年限、业绩成果、继续教育学时、材料清单，都以本系列当年的通知为准。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup><sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>职称系列保持总体稳定，新设职称系列要由中央和国家机关有关部门提出，经人社部审核后报国务院批准；各地区各部门不得自行设置职称系列。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<h2 id="section-4">具体怎么做</h2>
+<ol>
+<li><strong>定位系列与层级</strong>：先查本专业的职称系列和层级设置，再对照自己的学历、现职称和任职年限。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>确认申报资格</strong>：是否在职、是否离退休、是否在处分影响期；自由职业者可通过人事代理机构履行审核、公示、推荐程序。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>准备业绩与材料</strong>：按本系列通知准备，不要只堆论文；能通过法定证照、告知承诺、部门核查、网络核验办理的，不应再要求额外证明。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>走单位审核与公示</strong>：所在单位要审核材料，并在单位内部公示不少于 5 个工作日；无异议后按权限逐级上报。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>交给合规评委会</strong>：评委会须经核准备案，备案有效期不超过 3 年；高级评委会按系列组建的评审专家不少于 25 人，按专业组建的不少于 11 人。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>盯住评审规则</strong>：出席评审会议的专家不少于评委会人数的三分之二；同意票达到出席专家总数三分之二以上才算通过。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>看结果公示与确认</strong>：评委会组建单位对结果公示不少于 5 个工作日，无异议后按规定确认；对结果不服，可以申请复查或投诉。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>跨省流动再确认</strong>：专业技术人才跨区域、跨单位流动时，职称按评审管理权限重新评审或确认，国家另有规定的除外。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ol>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的情况</th>
+<th>走哪条路</th>
+<th>要注意</th>
+</tr></thead><tbody>
+<tr>
+<td>单位有职称评审权</td>
+<td>单位评委会评审</td>
+<td>评委会须核准备案，单位标准不得低于国家/地区标准 <sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>单位没有评委会</td>
+<td>委托经核准备案的评委会代评</td>
+<td>委托评审也要按权限报备 <sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>民营企业、社会组织员工</td>
+<td>单位或人事代理机构审核、公示、推荐</td>
+<td>不能因为非公身份就没有申报通道 <sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>自由职业者</td>
+<td>人事代理机构履行审核、公示、推荐</td>
+<td>材料真实性和业绩归属要留证 <sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>想直接申报高级</td>
+<td>看是否符合重大贡献、海外高层次、急需紧缺等例外</td>
+<td>例外不是普遍通道，要有对应认定 <sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>换省或换单位</td>
+<td>按权限重新评审或确认</td>
+<td>提前问新单位人事和当地人社部门 <sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>评审未通过</td>
+<td>申请复查或投诉</td>
+<td>先看公示期和复查时限，不要过期 <sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">去哪里求助</h2>
+<ul>
+<li><strong>政策与系列条件</strong>：人社部门职称评审服务平台、行业主管部门官网、省级人社厅专技处。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>本单位申报</strong>：单位人事部门、职称评审办事机构。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>自由职业者</strong>：人事代理机构、当地人才服务中心。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>跨省确认</strong>：新单位所在地人社部门职称管理部门。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>投诉举报</strong>：人社部门职称评审监督渠道；假冒职称、假证可依法查处。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-7">常见错版与谣言</h2>
+<ul>
+<li><strong>"职称是单位内部评优，领导点头就能上。"</strong> 职称按系列和层级评审，要过申报资格、单位公示、评委投票、结果确认几道关。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 单位能做的推荐和公示，不等于能决定结果。</li>
+<li><strong>"职称跨省不认，换个省得从头重评。"</strong> 跨区域流动走的是职称确认，不是重新评审。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 确认要哪些材料、认到什么层级，由流入地规定，走之前先问清楚。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-8">不要做什么</h2>
+<ul>
+<li>不要伪造学历、资历、业绩、论文或奖项；查实会撤销职称，并记入职称评审诚信档案库 3 年。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>不要找“包过”“代评审”机构；评委会须核准备案，未经备案的评审结果不予认可。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>不要以为跨省自动互认；跨区域流动要按权限重新评审或确认。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>不要等单位公示结束才补材料；材料不齐会被一次性告知，逾期视为放弃。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-9">证据与记录</h2>
+<ul>
+<li>本系列当年申报通知、条件对照表、材料清单。</li>
+<li>学历学位、现职称证书、聘用合同、任职年限证明。</li>
+<li>业绩成果、项目证明、获奖证书、论文或替代成果。</li>
+<li>单位公示截图、推荐意见、评审表、答辩记录。</li>
+<li>评审结果公示、确认文件、电子证书。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<p><strong>离退休了还能评职称吗？</strong> 不能。申报人应为在职专业技术人才，离退休人员不得申报。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>职称电子证书有用吗？</strong> 电子证书与纸质证书具有同等效力。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>换省工作，原职称还算吗？</strong> 按评审管理权限重新评审或确认，国家另有规定的除外。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>评审通过率有全国统一线吗？</strong> 没有。规则是出席专家三分之二以上同意，具体通过人数由评委会按标准和岗位情况掌握。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">职称评审管理暂行规定（人力资源社会保障部令第40号）</span><span class="source-meta">人力资源社会保障部 · 2019-07-01</span><span class="source-meta">第二条适用于企事业单位、社会团体、个体经济组织及自由职业者；第十三条申报人应为在职专业技术人才，离退休人员不得申报；第十四条一般逐级申报；第十六条单位内部公示不少于5个工作日；第二十九条跨区域跨单位流动时职称按权限重新评审或确认；第三十九条虚假材料撤销职称并记入诚信档案库3年。</span><a class="source-url" href="https://www.gov.cn/zhengce/2022-08/31/content_5711339.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">关于深化职称制度改革的意见</span><span class="source-meta">中共中央办公厅、国务院办公厅 · 2017-01-08</span><span class="source-meta">保持现有职称系列总体稳定；新设职称系列须报国务院批准；促进职称制度与职业资格制度衔接，减少重复评价。</span><a class="source-url" href="https://www.gov.cn/gongbao/content/2017/content_5163445.htm" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">本文为原创转述；具体条件以本系列当年通知为准。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约1,857个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">去哪里求助</a>
+<a href="#section-7">常见错版与谣言</a>
+<a href="#section-8">不要做什么</a>
+<a href="#section-9">证据与记录</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

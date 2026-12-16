@@ -1,0 +1,23 @@
+guide: health-child-vaccine-record
+claims:
+  - id: c1
+    priority: P0
+    claim: 出生后一个月内，监护人应到居住地接种单位或出生医院办理儿童预防接种证，相关单位不得拒绝。
+    sources: [src-vaccine-law]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 儿童入托入学前应按规定查验预防接种证；发现国家免疫规划疫苗未按规定完成时，园校应衔接接种单位并督促补种。
+    sources: [src-vaccine-law]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c3
+    priority: P1
+    claim: 宁德市公开说明明确，集中查漏补种活动结束后，漏种儿童全年仍可补种；该安排仅作地方示例，不外推为全国统一活动时间。
+    sources: [src-vaccine-catchup-ningde]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

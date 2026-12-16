@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="从青年到中年受了工伤都用得上。伤情相对稳定后做劳动能力鉴定，一至十级对应不同月数的一次性伤残补助金，还有按月津贴和生活护理费。">
+<title>工伤伤残鉴定：一至十级怎么评，钱分两笔出 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>工伤伤残鉴定：一至十级怎么评，钱分两笔出</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">伤残等级与待遇</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">证据与记录</a>
+<a href="#section-8">去哪里求助</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">工作与职业</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">工伤伤残鉴定：一至十级怎么评，钱分两笔出</h1>
+      <p class="lead">从青年到中年受了工伤都用得上。伤情相对稳定后做劳动能力鉴定，一至十级对应不同月数的一次性伤残补助金，还有按月津贴和生活护理费。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>先确认工伤认定决定书在手。没有认定决定，劳动能力鉴定申请不受理。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十三条）</li>
+<li>等伤情相对稳定，不是等完全治好。病历上让医生写清目前恢复情况。</li>
+<li>准备材料：工伤认定决定、病历、出院记录、检查报告和影像片。交复印件，自己留原件。</li>
+<li>向设区的市级劳动能力鉴定委员会递申请。单位、工伤职工本人或者近亲属都可以提出。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十三条）</li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>工伤认定是上一关，管的是“算不算工伤”。伤残等级和待遇是这一关，由劳动能力鉴定委员会定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十一条、第二十二条）</p>
+<p>劳动功能障碍分为十个伤残等级：一级最重，十级最轻。生活自理障碍另分三个等级。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十二条）</p>
+<p>鉴定不是单位说了算。委员会从医疗卫生专家库里随机抽取 3 名或者 5 名专家组成专家组，由专家组提出鉴定意见。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十五条）</p>
+<p>时限也写着：收到申请之日起 60 日内作出结论；必要时可以延长 30 日。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十五条）</p>
+<h2 id="section-3">适用边界</h2>
+<ul>
+<li>鉴定前提是已经取得工伤认定决定，并且经治疗伤情相对稳定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十一条、第二十三条）</li>
+<li>不服市级鉴定结论，收到之日起 15 日内向省级劳动能力鉴定委员会申请再次鉴定，省级结论为最终结论。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十六条）</li>
+<li>结论作出之日起 1 年后，伤残情况发生变化的，可以申请复查鉴定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十八条）</li>
+<li>一次性工伤医疗补助金和一次性伤残就业补助金的具体标准，由省、自治区、直辖市人民政府规定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十六条、第三十七条）</li>
+<li>公务员和参照公务员法管理的事业单位人员按另行规定执行，不直接适用本文的基金支付规则。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第六十五条）</li>
+</ul>
+<h2 id="section-4">伤残等级与待遇</h2>
+<p>一次性伤残补助金由工伤保险基金按伤残等级支付，以本人工资为基数。</p>
+<div class="table-scroll"><table><thead><tr>
+<th>伤残等级</th>
+<th>一次性伤残补助金</th>
+<th>伤残津贴（按月）</th>
+</tr></thead><tbody>
+<tr>
+<td>一级</td>
+<td>27 个月本人工资</td>
+<td>90%，基金支付</td>
+</tr>
+<tr>
+<td>二级</td>
+<td>25 个月本人工资</td>
+<td>85%，基金支付</td>
+</tr>
+<tr>
+<td>三级</td>
+<td>23 个月本人工资</td>
+<td>80%，基金支付</td>
+</tr>
+<tr>
+<td>四级</td>
+<td>21 个月本人工资</td>
+<td>75%，基金支付</td>
+</tr>
+<tr>
+<td>五级</td>
+<td>18 个月本人工资</td>
+<td>70%，单位难以安排工作时由单位支付</td>
+</tr>
+<tr>
+<td>六级</td>
+<td>16 个月本人工资</td>
+<td>60%，单位难以安排工作时由单位支付</td>
+</tr>
+<tr>
+<td>七级</td>
+<td>13 个月本人工资</td>
+<td>无</td>
+</tr>
+<tr>
+<td>八级</td>
+<td>11 个月本人工资</td>
+<td>无</td>
+</tr>
+<tr>
+<td>九级</td>
+<td>9 个月本人工资</td>
+<td>无</td>
+</tr>
+<tr>
+<td>十级</td>
+<td>7 个月本人工资</td>
+<td>无</td>
+</tr>
+</tbody></table></div>
+<p>一级至四级：保留劳动关系，退出工作岗位。达到退休年龄并办理退休手续后，停发伤残津贴，按国家规定享受基本养老保险待遇；养老待遇低于伤残津贴的，由基金补足差额。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十五条）</p>
+<p>五级、六级：保留劳动关系，由用人单位安排适当工作。难以安排工作的，由用人单位按月发伤残津贴，标准为本人工资的 70% 和 60%，低于当地最低工资标准的由单位补足。本人提出解除或终止劳动关系的，基金支付一次性工伤医疗补助金，单位支付一次性伤残就业补助金。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十六条）</p>
+<p>七级至十级：劳动合同期满终止，或者本人提出解除劳动合同的，基金支付一次性工伤医疗补助金，单位支付一次性伤残就业补助金。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十七条）</p>
+<p>这里有个关键数。本人工资指工伤前 12 个月平均月缴费工资。它高于统筹地区职工平均工资 300% 的，按 300% 算。低于 60% 的，按 60% 算。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第六十四条）</p>
+<p>还有两笔容易漏。生活护理费经劳动能力鉴定委员会确认需要生活护理的，按生活完全不能自理、大部分不能自理、部分不能自理三档，由基金按月支付，分别为统筹地区上年度职工月平均工资的 50%、40%、30%。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十四条）停工留薪期内原工资福利待遇不变，由单位按月支付，一般不超过 12 个月，经确认延长不超过 12 个月。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十三条）</p>
+<p>钱从哪来也要分清。治疗工伤的医疗费用和康复费用从基金支付。住院伙食补助费、辅助器具费用、生活护理费也从基金出。一次性伤残补助金、一至四级按月领取的伤残津贴、终止或解除合同时的一次性医疗补助金和劳动能力鉴定费，同样由基金支付。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第三十八条）治疗工伤期间的工资福利、五级六级按月领取的伤残津贴、一次性伤残就业补助金，由用人单位支付。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第三十九条）</p>
+<h2 id="section-5">具体怎么做</h2>
+<ol>
+<li><strong>拿到工伤认定决定。</strong> 没有它，鉴定申请不受理。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十三条）</li>
+<li><strong>等伤情相对稳定。</strong> 把病历、出院小结、复诊记录收齐，特别是写着目前肢体功能情况的材料。</li>
+<li><strong>向设区的市级劳动能力鉴定委员会申请。</strong> 填表，交工伤认定决定和医疗资料。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十三条）</li>
+<li><strong>收到结论先看两行。</strong> 伤残等级，以及生活自理障碍等级。</li>
+<li><strong>不服就 15 日内申请再次鉴定。</strong> 向省级劳动能力鉴定委员会提出，过期市级结论生效。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十六条）</li>
+<li><strong>核对待遇。</strong> 拿伤残等级对照上面的表，核对一次性伤残补助金、伤残津贴是不是按本人工资算。七至十级离职时还有两笔补助金，标准查当地。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十六条、第三十七条）</li>
+<li><strong>单位没缴工伤保险的，照样可以鉴定。</strong> 待遇由单位按条例规定的项目和标准支付。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第六十二条）</li>
+</ol>
+<h2 id="section-6">常见错版与谣言</h2>
+<ul>
+<li>“工伤要等完全治好才能做伤残鉴定。”——经治疗伤情相对稳定后，存在残疾、影响劳动能力的，就应当鉴定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十一条）</li>
+<li>“伤残等级由单位和主治医生说了算。”——由设区的市级劳动能力鉴定委员会，从专家库随机抽取 3 名或 5 名专家组成专家组提出意见后作出结论。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十三条、第二十五条）</li>
+<li>“鉴定结论出来就定终身了。”——不服可在 15 日内申请省级再次鉴定；结论作出 1 年后情况变化的，还可申请复查鉴定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十六条、第二十八条）</li>
+<li>“一次性伤残补助金和伤残津贴是一回事。”——补助金按等级一次性付，一至十级都有；津贴按月付，一至四级由基金发，五六级难以安排工作时由单位发。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十五条至第三十七条）</li>
+<li>“本人工资就按受伤前的实发工资算。”——按工伤前 12 个月平均月缴费工资，且有统筹地区职工平均工资 300% 和 60% 的上下限。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第六十四条）</li>
+<li>“单位没缴工伤保险，工伤待遇就没了。”——未参保单位职工发生工伤的，由该单位按条例规定的待遇项目和标准支付。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第六十二条）</li>
+<li>“七到十级的一次性医疗、就业补助全国一个价。”——两项补助金的具体标准由省、自治区、直辖市人民政府规定，各地不同。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十七条）</li>
+</ul>
+<h2 id="section-7">证据与记录</h2>
+<ul>
+<li>工伤认定决定书原件与复印件。</li>
+<li>病历、出院小结、影像报告、复诊记录，尤其写有伤情恢复情况的记录。</li>
+<li>劳动能力鉴定申请表与受理回执。</li>
+<li>劳动能力鉴定结论书；如申请再次鉴定，两份结论书都留。</li>
+<li>工资流水或社保缴费记录，用来核对“本人工资”。</li>
+<li>医疗费票据、住院清单、交通食宿票据、辅助器具票据。</li>
+<li>单位未缴工伤保险的证明，或社保参保证明。</li>
+</ul>
+<h2 id="section-8">去哪里求助</h2>
+<ul>
+<li>设区的市级劳动能力鉴定委员会，一般设在人社部门。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十三条）</li>
+<li>省级劳动能力鉴定委员会：对市级结论不服，15 日内申请再次鉴定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十六条）</li>
+<li>拨打 12333 人社服务热线，问当地鉴定申请材料与流程。</li>
+<li>工伤保险经办机构窗口：核对伤残待遇发放金额。</li>
+<li>对经办机构核定的待遇有异议的，可以申请行政复议或者提起行政诉讼。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第五十五条）</li>
+</ul><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">工伤保险条例（国务院令第586号修订）</span><span class="source-meta">国务院 · 2010-12-20</span><span class="source-meta">第十四条应当认定工伤七种情形（工作时间工作场所因工作原因、预备收尾性工作、履行工作职责受暴力伤害、患职业病、因工外出下落不明、上下班途中非本人主要责任的交通事故或城市轨道交通客运轮渡火车事故、其他）；第十五条视同工伤三种情形（工作岗位突发疾病死亡或 48 小时内抢救无效死亡、抢险救灾、退役军人旧伤复发）；第十六条不得认定的三种情形（故意犯罪、醉酒或吸毒、自残或自杀）；第十七条单位 30 日内申请、职工或近亲属工会 1 年内申请、单位逾期期间费用由单位负担；第十八条申请材料三项；第二十条受理后 60 日内作出决定、事实清楚的 15 日内；第二十一条至第二十六条劳动能力鉴定与 15 日内再次鉴定申请；第三十三条停工留薪期一般不超 12 个月、可延长不超 12 个月；第三十七条七至十级待遇；第三十九条一次性工亡补助金为上一年度全国城镇居民人均可支配收入的 20 倍；第六十二条未参保单位按条例项目和标准支付。</span><a class="source-url" href="https://www.gov.cn/zwgk/2010-12/24/content_1772115.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">中华人民共和国社会保险法（2018年修正）</span><span class="source-meta">全国人民代表大会常务委员会 · 2018-12-29</span><span class="source-meta">第十条职工应当参加基本养老保险，无雇工个体工商户、非全日制从业人员及其他灵活就业人员可以参加、由个人缴费；第十六条达到法定退休年龄累计缴费满15年按月领取，不足15年可缴至满15年；第十九条个人跨统筹地区就业基本养老保险关系随本人转移、缴费年限累计计算、分段计算统一支付；第二十三条职工应当参加职工基本医疗保险、由用人单位和职工共同缴纳，无雇工个体工商户、非全日制从业人员及其他灵活就业人员可以个人缴费参加；第二十七条退休时累计缴费达到国家规定年限的，退休后不再缴纳基本医疗保险费；第二十八条符合基本医疗保险药品目录、诊疗项目、医疗服务设施标准以及急诊、抢救的医疗费用按规定从基金支付；第二十九条应由基金支付的部分由经办机构与医疗机构、药品经营单位直接结算，行政部门应建立异地就医医疗费用结算制度；第三十条四类费用不纳入基金支付（应从工伤保险基金支付、应由第三人负担、应由公共卫生负担、在境外就医），第三人负担部分第三人不支付或无法确定时基金先行支付并有权追偿；第三十二条基本医疗保险关系随本人转移、缴费年限累计计算；第五十二条失业保险关系随本人转移、缴费年限累计计算；另核第二十三条灵活就业人员可参加职工基本医疗保险、第四十八条领取失业保险金期间职工基本医保费从失业保险基金支付、第五十条用人单位十五日内告知名单且失业人员凭解除证明办理失业登记并凭登记证明申领失业金、失业保险金领取期限自办理失业登记之日起计算、第六十条用人单位自行申报按时足额缴费且职工部分由单位代扣代缴、第六十三条未按时足额缴纳的责令限期缴纳或补足及逾期查询账户划拨与申请法院扣押查封拍卖、第七十四条用人单位和个人可免费查询核对缴费与待遇记录、第八十二条任何组织或个人有权举报投诉且不属于本部门职责的书面通知并移交、第八十六条按日加收万分之五滞纳金且逾期可处欠缴数额一倍以上三倍以下罚款。只转述。</span><a class="source-url" href="http://www.npc.gov.cn/npc///c2/c30834/201905/t20190521_296659.html" rel="noopener noreferrer">官方原文</a></li></ol></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,232个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">伤残等级与待遇</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">证据与记录</a>
+<a href="#section-8">去哪里求助</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

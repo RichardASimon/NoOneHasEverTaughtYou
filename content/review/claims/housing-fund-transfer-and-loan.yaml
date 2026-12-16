@@ -1,0 +1,134 @@
+guide: housing-fund-transfer-and-loan
+claims:
+- id: c1
+  priority: P0
+  claim: 条例要求推动全国范围内缴存记录互信互认，转移接续、异地贷款等业务便捷办理；每个职工只能有一个住房公积金账户；单位应自录用之日起 30 日内办理缴存登记，与职工终止劳动关系的应自终止之日起 30 日内办理变更登记并办理账户转移或封存。
+  sources:
+  - src-housing-fund-2026
+  locator: 《住房公积金管理条例》（2026年修订）第十三条、第十五条、第三十一条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c2
+  priority: P0
+  claim: 以欺诈手段提取住房公积金或申请贷款的，责令退回资金，并暂停一定期限内的提取和贷款资格（骗提 3 年内、骗贷 5 年内）。
+  sources:
+  - src-housing-fund-2026
+  locator: 《住房公积金管理条例》第四十一条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c3
+  priority: P0
+  claim: 2017 年 6 月末全国所有住房公积金管理中心全部接入异地转移接续平台，自 2017 年 7 月 1 日起异地转移接续业务全部可通过平台办理；职工向转入地住房公积金管理中心提出申请即可，实现「账随人走、钱随账走」。
+  sources:
+  - src-housing-fund-transfer-platform-2017
+  locator: 住房和城乡建设部：全国住房公积金异地转移接续平台建成并全面投入使用（2017-07-06）
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c4
+  priority: P0
+  claim: 转移接续：职工在转入地中心设立账户并缴存后可申请；向转入地中心提交身份证件及《住房公积金异地转移接续申请表》一式两份；转入地中心当场审核受理，3 个工作日内生成联系函上传平台；转出地中心收到后在 5 个工作日内核对身份、按当地政策审核是否符合转出条件，通过的生成账户信息表并划转资金，未通过的反馈原因。
+  sources:
+  - src-housing-fund-transfer-procedure-2017
+  locator: 《全国住房公积金异地转移接续业务操作规程》一、二
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c5
+  priority: P0
+  claim: 缴存职工在缴存地以外地区购房，可按购房地住房公积金个人住房贷款政策向购房地公积金中心申请个人住房贷款；缴存地与购房地中心应相互配合，出具、确认缴存证明等材料。
+  sources:
+  - src-housing-fund-use-efficiency-2015
+  locator: 住房城乡建设部、财政部、中国人民银行关于切实提高住房公积金使用效率的通知第四项（2015-09-29）
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c6
+  priority: P0
+  claim: 异地贷款流程：职工向缴存城市中心申请，缴存城市中心对未使用过公积金个人住房贷款或首次贷款已结清的出具《异地贷款职工住房公积金缴存使用证明》；贷款城市中心受理后向缴存城市中心核实证明真实完整并按时限审批；还贷期间账户转移的，转入城市中心重新标识记录；逾期时缴存城市中心配合催收，可按合同扣划账户余额。
+  sources:
+  - src-housing-fund-intercity-loan-2015
+  locator: 建金〔2015〕135号《关于住房公积金异地个人住房贷款有关操作问题的通知》一、二
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c7
+  priority: P0
+  claim: 对未使用过住房公积金个人住房贷款或首次贷款已经结清的职工出具缴存使用证明；对已使用过两次及以上（含异地贷款）的，无论贷款是否已结清，缴存城市中心不得出具，贷款城市中心不得受理。
+  sources:
+  - src-housing-fund-intercity-loan-2016
+  locator: 建金〔2016〕230号第二条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c8
+  priority: P0
+  claim: 各地不得对异地贷款设置缴存地、户籍地等附加条件，不得收取保险、公证、新房评估和强制性机构担保等费用；异地贷款职工与本地贷款职工同等享有贷款权益。
+  sources:
+  - src-housing-fund-intercity-loan-2016
+  locator: 建金〔2016〕230号第三条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c9
+  priority: P0
+  claim: 异地贷款额度由贷款城市中心根据职工收入、公积金缴存余额、个人信用状况等确定；贷款城市中心不得以控制异地贷款风险为由要求缴存城市中心限制职工正常提取。
+  sources:
+  - src-housing-fund-intercity-loan-2016
+  locator: 建金〔2016〕230号第四条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c10
+  priority: P1
+  claim: 尚未开展异地贷款业务的城市应于 2016 年 12 月底前开展，已开展的城市不得停办；因资金紧张需轮候的，异地贷款职工与本地职工一并轮候。
+  sources:
+  - src-housing-fund-intercity-loan-2016
+  locator: 建金〔2016〕230号第一条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c11
+  priority: P1
+  claim: 各地统一使用建金〔2015〕135号确定的缴存使用证明格式，除可另附缴存使用明细外不得随意要求其他证明材料；中心可授权分中心、管理部出具缴存使用证明并公开授权，贷款城市中心应予认可。
+  sources:
+  - src-housing-fund-intercity-loan-2016
+  locator: 建金〔2016〕230号第五条、第六条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c12
+  priority: P1
+  claim: 2017 年 3 月 20 日启用全国住房公积金异地转移接续平台，自 2017 年 7 月 1 日起全国所有中心按操作规程通过平台办理转移接续业务。
+  sources:
+  - src-housing-fund-transfer-procedure-2017
+  locator: 建金服函〔2017〕23号
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review

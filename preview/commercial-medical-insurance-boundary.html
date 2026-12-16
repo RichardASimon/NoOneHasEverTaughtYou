@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="百万医疗险多是短期健康险，买一年保一年，不保证续保。免赔额、赔付比例、社保内外和健康告知决定能不能赔；费用补偿型不能重复报销，惠民保也是商业险。跨阶段看懂条款再买。">
+<title>百万医疗险与惠民保：免赔额、续保和重复报销 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>百万医疗险与惠民保：免赔额、续保和重复报销</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">金钱与消费</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">百万医疗险与惠民保：免赔额、续保和重复报销</h1>
+      <p class="lead">百万医疗险多是短期健康险，买一年保一年，不保证续保。免赔额、赔付比例、社保内外和健康告知决定能不能赔；费用补偿型不能重复报销，惠民保也是商业险。跨阶段看懂条款再买。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>先看保险期间和续保约定：一年及以下、不含保证续保的，就是短期健康险。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>再看四行字：免赔额、赔付比例、保险责任、责任免除。它们决定你能不能拿到钱。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>先确认自己有没有基本医保，再比较产品。有没有医保，赔付规则可能不一样。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>别把惠民保当医保，它也是商业保险。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>百万医疗险能保证续保到老——一年期医疗险多数是短期健康险，保险期间一年及以下且不含保证续保。短期健康险不能保证续保，条款和宣传里也不能用“自动续保”“承诺续保”“终身限额”这类词。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 真正能写着“保证续保”的，是长期健康保险，要单独看条款约定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第四条、第二十一条）</p>
+<p>保额几百万就能赔几百万——费用补偿型医疗险的给付金额，不能超过实际发生的医疗费用。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第五条）保险公司也不得设定严重背离理赔经验数据、虚高的保险金额。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第五条）</p>
+<p>买了商业医疗险就不用医保——费用补偿型产品要区分被保险人有没有基本医保，在条款、费率或赔付金额上区别对待。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十四条）经没经过医保结算，赔的比例往往不一样，看条款里的两列数字。</p>
+<p>好几份保险可以各赔一份——费用补偿型医疗险合计不能超过实际支出。持有多份有效保单时，可以自己决定先向哪家申请。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十五条）保险公司也不得诱导你为同一个人重复购买功能相同的产品。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第四十一条）</p>
+<p>健康告知随便填，满两年就稳了——合同成立超过两年，保险人不得解除合同，发生事故要赔。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十六条）但投保人故意不履行如实告知的，合同解除前发生的事故不赔、不退保费；因重大过失未告知且对事故有严重影响的，也不赔、只退保费。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十六条）两年不是挡箭牌。</p>
+<p>有免赔额就是霸王条款——不一定。关键看投保时有没有提示并明确说明。免除保险人责任的条款，要在投保单、保险单等凭证上作出足以引起注意的提示，并以书面或口头形式明确说明；未提示说明的，该条款不生效。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十七条）条款有争议的，应作有利于被保险人和受益人的解释。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第三十条）</p>
+<p>停售了老客户就没人管——主动停售的，至少提前三十日披露信息；被监管责令停售的，自停售之日起三日内披露。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第十条）保险公司要通知每一张有效保单的投保人，保险期间内继续提供保障，期满时提出转保建议。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第十条）</p>
+<h2 id="section-3">适用边界</h2>
+<p>本文讲个人购买的商业医疗保险，重点是短期医疗险（常被叫百万医疗险）、城市定制型商业医疗保险（惠民保）和长期医疗险的区别与边界。基本医保怎么报、大病保险和医疗救助怎么申请，在医保相关页面。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第二条）</p>
+<p>本文不评价具体产品，也不推荐保险公司。产品好坏取决于条款与你的健康状况、就医习惯是否匹配，任何“榜单”“性价比排名”都不能代替读条款。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十九条）</p>
+<h2 id="section-4">具体怎么做</h2>
+<p>第一步，看保险期间。保险期间超过一年，或者虽不超过一年但含保证续保条款的，是长期健康保险；一年及以下且不含保证续保的，是短期健康保险。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第四条）</p>
+<p>第二步，找“保证续保”四个字。只在条款里出现，才算数；页面宣传、聊天记录里的“保证续保”不算。含保证续保条款的产品，不得约定续保时减少保险责任、增加责任免除。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十一条）</p>
+<p>第三步，算免赔额。免赔额以下不赔，超过部分按比例赔。看条款里的年度免赔额、赔付比例，以及社保目录内、目录外是否分开计算。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第二条）</p>
+<p>第四步，看等待期。疾病、医疗、护理险的等待期不得超过一百八十天。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十七条）等待期内出险通常不赔，续保时也要看清是否重新计算。</p>
+<p>第五步，核对健康告知。问什么答什么，没问的不必主动展开，但问到的既往症、检查异常要如实填。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十六条）</p>
+<p>第六步，弄清有没有医保。投保时如实说明是否有基本医保；理赔时按条款要求先经医保结算或提供结算证明。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十四条、第四十一条）</p>
+<p>第七步，留好材料。投保页面、健康告知、投保须知书、条款、缴费凭证、拒赔通知都留存，电子投保截图要带日期。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第八条）</p>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>情形</th>
+<th>怎么处理</th>
+</tr></thead><tbody>
+<tr>
+<td>只买了百万医疗险，没交医保</td>
+<td>先看条款：有无医保赔付比例不同，尽快参加基本医保</td>
+</tr>
+<tr>
+<td>同时有惠民保和百万医疗险</td>
+<td>先报一份，剩余部分再向另一份申请，合计不超过实际费用</td>
+</tr>
+<tr>
+<td>条款写“不保证续保”</td>
+<td>按短期健康险对待，做好来年重新健康告知的准备</td>
+</tr>
+<tr>
+<td>产品停售</td>
+<td>看停售公告与转保建议，保险期间内保障继续有效</td>
+</tr>
+<tr>
+<td>投保时忘了说一个结节</td>
+<td>看是否问到、是否影响承保；故意隐瞒可能不赔</td>
+</tr>
+<tr>
+<td>保险公司以“既往症”拒赔</td>
+<td>核对条款中既往症定义与免责说明是否在投保时明确告知</td>
+</tr>
+<tr>
+<td>觉得免赔额条款没说过</td>
+<td>找投保页面与回执，未提示说明的免责条款不生效</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">常见错版与谣言</h2>
+<ul>
+<li>"百万医疗险能保证续保到老。" 短期健康险不得保证续保，不得使用“自动续保”“承诺续保”等说法。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>"保额几百万就能赔几百万。" 费用补偿型不得超过实际费用，且不得设虚高保额。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>"有商业险就不用医保。" 产品按有无医保区别定价和赔付。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>"多份保险能各赔一份。" 费用补偿型合计不超过实际支出。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>"健康告知随便填，两年后一定赔。" 故意不告知不赔不退费，两年不可抗辩不是挡箭牌。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>"有免赔额就是霸王条款。" 免责条款须提示并明确说明，未说明不生效；争议作有利于被保险人解释。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>"停售了老客户没人管。" 停售须披露并通知每位投保人，期内继续保障、期满给转保建议。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+</ul>
+<h2 id="section-7">不要做什么</h2>
+<ul>
+<li>不要把惠民保当成政府发的医保。它是市场化运作的商业医疗保险，保障责任、免赔额要以条款为准。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li>不要相信“带病投保不用告知”“保证续保”“全国都能赔”这类口头承诺。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第八条）</li>
+<li>不要为了凑单买多份功能相同的费用补偿型医疗险。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第四十一条）</li>
+<li>不要在投保时隐瞒住院史、手术史、长期用药情况。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十六条）</li>
+<li>不要只凭社交平台截图下单，说清保险责任的页面和条款要自己留存。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十九条）</li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>保存投保单、保险单、条款全文和投保须知书。</li>
+<li>保存健康告知页面截图、回执、短信或邮件通知。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第八条）</li>
+<li>保存缴费凭证、发票、理赔申请材料清单和拒赔通知书。</li>
+<li>保存与销售人员的沟通记录，特别是关于续保、免赔额的表述。</li>
+</ul>
+<h2 id="section-9">去哪里求助</h2>
+<ul>
+<li>条款与理赔争议：先找保险公司客服，再向金融监管部门投诉热线反映。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>地方惠民保：当地医保部门或承保公司公布的咨询渠道。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li>产品备案信息与偿付率披露：国家金融监督管理总局及保险公司官网。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第二条）</li>
+<li>基本医保报销与目录：参保地医保经办机构。</li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<p>问：有了惠民保，还需要百万医疗险吗？<br>答：看条款。惠民保通常对既往症更宽松但免赔额、赔付比例不同；两者都属于费用补偿型，不能重复获利。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>问：买了短期医疗险，来年续不上怎么办？<br>答：短期健康险不保证续保，期满需重新申请投保并经保险公司同意。投保前把自己当作“每年重新投保”来评估。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第三条）</p>
+<p>问：单位补充医疗算不算“其他费用补偿型保险”？<br>答：算，投保时要如实告知已有保障，理赔时按补偿原则处理。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十四条、第四十一条）</p>
+<p>问：保险公司说“既往症不赔”，怎么判断合不合理？<br>答：先看免责条款是否在投保时提示并明确说明，再对照条款里的既往症定义和健康告知内容。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十七条）</p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">健康保险管理办法（中国银保监会令2019年第3号）</span><span class="source-meta">中国银行保险监督管理委员会 · 2019-10-31</span><span class="source-meta">2019-10-31 公布，2019-12-01 施行。第4条 长期健康保险指保险期间超过一年或虽不超过一年但含保证续保条款，短期健康保险指一年及以下且不含保证续保条款，保证续保指期满前投保人申请则须按原条款和约定费率继续承保；第5条 费用补偿型医疗保险给付金额不得超过实际发生费用；第15条 长期健康险犹豫期不得少于15天；第16条 短期个人健康险按备案费率销售；第17条 除家族遗传病史外不得基于其他遗传信息、基因检测资料区别定价；第20条 长期医疗险可约定费率调整并须注明触发条件；第21条 含保证续保条款产品不得约定续保时减少保险责任和增加责任免除；第23条 合同生效后按通行医学诊断标准确诊的，不得以与合同约定诊断标准不符拒赔；第24条 费用补偿型须区分有无公费医疗、基本医保、其他费用补偿型保险并在条款费率赔付上区别对待；第25条 多份费用补偿型保单可自主决定理赔申请顺序；第27条 疾病、医疗、护理保险等待期不得超过180天；第36条 不得强制搭售其他产品；第38条 不得以基因检测资料作为核保条件；第39条 销售须明确告知保险责任、责任减轻免除、等待期、犹豫期、是否保证续保及有效时间、理赔程序、组合产品各期间等并确认；第41条 不得诱导为同一被保险人重复购买保障功能相同或类似的产品；第43条 以附加险销售无保证续保健康险的，附加险期间不得小于主险；第44条 长期个人健康险犹豫期内回访。只转述。</span><a class="source-url" href="https://www.gov.cn/zhengce/zhengceku/2019-12/04/content_5458542.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">中华人民共和国保险法（2015年修正）</span><span class="source-meta">全国人民代表大会常务委员会 · 2015-04-24</span><span class="source-meta">2015-04-24 修正。第16条 订立合同保险人就保险标的或被保险人有关情况提出询问的投保人应如实告知；投保人故意或因重大过失未如实告知足以影响承保或费率的保险人有权解除合同，解除权自知道解除事由起超过三十日不行使而消灭，自合同成立超过二年保险人不得解除合同、发生事故应赔付；故意不告知不赔且不退保费，重大过失不告知对事故有严重影响的也不赔但退保费；保险人订立时已知未告知的不得解除。第17条 格式条款应附并说明合同内容；免除保险人责任的条款应在投保单、保险单等凭证上作出足以引起注意的提示并书面或口头明确说明，未提示或未明确说明的不产生效力。第30条 对格式条款有争议的，应作有利于被保险人和受益人的解释。只转述。</span><a class="source-url" href="https://www.nfra.gov.cn/branch/ningxia/view/pages/common/ItemDetail_gdsj.html?docId=47875&amp;docType=1" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">中国银保监会办公厅关于规范短期健康保险业务有关问题的通知（银保监办发〔2021〕7号）</span><span class="source-meta">中国银保监会办公厅 · 2021-01-11</span><span class="source-meta">第一条 短期健康保险指保险期间一年及以下且不含保证续保条款的健康保险；第三条 含续保责任的须明确写为“不保证续保”，保险期间届满需重新申请投保并经保险人同意，不得在条款与宣传材料中使用“自动续保”“承诺续保”“终身限额”等易与长期健康保险混淆的词句；第二条 条款须清晰列明保险期间、保险责任、责任免除、理赔条件、等待期、保险金额、免赔额、赔付比例；第五条 不得设定严重背离理赔经验数据基础的虚高保险金额；第八条 规范销售与投保提示。答记者问说明费用补偿型健康保险遵循损失补偿原则，发生的医疗费用不能重复理赔，不建议重复购买。</span><a class="source-url" href="https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=958198&amp;itemId=928&amp;generaltype=0" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">中国银保监会办公厅关于规范保险公司城市定制型商业医疗保险业务的通知</span><span class="source-meta">中国银保监会办公厅 · 2021-05-28</span><span class="source-meta">成文日期 2021-05-28（常被引作银保监办发〔2020〕110号，本文书未在正文列出文号，故以标题与成文日期为准）。第一（一）条 保险公司开展定制医疗保险业务应遵循商业健康保险经营规律、实行市场化运作；第一（二）条 鼓励将医保目录外费用、健康管理服务纳入保障；第二（六）条 应严格做好风险提示，对保障责任、免赔金额、理赔流程如实充分说明，畅通咨询投诉渠道；第三（八）条 重点查处保障方案缺乏数据基础、夸大宣传、虚假承诺、误导消费者、拖赔惜赔、冒用政府名义进行虚假宣传等行为。</span><a class="source-url" href="https://www.nfra.gov.cn/cn/view/pages/rulesDetail.html?docId=987680" rel="noopener noreferrer">官方原文</a></li></ol></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,382个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

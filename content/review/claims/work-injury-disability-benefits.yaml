@@ -1,0 +1,112 @@
+guide: work-injury-disability-benefits
+claims:
+  - id: c1
+    priority: P0
+    claim: 职工发生工伤，经治疗伤情相对稳定后存在残疾、影响劳动能力的，应当进行劳动能力鉴定；劳动功能障碍分为十个伤残等级，最重的为一级，最轻的为十级；生活自理障碍分为三个等级。
+    sources: [src-work-injury-2010]
+    locator: 第二十一条、第二十二条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 劳动能力鉴定由用人单位、工伤职工或者其近亲属向设区的市级劳动能力鉴定委员会提出申请，并提供工伤认定决定和职工工伤医疗的有关资料。
+    sources: [src-work-injury-2010]
+    locator: 第二十三条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 设区的市级劳动能力鉴定委员会从其医疗卫生专家库中随机抽取 3 名或 5 名相关专家组成专家组，由专家组提出鉴定意见；应当自收到申请之日起 60 日内作出结论，必要时可延长 30 日。
+    sources: [src-work-injury-2010]
+    locator: 第二十五条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 对市级劳动能力鉴定结论不服的，可在收到结论之日起 15 日内向省、自治区、直辖市劳动能力鉴定委员会申请再次鉴定，省级结论为最终结论；结论作出之日起 1 年后，伤残情况发生变化的，可申请复查鉴定。
+    sources: [src-work-injury-2010]
+    locator: 第二十六条、第二十八条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 一次性伤残补助金标准：一级 27 个月、二级 25 个月、三级 23 个月、四级 21 个月、五级 18 个月、六级 16 个月、七级 13 个月、八级 11 个月、九级 9 个月、十级 7 个月的本人工资。
+    sources: [src-work-injury-2010]
+    locator: 第三十五条第一项、第三十六条第一项、第三十七条第一项
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 伤残津贴标准：一级为本人工资的 90%，二级 85%，三级 80%，四级 75%，由工伤保险基金按月支付；五级 70%、六级 60%，由难以安排工作的用人单位按月支付。
+    sources: [src-work-injury-2010]
+    locator: 第三十五条第二项、第三十六条第二项
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 一次性工伤医疗补助金和一次性伤残就业补助金的具体标准由省、自治区、直辖市人民政府规定；五级、六级由工伤职工本人提出解除或终止劳动关系的，七级至十级由劳动合同期满终止或本人提出解除的，分别由基金支付一次性工伤医疗补助金、由用人单位支付一次性伤残就业补助金。
+    sources: [src-work-injury-2010]
+    locator: 第三十六条第二款、第三十七条第二项
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c8
+    priority: P0
+    claim: 本人工资指工伤职工因工作遭受事故伤害或者患职业病前 12 个月平均月缴费工资；高于统筹地区职工平均工资 300% 的按 300% 计算，低于 60% 的按 60% 计算。
+    sources: [src-work-injury-2010]
+    locator: 第六十四条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 生活护理费按生活完全不能自理、生活大部分不能自理、生活部分不能自理三档，分别为统筹地区上年度职工月平均工资的 50%、40%、30%，由工伤保险基金按月支付；停工留薪期一般不超过 12 个月，经确认延长不超过 12 个月，原工资福利待遇不变，由所在单位按月支付。
+    sources: [src-work-injury-2010]
+    locator: 第三十三条、第三十四条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c10
+    priority: P1
+    claim: 治疗工伤的医疗费用和康复费用、住院伙食补助费、一次性伤残补助金、一至四级按月领取的伤残津贴、终止或解除劳动合同时的一次性工伤医疗补助金、劳动能力鉴定费等从工伤保险基金支付；治疗工伤期间的工资福利、五级六级按月领取的伤残津贴、一次性伤残就业补助金由用人单位支付。
+    sources: [src-social-insurance-law]
+    locator: 第三十八条、第三十九条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c11
+    priority: P1
+    claim: 用人单位依照条例规定应当参加工伤保险而未参加的，职工发生工伤时，由该用人单位按照条例规定的工伤保险待遇项目和标准支付费用。
+    sources: [src-work-injury-2010]
+    locator: 第六十二条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review

@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="换城市工作，公积金要跟着走：新城市开户缴存后向转入地申请转移，钱随账走；异地买房按购房地政策向购房地中心申请贷款。缴存证明、两次贷款限制这些细节，跨阶段都用得上。">
+<title>公积金异地转移与异地贷款：换城市工作怎么接 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>公积金异地转移与异地贷款：换城市工作怎么接</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">金钱与消费</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">公积金异地转移与异地贷款：换城市工作怎么接</h1>
+      <p class="lead">换城市工作，公积金要跟着走：新城市开户缴存后向转入地申请转移，钱随账走；异地买房按购房地政策向购房地中心申请贷款。缴存证明、两次贷款限制这些细节，跨阶段都用得上。</p>
+      <div class="byline"><span>编辑组</span><span>约7分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>先分清两件事：<strong>转移</strong>是把手里的钱搬到新城市；<strong>异地贷款</strong>是在没缴存的城市买房、向购房地借钱。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>换城市工作的，先在新城市开户缴存，再申请转移，不用回原城市。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>异地买房的，先问购房地中心认不认异地缴存、要什么证明。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li>已用过两次公积金贷款的，别先交定金，先查自己的贷款记录。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>换城市就得把公积金取出来——不用取。从二〇一七年七月一日起，全国所有公积金中心接入异地转移接续平台，转移业务全部通过平台办。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>转移要回原城市跑——不用。转移是向转入地中心提出申请，由转入地发联系函给转出地，转出地审核后把信息和资金划过来。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>在外地缴的钱买房用不了——能用。缴存职工在缴存地以外购房，可以按购房地的贷款政策向购房地公积金中心申请异地贷款。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></p>
+<p>异地贷款要本地户口——住房城乡建设部明确，各地不得对异地贷款设缴存地、户籍地等附加条件，也不得收保险、公证、新房评估和强制性机构担保等费用。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<p>想贷几次都行——已用过两次及以上公积金个人住房贷款，含异地贷款的，都不再出具缴存使用证明，购房地也不受理。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<p>额度按缴存地算——额度由贷款城市中心定。它看你的收入、缴存余额和信用状况，按购房地政策执行。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<p>账户转走贷款就断了——还贷期间转移账户的，原缴存城市中心要告知贷款城市中心，转入城市中心要重新标识记录。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<h2 id="section-3">适用边界</h2>
+<p>本文讲职工因跨城市工作、跨城市购房而发生的两类业务：账户资金转移接续，以及异地个人住房贷款。提取、缴存比例、封存和贷款额度怎么算，在《公积金》那一页。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>公积金贷款的本质仍是购房地提供的政策性贷款。能不能贷、贷多少、要不要担保，由购房地中心定；国家层面定的是不许设门槛、不许乱收费、不许停办。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<h2 id="section-4">具体怎么做</h2>
+<p>第一步，把账户安顿好。离职后单位要在三十日内办变更登记，把账户转移或封存；到新单位后，新单位要在录用三十日内办缴存登记和账户设立。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>第二步，申请转移。在新城市开好账户并正常缴存后，向转入地中心提出转移申请，带上身份证件和《住房公积金异地转移接续申请表》。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>第三步，等两边对接。转入地中心当场审核信息，受理后三个工作日内生成联系函上传平台；转出地中心收到后五个工作日内核对身份、审核是否符合转出条件，通过就划转资金。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>第四步，办贷款前先开证明。向缴存地中心申请《异地贷款职工住房公积金缴存使用证明》。没用过公积金贷款，或者第一次贷款已经结清的，才会给你开。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>第五步，把证明交给购房地。购房地中心受理后会向缴存地核实证明的真假和完整性，核实无误再按流程审批。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>第六步，签合同、按时还款。额度由购房地中心按收入、缴存余额、信用状况确定，还款方式、期限按购房地政策。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<p>第七步，还款期间别断档。还贷期间转移账户的，要告知两边中心；逾期时缴存地中心会配合催收，并可按贷款合同扣划公积金账户余额。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>情形</th>
+<th>怎么处理</th>
+</tr></thead><tbody>
+<tr>
+<td>换城市上班，账户里有钱</td>
+<td>在新城市开户缴存后申请转移，钱随账走</td>
+</tr>
+<tr>
+<td>刚到新城市还没缴存</td>
+<td>先让新单位办缴存登记，账户正常后再申请转移</td>
+</tr>
+<tr>
+<td>回老家买房，公积金在外地</td>
+<td>按购房地政策申请异地贷款，先开缴存使用证明</td>
+</tr>
+<tr>
+<td>已用过一次公积金贷款且已结清</td>
+<td>可以申请出具缴存使用证明</td>
+</tr>
+<tr>
+<td>已用过两次及以上（含异地贷款）</td>
+<td>不再出具证明，购房地也不受理</td>
+</tr>
+<tr>
+<td>异地贷款放款后换城市</td>
+<td>告知两边中心，转入地中心重新标识，不用提前还清</td>
+</tr>
+<tr>
+<td>异地贷款逾期</td>
+<td>缴存地中心配合催收，可按合同扣划账户余额</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">常见错版与谣言</h2>
+<ul>
+<li>"换城市工作，原来的公积金只能取出来。" 二〇一七年七月一日起全国平台办理转移，账随人走、钱随账走。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>"转移要回原城市跑。" 向转入地中心申请，转入地发联系函，转出地审核划转。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>"异地买房不能用公积金贷款。" 缴存职工在缴存地以外购房，可按购房地政策向购房地申请。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li>"异地贷款要本地户口。" 不得设缴存地、户籍地等附加条件，也不得收保险、公证、评估等费用。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>"想贷几次都行。" 已用过两次及以上的，不出具缴存使用证明，也不得受理。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>"额度按缴存地算。" 额度由贷款城市中心按收入、缴存余额、信用状况确定。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>"账户转走贷款就断了。" 还贷期间转移的，两边中心重新标识记录，合同继续。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+</ul>
+<h2 id="section-7">不要做什么</h2>
+<ul>
+<li>不要为了贷款找中介「包装」缴存记录或开假证明。中心会跨城市核实；以欺诈手段提取或贷款的，要退回资金，并被暂停提取或贷款资格。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> <sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第四十一条）</li>
+<li>不要在购房地已经设了缴存地、户籍地门槛时默默放弃。这类附加条件已被明确禁止，可以要求中心说明依据。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>不要把公积金贷款当投资工具，反复买卖套贷。已用过两次就彻底出局。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>不要离职后就不管账户。单位要办转移或封存，账户长期无人处理会影响后续贷款和提取。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>不要在异地贷款期间随意变更还款账户却不通知中心。逾期会触发扣划和征信记录。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>保存转移接续申请表、受理回执、联系函编号和到账记录。</li>
+<li>保存《异地贷款职工住房公积金缴存使用证明》原件或电子件。</li>
+<li>保存购房合同、贷款合同、还款计划和每月还款凭证。</li>
+<li>保存账户转移前后的缴存明细，核对缴存年限是否连续。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+</ul>
+<h2 id="section-9">去哪里求助</h2>
+<ul>
+<li>转移进度、提取、封存：缴存地住房公积金管理中心及线上渠道。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>异地贷款条件与额度：购房地住房公积金管理中心。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>政策依据：住房城乡建设部网站、全国住房公积金公共服务小程序。</li>
+<li>服务热线：缴存地或购房地公积金中心公布的咨询电话，以及 12329。</li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<p>问：换城市后要等多长时间才能转移？<br>答：先在转入地开户并缴存，再提交申请；转入地中心三个工作日内发联系函，转出地中心五个工作日内审核划转。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>问：异地贷款要回缴存城市开证明吗？<br>答：可以在缴存城市中心开，部分城市已支持线上或跨省通办。证明按建金〔2015〕135号 的统一格式。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<p>问：异地贷款额度会比本地低吗？<br>答：由贷款城市中心按你的收入、缴存余额和信用确定，不得因异地设置附加条件。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<p>问：公积金贷款还着，换城市后要提前还清吗？<br>答：不用。告知两边中心，原缴存地标识，转入地重新标识记录。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">住房公积金管理条例（2026年8月10日第三次修订）</span><span class="source-meta">国务院 · 2026-08-10</span><span class="source-meta">第三条个人与单位缴存均属职工个人所有；第六条存贷利率由国务院决定；第十三条每个职工只能有一个账户；第十五条录用30日内缴存登记、终止劳动关系30日内转移或封存；第十八条缴存比例均不得低于5%且不得高于国家规定最高比例；第二十四条九项提取情形（含支付房租、装修自住住房、支付物业费、退休、完全丧失劳动能力、出境定居等）；第二十五条提取3日内决定；第二十六条贷款10日内决定；第三十一条全国互信互认、转移接续与异地贷款；第三十七条查询权与5日内书面答复复核；第三十九条单位不登记逾期处5万至30万元罚款；第四十一条欺诈提取退回并3年内不得提取或贷款、欺诈贷款5年；第四十九条灵活就业人员可自愿缴存。</span><a class="source-url" href="http://gjj.jgswj.zj.gov.cn/art/2025/3/28/art_1229443381_2192087.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">全国住房公积金异地转移接续平台建成并全面投入使用</span><span class="source-meta">住房和城乡建设部 · 2017-07-06</span><span class="source-meta">2017-06 月末全国所有住房公积金管理中心全部接入平台，自 2017-07-01 起异地转移接续业务全部可通过平台办理；跨区域就业职工在手续齐全、符合转出地规定的情况下，向转入地住房公积金管理中心提出申请即可办理；实现「账随人走、钱随账走」，并实现缴存、贷款等业务信息接续。只转述。</span><a class="source-url" href="https://www.mohurd.gov.cn/xinwen/gzdt/art/2017/art_304_232556.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">全国住房公积金异地转移接续业务操作规程（附住房城乡建设部司关于正式启用全国住房公积金异地转移接续平台的通知，建金服函〔2017〕23号）</span><span class="source-meta">住房城乡建设部住房公积金监管司 · 2017-03-20</span><span class="source-meta">2017-03-20 通知正式启用平台，2017-07-01 起全国所有中心按本规程通过平台办理。一、申请受理：职工在转入地中心设立账户并缴存后，可申请将原工作地缴存额转入；向转入地中心提交身份证件与《住房公积金异地转移接续申请表》一式两份（同一单位多人可委托经办人代办）；转入地中心当场审核信息，受理后在 3 个工作日内生成《住房公积金异地转移接续联系函》上传平台传递转出地中心。二、信息与资金转出：转出地中心收到联系函后通过平台反馈确认，并在 5 个工作日内核对身份、依据当地政策审核是否符合转出条件；通过的生成《住房公积金异地转移接续账户信息表》上传平台并划转资金，未通过的将原因反馈转入地中心由其告知职工。只转述。</span><a class="source-url" href="http://www.qhdgjj.com/home/details?code=MTA1&amp;id=1061" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">住房城乡建设部关于住房公积金异地个人住房贷款有关操作问题的通知（建金〔2015〕135号）</span><span class="source-meta">住房和城乡建设部 · 2015-09-15</span><span class="source-meta">2015-09-15。一、职责分工：缴存城市中心审核缴存和已贷款情况、向贷款城市中心出具书面证明并配合核实；贷款城市中心及受委托银行负责咨询受理审核发放回收变更和贷后管理并承担贷款风险；两中心定期核对。二、办理流程：贷款城市中心一次性告知材料；职工本人或委托人向缴存城市中心申请，缴存城市中心对未使用过公积金个人住房贷款或首次贷款已结清的出具《异地贷款职工住房公积金缴存使用证明》；贷款城市中心受理后向缴存城市中心核实证明真实完整，核实无误后按时限审批并反馈；还贷期间账户转移的原缴存城市中心应告知，转入城市中心重新标识记录；逾期时缴存城市中心配合催收、可按合同扣划账户余额。只转述。</span><a class="source-url" href="https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2015/art_17339_224996.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">住房城乡建设部关于住房公积金异地个人住房贷款若干具体问题的通知（建金〔2016〕230号）</span><span class="source-meta">住房和城乡建设部 · 2016-10-26</span><span class="source-meta">2016-10-26。一、尚未开展异地贷款的城市须于 2016 年 12 月底前开展，已开展的不得停办，资金紧张需轮候的异地贷款职工与本地职工一并轮候。二、对未使用过公积金个人住房贷款或首次贷款已结清的职工出具《异地贷款职工住房公积金缴存使用证明》；已使用过两次及以上（含异地贷款）的，无论是否结清，不得出具证明，贷款城市中心不得受理。三、不得对异地贷款设置缴存地、户籍地等附加条件，不得收取保险、公证、新房评估和强制性机构担保等费用；异地贷款职工与本地职工同等享有贷款权益。四、额度由贷款城市中心按收入、缴存余额、个人信用等确定，不得以控制异地贷款风险为由要求缴存城市中心限制正常提取。五、统一使用 135 号文格式的缴存使用证明，除可另附明细外不得要求其他证明材料。六、可授权分中心、管理部出具证明并公开授权。八、加强贷后管理，逾期可扣划账户余额。只转述。</span><a class="source-url" href="https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2023/art_17339_772064.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-6"><span class="source-number">6</span><span class="source-title">住房城乡建设部 财政部 中国人民银行关于切实提高住房公积金使用效率的通知</span><span class="source-meta">住房和城乡建设部、财政部、中国人民银行 · 2015-09-29</span><span class="source-meta">2015-09-29 印发，自 2015-10-08 起执行。第四项 全面推行异地贷款业务：缴存职工在缴存地以外地区购房，可按购房地住房公积金个人住房贷款政策向购房地住房公积金管理中心申请个人住房贷款，缴存地和购房地中心相互配合，及时出具、确认缴存证明等材料。第五项 简化审批要件：申请公积金个人住房贷款、同意按本人月缴存额推算月收入的，不需单位出具职工收入证明；租住商品住房申请提取，除身份证明、本人及配偶无房证明外不需提供其他证明材料。只转述。</span><a class="source-url" href="https://www.mohurd.gov.cn/tsgb/wjk/art/2023/art_640161139.html" rel="noopener noreferrer">官方原文</a></li></ol></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,060个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

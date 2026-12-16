@@ -1,0 +1,16 @@
+guide: work-wage-arrears-help
+claims:
+  - id: c1
+    priority: P0
+    claim: 蚌埠市人社局提示，欠薪维权应准备单位资料、劳动关系证明、权益受损证据和身份证明，材料可包括合同、记工单、工资表和欠条；该清单仅作地方示例。
+    sources: [src-wage-arrears-bengbu]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 符合拖欠劳动报酬条件时，劳动者可依法向当地人民法院申请支付令。
+    sources: [src-labor-contract-law-xjbz]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

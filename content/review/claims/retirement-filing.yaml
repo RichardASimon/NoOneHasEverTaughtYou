@@ -1,0 +1,62 @@
+guide: retirement-filing
+claims:
+  - id: c1
+    priority: P0
+    claim: 按月领取基本养老金须达到法定退休年龄且累计缴费达到最低缴费年限；2030 年前为 15 年，2030 年起逐步提高到 20 年，每年提高 6 个月。
+    sources: [src-retirement-age-decision-2024]
+    locator: 办法第二条
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 2025 年 1 月 1 日起，男职工和原 55 周岁女职工每 4 个月延迟 1 个月，分别到 63 周岁和 58 周岁；原 50 周岁女职工每 2 个月延迟 1 个月，到 55 周岁。
+    sources: [src-retirement-age-decision-2024]
+    locator: 办法第一条
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 达到最低缴费年限可自愿弹性提前退休，最长 3 年且不得低于原法定退休年龄；达到法定年龄经单位协商一致可弹性延迟，最长 3 年。
+    sources: [src-retirement-age-decision-2024]
+    locator: 办法第三条
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c4
+    priority: P1
+    claim: 地方经办口径示例：单位或本人不晚于选定退休时间当月提交申请，养老金从审核通过次月发放；常州要求弹性提前至少提前 3 个月书面告知单位。
+    sources: [src-retirement-filing-cz]
+    locator: 常州 12333 答复“申请时间”“温馨提示”
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 养老金资格认证材料为无，可网上办理、即时办结、免费；可在上次认证后 12 个自然月内任意时间办理。
+    sources: [src-retirement-cert-12333, src-mohrss-cert-2023]
+    locator: 12333 办事指南“基本信息”；人社部认证口径
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c6
+    priority: P1
+    claim: 超期未认证可能暂停发放，补认证后恢复并补发；认证方式包括人脸识别、境外“中国领事”、上门认证和数据比对。
+    sources: [src-mohrss-cert-2023]
+    locator: 人社部资格认证口径
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review

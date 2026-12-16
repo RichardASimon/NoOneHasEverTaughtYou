@@ -1,0 +1,23 @@
+guide: work-internship-vs-employment
+claims:
+  - id: c1
+    priority: P0
+    claim: 桐城市2026年问答称，就业见习人员只签见习协议、不签劳动合同，见习不是试用期；正式录用后另订劳动合同，该规定仅作地方执行示例。
+    sources: [src-employment-internship-subsidy-tongcheng]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P1
+    claim: 桐城市2026年问答列出的见习对象包括离校两年内未就业高校毕业生和16至24岁登记失业青年，并要求首次申请、当前无劳动用工备案且无社保缴费记录，另有户籍或就学条件；这些要求不能搬到全国。
+    sources: [src-employment-internship-subsidy-tongcheng]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 协议写“实习”不自动决定法律关系；实际符合用工主体资格、接受单位管理并从事有报酬且属于单位业务的工作，仍可能被认定劳动关系。
+    sources: [src-labor-relation-genhe]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

@@ -1,0 +1,30 @@
+guide: legal-will-and-protection-order
+claims:
+  - id: c1
+    priority: P0
+    claim: 打印遗嘱应有两个以上见证人在场见证，遗嘱人和见证人应在遗嘱每一页签名，并注明年、月、日。
+    sources: [src-printed-will-spc]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 继承人、受遗赠人及其利害关系人不得作为遗嘱见证人。
+    sources: [src-civil-code-cq]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 完全民事行为能力成年人可与愿意担任监护人的个人或组织协商，书面确定未来丧失或部分丧失民事行为能力时的监护安排。
+    sources: [src-civil-code-cq]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 遭受家庭暴力或面临现实危险时，向法院申请人身安全保护令不以先提起离婚等民事诉讼为条件。
+    sources: [src-personal-safety-order]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

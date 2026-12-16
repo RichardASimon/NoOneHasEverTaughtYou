@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="法考报名分新人新办法和老人老办法：全日制法学类本科可报，非法学类要法律硕士以上或从事法律工作满三年。考过拿的是法律职业资格，分A、B、C三类，不用年度备案，从在校到工作后跨阶段都用得上。">
+<title>法考与法律职业资格：非法本能不能考，要看你入学早晚 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>法考与法律职业资格：非法本能不能考，要看你入学早晚</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">大学</span><span class="chip">工作与职业</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">法考与法律职业资格：非法本能不能考，要看你入学早晚</h1>
+      <p class="lead">法考报名分新人新办法和老人老办法：全日制法学类本科可报，非法学类要法律硕士以上或从事法律工作满三年。考过拿的是法律职业资格，分A、B、C三类，不用年度备案，从在校到工作后跨阶段都用得上。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>先判断自己是"新人"还是"老人"。实施办法施行前已取得学籍或学历的，按第22条老办法。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十二条）</li>
+<li>新人按学历对号：法学类全日制本科加学士，或者非法学类本科加法律硕士、法学硕士以上，或者非法学类本科加学位并从事法律工作满三年。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第九条）</li>
+<li>看有没有不该报名的情形。因故意犯罪受过刑事处罚、被吊销证书等六种情况不得报名。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十条）</li>
+<li>考过不是终点。还要在受理期限内网上申请、现场提交材料，由司法部审核认定后颁发证书。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第七、十二条）</li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>"非法本以后不能考法考了"——新人新办法下，全日制非法学类本科及以上学历，取得法律硕士、法学硕士及以上学位可以报名；有相应学位并从事法律工作满三年的也可以报名。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第九条）</p>
+<p>"我是老人，按新规就不能考了"——实施办法施行前已取得学籍（考籍）或已取得相应学历的，可以报名。法学类本科及以上毕业生能报，非法学类本科及以上毕业生并具有法律专业知识的也能报。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十二条）<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>"考过法考就是律师了"——法考通过取得的是法律职业资格。初任法官、初任检察官，申请律师执业、公证员执业等，要以取得法律职业资格为前提。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二条）</p>
+<p>"证书每年要备案，不备案就作废"——现行法律职业资格管理办法取消了年度备案和变更备案。持证人无需办理年度备案，不备案也不影响申请律师执业或从事相关法律职业。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<h2 id="section-3">适用边界</h2>
+<ul>
+<li><strong>哪些职业必须过法考。</strong> 初任法官、初任检察官，申请律师执业、公证员执业和初次担任法律类仲裁员，以及行政机关中初次从事行政处罚决定审核、行政复议、行政裁决、法律顾问的公务员。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二条）</li>
+<li><strong>六种情形不得报名。</strong> 因故意犯罪受过刑事处罚。曾被开除公职或吊销律师、公证员执业证书。被吊销法律职业资格证书或处于禁考期未满。被列为失信联合惩戒对象。其他终身禁止从事法律职业的情形。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十条）</li>
+<li><strong>什么算"从事法律工作"。</strong> 主要包括立法、审判、检察、公安、国家安全、司法行政、律师、法学教学研究、政法委及政府部门法制工作等。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>年限截止可以延长。</strong> 适用"从事法律工作满三年"的，年限原则上在报名截止时满三年，计算截止时间可延长至当年8月31日。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>放宽政策分轮实施。</strong> 2026年起实施新一轮放宽政策，2026年至2030年，户籍在放宽条件地方的，报名学历条件可放宽为高等学校本科毕业。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>证书分A、B、C三类。</strong> A类在全国范围内有效。B类、C类适用范围由协调委员会确定。B类取得相应学历条件后全国有效。C类要重新考试达到全国合格线，再申请换A类或B类。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十二、十四、十五条）</li>
+</ul>
+<h2 id="section-4">具体怎么做</h2>
+<ol>
+<li><strong>对照学历和入学时间。</strong> 先看第22条老人老办法是否适用；不适用的，按第9条新人新办法对号。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第九、二十二条）</li>
+<li><strong>核对专业工作年限。</strong> 非法学类本科加学位报名的，要从事法律工作满三年，起算按取得学历学位后正式入职或劳动合同生效时间。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>看是否在放宽地区。</strong> 户籍在放宽条件地方的，报名学历条件可放宽为本科毕业；报名时按当年公告选填。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>成绩合格后申请授予资格。</strong> 在受理期限内登录司法部网站填报信息，并到指定的市级司法行政机关现场提交身份证、毕业证书、学位证书等材料。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第七条）</li>
+<li><strong>按条件领对应类别证书。</strong> 符合第9条或第22条且达全国线的发A类；享受放宽政策达全国线的发B类；达放宽地区线的发C类。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十二条）</li>
+<li><strong>纸质证书收好。</strong> 证书有纸质和电子两种形式，同等法律效力；不得涂改、倒卖、出租、出借和转让。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十六、十七条）</li>
+<li><strong>证书丢了办证明书。</strong> 遗失、损毁纸质证书的，向设区的市级司法行政机关申请法律职业资格证明书。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十八条）</li>
+</ol>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的情况</th>
+<th>先做什么</th>
+<th>注意什么</th>
+</tr></thead><tbody>
+<tr>
+<td>2018年前入学的法学本科生</td>
+<td>按老人老办法准备报名</td>
+<td>已取得学籍或学历即可，不必再读法硕</td>
+</tr>
+<tr>
+<td>非法学本科、没读法硕</td>
+<td>先工作满三年再报，或先考法硕</td>
+<td>年限从取得学历学位后正式入职起算</td>
+</tr>
+<tr>
+<td>非法学本科、已读法律硕士</td>
+<td>按新人新办法报名</td>
+<td>要取得法律硕士或法学硕士以上学位</td>
+</tr>
+<tr>
+<td>户籍在放宽地区</td>
+<td>查看本省当年放宽地方名单</td>
+<td>放宽只降学历条件，分数线另算</td>
+</tr>
+<tr>
+<td>考过了、还没领证</td>
+<td>按公告网上申请并现场提交材料</td>
+<td>逾期不受理，材料不齐要一次补齐</td>
+</tr>
+<tr>
+<td>拿到C类证书</td>
+<td>想拿A类或B类就重新考</td>
+<td>达全国线后申请换证并交回C证</td>
+</tr>
+<tr>
+<td>证书遗失</td>
+<td>申请法律职业资格证明书</td>
+<td>证明书与证书同等效力</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">常见错版与谣言</h2>
+<ul>
+<li>"非法律专业的人以后再也不能考法考了。"——非法学类本科取得法律硕士、法学硕士及以上学位可以报名；有学位并从事法律工作满三年也可以报名。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第九条）</li>
+<li>"老人老办法只认法学本科，非法本没戏。"——实施办法施行前已取得学籍或学历的非法学类本科及以上毕业生，具有法律专业知识的，可以报名。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十二条）<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>"法考通过就是律师了。"——通过法考取得的是法律职业资格，是申请律师执业的前置条件，不等于已取得执业证书。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二条）</li>
+<li>"法考证书每年要备案，不备案就失效。"——2021年起取消年度备案和变更备案。不备案不影响申请律师执业或从事相关法律职业。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>"证书丢了就没法证明自己有法律职业资格。"——可以申请法律职业资格证明书，与法律职业资格证书具有同等法律效力。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十八条）</li>
+<li>"C证和A证一样，全国都能用。"——A类全国有效。B类、C类适用范围由协调委员会确定；B类取得相应学历条件后全国有效，C类须重新考试换证。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十四、十五条）</li>
+<li>"法考报名只要本科学历，什么专业都行。"——法学类要全日制本科加学士以上；非法学类要法硕以上，或有学位并从事法律工作满三年。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第九条）</li>
+</ul>
+<h2 id="section-7">不要做什么</h2>
+<ul>
+<li>不要拿假学历、假学位证去报名或申请授予资格。以不正当手段取得资格的，会被撤销。</li>
+<li>不要把法律职业资格证书出租、出借或转让给律所"挂证"。</li>
+<li>不要相信"包过""内部指标""不用考直接办证"的中介。</li>
+<li>不要以为过了法考就能直接出庭执业，申请律师执业还有另一套手续。</li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>学历证书、学位证书、学信网查询结果</li>
+<li>从事法律工作的劳动合同、入职材料、单位证明</li>
+<li>报名信息表、成绩通知、法律职业资格申请受理单</li>
+<li>法律职业资格证书或法律职业资格证明书</li>
+<li>放宽政策申请人的户口簿</li>
+</ul>
+<h2 id="section-9">去哪里求助</h2>
+<ul>
+<li>司法部官网与国家统一法律职业资格考试报名平台</li>
+<li>设区的市级司法行政机关法律职业资格管理部门</li>
+<li>12348 公共法律服务热线</li>
+<li>对不予受理、不予授予或撤销资格有异议，可申请行政复议或提起行政诉讼</li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<ol>
+<li><strong>法考证书会过期吗？</strong> 现行办法没有规定年检或有效期，取消了年度备案。证书长期有效，遗失损毁可申请资格证明书。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup>（答问）</li>
+<li><strong>非全日制本科能报吗？</strong> 实施办法第9条写的是"全日制普通高等学校"学历；老人老办法看的是实施办法施行前取得的学籍或学历。非全日制情形以当年司法部公告和本省通告为准。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第九、二十二条）</li>
+<li><strong>B类和C类有什么区别？</strong> B类是享受放宽政策达到全国线；C类是达到放宽地区线。B类取得相应学历条件后全国有效；C类要重新考试达全国线换A类或B类。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十二、十四、十五条）</li>
+</ol><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">国家统一法律职业资格考试实施办法（司法部令第140号）</span><span class="source-meta">司法部 · 2018-04-28</span><span class="source-meta">2018-04-28 司法部令第140号公布施行。第二条初任法官、初任检察官，申请律师执业、公证员执业和初次担任法律类仲裁员，以及行政机关中初次从事行政处罚决定审核、行政复议、行政裁决、法律顾问的公务员，应通过法考取得法律职业资格；第九条报名条件五项（全日制法学类本科+学士及以上学位；全日制非法学类本科及以上+法律硕士、法学硕士及以上学位；全日制非法学类本科及以上+学位且从事法律工作满三年）；第十条不得报名六种情形；第十八条成绩合格申请授予资格；第二十二条实施办法实施前已取得学籍（考籍）或已取得相应学历的法学类本科及以上毕业生，或非法学类本科及以上毕业生并具有法律专业知识的，可以报名；第二十三条放宽政策。只转述。</span><a class="source-url" href="https://www.moj.gov.cn/jgsz/jgszzsdw/zsdwgjsfkszx/gjsfkszcfg/202106/t20210622_428245.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">法律职业资格管理办法（司法部令第146号）</span><span class="source-meta">司法部 · 2020-12-01</span><span class="source-meta">2020-12-01 公布，2021-01-01 施行，同时废止司法部令第74号《法律职业资格证书管理办法》。第七条申请材料（居民身份证；毕业证书、学位证书或学历学位证明书原件；司法部公告要求的其他材料；放宽政策申请人向户籍所在地申请并提交户口簿）；第十二条A/B/C三类法律职业资格证书；第十四条C类重新考试达全国合格线可申请A类或B类并交回原证；第十五条A类全国有效，B类取得相应专业学历条件后全国有效；第十六条纸质证书与电子证书同等法律效力；第十七条不得涂改、倒卖、出租、出借和转让；第十八条遗失损毁可申请法律职业资格证明书；第二十二条不正当手段取得资格由司法部撤销。全文未设年度备案。只转述。</span><a class="source-url" href="https://www.gov.cn/gongbao/content/2021/content_5588821.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">河北省司法厅关于2026年国家统一法律职业资格考试有关事项的通告</span><span class="source-meta">河北省司法厅 · 2026-06-11</span><span class="source-meta">2026-06-11 通告。报名条件同实施办法第九条；从事法律工作主要指立法、审判、检察、公安、国家安全、司法行政、律师、法学教学研究、党委政法委及政府部门法制工作等；适用满三年者年限计算截止可延长至2026-08-31；实施办法实施前已取得学籍（考籍）或已取得相应学历的法学类本科及以上毕业生，或非法学类本科及以上毕业生并具有法律专业知识的可报名；2026年实施新一轮放宽政策（2026—2030年），户籍在放宽条件地方的报名学历条件可放宽为高等学校本科毕业。只转述。</span><a class="source-url" href="https://www.moj.gov.cn/jgsz/jgszzsdw/zsdwgjsfkszx/gjsfkszxdt/202606/t20260611_536380.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">司法部负责同志就《法律职业资格管理办法》答记者问</span><span class="source-meta">司法部 · 2021-05-17</span><span class="source-meta">答问说明A/B/C三类证书对应条件与适用范围：A类全国有效；B类取得实施办法第九条专业学历条件后全国有效、无需重新考试；C类须重新参加考试达全国合格线后申请A类或B类并交回原证；遗失、损毁可申请法律职业资格证明书。只转述。</span><a class="source-url" href="https://www.moj.gov.cn/pub/sfbgwapp/zwgk/jdhyApp/202105/t20210517_396188.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">法律职业资格证书异地备案太麻烦？权威解答来了（12348青海法网）</span><span class="source-meta">青海省司法厅 · 2021-03-18</span><span class="source-meta">2021-03-18 发布。引司法部答复：《法律职业资格管理办法》于2020-12-01发布、2021-01-01施行，取消了原《法律职业资格证书管理办法》关于年度备案和变更备案的规定，持证人员无需办理年度备案，不备案不影响申请律师执业或从事相关法律职业；档案调转可通过网上申请办理。只转述。</span><a class="source-url" href="https://qh.12348.gov.cn/pub/qhpfw/sfxzyw/jrbb/202103/t20210318_58537.html" rel="noopener noreferrer">官方原文</a></li></ol></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,328个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

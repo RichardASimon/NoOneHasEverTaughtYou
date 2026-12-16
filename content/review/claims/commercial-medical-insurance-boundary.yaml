@@ -1,0 +1,145 @@
+guide: commercial-medical-insurance-boundary
+claims:
+- id: c1
+  priority: P0
+  claim: 健康保险分为长期健康保险和短期健康保险：保险期间超过一年，或虽不超过一年但含有保证续保条款的为长期健康保险；保险期间为一年及以下且不含保证续保条款的为短期健康保险；保证续保条款指期满前投保人申请续保，保险公司必须按原条款和约定费率继续承保。
+  sources:
+  - src-health-insurance-measures-2019
+  locator: 《健康保险管理办法》（银保监会令2019年第3号）第四条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c2
+  priority: P0
+  claim: 医疗保险分费用补偿型和定额给付型；费用补偿型医疗保险的给付金额不得超过被保险人实际发生的医疗、康复费用金额；费用补偿型产品必须区分有无公费医疗、基本医疗保险、其他费用补偿型保险并区别对待。
+  sources:
+  - src-health-insurance-measures-2019
+  locator: 《健康保险管理办法》第五条、第二十四条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c3
+  priority: P0
+  claim: 除家族遗传病史外，保险公司不得基于被保险人其他遗传信息、基因检测资料区别定价；不得以家族遗传病史之外的遗传信息、基因检测资料作为核保条件。
+  sources:
+  - src-health-insurance-measures-2019
+  locator: 《健康保险管理办法》第十七条、第三十八条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c4
+  priority: P0
+  claim: 长期医疗保险产品可在合同中约定费率调整并明确注明触发条件；含保证续保条款的产品不得约定在续保时减少保险责任和增加责任免除范围。
+  sources:
+  - src-health-insurance-measures-2019
+  locator: 《健康保险管理办法》第二十条、第二十一条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c5
+  priority: P0
+  claim: 保险合同生效后，被保险人按通行医学诊断标准被确诊疾病的，保险公司不得以合同约定诊断标准不符拒赔；疾病、医疗、护理保险等待期不得超过 180 天；长期健康保险犹豫期不得少于 15 天。
+  sources:
+  - src-health-insurance-measures-2019
+  locator: 《健康保险管理办法》第十五条、第二十三条、第二十七条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c6
+  priority: P0
+  claim: 被保险人同时拥有多份有效的费用补偿型医疗保险保单的，可自主决定理赔申请顺序；保险公司不得诱导投保人为同一被保险人重复购买保障功能相同或类似的费用补偿型产品。
+  sources:
+  - src-health-insurance-measures-2019
+  locator: 《健康保险管理办法》第二十五条、第四十一条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c7
+  priority: P0
+  claim: 保险公司销售健康保险不得强制搭配其他产品；销售时应明确告知并确认保险责任、责任减轻或免除、等待期、犹豫期、是否保证续保及有效时间、理赔程序、组合产品各产品保险期间等；以附加险销售无保证续保产品的，附加险期间不得小于主险。
+  sources:
+  - src-health-insurance-measures-2019
+  locator: 《健康保险管理办法》第三十六条、第三十九条、第四十三条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c8
+  priority: P0
+  claim: 投保人故意或因重大过失未履行如实告知义务，足以影响保险人决定是否同意承保或提高费率的，保险人有权解除合同；该解除权自知道解除事由起超过 30 日不行使消灭，自合同成立超过 2 年不得解除并应赔付；故意不告知的对解除前事故不赔且不退保费，重大过失不告知且对事故有严重影响的也不赔但退保费。
+  sources:
+  - src-insurance-law-2015
+  locator: 《中华人民共和国保险法》（2015年修正）第十六条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c9
+  priority: P0
+  claim: 对保险合同中免除保险人责任的条款，保险人应在投保单、保险单等凭证上作出足以引起投保人注意的提示，并以书面或口头形式明确说明，未作提示或明确说明的不产生效力；对格式条款有争议的，应作出有利于被保险人和受益人的解释。
+  sources:
+  - src-insurance-law-2015
+  locator: 《中华人民共和国保险法》第十七条、第三十条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c10
+  priority: P0
+  claim: 短期健康保险指保险期间一年及以下且不含保证续保条款的健康保险；条款应清晰列明保险期间、保险责任、责任免除、理赔条件、等待期、保险金额、免赔额、赔付比例；含续保责任的须明确表述为「不保证续保」，不得使用「自动续保」「承诺续保」「终身限额」等混淆词句。
+  sources:
+  - src-cbirc-short-term-health-insurance-2021
+  locator: 银保监办发〔2021〕7号第一、二、三条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c11
+  priority: P0
+  claim: 保险公司不得设定严重背离理赔经验数据基础的虚高保险金额；应披露综合赔付率；主动停售至少提前 30 日披露，被责令停售的自停售之日起 3 日内披露，并通知每一张有效保单的投保人，保险期间内继续提供保障，期满提出转保建议。
+  sources:
+  - src-cbirc-short-term-health-insurance-2021
+  locator: 银保监办发〔2021〕7号第四条、第五条、第十条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c12
+  priority: P1
+  claim: 销售短期健康保险产品不得强制搭售；应向投保人提供投保须知书并重点提示如实告知义务、保险责任及除外责任、保险期间、保险金额、免赔额、赔付比例、等待期、投保年龄与保费关联等；不符合本通知的产品应于 2021 年 5 月 1 日前停止销售。
+  sources:
+  - src-cbirc-short-term-health-insurance-2021
+  locator: 银保监办发〔2021〕7号第七条、第八条、第十三条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c13
+  priority: P1
+  claim: 城市定制型商业医疗保险业务应遵循商业健康保险经营规律、实行市场化运作；不得冒用政府名义进行虚假宣传；应严格做好风险提示，对保障责任、免赔金额、理赔流程如实充分说明。
+  sources:
+  - src-cbirc-customized-medical-insurance-2020
+  locator: 中国银保监会办公厅关于规范保险公司城市定制型商业医疗保险业务的通知第一、二、三条（2021-05-28）
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review

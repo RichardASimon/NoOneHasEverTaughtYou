@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="单位不承认也能诊断，三个地方可选，费用由单位承担。本文跨 18 至 60 岁，讲清职业病诊断要交什么材料、卡在哪些时限，以及两级鉴定怎么走、拿到诊断书之后还差哪一步。">
+<title>职业病诊断与鉴定：在哪诊断、谁出钱、不服往哪告 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>职业病诊断与鉴定：在哪诊断、谁出钱、不服往哪告</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">证据与记录</a>
+<a href="#section-7">情形分支</a>
+<a href="#section-8">去哪里求助</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">健康与就医</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">职业病诊断与鉴定：在哪诊断、谁出钱、不服往哪告</h1>
+      <p class="lead">单位不承认也能诊断，三个地方可选，费用由单位承担。本文跨 18 至 60 岁，讲清职业病诊断要交什么材料、卡在哪些时限，以及两级鉴定怎么走、拿到诊断书之后还差哪一步。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h1 id="section-1">职业病诊断与鉴定：在哪诊断、谁出钱、不服往哪告</h1>
+<h2 id="section-2">先做这一步</h2>
+<ul>
+<li>先把两件事分开：诊断是医疗机构出结论，工伤认定是人社部门出结论。诊断证明书只是第一张纸，钱要走工伤那条线。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>三个地方任选一个：单位所在地、你的户籍地、你经常居住地。三地有资质的诊断机构都能受理。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>钱不由你出。诊断费、鉴定费，还有疑似职业病人在诊断和医学观察期间的费用，都由单位承担。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>别急着打官司。诊断时如果劳动关系、工种、岗位或在岗时间有争议，机构会告诉你去仲裁，先把关系确认下来。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-3">你会遇到什么</h2>
+<p>能做的机构是备案制，不是所有医院都行。省级卫健部门会公布名单、地址，以及各家能诊断的病种。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 你要按病种找，不是按医院名气找。</p>
+<p>机构不能拒。你提出诊断要求，它必须受理，还要告诉你程序和要交什么材料。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 受理时填一张《职业病诊断就诊登记表》。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>举证这一环对你有利。机构会书面通知单位，单位接到通知十日内要如实交职业史、危害接触史、工作场所危害因素检测结果。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 单位拖着不交，机构可以提请卫健部门去督促。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 督促之后还是不交，或者交得不全，机构就按你的临床表现、辅助检查、职业史和接触史来判断，还可以参考你的自述、工友旁证、卫健部门平时的监督检查记录。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>法律还写了一句很硬的话：没有证据否定危害因素与病人临床表现之间的必然联系，就应当诊断为职业病。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 这句话的意思是，说不清的那部分不由你承担。</p>
+<p>时限上有两个数。材料齐全之日起三十日内出诊断结论。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 单位对检测结果有异议，或者单位已经解散、破产、没人能提供资料，机构会提请卫健部门调查，那个部门三十日内给判定，判定期间诊断暂停。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>诊断证明书一式五份：你一份，单位两份，单位所在地县级卫健部门一份，机构存档一份，出具之日起十五日内送达。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 这份东西要收好，后面认定工伤、做劳动能力鉴定都要用。</p>
+<p>不服怎么走，是两级。接到诊断证明书三十日内，向作出诊断的机构所在地设区的市卫健部门申请鉴定。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 对市级结论还不服，接到鉴定书十五日内向省级卫健部门申请再鉴定。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 省级这一级是最终鉴定。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 鉴定受理后四十日内出鉴定书。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<h2 id="section-4">适用边界</h2>
+<p>本文只讲《职业病分类和目录》里的法定职业病。腰疼、颈椎病、熬夜熬出来的失眠，不在目录里，诊断机构不会也不能把它们写成职业病。</p>
+<p>诊断、工伤认定、劳动能力鉴定是三件事、三个环节。拿到诊断证明书只是第一步，还要去人社部门申请工伤认定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>本文不给医学判断。哪种粉尘算几期尘肺，哪个指标够不够标准，只有诊断医师和鉴定专家能定。这里只讲程序、材料、时限，以及不服怎么办。</p>
+<p>单位没了也能走。单位解散、破产、没人提供资料的，诊断机构提请卫健部门调查后再作结论。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 这条对已经离职的人最关键。</p>
+<h2 id="section-5">具体怎么做</h2>
+<ol>
+<li><strong>查名单。</strong> 到省级卫健部门官网找职业病诊断机构名单，看清各家备案的诊断项目，按你的病种对。</li>
+<li><strong>备材料。</strong> 四类：职业史和危害接触史（在岗时间、工种、岗位、接触的危害因素名称）、职业健康检查结果、工作场所危害因素检测结果，放射病还要个人剂量监测档案。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>填表交材料。</strong> 到机构填《职业病诊断就诊登记表》，手里有的资料全交，自己留一套复印件。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>盯住那十天。</strong> 机构发出通知后十日是单位的举证期。到期没交，就问机构有没有提请督促。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>等结论。</strong> 材料齐全起三十日内。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 这期间别签任何"自愿放弃诊断"之类的纸。</li>
+<li><strong>拿证明书。</strong> 核对姓名、病名、期别，看清有没有诊断医师签署和机构盖章。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>不服就申请鉴定。</strong> 三十日内向市级卫健部门递申请，带上申请书和诊断证明书。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>去做工伤认定。</strong> 这一步不在本文范围，但别漏。</li>
+</ol>
+<h2 id="section-6">证据与记录</h2>
+<p>劳动关系证据是地基：劳动合同、工资流水、考勤记录、工牌、排班表、劳保用品发放记录、车间或岗位照片、同岗位工友的联系方式。手上有历次职业健康体检报告的，全部留着，那是接触史的时间线。</p>
+<p>程序证据同样要留：诊断申请书、受理凭证、就诊登记表复印件、诊断证明书原件、送达凭证、鉴定申请书和鉴定书。单位口头拒绝提供的，尽量留下书面回复或者录音，这是提请督促的依据。</p>
+<h2 id="section-7">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>如果你的情况是……</th>
+<th>先做什么</th>
+<th>注意什么</th>
+</tr></thead><tbody>
+<tr>
+<td>单位不承认你在这儿干过</td>
+<td>申请劳动仲裁确认劳动关系</td>
+<td>关系没定，诊断会卡住<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>单位不给检测报告</td>
+<td>让诊断机构提请卫健部门督促</td>
+<td>督促后仍不给，机构凭其他资料判断<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>已经离职几年</td>
+<td>仍可申请，三地任选</td>
+<td>单位解散破产的由卫健部门调查<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>对市级鉴定不服</td>
+<td>十五日内向省级申请再鉴定</td>
+<td>省级是终局<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>单位让你自己出鉴定费</td>
+<td>不接这个要求</td>
+<td>诊断鉴定费用由单位承担<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>体检报告写"职业禁忌"</td>
+<td>那是另一回事</td>
+<td>职业禁忌不等于职业病<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+</tbody></table></div>
+<h2 id="section-8">去哪里求助</h2>
+<ul>
+<li><strong>省级卫健部门</strong>：诊断机构名单、备案诊断项目、再鉴定受理。</li>
+<li><strong>设区的市卫健部门</strong>：首次鉴定受理，在诊断机构所在地。</li>
+<li><strong>参保地人社部门</strong>：拿到诊断结论后申请工伤认定。</li>
+<li><strong>劳动人事争议仲裁委员会</strong>：劳动关系、工种、在岗时间有争议，先走这里。</li>
+<li><strong>工会</strong>：单位拒不配合时，工会可以出面交涉。</li>
+<li><strong>12320 与 12345</strong>：问当地诊断机构在哪、材料怎么交。</li>
+</ul>
+<h2 id="section-9">常见错版与谣言</h2>
+<ul>
+<li><strong>"单位不承认，就诊断不了职业病。"</strong> 诊断不靠单位点头。单位十日内不交资料，机构可以提请卫健部门督促；督促后仍不交，机构按临床表现、辅助检查和你的职业史判断。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>"诊断得回老家，或者去省城大医院。"</strong> 单位所在地、户籍地、经常居住地三地任选，只要那家机构备了这个病种。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>"对结论不服可以一直往上告，告到国家卫健委。"</strong> 两级就结束。市级首次鉴定，省级再鉴定，省级那一次是最终鉴定。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>"诊断是职业病，就能直接领工伤待遇。"</strong> 还差工伤认定和劳动能力鉴定两道。诊断书是医学结论，不是待遇凭证。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中华人民共和国职业病防治法</span><span class="source-meta">全国人民代表大会常务委员会 · 2018-12-29</span><span class="source-meta">2001-10-27 通过，2018-12-29 第四次修正。第四十三条 职业病诊断由取得《医疗机构执业许可证》的医疗卫生机构承担，还须具备相适应的技术人员、仪器设备与质量管理制度，承担诊断的机构不得拒绝劳动者的诊断要求；第四十四条 劳动者可在用人单位所在地、本人户籍所在地或者经常居住地承担诊断的机构进行诊断；第四十六条 诊断应综合分析职业史、职业病危害接触史和工作场所危害因素情况、临床表现与辅助检查结果，没有证据否定危害因素与临床表现之间必然联系的应当诊断为职业病，诊断证明书由取得诊断资格的执业医师签署并审核盖章；第四十七条 用人单位如实提供职业史、危害接触史、工作场所检测结果等资料，卫生行政部门监督检查并督促，诊断机构可现场调查或提请卫生行政部门十日内组织调查，单位不得拒绝阻挠；第四十八条 单位不提供检测结果等资料时，诊断机构结合临床表现、辅助检查、职业史与接触史，参考劳动者自述、卫生行政部门日常监督检查信息作出结论；对资料有异议或单位解散破产无单位提供的，提请卫生行政部门调查，该部门自接到申请三十日内作出判定。</span><a class="source-url" href="http://www.npc.gov.cn/c2/c30834/201905/t20190521_296649.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">职业病诊断与鉴定管理办法（国家卫生健康委员会令第6号）</span><span class="source-meta">国家卫生健康委员会 · 2021-01-04</span><span class="source-meta">2020-12-04 国家卫生健康委第2次委务会议通过，2021-01-04 公布并施行，原卫生部2013-02-19 公布的《职业病诊断与鉴定管理办法》同时废止。第六条 用人单位五项义务，含及时安排诊治、如实提供资料、承担职业病诊断与鉴定费用以及疑似职业病病人在诊断和医学观察期间的费用；第七条 开展诊断须在开展之日起十五个工作日内向省级卫生健康主管部门备案，省级部门自收到完整材料十五个工作日内公布机构名单、地址与诊断项目；第十一条 设区的市没有机构备案时由省级部门指定；第十九条 三地可选（用人单位所在地、户籍所在地、经常居住地）；第二十条 材料齐全之日起三十日内作出诊断结论；第二十一条 诊断所需四类资料（职业史与危害接触史、职业健康检查结果、工作场所危害因素检测结果、职业性放射性疾病另需个人剂量监测档案）；第二十二条 不得拒绝，应告知程序与材料，劳动者填写《职业病诊断就诊登记表》；第二十三条 诊断机构书面通知用人单位，单位接到通知十日内如实提供；第二十四条 单位逾期未提供，机构可提请卫生健康主管部门督促；第二十五条 对单位提供的检测结果等资料有异议，或单位解散破产无单位提供时，机构提请用人单位所在地卫生健康主管部门调查，该部门自接到申请三十日内判定，判定前中止诊断；第二十六条 现场调查三十日内完成；第二十七条 对劳动关系、工种、岗位或在岗时间有争议的，诊断机构告知当事人向用人单位所在地劳动人事争议仲裁委员会申请仲裁；第二十八条 经督促仍不提供或提供不全的，结合临床表现、辅助检查、职业史与接触史，参考自述或工友旁证、有关部门日常监督检查信息作出结论；第三十条 诊断证明书一式五份（劳动者、单位所在地县级卫生健康主管部门、用人单位各一份、诊断机构存档），出具之日起十五日内送达；第三十四条 对诊断有异议的，接到诊断证明书之日起三十日内向作出诊断的机构所在地设区的市级卫生健康主管部门申请鉴定；第三十五条 两级鉴定制，市级负责首次鉴定，对市级结论不服的接到鉴定书之日起十五日内向原鉴定组织所在地省级卫生健康主管部门申请再鉴定，省级鉴定为最终鉴定；第四十四条 鉴定办事机构收到申请五个工作日内完成资料审核，受理之日起四十日内组织鉴定、形成结论并出具鉴定书。</span><a class="source-url" href="https://www.nhc.gov.cn/wjw/c100174/202101/b7606bb253604cff92107668f80cbb4e.shtml" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">本文为原创转述。诊断机构名单与鉴定办事机构以省级卫健部门现行公布为准。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约1,919个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">证据与记录</a>
+<a href="#section-7">情形分支</a>
+<a href="#section-8">去哪里求助</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

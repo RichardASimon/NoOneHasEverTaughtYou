@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="护理假写在各省条例里，天数差一倍，条件只有一条：父母满六十岁且患病住院。本文跨 30 至 60 岁，讲清山东与河南怎么算、卧床为什么不算住院，以及单位不批时走哪条路。">
+<title>独生子女护理假：不是全国统一假，是本地条例给的 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>独生子女护理假：不是全国统一假，是本地条例给的</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">证据与记录</a>
+<a href="#section-6">具体怎么做</a>
+<a href="#section-7">情形分支</a>
+<a href="#section-8">去哪里求助</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">成家立业</span><span class="chip">工作与职业</span><span class="chip">简短指南</span></div>
+      <h1 id="article-title">独生子女护理假：不是全国统一假，是本地条例给的</h1>
+      <p class="lead">护理假写在各省条例里，天数差一倍，条件只有一条：父母满六十岁且患病住院。本文跨 30 至 60 岁，讲清山东与河南怎么算、卧床为什么不算住院，以及单位不批时走哪条路。</p>
+      <div class="byline"><span>编辑组</span><span>约5分钟</span><span>山东省、河南省示例</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h1 id="section-1">独生子女护理假：不是全国统一假，是本地条例给的</h1>
+<h2 id="section-2">先做这一步</h2>
+<ul>
+<li>先查本省条例，不要问同事。护理假写在各省人口与计划生育条例里，天数各地不同。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup><sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li>山东：独生子女每年累计 10 日，非独生子女 7 日。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>河南：独生子女每年累计不超过 20 日，条例里没给非独生子女设这一项。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li>硬条件只有一条：父母满六十周岁，而且患病住院。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+</ul>
+<h2 id="section-3">你会遇到什么</h2>
+<p>先有义务，后有假。赡养人要给老人经济供养、生活照料、精神慰藉；分开住的，要经常看望问候。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 护理假是地方给这条义务配的时间，不是凭空多出来的福利。</p>
+<p>"住院"是关键词。临沂卫健部门的答疑写得很直白：患病住院指患病到医院住院治疗；失能半失能、长期卧床、住养老院的老人，子女不能享受护理假。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 这一条卡掉的人比想象中多。</p>
+<p>怎么算，山东有几个细节。护理假不含国家法定节假日和休息日。可以根据住院情况分开休。不能结转到下一年。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 所以 10 日大致相当于两周，拖到年底就作废。</p>
+<p>待遇不变。护理假期间视为出勤，工资照发，福利待遇不变。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>材料只交相关的。山东 2026 年的通知写明：单位只能要跟假种直接相关的必要证明，护理假凭父母患病住院的证明，不得加码，还要即申即批。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>单位不落实也有说法。同一份通知写明：单位不得变相降低工资和福利待遇，不得把休假与年度考核、评优、职称晋升挂钩，也不得暗示职工自愿放弃休假。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<h2 id="section-4">适用边界</h2>
+<p>各地差异大。天数、是否给非独生子女、要不要独生子女证，都以本省条例为准。本文只用山东、河南举例，别把这两省的天数当全国标准。</p>
+<p>只讲护理假。探亲假、年休假、育儿假是另外几个假种，天数、条件、依据都不同，不能互相抵扣。</p>
+<p>本文不判断你家老人算不算"患病住院"。那看住院病历，条例不解释病历。</p>
+<h2 id="section-5">证据与记录</h2>
+<p>三样东西一起交：住院证明（入院记录或出院小结）、亲属关系证明（户口本、出生证明、独生子女父母光荣证）、书面申请（写清起止日期和假种）。</p>
+<p>审批记录要留：OA 截图、邮件、微信报备、批假单。单位口头说"你先休"、事后不认的不少。工资条也留着，护理假当月不该少发。</p>
+<h2 id="section-6">具体怎么做</h2>
+<ol>
+<li><strong>查条例。</strong> 搜"本省名称 + 人口与计划生育条例"，找护理假那一条，看清天数、对象、条件。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>备三样。</strong> 住院证明、关系证明、书面申请。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>写清区间。</strong> 从哪天到哪天、几天、属于哪个假种。分次休的，一次一申请。</li>
+<li><strong>走流程。</strong> 提交后要回执。单位拖延的，留催办记录。</li>
+<li><strong>当年用完。</strong> 不结转，别攒到年底。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>不批就走程序。</strong> 先找工会和人社部门，再考虑仲裁。</li>
+</ol>
+<h2 id="section-7">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>如果你的情况是……</th>
+<th>先做什么</th>
+<th>注意什么</th>
+</tr></thead><tbody>
+<tr>
+<td>父母刚满六十，还没住过院</td>
+<td>先记下政策</td>
+<td>没住院不能请<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>父母长期卧床在家</td>
+<td>走别的照护安排</td>
+<td>卧床不算住院<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>父母住养老院</td>
+<td>同上</td>
+<td>养老院不算住院<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>家里有两个子女</td>
+<td>看本省是否给非独生</td>
+<td>山东给 7 日，河南没设<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>单位说没听过这个假</td>
+<td>把条例条文发给人事</td>
+<td>这是地方性法规，不是单位福利<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>单位让用年假抵</td>
+<td>不接受</td>
+<td>两个假种，依据不同</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-8">去哪里求助</h2>
+<ul>
+<li><strong>本省卫健委</strong>：条例解释、天数口径。</li>
+<li><strong>12345</strong>：转卫健或人社，问本地执行情况。</li>
+<li><strong>人社部门劳动保障监察</strong>：单位拒不落实假期与待遇。</li>
+<li><strong>工会</strong>：先出面协商，成本最低。</li>
+<li><strong>劳动人事争议仲裁委员会</strong>：协商不成，走仲裁。</li>
+</ul>
+<h2 id="section-9">常见错版与谣言</h2>
+<ul>
+<li><strong>"护理假全国统一十五天。"</strong> 没有全国统一天数。山东独生子女 10 日、非独生子女 7 日，河南独生子女不超过 20 日。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup><sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>"爸妈卧床不起就能请护理假。"</strong> 条例写的是患病住院。长期卧床、失能、住养老院都不算。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>"护理假能折成工资，或者拿来抵年假。"</strong> 假期间视为出勤、工资照发，但它是假不是补贴；年休假另有依据，两者不能互抵。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>"非独生子女没有护理假。"</strong> 山东给了 7 日；河南条例只对独生子女父母设了这一项。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup><sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+</ul><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中华人民共和国老年人权益保障法</span><span class="source-meta">全国人民代表大会常务委员会 · 2012-12-28</span><span class="source-meta">2012-12-28 第十一届全国人大常委会第三十次会议修订，2013-07-01 施行。第二条 老年人指六十周岁以上的公民；第十四条 赡养人应履行经济上供养、生活上照料和精神上慰藉的义务；第十五条 赡养人应使患病老年人及时得到治疗和护理，生活不能自理的应承担照料责任，不能亲自照料的可按老年人意愿委托他人或养老机构照料；第十八条 家庭成员应关心老年人精神需求，不得忽视冷落，与老年人分开居住的家庭成员应经常看望或者问候，用人单位应按照国家有关规定保障赡养人探亲休假的权利；第三十条 国家逐步开展长期护理保障工作，对生活长期不能自理、经济困难的老年人，地方各级人民政府根据失能程度给予护理补贴。</span><a class="source-url" href="https://www.gov.cn/flfg/2012-12/28/content_2305570.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">山东省卫生健康委员会等9部门关于进一步落实婚育假期规定的通知（鲁卫发〔2026〕2号）</span><span class="source-meta">山东省卫生健康委员会等9部门 · 2026-10-30</span><span class="source-meta">2026-10-30 发布。按《山东省人口与计划生育条例》列出：婚假15日（参加婚检再加3日）、女职工产假158日、配偶陪产假不少于15日、三周岁以下婴幼儿父母每年各不少于10日育儿假、六十周岁以上老人患病住院的独生子女每年累计10日护理假、非独生子女每年累计7日；国家法定节假日、休息日不计入婚假、陪产假、育儿假和护理假；婚假、陪产假、育儿假、护理假和增加的产假期间工资照发、福利待遇不变；用人单位仅可要求提供与所请假种直接相关的必要证明材料，护理假凭父母患病住院等证明，不得增设附加审批条件，应即申即批。</span><a class="source-url" href="http://wsjkw.shandong.gov.cn/zcwjts_45181/202610/t20261030_5021845.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">关于《山东省人口与计划生育条例》有关假期问题答疑</span><span class="source-meta">临沂市卫生健康委员会 · 2022-10-24</span><span class="source-meta">2022-10-24 发布，逐条问答。护理假：六十周岁以上老年人患病住院的，子女所在单位应支持护理照料，独生子女每年累计10日、非独生子女每年累计7日，期间视为出勤、工资照发、福利待遇不变；护理假不含国家法定节假日和休息日；可根据父母患病住院情况分开休，但不能结转到下一年；失能半失能、长期卧床或住养老院的六十岁以上老人，其子女不能享受护理假，因为“患病住院”指患病到医院住院治疗。</span><a class="source-url" href="https://wsjsw.linyi.gov.cn/info/1042/21451.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">河南省人口与计划生育条例（2021年修正）</span><span class="source-meta">河南省人民代表大会常务委员会 · 2021-11-27</span><span class="source-meta">2021-11-27 第六次修正。第三十二条 国家提倡一对夫妻生育一个子女期间获得《独生子女父母光荣证》的夫妻，凭证继续享受待遇，其中第二项为年满六十周岁后住院治疗期间，给予其子女每年累计不超过二十日的护理假，护理假期间视为出勤；第三十三条 对计划生育家庭老年人在老年人福利、养老服务等方面给予必要优先和照顾。全省仅独生子女父母享有该护理假条款，非独生子女在该条例中无对应护理假。</span><a class="source-url" href="https://www.henan.gov.cn/2021/12-22/2369518.html" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">本文为原创转述。天数与条件以本省现行条例为准。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>简短指南<br>约1,218个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">证据与记录</a>
+<a href="#section-6">具体怎么做</a>
+<a href="#section-7">情形分支</a>
+<a href="#section-8">去哪里求助</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

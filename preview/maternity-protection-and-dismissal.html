@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="青年到中年都可能用上：孕期产期哺乳期不能因怀孕降工资、辞退、单方解除，合同到期要顺延；但严重违纪照样能解除，调岗也得以医院证明为前提。">
+<title>怀孕被调岗降薪、被劝退：三期受保护，但保护有边界 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>怀孕被调岗降薪、被劝退：三期受保护，但保护有边界</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">工作与职业</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">怀孕被调岗降薪、被劝退：三期受保护，但保护有边界</h1>
+      <p class="lead">青年到中年都可能用上：孕期产期哺乳期不能因怀孕降工资、辞退、单方解除，合同到期要顺延；但严重违纪照样能解除，调岗也得以医院证明为前提。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>先分清自己在哪一段：孕期、产期、哺乳期，统称三期。[[term:three-periods]]</li>
+<li>把怀孕这件事用书面告知单位，附医院诊断或产检预约单。口头说过不算留痕。</li>
+<li>收到调岗、降薪、劝退的消息，原样保存：邮件、微信、录音、纸质通知都留着。</li>
+<li>被约谈时不要签"离职申请""协商解除协议"。要对方出具书面解除通知，写明理由。</li>
+<li>先算两种选择的账：要求继续履行 [[term:reinstatement]]，还是接受解除并主张赔偿金。</li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>企业很少直接说"因为你怀孕所以辞退"。更常见的说法是"项目调整，你先退出项目组"，然后工资按最低标准发。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>这种"照顾"站不住。因结婚、怀孕、产假、哺乳降低工资福利、限制晋职、辞退、单方解除合同，法律明确禁止。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第四十八条）</p>
+<p>而且孕期调岗本身有前提。只有孕期不能适应原劳动，且医院出具证明，单位才可以减轻劳动量或另安排岗位。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第六条）</p>
+<p>能胜任原工作却把你"照顾"走，还说这叫人性化，那就是变相调岗降薪。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<h2 id="section-3">适用边界</h2>
+<ul>
+<li>三期不是免死金牌。严重违反规章制度、严重失职舞弊造成重大损害、被依法追究刑事责任等情形，单位仍可依第三十九条解除。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十九条）</li>
+<li>三期挡的是第四十条、第四十一条这两条。也就是"不能胜任""客观情况巨变""经济性裁减"这些理由，对三期职工不成立。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第四十二条）</li>
+<li>合同到期也不会自动断。合同期满时有三期情形，要续延到相应情形消失时终止。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第四十五条）</li>
+<li>产假天数、奖励假、生育津贴的算法另有一篇，见 [[term:maternity-allowance]]。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第七条、第八条）</li>
+<li>招聘环节的边界不同。求职阶段被问婚育、被查妊娠，是招录环节的违法，不是三期保护。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第四十三条）<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+</ul>
+<h2 id="section-4">具体怎么做</h2>
+<ol>
+<li><strong>书面告知。</strong> 发邮件或交纸质说明，写清怀孕周数与预产期，附医院证明，自己留一份副本。</li>
+<li><strong>对"照顾式调岗"书面说不。</strong> 写清两点：我能胜任原劳动；如单位认为不能，请出具医疗机构证明。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第六条）</li>
+<li><strong>照常出勤。</strong> 不打卡、不上班，会被反过来算旷工。这是三期职工最常见的自伤动作。</li>
+<li><strong>盯住工资条。</strong> 工资被降的月份逐笔记账，保留银行流水、工资条、绩效方案。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>被解除就要书面文件。</strong> 解除通知、辞退决定、聊天记录都要原件。"你自己交个申请"这种话，不要接。</li>
+<li><strong>选诉求。</strong> 合同还能继续，可要求继续履行；不要求继续履行或已经不能履行的，可主张二倍经济补偿标准的赔偿金。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第四十八条）[[term:unlawful-dismissal-damages]]</li>
+<li><strong>投诉加仲裁两条腿。</strong> 向劳动保障监察投诉，同时准备仲裁申请。仲裁时效一年。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第四十九条）</li>
+</ol>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的情况</th>
+<th>先做什么</th>
+<th>注意什么</th>
+</tr></thead><tbody>
+<tr>
+<td>孕期能胜任原工作</td>
+<td>书面拒绝调岗，要求恢复原岗</td>
+<td>调岗降薪要以医疗机构证明为前提</td>
+</tr>
+<tr>
+<td>孕期确实不能适应</td>
+<td>请医院出具证明后协商调整</td>
+<td>减轻劳动量不等于降薪或辞退</td>
+</tr>
+<tr>
+<td>产假期间合同到期</td>
+<td>书面要求续延至产假结束</td>
+<td>续延不是新签合同，待遇不能降</td>
+</tr>
+<tr>
+<td>哺乳期合同到期</td>
+<td>主张续延至哺乳期结束</td>
+<td>劳动合同法第四十五条按情形消失终止</td>
+</tr>
+<tr>
+<td>孕期被按严重违纪解除</td>
+<td>核对制度是否公示、事实是否有证据</td>
+<td>三期人员第三十九条解除仍可能合法</td>
+</tr>
+<tr>
+<td>已被降薪但人还在岗</td>
+<td>先留证再投诉，不要马上辞职</td>
+<td>辞职会把被迫解除的举证难度抬高</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">常见错版与谣言</h2>
+<ul>
+<li>"怀孕了公司把我调到清闲岗位、工资减半，这是照顾我。"——孕期调整要以不能适应原劳动和医院证明为前提。能适应却调岗降薪，属于违法。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第五条、第六条）<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li>"反正三期不能开除，迟到早退公司也没办法。"——三期只挡第四十条、第四十一条。严重违纪等第三十九条情形，照样能解除。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十九条、第四十二条）</li>
+<li>"怀孕了合同到期就自然终止。"——合同期满有三期情形的，续延至情形消失时才终止。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第四十五条）<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第四十八条）</li>
+<li>"产假期间发多少钱看老板。"——参保的由基金按单位上年度职工月平均工资发生育津贴，未参保的由单位按产假前工资支付。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第八条）</li>
+<li>"产检请假算事假。"——产前检查时间计入劳动时间，扣工资没有依据。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第六条）</li>
+<li>"试用期怀孕，公司让走就得走。"——试用期解除限于第三十九条和第四十条第一、二项，且要说明理由。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十一条、第三十九条）</li>
+<li>"赔个 N+1 就能把三期员工裁掉。"——三期职工不适用第四十条、第四十一条，违法解除要按第四十八条、第八十七条处理。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第四十二条、第四十八条、第八十七条）</li>
+</ul>
+<h2 id="section-7">不要做什么</h2>
+<ul>
+<li>不要签"个人原因离职""自愿放弃社保"这类字条。</li>
+<li>不要在空白解除协议上签字。</li>
+<li>不要停止出勤去"等公司说法"。</li>
+<li>不要在群里和领导吵完就退群、删聊天记录。</li>
+<li>不要相信"先办离职，补偿下个月打给你"的口头承诺。</li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>怀孕告知的书面记录、邮件回执、医院诊断与产检预约单。</li>
+<li>劳动合同、岗位说明、近十二个月工资条与银行流水。</li>
+<li>调岗降薪的通知、会议纪要、聊天截图与录音。</li>
+<li>考勤记录、工牌、门禁照片、工作群与邮箱记录。</li>
+<li>解除通知、辞退决定、离职协议的草稿版本。</li>
+<li>规章制度签收记录、员工手册有无公示的证据。</li>
+</ul>
+<h2 id="section-9">去哪里求助</h2>
+<ul>
+<li>12333 人社服务热线；妇女维权热线 12338；工会热线 12351。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>劳动保障监察机构：投诉单位违反女职工保护规定。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第四十九条）</li>
+<li>劳动人事争议仲裁委员会：申请仲裁不收费。</li>
+<li>法律援助中心 12348；符合条件可申请免费律师。</li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<ol>
+<li><strong>公司说先休产检假，回来再说岗位，要不要同意？</strong></li>
+</ol>
+<p>产检时间本来就计入劳动时间。岗位调整要有书面通知，别签"同意调岗"的确认。</p>
+<ol>
+<li><strong>生完回来原岗位有人顶替了，怎么办？</strong></li>
+</ol>
+<p>先看合同与岗位约定。哺乳期内降低工资、辞退、单方解除都被禁止，要求恢复原待遇并留证。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第四十八条）</p>
+<ol>
+<li><strong>破产、清算这类情况，三期职工也会被解除吧？</strong></li>
+</ol>
+<p>第四十一条的经济性裁减挡在三期之外。破产清算依第四十四条终止劳动合同是另一套规则，具体问当地仲裁或律师。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第四十一条、第四十四条）</p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中华人民共和国劳动合同法</span><span class="source-meta">巴音郭楞蒙古自治州人民政府（官方发布） · 现行官方文本</span><span class="source-meta">用于书面合同、试用期、解除与劳动争议等规则；只转述，不复制条文。</span><a class="source-url" href="https://www.xjbz.gov.cn/xjbz/c101545/201912/e89aadf6896f4e19b1a50e6babd0548a.shtml" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">中华人民共和国妇女权益保障法（2022年修订）</span><span class="source-meta">全国人民代表大会常务委员会 · 2022-10-30</span><span class="source-meta">2022-10-30 第十三届全国人大常委会第三十七次会议修订，2023-01-01 施行。第四十三条招录环节五项禁止：限定男性或男性优先；除个人基本信息外进一步询问或者调查女性求职者婚育情况；将妊娠测试作为入职体检项目；将限制结婚、生育或婚姻、生育状况作为录用条件；其他以性别为由拒绝录用或差别化提高标准。第四十四条录用女职工应签合同、合同应具备女职工特殊保护条款、不得规定限制结婚生育。第四十八条不得因结婚、怀孕、产假、哺乳降低工资和福利待遇、限制晋职晋级、辞退、单方解除；怀孕及产假期间合同期满自动延续至产假结束。第四十九条纳入劳动保障监察。第八十三条违反第四十三条、第四十八条责令改正，拒不改正或情节严重处一万元以上五万元以下罚款。只转述。</span><a class="source-url" href="http://www.npc.gov.cn/c2/c30834/202210/t20221030_320091.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">女职工劳动保护特别规定（国务院令第619号）</span><span class="source-meta">国务院 · 2012-04-28</span><span class="source-meta">第五条不得因怀孕生育哺乳降低工资、辞退或解除合同；第六条孕期不能适应原劳动应减轻劳动量，怀孕 7 个月以上不得延长劳动时间或安排夜班，产前检查时间计入劳动时间；第七条生育享受 98 天产假、产前可休 15 天，难产增加 15 天，多胞胎每多 1 个婴儿增加 15 天，怀孕未满 4 个月流产 15 天、满 4 个月流产 42 天；第八条生育津贴已参保按用人单位上年度职工月平均工资由生育保险基金支付、未参保按产假前工资由单位支付；第九条哺乳未满 1 周岁婴儿每天 1 小时哺乳时间、多胞胎每多 1 个增加 1 小时。</span><a class="source-url" href="https://www.gov.cn/zhengce/2012-05/07/content_2602602.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">人力资源社会保障部 最高人民法院关于联合发布第四批劳动人事争议典型案例的通知（人社部函〔2025〕28号）</span><span class="source-meta">人力资源社会保障部、最高人民法院 · 2025-04-09</span><span class="source-meta">人社部函〔2025〕28号，2025-04-16 公开，共五个案例。案例2“用人单位能否因女职工怀孕调岗降薪”：赵某 2022-01 入职某科技公司任工程师，合同约定参与项目期间月工资为基本工资 3000 元加项目岗位津贴 14000 元、等待项目期间只领基本工资；2023-02 告知怀孕后公司未经协商宣布其退出项目组，按 3000 元/月支付孕期工资；仲裁裁决按 17000 元/月补齐孕期工资差额，依据妇女权益保障法第四十八条第一款与女职工劳动保护特别规定第五、六条。案例1 停工留薪期延长须经设区的市级劳动能力鉴定委员会确认，不能仅凭诊断证明。案例5 保安岗位不属于竞业限制适格主体，竞业条款无约束力。只转述。</span><a class="source-url" href="https://www.mohrss.gov.cn/wap/zc/zcwj/202504/t20250416_540574.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">人力资源社会保障部、教育部等九部门关于进一步规范招聘行为促进妇女就业的通知（人社部发〔2019〕17号）</span><span class="source-meta">人力资源社会保障部、教育部、司法部、国家卫生健康委、国务院国资委、国家医保局、全国总工会、全国妇联、最高人民法院 · 2019-02-18</span><span class="source-meta">2019-02-18 印发。招聘环节“六个不得”：不得限定性别或性别优先；不得以性别为由限制求职就业、拒绝录用；不得询问妇女婚育情况；不得将妊娠测试作为入职体检项目；不得将限制生育作为录用条件；不得差别化提高录用标准。发布含性别歧视招聘信息的，责令改正，拒不改正处1万元以上5万元以下罚款，情节严重的人力资源服务机构吊销许可证并纳入诚信记录。投诉渠道：窗口来访、12333、12338、12351；建立联合约谈、设置平等就业权纠纷案由。只转述。</span><a class="source-url" href="https://www.mohrss.gov.cn/SYrlzyhshbzb/jiuye/zcwj/201902/t20190221_310707.html" rel="noopener noreferrer">官方原文</a></li></ol></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约1,862个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

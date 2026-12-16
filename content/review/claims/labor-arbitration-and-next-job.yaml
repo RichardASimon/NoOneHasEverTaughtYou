@@ -1,0 +1,152 @@
+guide: labor-arbitration-and-next-job
+claims:
+  - id: c1
+    priority: P0
+    claim: 劳动争议申请仲裁的时效期间为一年，从当事人知道或者应当知道其权利被侵害之日起计算；时效因一方向对方主张权利、向有关部门请求权利救济、对方同意履行义务而中断，从中断时起重新计算；因不可抗力或其他正当理由不能申请的，时效中止，原因消除后继续计算。
+    sources: [src-labor-dispute-arbitration-2007]
+    locator: 第二十七条第一款至第三款
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 劳动关系存续期间因拖欠劳动报酬发生争议，劳动者申请仲裁不受一年时效限制；劳动关系终止的，应当自终止之日起一年内提出。
+    sources: [src-labor-dispute-arbitration-2007]
+    locator: 第二十七条第四款
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 劳动争议由劳动合同履行地或者用人单位所在地的劳动争议仲裁委员会管辖；双方分别向两地申请的，由劳动合同履行地仲裁委员会管辖。
+    sources: [src-labor-dispute-arbitration-2007]
+    locator: 第二十一条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 仲裁委员会收到申请之日起五日内决定是否受理并通知申请人；受理后五日内将仲裁申请书副本送达被申请人，被申请人收到副本后十日内提交答辩书。
+    sources: [src-labor-dispute-arbitration-2007]
+    locator: 第二十九条、第三十条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 仲裁庭裁决劳动争议案件应当自受理仲裁申请之日起四十五日内结束；案情复杂需要延期的，经仲裁委员会主任批准可以延期并书面通知当事人，延长期限不得超过十五日；逾期未作出裁决的，当事人可以就该争议事项向人民法院提起诉讼。
+    sources: [src-labor-dispute-arbitration-2007]
+    locator: 第四十三条第一款
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 两类劳动争议的仲裁裁决为终局裁决，裁决书自作出之日起生效：追索劳动报酬、工伤医疗费、经济补偿或者赔偿金，不超过当地月最低工资标准十二个月金额的争议；因执行国家劳动标准在工作时间、休息休假、社会保险等方面发生的争议。
+    sources: [src-labor-dispute-arbitration-2007]
+    locator: 第四十七条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 劳动者对终局裁决不服，可以自收到裁决书之日起十五日内向人民法院提起诉讼；用人单位有证据证明终局裁决存在法定六种情形之一的，可以自收到裁决书之日起三十日内向劳动争议仲裁委员会所在地的中级人民法院申请撤销裁决。
+    sources: [src-labor-dispute-arbitration-2007]
+    locator: 第四十八条、第四十九条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 发生劳动争议，当事人对自己提出的主张有责任提供证据；与争议事项有关的证据属于用人单位掌握管理的，用人单位应当提供，不提供的应当承担不利后果。劳动争议仲裁不收费。
+    sources: [src-labor-dispute-arbitration-2007]
+    locator: 第六条、第五十三条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c9
+    priority: P0
+    claim: 劳动争议仲裁公开进行，但当事人协议不公开进行或者涉及国家秘密、商业秘密和个人隐私的除外；“公开进行”指仲裁活动的公开，不等于裁决书向社会公开上网。
+    sources: [src-labor-dispute-arbitration-2007, src-judgment-online-2016]
+    locator: 调解仲裁法第二十六条；裁判文书上网规定第二条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c10
+    priority: P0
+    claim: 中国裁判文书网是全国法院公布裁判文书的统一平台；民事判决书应当在互联网公布。不在互联网公布的情形为涉及国家秘密、未成年人犯罪、以调解方式结案或确认人民调解协议效力、离婚诉讼或涉及未成年子女抚养监护，以及法院认为不宜公布的其他情形。劳动争议仲裁委员会的裁决书不属于该平台公布范围。
+    sources: [src-judgment-online-2016]
+    locator: 第二条、第三条第一项、第四条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c11
+    priority: P0
+    claim: 被执行人未履行生效法律文书确定的义务，并具有有履行能力而拒不履行、以伪造证据或暴力威胁等方法妨碍抗拒执行、以虚假诉讼虚假仲裁或隐匿转移财产等方法规避执行、违反财产报告制度、违反限制消费令、无正当理由拒不履行执行和解协议等情形之一的，法院应当将其纳入失信被执行人名单；名单信息录入最高人民法院名单库并统一向社会公布，同时向政府部门、金融监管机构、金融机构、行业协会通报，用于政府采购、招标投标、融资信贷、资质认定等惩戒。
+    sources: [src-dishonest-list-2017]
+    locator: 第一条、第七条、第八条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c12
+    priority: P1
+    claim: 用人单位出具的解除、终止劳动合同的证明，应当写明劳动合同期限、解除或者终止劳动合同的日期、工作岗位、在本单位的工作年限；内容符合上述要求的文书可认定为解除或者终止劳动合同的证明，劳动者有异议可以依法申请仲裁、提起诉讼。
+    sources: [src-labor-contract-implement-2008, src-mohrss-separation-certificate-2022]
+    locator: 实施条例第二十四条；人社部劳动关系司2022-09-27答复
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c13
+    priority: P0
+    claim: 个人信息处理者向其他个人信息处理者提供其处理的个人信息的，应当向个人告知接收方的名称或者姓名、联系方式、处理目的、处理方式和个人信息的种类，并取得个人的单独同意。
+    sources: [src-pipl]
+    locator: 第二十三条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c14
+    priority: P1
+    claim: 下列人员不得录用为公务员：因犯罪受过刑事处罚的；被开除中国共产党党籍的；被开除公职的；被依法列为失信联合惩戒对象的；有法律规定不得录用为公务员的其他情形的。依法申请劳动仲裁不属于上述任何一类。
+    sources: [src-civil-servant-law-2018]
+    locator: 第二十六条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c15
+    priority: P1
+    claim: 失信被执行人名单的纳入期限一般为二年，以暴力威胁方法妨碍抗拒执行情节严重或具有多项失信行为的可以延长一至三年；被执行人积极履行义务或主动纠正失信行为的可以提前删除，已履行完毕、执行完毕、达成和解并履行完毕等情形应当在三个工作日内删除失信信息。
+    sources: [src-dishonest-list-2017]
+    locator: 第二条、第十条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review

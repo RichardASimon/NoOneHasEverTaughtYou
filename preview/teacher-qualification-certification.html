@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="从考教资到入职跨不同阶段都用得上：笔试单科2年、合格证明3年，认定是第二道门；拿证后长期有效，定期注册只针对在编在岗中小学教师，5年一周期。被撤销资格的5年内不得重新申请。">
+<title>教师资格：考试、认定、注册是三件事，考过不等于拿证 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>教师资格：考试、认定、注册是三件事，考过不等于拿证</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">大学</span><span class="chip">工作与职业</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">教师资格：考试、认定、注册是三件事，考过不等于拿证</h1>
+      <p class="lead">从考教资到入职跨不同阶段都用得上：笔试单科2年、合格证明3年，认定是第二道门；拿证后长期有效，定期注册只针对在编在岗中小学教师，5年一周期。被撤销资格的5年内不得重新申请。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>对一遍成绩：笔试单科成绩有效期 2 年，笔试面试都过了拿到的《中小学教师资格考试合格证明》有效期 3 年。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（第十八条）</li>
+<li>分清考试和认定。笔试面试合格只是拿到申请资格，认定还要看学历、普通话、体检和无犯罪记录。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十五条）</li>
+<li>判断自己要不要定期注册。在编在岗的中小学、中职和幼儿园教师才注册，其他持证人证书长期有效。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>有刑事记录的，先对照教师法第十四条。故意犯罪受有期徒刑以上刑罚或受剥夺政治权利，不能取得资格。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十四条）</li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>"教资考过了证就到手了"——说这话的人把考试当成了认定。笔试和面试是教育部考试机构组织的水平考试，合格证明只是一张申请入场券。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（第十八条）</p>
+<p>真正发证的是认定程序。申请人向户籍所在地、居住证所在地或就读学校所在地的认定机构提出申请，机构审查学历、普通话、体检和无犯罪记录。符合条件的，自受理期限终止之日起 30 日内颁发证书。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十六条）<sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></p>
+<p>"有证就能当老师"——证书全国适用，但它只是一道门槛。学校招聘、编制考试、岗位聘用是另一套流程。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十六条）</p>
+<p>"五年不注册证就废了"——只对在编在岗教师成立。对培训机构、高校教师和还没入职的持证人，官方口径是证书长期有效，仍可用于应聘。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<h2 id="section-3">适用边界</h2>
+<ul>
+<li><strong>学历门槛按学段走。</strong> 幼儿园要幼儿师范毕业以上，小学要中师毕业以上，初中要大专以上，高中和中职要本科以上。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十一条）</li>
+<li><strong>普通话最低二级乙等。</strong> 少数方言复杂地区可放宽到三级甲等；部分省份对语文、幼儿园、对外汉语学科另提二级甲等，语音类要一级乙等。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第八条）<sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></li>
+<li><strong>认定每年两次。</strong> 春季、秋季各受理一次，具体期限由认定机构公布；认定结束时 30 日内给结论。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十四、十六条）</li>
+<li><strong>非师范和考试合格者可能要面试试讲。</strong> 认定机构可以考察教育教学能力，也可以要求补修教育学、心理学。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十六条）</li>
+<li><strong>丧失和撤销后果不同。</strong> 受剥夺政治权利或故意犯罪受有期徒刑以上刑罚的，丧失资格且不能重新取得；弄虚作假或品行不良、侮辱学生影响恶劣的，撤销资格，5 年内不得重新申请。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十四条）<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十八、十九条）</li>
+<li><strong>入职前会查。</strong> 中小学校拟聘教职员工要查性侵违法犯罪信息，以及已纳入教师资格限制库的丧失、撤销资格信息。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+</ul>
+<h2 id="section-4">具体怎么做</h2>
+<ol>
+<li><strong>先看成绩和证明的日期。</strong> 笔试单科成绩 2 年有效，合格证明 3 年有效。过期只能重考对应环节，认定不会等你。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（第十八条）</li>
+<li><strong>选对认定机构。</strong> 幼儿园、小学、初中找县级教育行政部门，高中和中职报上一级，高校教师资格由受委托高校或省级教育行政部门认定。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十三条）</li>
+<li><strong>备齐认定材料。</strong> 认定申请表、身份证明、学历证书或考试合格证明、指定医院体检证明、思想品德与有无犯罪记录鉴定。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十五条）</li>
+<li><strong>普通话证书先考。</strong> 国家要求二级乙等以上。想认定语文或幼儿园方向的，看本省公告是否要求二级甲等，别花冤枉钱重考。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第八条）<sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></li>
+<li><strong>入职后看是否要首次注册。</strong> 在编在岗新任教师，试用期满考核合格之日起 60 日内申请首次注册，之后每 5 年注册一次。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（定期注册办法第十一条）</li>
+<li><strong>每年留好考核和培训记录。</strong> 注册合格要看师德、年度考核合格以上、每个周期 360 个培训学时以上的证明。临时补材料很容易漏。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（第八条）</li>
+<li><strong>收到暂缓或不合格结论，先看理由和救济。</strong> 暂缓注册达到条件后可以再申请；对结论有异议可以申诉或申请行政复议。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（定期注册办法第九、二十四条）</li>
+</ol>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的情况</th>
+<th>先做什么</th>
+<th>注意什么</th>
+</tr></thead><tbody>
+<tr>
+<td>刚考过面试，还没认定</td>
+<td>查合格证明到期日，准备普通话与体检</td>
+<td>证明 3 年内必须完成认定</td>
+</tr>
+<tr>
+<td>笔试通过了，面试没过</td>
+<td>在单科成绩 2 年内补考面试</td>
+<td>过期科目要重考</td>
+</tr>
+<tr>
+<td>在培训机构或高校任教</td>
+<td>不用定期注册，留意聘用要求</td>
+<td>证书长期有效，不等于不用考核</td>
+</tr>
+<tr>
+<td>考上教师编制刚入职</td>
+<td>关注试用期满后的首次注册时间</td>
+<td>60 日内申请，材料由学校集中办理</td>
+</tr>
+<tr>
+<td>注册期内在休产假或进修</td>
+<td>留存批准材料，核对是否属可扣除情形</td>
+<td>无批准手续的中止任教可能影响注册</td>
+</tr>
+<tr>
+<td>被通知撤销教师资格</td>
+<td>看撤销理由和决定书，按程序救济</td>
+<td>5 年内不得重新申请，证书由教育行政部门收缴</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">常见错版与谣言</h2>
+<ul>
+<li>"教师资格考试笔试面试都过了，证就到手了。"——考试合格只拿到申请资格。合格证明 3 年有效，还要通过认定这一道程序。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（第十八条）<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十五、十六条）</li>
+<li>"拿到教师资格证不注册就作废。"——定期注册只针对在编在岗中小学、中职和幼儿园教师。其他持证人证书按现行政策长期有效。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>"有教师资格证就能当老师、进编制。"——资格是从教门槛，招聘、编制考试和岗位聘用是另一套程序。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十条）<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第二条）</li>
+<li>"普通话二级乙等就够了，语文和幼儿园也一样。"——国家办法最低要求二级乙等，多个省份对语文、幼儿园提高到二级甲等，以本省公告为准。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第八条）<sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></li>
+<li>"教师资格被撤销了，过两三年还能再申请。"——弄虚作假或品行不良被撤销的，自撤销之日起 5 年内不得重新申请认定。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十九条）</li>
+<li>"考教资作弊被抓，顶多这门成绩作废。"——参加教师资格考试有作弊行为的，成绩作废，3 年内不得再次参加考试。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第二十条）</li>
+<li>"认定只看学历和成绩，有没有犯罪记录无所谓。"——受剥夺政治权利或故意犯罪受有期徒刑以上刑罚不能取得资格；认定前查到性侵违法犯罪信息的不予认定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十四条）<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+</ul>
+<h2 id="section-7">不要做什么</h2>
+<ul>
+<li>不要拿别人身份证或伪造学历、普通话证书去申请认定。查出来撤销资格，5 年内不得再申请。</li>
+<li>不要把"合格证明"当成"教师资格证书"交给用人单位。</li>
+<li>不要在注册期内随意丢掉年度考核表和培训学时记录。</li>
+<li>不要相信"内部渠道包过""不用考试直接认定"的广告。</li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>笔试成绩单、面试成绩、中小学教师资格考试合格证明</li>
+<li>普通话水平测试等级证书、体检报告、无犯罪记录证明</li>
+<li>教师资格认定申请表、教师资格证书</li>
+<li>聘用合同、年度考核表、培训学时证明、师德考核记录</li>
+<li>认定或注册结论的通知、暂缓通知</li>
+</ul>
+<h2 id="section-9">去哪里求助</h2>
+<ul>
+<li>中国教师资格网与各省认定机构公告</li>
+<li>教师资格认定机构（县级或市级教育行政部门）</li>
+<li>12345 政务服务热线转当地教育局</li>
+<li>对认定或注册结论不服，可按公告提出申诉或申请行政复议</li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<ol>
+<li><strong>教师资格证书会过期吗？</strong></li>
+</ol>
+<p>不属于定期注册对象的持证人，证书长期有效。在编在岗教师要按 5 年一周期定期注册，注册不合格或逾期不注册的不得从事教育教学工作。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup>（第 2 条）</p>
+<ol>
+<li><strong>合格证明过期了还能认定吗？</strong></li>
+</ol>
+<p>不能，要在 3 年有效期内申请认定。笔试单科成绩的有效期只有 2 年，两者不是一回事。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（第十八条）</p>
+<ol>
+<li><strong>考下证去私立学校也要注册吗？</strong></li>
+</ol>
+<p>看省级教育行政部门有没有把依法举办的民办中小学、中职和幼儿园教师纳入注册范围。没纳入的按公办在编之外人员对待。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（定期注册办法第四条）</p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中华人民共和国教师法（2009年修正）</span><span class="source-meta">全国人民代表大会常务委员会 · 2009-08-27</span><span class="source-meta">1993-10-31 通过，2009-08-27 修正，1994-01-01 施行。第十条国家实行教师资格制度，具备法定学历或者经国家教师资格考试合格、有教育教学能力、经认定合格的，可以取得教师资格。第十一条学历要求：幼儿园幼师毕业以上、小学中师毕业以上、初中大专毕业以上、高中与中职本科毕业以上、高校研究生或本科毕业、成人教育按层次。第十三条中小学教师资格由县级以上地方教育行政部门认定，高校教师资格由国务院或省级教育行政部门或其委托的学校认定；取得资格首次任教应有试用期。第十四条受剥夺政治权利或故意犯罪受有期徒刑以上刑事处罚的，不能取得教师资格，已经取得者丧失资格。第三十七条体罚学生经教育不改、品行不良侮辱学生影响恶劣的，可给予行政处分或解聘。只转述。</span><a class="source-url" href="https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/tnull_1314.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">教师资格条例（国务院令第188号）</span><span class="source-meta">国务院 · 1995-12-12</span><span class="source-meta">1995-12-12 国务院令第188号发布，自发布之日起施行。第二条中国公民在各级各类学校和其他教育机构中专门从事教育教学工作，应当依法取得教师资格。第四条七类资格。第五条取得资格可在本级及以下等级学校任教，高级中学与中等职业学校教师资格相互通用。第十三条认定机构：幼儿园、小学、初中由县级教育行政部门认定；高中、中职由县级审查后报上一级认定；高校教师资格由受委托高校或省级教育行政部门认定。第十四条本人申请，每年春季、秋季各受理一次。第十五条提交认定申请表、身份证明、学历证书或考试合格证明、指定医院体格检查证明、思想品德与有无犯罪记录鉴定。第十六条受理期限终止之日起30日内颁发证书或通知不符合条件；非师范院校毕业或考试合格者应面试试讲。第十八条依教师法第十四条丧失资格的不能重新取得。第十九条弄虚作假骗取教师资格、品行不良侮辱学生影响恶劣的，撤销资格，自撤销之日起5年内不得重新申请认定。第二十条参加教师资格考试作弊的，成绩作废，3年内不得再次参加考试。只转述。</span><a class="source-url" href="https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyxzfg/202204/t20220422_620496.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">教师资格条例实施办法（教育部令第10号）</span><span class="source-meta">教育部 · 2000-09-23</span><span class="source-meta">教育部令第10号，2000-09-23 发布施行。第六条至第八条为认定条件。第八条教育教学能力要求：具备承担教育教学工作的基本素质和能力；普通话达到国家语言文字工作委员会《普通话水平测试等级标准》二级乙等以上，少数方言复杂地区三级甲等以上，使用汉语和当地民族语言教学的少数民族自治地区由省级教育行政部门规定；具有良好的身体素质和心理素质，无传染性疾病，无精神病史，在认定机构指定的县级以上医院体检合格。第九条高校拟聘副教授以上职务或具有博士学位者申请高校教师资格，只需符合第六条、第七条和第八条第三项。第十条认定机构每年春季、秋季各受理一次申请。只转述。</span><a class="source-url" href="https://www.moe.gov.cn/srcsite/A02/s5911/moe_621/200009/t20000923_180473.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">教育部关于印发《中小学教师资格考试暂行办法》《中小学教师资格定期注册暂行办法》的通知（教师〔2013〕9号）</span><span class="source-meta">教育部 · 2013-08-21</span><span class="source-meta">2013-08-21 公开。考试办法第九条被撤销教师资格的5年内不得报名，受剥夺政治权利或故意犯罪受有期徒刑以上刑罚的不得报名；第十六条国家定笔试合格线、省级定面试合格线；第十八条笔试单科成绩有效期2年，笔试面试均合格者获教师资格考试合格证明，合格证明有效期3年，是申请认定必备条件；第十九条笔试每年3月、11月，面试每年5月、12月；第二十二条笔试各科成绩合格且在有效期内方可报面试；第二十七条各级教育行政部门及考试机构不得组织教师资格考试培训。定期注册办法第二条定期注册是对教师入职后从教资格的定期核查，5年一周期，注册不合格或逾期不注册的不得从事教育教学工作；第四条对象为公办普通中小学、中等职业学校和幼儿园在编在岗教师，省级教育行政部门可将依法举办的民办同级学校教师纳入；第七条首次注册须有相应教师资格、在编在岗、试用期满考核合格；第八条合格条件为师德良好、年度考核合格以上、每个注册期完成不少于360个培训学时或等量学分、身心健康、省级其他条件；第九条暂缓注册三种情形（学时未完成、中止教育教学一学期以上、一个周期内任何一年年度考核不合格）；第十条不合格三种情形（师德影响恶劣、连续两年以上年度考核不合格、依法被撤销或丧失资格）；第十一条初次聘用试用期满考核合格之日起60日内申请首次注册，之后每5年一次；第十三条有效期满前60日内网上申请下一次注册；第十六条不收费；第十七条受理终止之日起90个工作日内审核并公示结论；第二十条隐瞒情况或提供虚假材料申请注册可撤销注册；第二十三条无故逾期不申请按注册不合格处理。只转述。</span><a class="source-url" href="https://www.moe.gov.cn/srcsite/A10/s7151/201308/t20130821_156643.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">中国教师资格网：需要定期注册的人员范围（常见问题27）</span><span class="source-meta">教育部教师资格认定指导中心（中国教师资格网） · 2026-12-16</span><span class="source-meta">页面无落款日期，按 2026-12-16 访问文本核对。内容：定期注册对象为公办普通中小学、中等职业学校和幼儿园在编在岗教师，以及按省级教育行政部门规定纳入的依法举办的民办同级学校教师；不属于上述注册对象的教师资格证书持有人以及高等学校教师不参加定期注册，其教师资格证书按目前政策仍长期有效，仍可使用依法取得的教师资格证书应聘相应教育教学岗位；此类人员今后从事中小学教育教学工作后，按任教学校相应要求执行定期注册制度。只转述。</span><a class="source-url" href="https://www.jszg.edu.cn/pages/html/104/a21144.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-6"><span class="source-number">6</span><span class="source-title">教育部关于推开教职员工准入查询工作的通知（教师函〔2023〕1号）</span><span class="source-meta">教育部 · 2023-04-14</span><span class="source-meta">2023-04-14 印发。中小学校拟聘用教职员工在入职前查询《关于建立教职员工准入查询性侵违法犯罪信息制度的意见》《关于落实从业禁止制度的意见》规定的性侵违法犯罪信息，以及教师法、教师资格条例规定的已纳入教师资格限制库的丧失、撤销教师资格信息；高校拟聘教师同样查询；查询主体为基础教育的主管教育行政部门和高校；结果使用：有性侵等情形的不得录用，有丧失教师资格信息或处于撤销资格期限内的不得聘为从事教育教学工作的教师，书面告知理由和申请复查权利；异议应在收到告知15日内书面提出；未履行查询义务等情形依法依规处理。只转述。</span><a class="source-url" href="https://www.moe.gov.cn/srcsite/A10/s7151/202304/t20230419_1056231.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-7"><span class="source-number">7</span><span class="source-title">榆林市2026年下半年中小学教师资格认定公告</span><span class="source-meta">榆林市教育局 · 2026-10-21</span><span class="source-meta">2026-10-21 发布。认定条件：学历按教师法；教育教学能力为笔试面试均合格获教师资格考试合格证明且在有效期内，或免试认定改革教育类研究生和师范生获师范生教师职业能力证书且在有效期内；退役军人服役前1年内取得合格证明的凭入伍通知书、退役证书有效期可延长2年。普通话条件：达到二级乙等及以上，申请幼儿园、语文学科和对外汉语教师资格须二级甲等及以上，语音类（播音与主持专业）须一级乙等及以上，持小学全科教师资格证从事小学语文教学的须二级甲等及以上。身体条件：指定医院体检合格。无犯罪记录及准入查询：作出认定结论前，经准入查询发现性侵违法犯罪信息的不予认定。认定机构选择户籍所在地、就读学校所在地或取得居住证的居住地。只转述地方口径，不当作全国统一标准。</span><a class="source-url" href="https://jyj.yl.gov.cn/xwzx/tzgg/202610/t20261021_2135357.html" rel="noopener noreferrer">官方原文</a></li></ol></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,234个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

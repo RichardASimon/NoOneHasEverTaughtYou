@@ -1,0 +1,152 @@
+guide: teacher-qualification-exam
+claims:
+  - id: c1
+    priority: P0
+    claim: 幼儿园与小学教师资格笔试各两科；初级中学、普通高中和中等职业学校文化课笔试三科；中职专业课和实习指导笔试三科，其中《专业知识与教学能力》暂由各省自行命题。
+    sources: [src-teacher-exam-registration-2013]
+    locator: 中小学教师资格考试暂行办法第十三条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 笔试主要考查教育理念、职业道德、法律法规、科学文化素养、阅读理解、语言表达、逻辑推理和信息处理等基本能力，教育教学、学生指导和班级管理的基本知识，拟任教学科知识，以及教学设计、实施、评价和解决实际问题的能力。
+    sources: [src-teacher-exam-registration-2013]
+    locator: 中小学教师资格考试暂行办法第十一条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 面试主要考查职业认知、心理素质、仪表仪态、言语表达、思维品质等基本素养和教学设计、教学实施、教学评价等基本技能，采取结构化面试、情境模拟等方式，经过抽题、备课、回答规定问题、试讲、答辩、评分等环节；按学科分组，每组考官不少于 3 名。
+    sources: [src-teacher-exam-registration-2013]
+    locator: 中小学教师资格考试暂行办法第十四条、第十五条、第二十五条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 笔试单科成绩有效期为 2 年；笔试和面试均合格者由教育部考试机构颁发教师资格考试合格证明，有效期 3 年，是申请认定教师资格的必备条件。
+    sources: [src-teacher-exam-registration-2013]
+    locator: 中小学教师资格考试暂行办法第十八条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P1
+    claim: 国家确定笔试成绩合格线，省级教育行政部门确定面试成绩合格线；对成绩有异议可在公布后 10 个工作日内向省级考试机构申请复核。
+    sources: [src-teacher-exam-registration-2013]
+    locator: 中小学教师资格考试暂行办法第十六条、第十七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 符合基本条件的人员可报名参加教师资格考试，普通高等学校在校三年级以上学生可凭学校出具的在籍学习证明报考；考生在户籍或人事关系所在地报名，在校生可在就读学校所在地报名。
+    sources: [src-teacher-exam-registration-2013]
+    locator: 中小学教师资格考试暂行办法第六条、第七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: 教师资格考试办法规定笔试一般在每年 3 月和 11 月各举行一次，面试一般在 5 月和 12 月各举行一次。
+    sources: [src-teacher-exam-registration-2013]
+    locator: 中小学教师资格考试暂行办法第十九条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P0
+    claim: 2026 年中小学教师资格考试：上半年笔试 3 月 7 日、面试 5 月 16 日至 17 日；下半年笔试 9 月 12 日、面试 12 月 5 日至 6 日。
+    sources: [src-ankang-teacher-exam-2026]
+    locator: 安康市教育体育局 2025-12-25《2026年中小学教师资格考试安排出炉》第二部分
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c9
+    priority: P0
+    claim: 取得教师资格应当具备相应学历：幼儿园为幼儿师范学校毕业及其以上，小学为中师毕业及其以上，初中为高等师范专科或其他大学专科毕业及其以上，高中和中职为高等师范院校本科或其他大学本科毕业及其以上。
+    sources: [src-teacher-law-2009]
+    locator: 中华人民共和国教师法第十一条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c10
+    priority: P1
+    claim: 安徽省 2026 年下半年笔试报名时间为 7 月 3 日至 6 日，审核通过后不得更改报考科目，缴费后不退；本科三年级及以上可报，专科与五年一贯制专科须毕业学年度，专升本本科第一学年可报，成人、自考、网教须取得毕业证。
+    sources: [src-anhui-teacher-exam-2026h2]
+    locator: 安徽省 2026 年下半年中小学教师资格考试（笔试）公告第一、二、三、五部分
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c11
+    priority: P1
+    claim: 音体美专业考生公共科目一、科目二单独编码为 201A、202A、301A、302A；取得 A 类合格成绩的面试限音体美专业，普通科目成绩可替代 A 类，A 类不可替代普通科目。
+    sources: [src-anhui-teacher-exam-2026h2]
+    locator: 安徽省 2026 年下半年笔试公告“科目说明”第 1 项
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c12
+    priority: P1
+    claim: 心理健康教育、日语、俄语学科的笔试科目三结合面试一并考核，笔试只需报考 301、302。
+    sources: [src-anhui-teacher-exam-2026h2]
+    locator: 安徽省 2026 年下半年笔试公告“科目说明”第 2 项
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c13
+    priority: P1
+    claim: 符合条件的师范生可参加学校组织的教育教学能力考核，也可自愿参加国家中小学教师资格考试；试点启动前入学的全日制普通高校师范类专业学生可持毕业证书申请直接认定。
+    sources: [src-anhui-teacher-exam-2026h2, src-teacher-exam-registration-2013]
+    locator: 安徽省 2026 年下半年笔试公告第六部分第（五）项；中小学教师资格考试暂行办法第八条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c14
+    priority: P1
+    claim: 成绩公布后可在规定期限内申请复核，复核仅核对登记分数是否准确；安徽 2026 年公告的期限为成绩公布 5 日内。
+    sources: [src-anhui-teacher-exam-2026h2, src-teacher-exam-registration-2013]
+    locator: 安徽省 2026 年下半年笔试公告第六部分第（一）项；中小学教师资格考试暂行办法第十七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c15
+    priority: P1
+    claim: 被撤销教师资格的 5 年内不得报名参加考试；受到剥夺政治权利或故意犯罪受有期徒刑以上刑事处罚的不得报名；参加教师资格考试有作弊行为的 3 年内不得再次参加考试。
+    sources: [src-anhui-teacher-exam-2026h2, src-teacher-exam-registration-2013]
+    locator: 安徽省 2026 年下半年笔试公告第三部分第（六）项；中小学教师资格考试暂行办法第九条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

@@ -1,0 +1,82 @@
+guide: employment-agreement-penalty
+claims:
+  - id: c1
+    priority: P0
+    claim: 就业协议本质上属于民事合同，不属于劳动合同，签订就业协议不建立劳动关系；毕业生报到、用人单位接收用工后，劳动关系自用工之日起建立。
+    sources: [src-ganzhou-employment-agreement-case-2024, src-labor-contract-law-xjbz]
+    locator: 案例与“相关延伸”部分；劳动合同法第七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 三方协议（就业协议书）不属于劳动关系，不由劳动法律法规调整，而由民法典调整；签约后违约应按协议承担违约责任。
+    sources: [src-jiangxi-employment-rights-live-2026]
+    locator: 咨询实录“毕业生签订的就业‘三方协议’可以约定违约金吗”
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 当事人可以约定违约金，约定的违约金过分高于造成的损失的，人民法院或者仲裁机构可以根据当事人的请求予以适当减少；违约金低于造成损失的，可以请求增加。
+    sources: [src-civil-code-full, src-ganzhou-employment-agreement-case-2024]
+    locator: 民法典第五百八十五条；赣州中院案例“相关法条”
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 除劳动合同法第二十二条服务期与第二十三条竞业限制两种情形外，用人单位不得与劳动者约定由劳动者承担违约金。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 第二十二条、第二十三条、第二十五条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 建立劳动关系应当订立书面劳动合同；已建立劳动关系未同时订立书面合同的，应当自用工之日起一个月内订立；超过一个月不满一年未订立的，应当向劳动者每月支付二倍工资。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 第十条、第八十二条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P1
+    claim: 就业协议与劳动合同在签订时间、签订主体、内容与终止事由上都不同；三方协议是就业前的协议，不能替代报到后的书面劳动合同。
+    sources: [src-employment-agreement-vs-contract]
+    locator: 全文
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 赣州中院案例一：刘某与学校签就业协议约定单方违约付8000元，解约后已付8000元又起诉要求返还，法院认为条款不违反禁止性规定、未举证违约金过高，驳回；案例二：B公司解约，叶某索赔9000元，法院以实际损失为基础酌定赔偿5000元。
+    sources: [src-ganzhou-employment-agreement-case-2024]
+    locator: 案例一、案例二
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 就业协议的终止事由包括双方协商一致解除、毕业生报到并被单位接收用工后失效、研究生或公务员录取后终止。
+    sources: [src-ganzhou-employment-agreement-case-2024]
+    locator: 附表“就业协议书与劳动合同的不同”终止事由
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

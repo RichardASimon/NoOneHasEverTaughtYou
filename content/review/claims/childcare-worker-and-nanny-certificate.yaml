@@ -1,0 +1,145 @@
+guide: childcare-worker-and-nanny-certificate
+claims:
+- id: c1
+  priority: P0
+  claim: 《中华人民共和国学前教育法》2024-11-08 通过、2025-06-01 施行；幼儿园保育员应当具有国家规定的学历，并经过幼儿保育职业培训。
+  sources:
+  - src-preschool-education-law-2024
+  locator: 《中华人民共和国学前教育法》第三十九条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c2
+  priority: P0
+  claim: 担任幼儿园教师应当取得幼儿园教师资格；取得其他教师资格并经县级以上地方人民政府教育行政部门组织的学前教育专业培训合格的，可以在幼儿园任教。
+  sources:
+  - src-preschool-education-law-2024
+  locator: 《中华人民共和国学前教育法》第三十七条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c3
+  priority: P0
+  claim: 幼儿园聘任园长、教师、保育员等，应当向教育、公安等部门查询应聘者是否具有虐待、性侵害、性骚扰、拐卖、暴力伤害、吸毒、赌博等违法犯罪记录；有记录或酗酒、严重违反师德师风等情形的不得聘任；在岗人员有前款情形的立即停止工作、解除合同并报告，可纳入从业禁止人员名单。
+  sources:
+  - src-preschool-education-law-2024
+  locator: 《中华人民共和国学前教育法》第四十四条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c4
+  priority: P0
+  claim: 幼儿园应当与教职工依法签订聘用合同或者劳动合同，并报县级人民政府教育行政部门备案；入职前和每年进行健康检查；保障教职工工资福利、依法缴纳社会保险费，实行同工同酬。
+  sources:
+  - src-preschool-education-law-2024
+  locator: 《中华人民共和国学前教育法》第四十三条、第四十五条、第四十六条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c5
+  priority: P0
+  claim: 幼儿园保育员应当符合本规程第三十九条有关教职工基本条件的规定，并具备高中毕业以上学历、受过幼儿保育职业培训；保育员职责包括负责本班房舍、设备、环境的清洁卫生和消毒工作，在教师指导下科学照料和管理幼儿生活并配合组织教育活动，执行安全卫生保健制度，妥善保管幼儿衣物和本班设备用具。
+  sources:
+  - src-kindergarten-work-rules-2016
+  locator: 《幼儿园工作规程》（教育部令第39号）第四十二条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c6
+  priority: P0
+  claim: 2021-12-02 人力资源社会保障部办公厅颁布网约配送员等 18 个国家职业技能标准，其中包括婴幼儿发展引导员（4-10-01-01）、保育师（4-10-01-03）、公共营养师，原有相应国家职业技能标准同时废止。
+  sources:
+  - src-mohrss-childcare-standard-notice-2021
+  locator: 人社厅发〔2021〕92号
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c7
+  priority: P0
+  claim: 《保育师国家职业技能标准（2021年版）》将「保育员」更名为「保育师」，职业编码 4-10-01-03，定义为在托育机构及其他保育场所中从事婴幼儿生活照料、安全看护、营养喂养和早期发展工作的人员；设五级/初级工至一级/高级技师五个等级；普通受教育程度为高中毕业（或同等学力）；培训参考学时为 160、120、80、80、60 学时，仅作参考，不与晋级挂钩。
+  sources:
+  - src-childcare-worker-standard-2021
+  locator: 《保育师国家职业技能标准（2021年版）》职业概况与基本要求
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c8
+  priority: P0
+  claim: 《育婴员国家职业技能标准（2019年版）》规定育婴员职业编码 4-10-01-02，定义为在 0-3 岁婴幼儿家庭从事婴幼儿日常生活照料、护理和辅助早期成长的人员；设五级/初级工、四级/中级工、三级/高级工三个等级；普通受教育程度为初中毕业（或相当文化程度）；相关职业包括婴幼儿发展引导员、幼儿教育教师、儿科医师、儿科护士、孤残儿童护理员、母婴保健技术服务人员、健康管理师、保育员、家政服务员等。
+  sources:
+  - src-infant-care-worker-standard-2019
+  locator: 《育婴员国家职业技能标准（2019年版）》
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c9
+  priority: P0
+  claim: 人社部门和有关部门组织实施的 14 项职业资格（涉及 29 个职业，含育婴员、保育员）于 2020-09-30 前第一批退出；其他部门组织实施的 66 项（涉及 156 个职业）于 2020-12-31 前第二批退出；退出后不再由政府或其授权单位认定发证，转为由用人单位和相关社会组织按职业标准或评价规范开展职业技能等级认定、颁发职业技能等级证书。
+  sources:
+  - src-mohrss-skill-exit-notice-2020
+  locator: 人力资源社会保障部办公厅关于水平评价类技能人员职业资格退出目录有关安排的公告（2020年）
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c10
+  priority: P0
+  claim: 2021 年版国家职业资格目录共 72 项：专业技术人员职业资格 59 项、技能人员职业资格 13 项；73 项水平评价类技能人员职业资格全部退出目录；退出前已发放的职业资格证书继续有效；职业技能等级证书与职业资格证书具有同等效力，可在技能人才评价证书全国联网查询系统查询；目录之外一律不得许可和认定职业资格。
+  sources:
+  - src-mohrss-catalog-2021-qa
+  locator: 人力资源社会保障部2021年版国家职业资格目录问答
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c11
+  priority: P1
+  claim: 托育机构保育人员应当具有婴幼儿照护经验或相关专业背景，受过婴幼儿保育相关培训和心理健康知识培训；乳儿班（6-12个月，10人以下）、托小班（12-24个月，15人以下）、托大班（24-36个月，20人以下），18个月以上可混合编班、每班不超过18人；保育人员与婴幼儿比例：乳儿班不低于 1:3、托小班不低于 1:5、托大班不低于 1:7。
+  sources:
+  - src-nursery-setting-standard-2019
+  locator: 国卫人口发〔2019〕58号《托育机构设置标准（试行）》第十八条、第十九条、第二十条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c12
+  priority: P1
+  claim: 托育机构工作人员应当具有完全民事行为能力和良好职业道德，热爱婴幼儿，身心健康，无虐待儿童记录，无犯罪记录；依法与工作人员签订劳动合同；工作人员上岗前健康检查合格，在岗期间每年健康检查 1 次。
+  sources:
+  - src-nursery-setting-standard-2019
+  locator: 国卫人口发〔2019〕58号《托育机构管理规范（试行）》第三十三条、第三十六条、第二十八条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c13
+  priority: P1
+  claim: 育婴员职业的招聘岗位名称包括育婴员、育婴师、育儿嫂等；国家职业编码 4-10-01-02；设五级/初级工、四级/中级工、三级/高级工三个等级；学历要求初中毕业（或相当文化程度）。
+  sources:
+  - src-chinajob-infant-care-worker-2022
+  locator: 中国就业网「育婴员」职业画像（2022-04-15）
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review

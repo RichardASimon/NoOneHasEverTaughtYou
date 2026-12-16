@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="孤儿、事实无人抚养儿童和困境儿童是三回事：前两类有基本生活费，困境儿童按困难类型纳入低保、特困、医疗和教育救助。本文跨婴幼儿到高中阶段都用得上，写清认定条件、材料、时限、跨省通办和成年后能否续领。">
+<title>事实无人抚养儿童不是孤儿：谁能领补贴、怎么认定、领到几岁 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>事实无人抚养儿童不是孤儿：谁能领补贴、怎么认定、领到几岁</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">情形分支</a>
+<a href="#section-7">去哪里求助</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">婴儿</span><span class="chip">金钱与消费</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">事实无人抚养儿童不是孤儿：谁能领补贴、怎么认定、领到几岁</h1>
+      <p class="lead">孤儿、事实无人抚养儿童和困境儿童是三回事：前两类有基本生活费，困境儿童按困难类型纳入低保、特困、医疗和教育救助。本文跨婴幼儿到高中阶段都用得上，写清认定条件、材料、时限、跨省通办和成年后能否续领。</p>
+      <div class="byline"><span>编辑组</span><span>约9分钟</span><span>CN-mainland示例</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h1 id="section-1">事实无人抚养儿童不是孤儿：谁能领补贴、怎么认定、领到几岁</h1>
+<h2 id="section-2">先做这一步</h2>
+<ul>
+<li>先判断孩子属于哪一类：孤儿、事实无人抚养儿童，还是一般的困境儿童。三类的政策不同。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>把父母的情况材料按情形备齐：死亡或失踪的文书、残疾证、判决书、失联的查寻记录。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>别等回老家。人在外地，可就近找任意一个乡镇（街道）提出认定申请。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li>先看孩子有没有已经领低保、特困供养或困难残疾人生活补贴，补贴可以补差发放，不是二选一。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+</ul>
+<h2 id="section-3">你会遇到什么</h2>
+<p><strong>孤儿有明确定义，由民政认定。</strong> 孤儿是指失去父母、查找不到生父母的未满 18 周岁的未成年人，由地方县级以上民政部门依据有关规定和条件认定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 对无法定抚养人的儿童，纳入孤儿保障范围。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>事实无人抚养儿童看的是父母情形。</strong> 父母双方均符合重残、重病、服刑在押、强制隔离戒毒、被执行其他限制人身自由措施、失联情形之一的儿童，属于事实无人抚养儿童。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 父母一方死亡或失踪、另一方符合上述情形之一的，也属于。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p><strong>几种关键情形有尺子。</strong> 重残指一级二级残疾或三级四级精神、智力残疾。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 重病由各地根据当地大病、地方病等情况确定。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 失联指失去联系且未履行监护抚养责任 6 个月以上。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 服刑在押、强制隔离戒毒或被限制人身自由的期限在 6 个月以上。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 死亡指自然死亡或法院宣告死亡，失踪指法院宣告失踪。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p><strong>困境儿童是个更大的圈。</strong> 困境儿童包括因家庭贫困导致生活、就医、就学等困难的儿童。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 也包括因自身残疾导致康复、照料、护理和社会融入等困难的儿童。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 还包括因家庭监护缺失或监护不当遭受虐待、遗弃、意外伤害、不法侵害等，导致人身安全受威胁或侵害的儿童。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>困境儿童按困难类型分头接。</strong> 无法定抚养人的儿童，纳入孤儿保障范围。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 无劳动能力、无生活来源、法定抚养人无抚养能力的未满 16 周岁儿童，纳入特困人员救助供养。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 家庭经济困难符合低保条件的纳入低保并适当提高救助，突发性、紧迫性、临时性困难在临时救助中适当提高救助水平。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>补贴标准跟孤儿标准挂钩，中央还有补助。</strong> 各省按不低于当地平均生活水平的原则，确定孤儿基本生活最低养育标准。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 机构抚养孤儿标准高于散居孤儿标准，并建立自然增长机制。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 中央财政安排专项资金对地方给予补助。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 事实无人抚养儿童的补贴标准，按与当地孤儿保障标准相衔接的原则确定。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p><strong>补贴怎么算，补差还是全额。</strong> 已获得低保金、特困人员救助供养金或困难残疾人生活补贴，且未达到补贴标准的，补差发放。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 其他事实无人抚养儿童，按补贴标准全额发放。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 已全额领取补贴的儿童家庭申请低保或特困，这笔补贴不计入家庭收入，享受后再按人均救助水平重新计算、补差发放。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p><strong>残疾儿童要注意两项补贴的衔接。</strong> 已全额领取事实无人抚养儿童补贴的残疾儿童，不享受困难残疾人生活补贴。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 但可以同时享受重度残疾人护理补贴及康复救助。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p><strong>认定流程三步走，不公示。</strong> 第一步申请：监护人或受委托的近亲属填写申请表，向儿童户籍地乡镇（街道）提出；情况特殊的，可由村（居）委会提出。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 第二步查验：乡镇（街道）一般靠部门信息比对，收到申请之日起 15 个工作日内作出查验结论。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 第三步确认：县级民政部门收到材料及查验结论之日起 15 个工作日内作出确认。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 符合条件的，从确认的次月起纳入保障范围，并录入全国儿童福利信息管理系统。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 为保护儿童隐私，不宜设置公示环节。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p><strong>异地也能办，户籍地审核。</strong> 2021 年 6 月 30 日起，孤儿、事实无人抚养儿童认定申请受理跨省通办。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 采取任意地受理申请、户籍地负责审核的方式，可向全国范围内任意乡镇（街道）提出，不受户籍地限制。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 受理地在材料收齐之日起 3 个工作日内推送至户籍地。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 户籍地乡镇（街道）15 个工作日内提初步意见，县级民政部门 15 个工作日内完成审核。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 受理地在收到结果后 3 个工作日内告知申请人。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p><strong>保障不只发钱。</strong> 困难的重病重残儿童，医保和大病保险适当倾斜，医疗救助适当提高报销比例和顶限。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 教育方面，孤儿寄宿生纳入生活补助范围，高中、中职、高校就读的纳入资助体系优先资助，成年后仍在校就读的继续享有相应政策。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 事实无人抚养儿童参照孤儿纳入教育资助范围。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p><strong>情形变了要告知。</strong> 规定保障情形发生变化的，监护人、受委托亲属或村（居）委会应及时告知乡镇（街道）。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 不再符合条件的，及时终止保障资格。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 有能力抚养却拒不抚养的父母，民政部门可依法追索抚养费。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<h2 id="section-4">适用边界</h2>
+<ul>
+<li>本文讲孤儿、事实无人抚养儿童保障和困境儿童的分类衔接，不是儿童福利政策总集。</li>
+<li>补贴标准由省级定，本文不给具体金额，也不列各地差别。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>年满 18 周岁以后是否续领，国家层面只写孤儿是未满 18 周岁的未成年人，各地对在校就读的续发规定不同，要问当地。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>儿童隐私优先：事实无人抚养儿童认定不宜设公示环节。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>同时符合特困人员供养与孤儿、事实无人抚养儿童条件的未成年人，选择孤儿保障后不再认定为特困。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+</ul>
+<h2 id="section-5">具体怎么做</h2>
+<ol>
+<li><strong>定类别。</strong> 对照孤儿、事实无人抚养儿童、困境儿童的定义，确定孩子适用哪一类。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>集材料。</strong> 死亡或宣告死亡、宣告失踪的文书，残疾证，刑事判决书，强制隔离戒毒决定，失联的查寻材料，重病诊断。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>填申请表。</strong> 事实无人抚养儿童填《事实无人抚养儿童基本生活补贴申请表》，由监护人或受委托近亲属提交。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>就近申请。</strong> 到儿童户籍地乡镇（街道）申请；人在外地，可在任意乡镇（街道）申请并走跨省通办。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>配合查验，等时限。</strong> 信息比对不通时补充材料，必要时入户调查；乡镇（街道）15 个工作日出查验结论，县级民政 15 个工作日出确认结果。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>核对起发月份。</strong> 从确认的次月起纳入，核对是否已录入系统。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>变化及时报。</strong> 父母回监、病情好转、家庭收入变化等，主动告知乡镇（街道）。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>成年后续领问清楚。</strong> 18 周岁后本人仍在全日制学校就读的，问当地民政是否续发、要什么证明。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ol>
+<h2 id="section-6">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的情况</th>
+<th>找谁</th>
+<th>结果</th>
+</tr></thead><tbody>
+<tr>
+<td>父母一方去世、另一方失联半年以上</td>
+<td>乡镇（街道）</td>
+<td>可按事实无人抚养儿童认定，申请基本生活补贴<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>人还在外地打工</td>
+<td>任意乡镇（街道）</td>
+<td>认定申请跨省通办，由户籍地审核<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+</tr>
+<tr>
+<td>孩子已领低保</td>
+<td>乡镇（街道）</td>
+<td>补贴补差发放；全额领取后补贴不计入家庭收入<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>孩子考上高中或大学</td>
+<td>县级民政或就读学校</td>
+<td>教育资助参照孤儿，成年在校就读按国家规定享受政策<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>父母把孩子丢下不管但有能力抚养</td>
+<td>县级民政部门</td>
+<td>可依法追索抚养费，必要时撤销监护人资格<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>家庭困难但不属于孤儿情形</td>
+<td>乡镇（街道）</td>
+<td>按困境儿童分类，纳入低保、特困或临时救助<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+</tbody></table></div>
+<h2 id="section-7">去哪里求助</h2>
+<ul>
+<li><strong>乡镇（街道）儿童福利或民生窗口</strong>：申请受理、查验、初审、告知。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>县级民政局</strong>：确认、补贴标准、终止保障、跨省通办审核反馈。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>儿童主任、村（居）委会</strong>：协助提交申请、反映困难。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>教育、医保部门</strong>：教育资助、参保资助与医疗救助。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>12345 政务服务热线</strong>：问本地补贴标准、受理地点、续领规定。</li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>父母死亡、宣告死亡、宣告失踪的法律文书或证明。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>父母残疾证、重病诊断、判决书、强制隔离戒毒决定。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>失联的查寻记录与未履行监护责任 6 个月以上的证明。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>申请表、受理和查验的记录、确认通知。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+</ul>
+<h2 id="section-9">常见错版与谣言</h2>
+<ul>
+<li><strong>“父母在坐牢，孩子不算孤儿就没人管。”</strong> 父母双方均符合服刑在押等情形之一的，属于事实无人抚养儿童，可以领基本生活补贴。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>“事实无人抚养儿童就是孤儿，补贴一回事。”</strong> 孤儿是失去父母、查找不到生父母的未满 18 周岁未成年人；事实无人抚养儿童是按父母情形认定，两者定义不同。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>“家里穷就能领孤儿补贴。”</strong> 要按孤儿或事实无人抚养儿童的条件认定，补贴标准与当地孤儿保障标准相衔接，已领低保等未达标的补差发放。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>“领了补贴就不能申请低保。”</strong> 全额领取补贴的家庭申请低保或特困，补贴不计入家庭收入，之后再按人均救助水平重新计算。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>“残疾孤儿能领两份补贴。”</strong> 全额领取事实无人抚养儿童补贴的残疾儿童不享受困难残疾人生活补贴，但可享受重度残疾人护理补贴和康复救助。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>“满 18 岁当天就停发。”</strong> 国家层面孤儿指未满 18 周岁；成年后在校就读能否续领看地方规定，要问县级民政。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>“必须回户籍地办。”</strong> 2021 年 6 月 30 日起认定申请受理跨省通办，任意乡镇（街道）都可受理，不受户籍地限制。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>“困境儿童就是孤儿。”</strong> 困境儿童范围更宽，含家庭贫困、自身残疾、监护缺失或不当三类；孤儿只是其中无法定抚养人的一类。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">国务院办公厅关于加强孤儿保障工作的意见（国办发〔2010〕54号）</span><span class="source-meta">国务院办公厅 · 2010-11-18</span><span class="source-meta">国办发〔2010〕54号。孤儿是指失去父母、查找不到生父母的未满 18 周岁的未成年人，由地方县级以上民政部门依据有关规定和条件认定；建立孤儿基本生活保障制度，各省、自治区、直辖市政府按照不低于当地平均生活水平的原则合理确定孤儿基本生活最低养育标准，机构抚养孤儿养育标准应高于散居孤儿养育标准，并建立自然增长机制；中央财政安排专项资金对地方支出孤儿基本生活费按一定标准给予补助；安置渠道包括亲属抚养、机构养育、家庭寄养、依法收养；医疗康复、教育保障：义务教育阶段孤儿寄宿生全面纳入生活补助范围，在普通高中、中等职业学校、高等职业学校和普通本科高校就读的孤儿纳入国家资助政策体系优先资助，孤儿成年后仍在校就读的继续享有相应政策；扶持孤儿成年后就业。只转述。</span><a class="source-url" href="https://www.gov.cn/govweb/zwgk/2010-11/18/content_1748012.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">国务院关于加强困境儿童保障工作的意见（国发〔2016〕36号）</span><span class="source-meta">国务院 · 2016-06-13</span><span class="source-meta">国发〔2016〕36号。困境儿童包括因家庭贫困导致生活、就医、就学等困难的儿童，因自身残疾导致康复、照料、护理和社会融入等困难的儿童，以及因家庭监护缺失或监护不当遭受虐待、遗弃、意外伤害、不法侵害等导致人身安全受到威胁或侵害的儿童；坚持分类保障：基本生活方面，无法定抚养人的儿童纳入孤儿保障范围，无劳动能力、无生活来源、法定抚养人无抚养能力的未满 16 周岁儿童纳入特困人员救助供养范围，法定抚养人有抚养能力但家庭经济困难符合低保条件的纳入低保并适当提高救助水平，遭遇突发性紧迫性临时性基本生活困难的按规定实施临时救助时适当提高对儿童的救助水平；基本医疗方面，困难的重病重残儿童城乡居民基本医疗保险和大病保险适当倾斜，医疗救助适当提高报销比例和封顶线，低保家庭儿童、重度残疾儿童参加城乡居民基本医疗保险的个人缴费部分给予补贴，纳入特困人员救助供养范围的儿童参保给予全额资助；教育保障方面，落实教育资助政策和义务教育两免一补，对残疾儿童建立随班就读支持保障体系并为家庭经济困难的提供包括义务教育、高中阶段教育在内的 12 年免费教育。只转述。</span><a class="source-url" href="https://www.gov.cn/gongbao/content/2016/content_5086312.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">关于进一步加强事实无人抚养儿童保障工作的意见（民发〔2019〕62号）</span><span class="source-meta">民政部等12部门 · 2019-06-18</span><span class="source-meta">民发〔2019〕62号，2019-06-18。事实无人抚养儿童是指父母双方均符合重残、重病、服刑在押、强制隔离戒毒、被执行其他限制人身自由措施、失联情形之一的儿童，或者父母一方死亡或失踪、另一方符合上述情形之一的儿童；重残指一级二级残疾或三级四级精神、智力残疾，重病由各地根据当地大病地方病等实际情况确定，失联指失去联系且未履行监护抚养责任 6 个月以上，服刑在押、强制隔离戒毒或被执行其他限制人身自由的措施指期限在 6 个月以上，死亡指自然死亡或人民法院宣告死亡，失踪指人民法院宣告失踪；认定流程：监护人或受委托近亲属向儿童户籍所在地乡镇（街道）申请，情况特殊的可由村（居）委会提出申请；乡镇（街道）查验一般采取部门信息比对，自收到申请之日起 15 个工作日内作出查验结论，有异议可入户调查、邻里访问、信函索证、群众评议，为保护儿童隐私不宜设置公示环节；县级民政部门自收到申报材料及查验结论之日起 15 个工作日内作出确认，符合条件的从确认的次月起纳入保障范围并录入全国儿童福利信息管理系统，不符合的书面说明理由；情形变化应及时告知，不再符合条件的及时终止；基本生活补贴按与当地孤儿保障标准相衔接的原则确定标准，参照孤儿基本生活费发放办法确定发放方式；已获得低保金、特困人员救助供养金或困难残疾人生活补贴且未达到补贴标准的补差发放，其他全额发放；已全额领取补贴的儿童家庭申请低保或特困的，补贴不计入家庭收入，享受后再按人均救助水平重新计算、补差发放；已全额领取补贴的残疾儿童不享受困难残疾人生活补贴，可同时享受重度残疾人护理补贴及康复救助；教育资助参照孤儿，成年后仍在校就读的按国家有关规定享受相应政策；对有能力履行抚养义务而拒不抚养的父母，民政部门可依法追索抚养费；对恶意弃养或虚报隐瞒伪造骗取保障资金的失信行为记入信用记录并联合惩戒。只转述。</span><a class="source-url" href="https://www.gov.cn/zhengce/zhengceku/2019-11/28/content_5456773.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">民政部办公厅关于开展孤儿、事实无人抚养儿童认定申请受理“跨省通办”工作的通知（民办发〔2021〕10号）</span><span class="source-meta">民政部办公厅 · 2021-06-23</span><span class="source-meta">民办发〔2021〕10号，2021-06-23，自 2021-06-30 起实施。孤儿、事实无人抚养儿童认定采取任意地受理申请、户籍地负责审核的形式办理，申请人可向全国范围内任意乡镇人民政府（街道办事处）提出，不受户籍地限制；按异地代收代办方式，统一使用全国儿童福利信息系统受理；受理地乡镇（街道）一次性告知所需材料并进行形式审查，在申请材料收齐之日起 3 个工作日内录入信息系统并推送至申请人户籍地乡镇（街道）；户籍地乡镇（街道）自收到推送材料之日起 15 个工作日内提出初步意见并报县级民政部门；县级民政部门自收到相关材料之日起 15 个工作日内完成审核，并将办理结果通过信息系统反馈受理地；受理地应在收到办理结果之日起 3 个工作日内告知申请人；认定为孤儿、事实无人抚养儿童的，户籍地民政部门按规定及时发放基本生活费、基本生活补贴。只转述。</span><a class="source-url" href="https://www.mca.gov.cn/n2445/n2575/n3040/c1662004999980008054/part/22025.pdf" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">民政部关于印发《特困人员认定办法》的通知（民发〔2021〕43号）</span><span class="source-meta">民政部 · 2021-04-26</span><span class="source-meta">民发〔2021〕43号，2021-04-26 印发，2021-07-01 施行。第三条 县级民政部门负责审核确认，乡镇（街道）负责受理初审；第四条 同时具备无劳动能力、无生活来源、无法定赡养抚养扶养义务人或其法定义务人无履行义务能力的老年人、残疾人、未成年人纳入特困供养；第五条 无劳动能力：60 周岁以上老年人、未满 16 周岁未成年人、残疾等级为一二三级智力精神残疾人及一二级肢体残疾人、一级视力残疾人；第六条 无生活来源指收入低于当地低保标准且财产符合规定，中央确定的城乡居民基础养老金、基本医疗保险等社会保险和优待抚恤金、高龄津贴不计入；第八条 法定义务人无履行义务能力的情形（特困人员、60 周岁以上低保对象、70 周岁以上且收入低于当地上年人均可支配收入并财产合规的老年人、重度残疾人和三级智力精神残疾人且收入财产合规、无民事行为能力或被宣告失踪或在监狱服刑且财产合规等）；第九条 同时符合特困与孤儿、事实无人抚养儿童条件的未成年人，选择孤儿保障后不再认定为特困；终止供养情形与程序（第二十四至二十七条）。只转述。</span><a class="source-url" href="https://www.gov.cn/zhengce/zhengceku/2021-05/09/content_5605472.htm" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">本文为原创转述，补贴标准、续领规定与具体材料以当地县级民政部门答复为准。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,798个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">情形分支</a>
+<a href="#section-7">去哪里求助</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

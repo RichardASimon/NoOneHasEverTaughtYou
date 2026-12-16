@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="教师编制是事业单位岗位，入编走公开招聘，八步程序、公示七到十五日、试用期、三年以上聘用合同都跑不掉。国家文件要求的是统筹配置和动态调整，不存在取消编制的说法；从大学到在岗跨阶段都用得上。">
+<title>教师编制：编制不是考进去就完事，也没有取消这回事 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>教师编制：编制不是考进去就完事，也没有取消这回事</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">大学</span><span class="chip">工作与职业</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">教师编制：编制不是考进去就完事，也没有取消这回事</h1>
+      <p class="lead">教师编制是事业单位岗位，入编走公开招聘，八步程序、公示七到十五日、试用期、三年以上聘用合同都跑不掉。国家文件要求的是统筹配置和动态调整，不存在取消编制的说法；从大学到在岗跨阶段都用得上。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>先分清三件事：教师资格证、招聘考试、编制岗位，是三道不同的门。</li>
+<li>看公告要看四栏：招聘人数、编制性质、年龄学历条件、聘用合同与试用期。</li>
+<li>看到取消编制、内部指标、交钱直签的说法，先回到官方公告核对。</li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>中小学教师里的在编人员，身份是事业单位工作人员。新聘用人员除政策性安置、上级任命和涉密岗位等特殊情况外，都要面向社会公开招聘。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>公开招聘不是学校自己说了算。规定列了八步程序：报计划、发信息、审资格、考试考核、体检、确定拟聘、公示、签合同。拟聘人员要在适当范围公示，公示期一般七至十五日。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>入编之后也不是一劳永逸。聘用合同期限一般不低于三年；初次就业且合同期限三年以上的，试用期十二个月。试用期包含在合同期限内，试用期满不合格的取消聘用。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>教师还有自己的两道约束。一是资格：新入职教师必须取得教师资格，资格证是报考岗位的前提。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup> 二是准入查询：学校招聘教职员工，入职前要查询性侵违法犯罪信息和丧失、撤销教师资格信息，把查询作为必要环节。<sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></p>
+<h2 id="section-3">适用边界</h2>
+<p>本文主要讲公办中小学、幼儿园的在编教师岗位。高校实行的不完全是同一套办法，民办学校不占事业编制，劳务派遣和临聘岗位另算。</p>
+<p>编制是岗位管理方式，不是资格。有编制不等于有教师资格，有教师资格证也不等于有编制。<sup class="citation"><a href="#source-8" aria-label="查看来源8">[8]</a></sup></p>
+<p>国家层面的改革方向是统筹，不是取消。中央文件要求盘活事业编制存量、优化编制结构、向教师队伍倾斜，还明确严禁挤占、挪用、截留编制和有编不补。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<h2 id="section-4">具体怎么做</h2>
+<p>第一步，看岗位有没有编制。公告会写清是事业编制、编内聘用还是编外合同。县管校聘地区的在编教师，学校依法签订聘用合同，但岗位和编制仍在县域内统筹管理。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>第二步，对条件。学历、教师资格证、普通话等级、年龄逐条看。2026 年通知把教师招聘年龄一般放宽到三十八周岁以下，博士、退役军人等紧缺人才还能再放宽。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></p>
+<p>第三步，看公开招聘程序走没走全。从报名、资格、笔试面试、体检、考察、公示到签合同，少一步都要警惕；招聘方案要报地市人社部门备案。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>第四步，准备准入查询。报名时如实报告违法犯罪记录，幼儿园、中小学都要查；有不得聘用情形的，努力考分也没用。<sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></p>
+<p>第五步，入职后处理合同与试用期。合同期限一般不低于三年，初次就业的试用期十二个月，试用期算在合同期里；试用期满不合格，取消聘用。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>第六步，了解交流轮岗。县管校聘不是把老师改临聘，而是让教师从学校人变系统人，在县域内合理流动；城镇优质学校每年交流比例有下限。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>第七步，管好档案。入职后职称评聘、考核、交流轮岗、工资待遇都靠档案和考核记录；中央文件把到乡村学校任教一年以上，作为申报高级教师职称和特级教师的必要条件。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>情形</th>
+<th>怎么处理</th>
+</tr></thead><tbody>
+<tr>
+<td>公告写编内聘用</td>
+<td>按事业单位公开招聘程序走，签聘用合同，按规定试用期</td>
+</tr>
+<tr>
+<td>公告写编外或临聘</td>
+<td>不属于在编岗位，按劳动合同或劳务派遣关系处理，待遇和晋升不同</td>
+</tr>
+<tr>
+<td>想回县城调动</td>
+<td>走县管校聘的交流轮岗，不是辞职再考</td>
+</tr>
+<tr>
+<td>被要求交钱买指标</td>
+<td>公开招聘不得设置歧视性条件，违规聘用的清退，别交钱</td>
+</tr>
+<tr>
+<td>受过处分或在限制期</td>
+<td>先做准入查询确认能不能进，别等考上了才发现卡在最后一步</td>
+</tr>
+<tr>
+<td>应聘公办幼儿园</td>
+<td>各地编制标准不同，以当地公告和机构编制部门核定岗位为准</td>
+</tr>
+<tr>
+<td>有博士学位或退役身份</td>
+<td>年龄条件可放宽到四十周岁或再适当放宽，以当年公告写明为准</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">常见错版与谣言</h2>
+<ul>
+<li>"教师编制要取消了，以后都是合同制。" 中央文件要求盘活存量、向教师队伍倾斜，严禁挤占挪用截留编制；招聘要与编制动态调整统筹研究。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup><sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li>"考进编制就是铁饭碗，谁也不能让你走。" 签聘用合同，一般不低于三年，试用期十二个月；还要考核，违规聘用查实后清退。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup><sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>"编制考试是学校自己定，校长点头就能进。" 要公开招聘、走八步程序、公示七至十五日，方案报地市人社备案。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup><sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li>"有教师资格证就能入编当老师。" 资格证是门槛，入编还要公开招聘和准入查询。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup><sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></li>
+<li>"县管校聘就是把编制收走，老师变成临时工。" 县管校聘让教师由学校人变系统人，学校依法签聘用合同，交流对象是在编在岗教师。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li>"教师招聘都卡三十五岁，超龄就没机会。" 2026 年通知把招聘年龄放宽到三十八周岁以下，博士、退役军人等可放宽到四十周岁。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li>"幼儿园老师都是合同工，根本没有编制这回事。" 有条件的地方要出台公办幼儿园人员配备规范，公办园教师编制按管理层级核定。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup><sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+</ul>
+<h2 id="section-7">不要做什么</h2>
+<ul>
+<li>不要相信取消编制、内部指标、交钱直签的说法，公开招聘不得设置歧视性条件。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>不要伪造证件、学历或教师资格材料，伪造涂改证件、作弊会被取消资格，已聘用的清退。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>不要忽略准入查询，有犯罪记录或资格限制的岗位过不了这一关。<sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></li>
+<li>不要把试用期当走过场，试用期不合格会取消聘用。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>保存招聘公告、岗位表、报名表、准考证、成绩和拟聘公示截图。</li>
+<li>保存聘用合同、试用期考核结论、岗位聘用文件和年度考核记录。</li>
+<li>保存准入查询告知与复查材料，有异议按规定期限提出。<sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></li>
+</ul>
+<h2 id="section-9">去哪里求助</h2>
+<ul>
+<li>招聘政策与报考岗位：当地教育局、人力资源和社会保障局官方网站和公告电话。</li>
+<li>编制核定与岗位管理：当地机构编制部门、事业单位人事综合管理部门。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>教师政策咨询：教育部和省级教育行政部门教师工作处室。</li>
+<li>招聘违规举报：同级人社部门、教育部门；涉嫌诈骗：110。</li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<p>问：有编制是不是就有教师资格？<br>答：不是。教师资格按教师法规定认定，编制是事业单位岗位；招聘一般要求报名时或办理聘用手续前取得教师资格证书。<sup class="citation"><a href="#source-8" aria-label="查看来源8">[8]</a></sup><sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></p>
+<p>问：县管校聘会不会让我失去编制？<br>答：不会。它改变的是统筹方式，教师由学校人变系统人，岗位和编制在县域内统一管理，交流轮岗对象仍是在编在岗教师。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>问：特岗教师期满入编和普通考编一样吗？<br>答：不是同一套流程。特岗是专项计划，服务期管理、期满入编条件和普通公开招聘不同，详见《特岗教师》一页。</p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">事业单位公开招聘人员暂行规定（人事部令第6号）</span><span class="source-meta">人事部 · 2005-11-16</span><span class="source-meta">2005-11-16公布，自2006-01-01施行。第2条 事业单位新进人员除国家政策性安置、按干部人事管理权限由上级任命及涉密岗位等确需使用其他方法选拔任用外都要实行公开招聘；第8条 面向社会，符合条件人员均可报名；第9条 应聘条件；第10条 不得设置歧视性条件要求；第11条 公开招聘8步程序（制定计划、发布信息、受理申请与资格审查、考试考核、体检、确定拟聘人员、公示招聘结果、签订聘用合同办理聘用手续）；第14条 招聘信息应载明岗位、人员数量及待遇、条件、办法、时间地点、报名方法；第21条 对通过考试人员考核思想政治表现、道德品质、业务能力、工作实绩并复查资格条件；第23条 拟聘人员应在适当范围公示，公示期一般为7至15日；第26条 按规定实行试用期制度，试用期包括在聘用合同期限内，不合格取消聘用；第27条 回避制度；第30条 伪造涂改证件、作弊等严肃处理；第31条 违规应聘取消资格，违规聘用的受聘人员一经查实解除聘用合同予以清退；第34条 省级政府人事行政部门可制定本地区公开招聘办法。只转述。</span><a class="source-url" href="https://www.mohrss.gov.cn/wap/zc/fgwj/202112/t20211228_431591.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">事业单位人事管理条例（国务院令第652号）</span><span class="source-meta">国务院 · 2014-04-25</span><span class="source-meta">第八条新聘用应当面向社会公开招聘（政策性安置、上级任命、涉密岗位除外）；第九条公开招聘七步程序；第十二条聘用合同期限一般不低于3年；第十三条初次就业且合同3年以上的试用期12个月；第十四条连续工作满10年且距退休不足10年可要求订立至退休合同；第十五条至第十八条解除聘用合同情形。</span><a class="source-url" href="http://www.npc.gov.cn/c2/c183/c12754/201905/t20190521_224479.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">对十三届全国人大一次会议第5643号建议的答复（关于改进中小学（幼儿园）教师编制管理）</span><span class="source-meta">教育部 · 2018-12-29</span><span class="source-meta">2018-12-29。2014年11月中央编办、教育部、财政部印发《关于统一城乡中小学教职工编制标准的通知》（中央编办发〔2014〕72号），将县镇、农村中小学编制标准统一到城市标准，高中教职工与学生比1:12.5、初中1:13.5、小学1:19；对学生规模较小的村小、教学点按教职工与学生比和教职工与班级比相结合核定；县级教育部门在核定编制总额内按班额、生源等统筹分配各校教职工编制并报同级机构编制、财政部门备案；中发〔2018〕4号要求盘活事业编制存量、优化编制结构，省级统筹、市域调剂、以县为主、动态调配；公办幼儿园教师编制按管理层级由各级机构编制部门按程序核定（引用国发〔2010〕41号）。只转述。</span><a class="source-url" href="https://www.moe.gov.cn/jyb_xxgk/xxgk_jyta/jyta_jiaoshisi/201812/t20181229_365407.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">教育部 财政部 人力资源和社会保障部关于推进县（区）域内义务教育学校校长教师交流轮岗的意见（教师〔2014〕4号）</span><span class="source-meta">教育部、财政部、人力资源和社会保障部 · 2014-08-15</span><span class="source-meta">2014-08-15。交流轮岗人员范围为义务教育阶段公办学校在编在岗教师；在同一所学校连续任教达到地方规定年限的专任教师均应交流轮岗；城镇学校、优质学校每学年教师交流轮岗比例不低于符合交流条件教师总数的10%，其中骨干教师不低于交流总数的20%；校长、副校长在同一所学校连续任满两届后原则上应交流。第五部分 全面推进县管校聘管理改革：加强县（区）域内义务教育教师统筹管理，使教师由学校人变为系统人；县级教育行政部门会同有关部门制定岗位结构比例标准、公开招聘和聘用管理办法、培养培训计划、业绩考核和工资待遇方案，规范人事档案管理和退休管理服务；学校依法与教师签订聘用合同，负责教师使用和日常管理；交流轮岗经历纳入人事档案。只转述。</span><a class="source-url" href="https://www.moe.gov.cn/srcsite/A10/s7151/201408/t20140815_174493.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">中共中央 国务院关于全面深化新时代教师队伍建设改革的意见（中发〔2018〕4号）</span><span class="source-meta">中共中央、国务院 · 2018-01-20</span><span class="source-meta">2018-01-20印发，新华社2018-01-31受权发布。第14条 创新和规范中小学教师编制配备：在现有编制总量内统筹考虑、合理核定教职工编制，盘活事业编制存量，优化编制结构，向教师队伍倾斜；落实城乡统一的中小学教职工编制标准；创新编制管理，加大教职工编制统筹配置和跨区域调整力度，省级统筹、市域调剂、以县为主，动态调配；严禁挤占、挪用、截留编制和有编不补；实行教师编制配备和购买工勤服务相结合；有条件的地方出台公办幼儿园人员配备规范。第15条 实行义务教育教师县管校聘，实行教师聘期制、校长任期制；逐步扩大农村教师特岗计划实施规模，适时提高特岗教师工资性补助标准。第16条 新入职教师必须取得教师资格，逐步提高学历标准。第17条 将到乡村学校、薄弱学校任教1年以上作为申报高级教师职称和特级教师必要条件；实行定期注册制度，建立完善教师退出机制。第20条 确立公办中小学教师作为国家公职人员特殊的法律地位。第21条 确保中小学教师平均工资收入水平不低于或高于当地公务员平均工资收入水平。只转述。</span><a class="source-url" href="https://www.gov.cn/zhengce/2018-01/31/content_5262659.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-6"><span class="source-number">6</span><span class="source-title">人力资源社会保障部办公厅 教育部办公厅关于做好2026年中小学幼儿园教师公开招聘工作的通知</span><span class="source-meta">人力资源社会保障部办公厅、教育部办公厅 · 2026-04-22</span><span class="source-meta">2026-04-22发布。各地要将教师招聘与中小学教职工编制动态调整和幼儿园编制保障统筹研究；科学测算未来3至5年教师需求，形成年度招聘工作方案；鼓励省级或市级统一组织，确保7月底前全部完成招聘；招聘年龄一般为38周岁（含）以下，博士、退役军人、符合艰苦边远地区基层事业单位公开招聘倾斜政策的急需紧缺人才可放宽至40周岁或再作适当放宽；把入职前准入查询作为必要环节，须无刑事犯罪记录和其他不得聘用的违法记录，办理聘用手续前取得教师资格证书；县（市、区）招聘方案严格按照《事业单位公开招聘人员暂行规定》报地市人社部门履行备案程序；不得将毕业院校、国（境）外学习经历、学习方式作为限制性要求；恶意抢挖优秀师资的学校取消国家和省级评优评先、改革试点资格；做好特岗计划、公费师范生、优师计划组织实施，为符合条件的公费师范生落实任教学校和岗位。只转述。</span><a class="source-url" href="https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202604/t20260422_1434524.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-7"><span class="source-number">7</span><span class="source-title">教育部关于推开教职员工准入查询工作的通知（教师函〔2023〕1号）</span><span class="source-meta">教育部 · 2023-04-14</span><span class="source-meta">2023-04-14 印发。中小学校拟聘用教职员工在入职前查询《关于建立教职员工准入查询性侵违法犯罪信息制度的意见》《关于落实从业禁止制度的意见》规定的性侵违法犯罪信息，以及教师法、教师资格条例规定的已纳入教师资格限制库的丧失、撤销教师资格信息；高校拟聘教师同样查询；查询主体为基础教育的主管教育行政部门和高校；结果使用：有性侵等情形的不得录用，有丧失教师资格信息或处于撤销资格期限内的不得聘为从事教育教学工作的教师，书面告知理由和申请复查权利；异议应在收到告知15日内书面提出；未履行查询义务等情形依法依规处理。只转述。</span><a class="source-url" href="https://www.moe.gov.cn/srcsite/A10/s7151/202304/t20230419_1056231.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-8"><span class="source-number">8</span><span class="source-title">中华人民共和国教师法（2009年修正）</span><span class="source-meta">全国人民代表大会常务委员会 · 2009-08-27</span><span class="source-meta">1993-10-31 通过，2009-08-27 修正，1994-01-01 施行。第十条国家实行教师资格制度，具备法定学历或者经国家教师资格考试合格、有教育教学能力、经认定合格的，可以取得教师资格。第十一条学历要求：幼儿园幼师毕业以上、小学中师毕业以上、初中大专毕业以上、高中与中职本科毕业以上、高校研究生或本科毕业、成人教育按层次。第十三条中小学教师资格由县级以上地方教育行政部门认定，高校教师资格由国务院或省级教育行政部门或其委托的学校认定；取得资格首次任教应有试用期。第十四条受剥夺政治权利或故意犯罪受有期徒刑以上刑事处罚的，不能取得教师资格，已经取得者丧失资格。第三十七条体罚学生经教育不改、品行不良侮辱学生影响恶劣的，可给予行政处分或解聘。只转述。</span><a class="source-url" href="https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/tnull_1314.html" rel="noopener noreferrer">官方原文</a></li></ol></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,018个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

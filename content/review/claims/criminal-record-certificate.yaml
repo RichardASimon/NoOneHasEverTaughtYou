@@ -1,0 +1,72 @@
+guide: criminal-record-certificate
+claims:
+  - id: c1
+    priority: P0
+    claim: 除人民法院生效裁判文书确认有罪外，其他情况均应当视为无罪；涉嫌犯罪但法院尚未作出生效判决、检察院不起诉、办案单位撤销案件或撤回起诉、终止侦查的，属于无犯罪记录人员。
+    sources: [src-criminal-record-2021]
+    locator: 第二条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 个人可以查询本人犯罪记录，也可以委托具有完全民事行为能力的他人代为查询；单位可以查询本单位在职人员或拟招录人员的犯罪记录，但应当符合法律、行政法规关于从业禁止的规定。
+    sources: [src-criminal-record-2021]
+    locator: 第四条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 中国公民申请查询由户籍地或者居住地公安派出所受理；在居住地申请的应当提交本人有效身份证明、居住证和查询申请表；个人一年内申请查询 3 次以上的，应当提交证明用于合理用途的有关材料。
+    sources: [src-criminal-record-2021]
+    locator: 第五条、第六条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 能够当场办理的应当当场办理；无法当场办理的出具《受理回执》并在 3 个工作日内办结，情况复杂经县级以上公安机关负责人批准可调查核实，核实时间不计入办理期限。
+    sources: [src-criminal-record-2021]
+    locator: 第八条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c5
+    priority: P1
+    claim: 个人查询未发现犯罪记录的出具《无犯罪记录证明》，发现有犯罪记录的出具《不予出具无犯罪记录证明通知书》；单位查询结果以《查询告知函》告知。
+    sources: [src-criminal-record-2021]
+    locator: 第九条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c6
+    priority: P1
+    claim: 犯罪时不满 18 周岁、被判处五年有期徒刑以下刑罚的，个人查询时应当出具《无犯罪记录证明》，单位查询时应出具《查询告知函》并载明查询对象无犯罪记录。
+    sources: [src-criminal-record-2021]
+    locator: 第十条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: 当事人对查询结果不服可向原受理单位提出书面异议申请复查，复查结果应在受理后 15 个工作日内书面答复，复杂情形经批准可延长但最多不超过 30 个工作日。
+    sources: [src-criminal-record-2021]
+    locator: 第十一条、第十二条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review

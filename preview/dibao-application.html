@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="低保按共同生活的家庭算，看人均收入和财产，不是看有没有工作。本文跨求职、生病到退休，写清单人保、公示、动态核查、渐退期和骗保的后果。">
+<title>低保不是看收入一条线：家庭怎么算、谁能单人保、什么时候停 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>低保不是看收入一条线：家庭怎么算、谁能单人保、什么时候停</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">情形分支</a>
+<a href="#section-7">去哪里求助</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">金钱与消费</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">低保不是看收入一条线：家庭怎么算、谁能单人保、什么时候停</h1>
+      <p class="lead">低保按共同生活的家庭算，看人均收入和财产，不是看有没有工作。本文跨求职、生病到退休，写清单人保、公示、动态核查、渐退期和骗保的后果。</p>
+      <div class="byline"><span>编辑组</span><span>约9分钟</span><span>CN-mainland示例</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h1 id="section-1">低保不是看收入一条线：家庭怎么算、谁能单人保、什么时候停</h1>
+<h2 id="section-2">先做这一步</h2>
+<ul>
+<li>先算共同生活的家庭成员有几个人，再把每个人的收入、财产摊开算人均。低保看的是这个数，不是户口本上有几个人。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>问清当地低保标准。标准由省级或设区市级政府公布，并随物价调整，网上能查到。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>把残疾证、重病诊断、医疗费用单据、工资流水、社保缴费记录、房产和车辆信息收在一起。残疾重病的刚性支出、必要就业成本可以扣减。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>到户籍所在地乡镇（街道）交书面申请。人不在户籍地的，看第五条和当地细则，别自己放弃。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>家里有到底谁该单独保的人（低保边缘家庭的重度残疾人、重病患者），申请时单独说明。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-3">你会遇到什么</h2>
+<p><strong>低保看三样：人均收入、财产、共同生活的人怎么算。</strong> 国家对共同生活的家庭成员人均收入低于当地低保标准，且财产状况符合当地规定的家庭，给予最低生活保障。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 低保标准按当地居民生活必需费用确定，适时调整。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>家庭收入有四类，也有不计入的。</strong> 家庭收入包括工资性收入、经营净收入、财产净收入、转移净收入。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 优待抚恤金、计划生育奖励扶助金、奖学金、见义勇为等奖励性补助，政府发放的各类社会救助款物，不计入家庭收入。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> “十四五”期间中央确定的城乡居民基本养老保险基础养老金也不计入。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 因残疾、重病增加的刚性支出和必要就业成本，核算时可以适当扣减。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>财产也查，不只查存款。</strong> 家庭财产包括银行存款、证券、基金、商业保险、债权、互联网金融资产以及车辆，不动产包括房屋、林木等。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 维持家庭生产生活的必需财产，认定时可以豁免。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>能单独申请的只有几类人。</strong> 第一类是低保边缘家庭中持残疾人证的一、二级重度残疾人和三级智力、三级精神残疾人。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 第二类是低保边缘家庭中患当地认定重特大疾病的人员。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 第三类是脱离家庭在宗教场所居住三年以上的困难宗教教职人员。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 低保边缘家庭一般指人均收入低于当地低保标准 1.5 倍、财产状况符合规定的家庭。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>调查不是只听你说。</strong> 受理后 3 个工作日内启动家庭经济状况调查。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 可以入户、邻里访问、信函索证、信息核对，入户调查每组不少于 2 人。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 民政部门可以核对户籍、纳税、社保、不动产、市场主体、公积金、车船、银行存款、商业保险、证券等信息。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>公示和时限有硬杠杠。</strong> 初审意见在村（社区）公示 7 天。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 县级民政部门收到材料后 10 个工作日内提出审核确认意见。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 从受理起 30 个工作日内完成，特殊情况可延至 45 个工作日。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>钱从确认的次月起发。</strong> 确认同意的，从作出决定之日下月起发低保金，按月发放。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 低保金按家庭人均收入与低保标准的差额算，也可以分档。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 不符合条件的，3 个工作日内书面告知并说明理由。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>吃上之后还会被核查。</strong> 人口、收入、财产变化要及时告知乡镇（街道）。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 短期内变化不大的每年核查一次，收入不固定、有劳动能力的每半年核查一次。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 减发、停发要符合法定事由和程序，并告知理由。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>有劳动能力的还要求职。</strong> 就业后收入超过低保标准的，可以给一定时间的渐退期。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 有劳动能力但未就业，无正当理由连续 3 次拒绝接受介绍的工作，减发或停发本人低保金。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<h2 id="section-4">适用边界</h2>
+<ul>
+<li>低保是差额补助，不是普惠发钱，也不替代医保、医疗救助、教育救助、住房救助。兜底的是基本生活。</li>
+<li>低保标准、财产认定标准和低保边缘家庭细则由地方定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 同省不同市、同市不同县都可能不一样。</li>
+<li>本文讲低保的申请、核算、动态管理。特困人员供养（五保户）和临时救助另有专篇。</li>
+<li>申请地和户籍挂钩。共同生活家庭成员户籍不在同一省的，由其中一个户籍与经常居住地一致或任一成员向其户籍所在地申请，具体看当地规定。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>有少数地方允许持居住证在居住地申请，以当地公告为准。</li>
+<li>低保金不计入个税，但领取期间就业、参保、子女上学等变化要如实告知。</li>
+</ul>
+<h2 id="section-5">具体怎么做</h2>
+<ol>
+<li><strong>确定申请人和家庭范围。</strong> 由共同生活的家庭成员中确定一名申请人，向户籍所在地乡镇（街道）提出书面申请。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 有不识字、行动不便的，可以委托村（居）委会或他人代办。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>如实填表和承诺。</strong> 提交申请材料、承诺信息真实完整，并授权核对家庭经济状况。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>材料不齐别慌。</strong> 乡镇（街道）会一次性告知要补的全部材料；能通过政务平台查到的材料，不用你重复交。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>配合调查。</strong> 调查人员上门、找邻居了解、发函求证或调用信息核对，都要配合；无正当理由拒不配合，可能终止审核确认程序。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>看公示。</strong> 初审后在村（社区）公示 7 天，看看公示内容对不对，有异议重新调查或民主评议。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>等确认。</strong> 县级民政部门 10 个工作日内提出意见，整体 30 个工作日内办完，特殊情形 45 个工作日。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 不符合条件的会书面告知理由。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>核对金额。</strong> 看按差额算还是分档，确认起算月份和发放方式。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>到位后报变化。</strong> 搬家、结婚、生育、就业、参保、收入变化、财产变化，主动告诉乡镇（街道）。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>不服走复议或诉讼。</strong> 对民政部门的具体行政行为不服，可以依法申请行政复议或提起行政诉讼。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ol>
+<h2 id="section-6">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的情况</th>
+<th>找谁</th>
+<th>结果</th>
+</tr></thead><tbody>
+<tr>
+<td>家里有人上班但工资低</td>
+<td>户籍地乡镇（街道）</td>
+<td>按家庭人均收入算，扣除必要就业成本后比低保标准<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>家里有重度残疾人</td>
+<td>乡镇（街道）</td>
+<td>低保边缘家庭中一、二级重度残疾人、三级智力精神残疾人可单独申请<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>家里有人得了重病</td>
+<td>乡镇（街道）</td>
+<td>低保边缘家庭中患重特大疾病人员可单独申请；医疗刚性支出可扣减<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>在外地住院花了大钱</td>
+<td>乡镇（街道）</td>
+<td>提交费用单据，核算时按规定扣减刚性支出<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>申请了两个月没消息</td>
+<td>县级民政部门</td>
+<td>受理起 30 个工作日内应完成，特殊情况 45 个工作日<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>被通知停发低保金</td>
+<td>乡镇（街道）或县级民政</td>
+<td>要求说明理由；可申请行政复议或提起诉讼<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>找到工作了</td>
+<td>乡镇（街道）</td>
+<td>收入超标可给渐退期，主动报收入变化<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>拒不接受介绍的工作</td>
+<td>乡镇（街道）</td>
+<td>无正当理由连续 3 次，减发或停发本人低保金<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+</tbody></table></div>
+<h2 id="section-7">去哪里求助</h2>
+<ul>
+<li><strong>户籍地乡镇（街道）民生窗口</strong>：受理申请、初审、政策咨询。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>县级民政局</strong>：审核确认、补贴标准、被停发后的申诉。</li>
+<li><strong>村（居）民委员会</strong>：协助申请、公示、发现困难家庭主动告知。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>12345 政务服务热线</strong>：问当地低保标准、申请地点和材料清单。</li>
+<li><strong>法律途径</strong>：行政复议或行政诉讼；低保被停发、被认定不符合条件时可走。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>12348 公共法律服务热线</strong>：申请材料、隐瞒财产后果方面的咨询。</li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>申请书、家庭经济状况授权核对书、承诺书、家庭成员身份证明。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>工资流水、务工证明、社保缴费记录、经营收入凭据。</li>
+<li>残疾证、重病诊断、医疗费用票据、照护支出凭证。</li>
+<li>房产证、车辆登记、存款和理财信息等财产材料。</li>
+<li>入户调查表、公示照片、民主评议记录。</li>
+<li>审核确认通知书、低保证、每月到账记录。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>停发、减发通知及理由说明，复议或诉讼的受理材料。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-9">常见错版与谣言</h2>
+<ul>
+<li><strong>“家里有人上班，低保肯定申请不了。”</strong> 低保看共同生活家庭成员的人均收入和财产，不看有没有工作；就业成本、重病重残的刚性支出可以扣减。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>“低保是按人头发，每个人拿的钱都一样。”</strong> 按家庭人均收入与低保标准的差额算，也可以分档，从确认的次月起按月发。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>“跟子女分户了，子女的收入就不算了。”</strong> 共同生活的家庭成员含配偶、未成年子女、已成年不能独立生活的子女等；赡养费算转移性收入。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>“只要家里穷就能办，不用查存款和车。”</strong> 收入财产都查，民政部门可以核对社保、不动产、车船、存款、商业保险、证券等。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>“低保是终身制，吃上了就不会退。”</strong> 定期核查一年或半年一次，变化要告知，减发停发要告知理由。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>“政府介绍的工作我不去，低保照拿。”</strong> 无正当理由连续 3 次拒绝相适应的工作，减发或停发本人低保金。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>“隐瞒点收入多领几个月，查到了退了就行。”</strong> 骗取社会救助的，停止救助、责令退回，可处非法获取款额或物资价值 1 到 3 倍罚款。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>“重病重残的人必须跟全家一起算，不能单独申请。”</strong> 低保边缘家庭中持证一、二级重度残疾人和三级智力、三级精神残疾人，重特大疾病人员等可单独申请。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>“申请低保要村里点头，材料托关系递上去就行。”</strong> 向户籍地乡镇（街道）书面申请，可委托代办，材料不齐一次告知，限时办结。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">社会救助暂行办法（国务院令第649号，2019年修订）</span><span class="source-meta">国务院 · 2014-02-21</span><span class="source-meta">2014-02-21 国务院令第649号公布，2014-05-01 施行，2019-03-02 修订。第九条 最低生活保障条件（共同生活家庭成员人均收入低于当地低保标准且财产状况符合规定）；第十条 低保标准由省级或设区市级政府确定公布并适时调整；第十一条 申请程序（向户籍地乡镇、街道书面申请，入户调查、邻里访问、信函索证、群众评议、信息核查，公示，县级民政审批）；第十二条 按差额按月发放；第十三条 家庭状况变化及时告知、定期核查、增发减发停发并书面说明理由；第十四条 特困人员供养范围（无劳动能力、无生活来源且无法定赡养抚养扶养义务人或其无履行义务能力的老年人、残疾人、未满 16 周岁未成年人）；第十五条 供养内容（基本生活条件、照料、疾病治疗、丧葬事宜）；第十六条 申请与审批；第十八条 终止供养并公示；第十九条 集中供养或分散供养，本人可自行选择；第四十五条 有劳动能力未就业成员无正当理由连续 3 次拒绝介绍工作，减发或停发本人低保金；第四十七条 临时救助情形（火灾、交通事故等意外、突发重大疾病导致基本生活暂时严重困难，或必需支出突然增加超出承受能力的低保家庭，其他特殊困难家庭）；第四十八条 申请、审核、公示、审批，金额较小可委托乡镇审批，紧急情况可简化；第六十五条 不服可申请行政复议或提起行政诉讼；第六十八条 骗取社会救助资金物资服务的，停止救助、责令退回，可处非法获取款额或物资价值 1 倍以上 3 倍以下罚款，构成违反治安管理行为的依法给予治安管理处罚。第三十三条至第三十六条 教育救助：义务教育阶段就学的最低生活保障家庭成员、特困供养人员给予教育救助，高中阶段（含中等职业教育）、普通高等教育阶段就学的以及不能入学接受义务教育的残疾儿童根据实际情况给予适当教育救助，方式包括减免费用、发放助学金、给予生活补助、安排勤工助学，标准由省级政府定，向就读学校申请。第三十七条至第四十一条 住房救助：对符合规定标准的住房困难的最低生活保障家庭、分散供养的特困人员给予住房救助，通过配租公共租赁住房、发放住房租赁补贴、农村危房改造等方式实施，住房困难标准和救助标准由县级以上地方政府确定公布；城镇家庭申请由乡镇（街道）或直接向县级住房保障部门提出，经县级民政部门审核家庭收入、财产状况和住房保障部门审核住房状况并公示后，由住房保障部门优先给予保障；农村家庭按县级以上政府有关规定执行。只转述。</span><a class="source-url" href="https://www.gov.cn/gongbao/content/2019/content_5468952.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">民政部关于印发《最低生活保障审核确认办法》的通知（民发〔2021〕57号）</span><span class="source-meta">民政部 · 2021-06-11</span><span class="source-meta">民发〔2021〕57号，2021-06-11 印发，2021-07-01 施行。第四条 以家庭为单位、向户籍所在地乡镇（街道）书面申请，可网上申请；第五条 跨省户籍由申请受理地负责；第六条 可委托村（居）委会或他人代办，发现可能符合条件的主动告知；第七条 共同生活家庭成员范围与不计入人员（连续三年以上脱离家庭独立生活的宗教教职人员、服刑强戒宣告失踪人员等）；第八条 可单独申请人员：低保边缘家庭中持证一、二级重度残疾人和三级智力、三级精神残疾人，患当地认定的重特大疾病人员，在宗教场所居住三年以上困难宗教教职人员等；低保边缘家庭一般指人均收入低于当地低保标准 1.5 倍且财产合规；第十条 材料不齐一次性告知；第十三条 家庭收入四类及不计入项目（优待抚恤金、计划生育奖励扶助金、奖学金、见义勇为等奖励性补助、政府发放的社会救助款物、“十四五”期间中央确定的城乡居民基本养老保险基础养老金等），残疾重病刚性支出和必要就业成本可适当扣减；第十四条 家庭财产含存款、证券、基金、商业保险、债权、互联网金融资产、车辆、房屋等；第十五条 受理后 3 个工作日内启动调查；第十六条 入户调查每组不少于 2 人；第十七条 信息核对可查户籍、纳税、社保、不动产、市场主体、公积金、车船、银行存款、商业保险、证券、互联网金融资产等；第十九条 公示 7 天；第二十条 县级民政 10 个工作日内提出审核确认意见；第二十一条 确认同意从下月起发放，不予确认的 3 个工作日内书面告知理由；第二十二条 自受理起 30 个工作日完成，特殊情况延至 45 个工作日；第二十三条 差额或分档计算；第二十五条 社会化发放按月支付；第二十八条 未经程序不得直接纳入；第三十条 变化及时告知；第三十一条 定期核查：一般每年一次，收入不固定、有劳动能力家庭每半年一次；第三十三条 就业后收入超标可给一定时间渐退期；第三十四条 无正当理由连续 3 次拒绝介绍工作，减发或停发本人低保金；第三十八条 不服可申请行政复议或提起行政诉讼。只转述。</span><a class="source-url" href="https://www.gov.cn/gongbao/content/2021/content_5637953.htm" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">本文为原创转述，低保标准、财产认定和低保边缘家庭细则以当地民政部门答复为准。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,669个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">情形分支</a>
+<a href="#section-7">去哪里求助</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

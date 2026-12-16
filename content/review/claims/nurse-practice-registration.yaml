@@ -1,0 +1,82 @@
+guide: nurse-practice-registration
+claims:
+  - id: c1
+    priority: P0
+    claim: 护士执业应当经执业注册取得护士执业证书；申请注册应具备完全民事行为能力，在中等职业学校、高等学校完成国务院教育主管部门和卫生主管部门规定的普通全日制3年以上护理、助产专业课程学习（含教学、综合医院8个月以上护理临床实习）并取得相应学历证书，通过护士执业资格考试，符合健康标准。
+    sources: [src-nurse-regulation-2008, src-nurse-registration-2008]
+    locator: 护士条例第二条、第七条；护士执业注册管理办法第六条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 护士执业注册申请应当自通过护士执业资格考试之日起3年内提出；逾期提出申请的，还应当在符合规定条件的医疗卫生机构接受3个月临床护理培训并考核合格。
+    sources: [src-nurse-regulation-2008, src-nurse-registration-2008]
+    locator: 护士条例第七条；护士执业注册管理办法第十一条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 卫生健康主管部门应当自收到护士执业注册申请之日起20个工作日内作出决定，准予注册的发给护士执业证书；护士执业注册有效期为5年，有效期届满需要继续执业的，应当在届满前30日申请延续注册，延续有效期也是5年。
+    sources: [src-nurse-regulation-2008]
+    locator: 第八条、第十条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 护士在其执业注册有效期内变更执业地点的，应当向拟执业地卫生健康主管部门报告，收到报告的主管部门应当在7个工作日内办理变更手续；跨省变更的，还应当向原注册部门通报。
+    sources: [src-nurse-regulation-2008, src-nurse-registration-2008]
+    locator: 护士条例第九条；护士执业注册管理办法第十八、十九条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 医疗卫生机构不得允许未取得护士执业证书的人员、未依照规定办理执业地点变更手续的护士、护士执业注册有效期届满未延续执业注册的护士在本机构从事护理活动；违反的责令限期改正、给予警告，逾期不改正的核减诊疗科目或暂停6个月以上1年以下执业活动。
+    sources: [src-nurse-regulation-2008]
+    locator: 第二十一条、第二十八条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P1
+    claim: 护士在执业活动中发现患者病情危急未立即通知医师、发现医嘱违规未提出或报告、泄露患者隐私、突发事件不服从安排参加医疗救护的，责令改正、给予警告；情节严重的暂停6个月以上1年以下执业活动直至吊销护士执业证书；被吊销执业证书的，自吊销之日起2年内不得申请执业注册。
+    sources: [src-nurse-regulation-2008]
+    locator: 第三十一条、第三十二条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: 护士执业注册的健康标准为：无精神病史；无色盲、色弱、双耳听力障碍；无影响履行护理职责的疾病、残疾或者功能障碍。
+    sources: [src-nurse-registration-2008]
+    locator: 第七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 护士申请执业注册应提交注册申请审核表、身份证明、学历证书及临床实习证明、医疗卫生机构拟聘用相关材料；有效期届满未延续注册或受吊销证书处罚满2年拟执业的，应重新申请注册，中断护理执业超过3年的还应提交3个月临床护理培训考核合格证明。
+    sources: [src-nurse-registration-2008, src-gjzwfw-nurse-registration]
+    locator: 第九条、第十七条；国家政务服务平台护士执业注册事项指南
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="应届生落户有一条快通道，但期限从毕业证书落款日算起，不是从入职日算。本文面向成年读者，说清两年怎么算、集体户是什么、跨省通办能省哪一步，以及顺序做反会多跑多久。">
+<title>应届生落户：两年这个期限，从毕业证上的日期开始算 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>应届生落户：两年这个期限，从毕业证上的日期开始算</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">落户地址怎么排</a>
+<a href="#section-6">集体户是什么</a>
+<a href="#section-7">具体怎么做</a>
+<a href="#section-8">跨省通办能省哪一步</a>
+<a href="#section-9">情形分支</a>
+<a href="#section-10">去哪里求助</a>
+<a href="#section-11">常见错版与谣言</a>
+<a href="#section-12">不要做什么</a>
+<a href="#section-13">证据与记录</a>
+<a href="#section-14">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">大学</span><span class="chip">法律与权利</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">应届生落户：两年这个期限，从毕业证上的日期开始算</h1>
+      <p class="lead">应届生落户有一条快通道，但期限从毕业证书落款日算起，不是从入职日算。本文面向成年读者，说清两年怎么算、集体户是什么、跨省通办能省哪一步，以及顺序做反会多跑多久。</p>
+      <div class="byline"><span>编辑组</span><span>约7分钟</span><span>安徽、天津、广州示例</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h1 id="section-1">应届生落户：两年这个期限，从毕业证上的日期开始算</h1>
+<h2 id="section-2">先做这一步</h2>
+<p>把毕业证书翻出来，看落款的那个日期。往后推两年，把这个日期写进日历，标题写"落户截止"。</p>
+<p>这个日期，比报到日、入职日、租房合同签订日都重要。因为各地给应届生的那条落户通道，期限是从毕业证书落款日或签发日起算的。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<p>天津写得最直白：自毕业证书签发之日起，按自然日计算，不超过两年。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 广州也写明，择业期从毕业（学位）证书落款日期起算。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<p>不是从你入职那天算，也不是从你想起这件事那天算。</p>
+<h2 id="section-3">你会遇到什么</h2>
+<p>这件事最麻烦的地方，是它没有提示音。</p>
+<p>毕业时学校发一张户口迁移证，很多人在离校那一周忙着搬东西、签三方、找房子，那张纸被塞进档案袋，然后就忘了。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>等到某天要办居住证、要买房、要孩子上学，才发现户口还挂在学校的集体户上，或者已经迁回了老家。这时候离毕业已经过去三年。</p>
+<p>另一头是信息本身不集中。落户条件写在每个城市自己的文件里：年龄上限、学历要求、择业期几年、能不能落人才集体户，四个数字各城市都不一样。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<p>广州的口径是：博士研究生学历或博士学位五十周岁以下，硕士研究生学历或硕士学位四十五周岁以下，全日制本科并有学士学位四十周岁以下。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<p>天津的口径是学历加择业期：普通高校全日制大专及以上学历的外省市户籍应届毕业生，毕业不超过两年。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>安徽一个县的指南更细：毕业时间在两年以内，在拟迁入地无合法稳定住所、选择落户集体户的，可以办。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>三个地方，三种写法。你按 A 市听来的经验去 B 市办，很可能是白跑。</p>
+<h2 id="section-4">适用边界</h2>
+<p>本文讲三件事：户口迁移的法定程序、跨省通办的适用范围、应届生落户的地方规则举例。</p>
+<p>不涉及留学生落户、投靠落户、积分落户的算分细则，也不涉及北京、上海的特定政策。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>各城市的年龄、学历、择业期长度、集体户类型都在变，本文举例只说明"怎么查、查什么"，具体数字必须以拟迁入地公安机关当年公布的指南为准。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<h2 id="section-5">落户地址怎么排</h2>
+<p>广州的指南给了一个清晰的顺序，其他地方逻辑类似：<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<ol>
+<li>本人或直系亲属有产权住房的，落在房子地址。</li>
+<li>没有自有产权住房，但政府或用人单位有产权住房供其居住的，落在该地址。</li>
+<li>以上都没有，可以落在用人单位集体户或人力资源市场集体户。</li>
+<li>都不选的，落在就业协议或社保缴纳单位的注册地所属公共集体户。</li>
+</ol>
+<p>顺序不能跳。想落人才集体户，先得有"无房"这个前提。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<h2 id="section-6">集体户是什么</h2>
+<p>集体户不是"没有户口"，是把户口登记在一个单位或一个公共地址上。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>它和家庭户的差别在地址：家庭户落在具体房号，集体户落在一个机构地址。日常办身份证、开户籍证明、办护照都不受影响，但涉及子女入学、购房资格时，地址本身会影响认定，要按当地规则看。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<p>落人才市场集体户的，安徽那个县的指南要求提供人才市场同意落户介绍信。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 这封信要提前去开，不是到了派出所才办。</p>
+<p>单位没有集体户的，天津的做法是可以落在单位注册地所在区的人才集体户，由单位申报。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 注意"由单位申报"这四个字：这件事需要单位配合，个人跑不了。</p>
+<h2 id="section-7">具体怎么做</h2>
+<ol>
+<li><strong>先确认迁入地政策。</strong> 打拟迁入地派出所户籍窗口电话，或查当地公安公众号，问清四件事：年龄上限、学历要求、择业期怎么算、能落哪种户。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+</ol>
+<ol>
+<li><strong>再准备材料。</strong> 常见的是身份证、毕业证、户口迁移证或户口簿。落人才集体户的，加一份同意落户介绍信；落单位集体户的，要单位出同意落户声明和营业执照复印件。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+</ol>
+<ol>
+<li><strong>办迁出。</strong> 户口迁出本辖区，由本人或户主在迁出前向户口登记机关申报迁出登记，领取迁移证件，注销户口。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ol>
+<ol>
+<li><strong>办迁入。</strong> 到达迁入地后，城市在三日内、农村在十日内，持迁移证件申报迁入登记、缴销迁移证件。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ol>
+<ol>
+<li><strong>能用跨省通办就用。</strong> 大中专学生毕业户口迁移已纳入全国跨省通办，向迁入地公安机关提出申请，由迁入地和迁出地协同办理，申请人在迁入地一站式办完。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ol>
+<ol>
+<li><strong>落完户再办居住证的事。</strong> 户口迁入后不属于流动人口，居住证那条线就不用走了；暂时不迁的，按居住证规则办。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ol>
+<h2 id="section-8">跨省通办能省哪一步</h2>
+<p>过去跨省迁户口要两头跑：先到迁入地开准予迁入证明，再回迁出地办迁移证，最后回迁入地落户。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>现在大中专学生毕业户口迁移属于五项跨省通办业务之一。申请人按迁入地政策提交材料，向迁入地公安机关提出申请，迁入地和迁出地协同办理，申请人在迁入地一站式办完。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>五项分别是：工作调动户口迁移、大中专院校录取学生户口迁移、大中专学生毕业户口迁移、夫妻投靠户口迁移、父母投靠子女户口迁移。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>要注意的是，跨省通办解决的是"跑腿"，不解决"资格"。你能不能落，仍然按迁入地的条件审。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<h2 id="section-9">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的情况</th>
+<th>建议路径</th>
+<th>依据</th>
+</tr></thead><tbody>
+<tr>
+<td>毕业当年，已签约就业</td>
+<td>优先走应届生落户，落单位集体户或注册地公共集体户</td>
+<td><sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></td>
+</tr>
+<tr>
+<td>毕业两年内，暂未就业</td>
+<td>看迁入地是否允许"先落户后就业"，同时问人才集体户要不要介绍信</td>
+<td><sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>已超过两年</td>
+<td>应届生通道关闭，转看积分落户、社保年限或居住证转户</td>
+<td><sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>单位没有集体户</td>
+<td>可落单位注册地所在区人才集体户，由单位申报</td>
+<td><sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+</tr>
+<tr>
+<td>想落自有房产</td>
+<td>直接落房产地址，需不动产权证书；直系亲属产权还要亲属关系材料</td>
+<td><sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></td>
+</tr>
+</tbody></table></div>
+<h2 id="section-10">去哪里求助</h2>
+<ul>
+<li><strong>迁入地政策</strong>：拟迁入地派出所户籍窗口，或当地公安的户政咨询电话。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>人才集体户</strong>：当地人才服务中心或人力资源市场，问同意落户介绍信怎么开。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>单位集体户</strong>：单位人事部门，问是否设立集体户、能否接收。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>跨省通办进度</strong>：迁入地受理窗口，或当地政务服务平台的户政事项。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-11">常见错版与谣言</h2>
+<ul>
+<li><strong>"两年期限从入职那天算。"</strong> 从毕业证书落款日期起算。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 差这几天，窗口就可能已经关了，而且不少城市还要求先有就业或社保记录，实际可用时间更短。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>"落集体户等于没户口，是黑户。"</strong> 集体户是正式的户口登记形式，登记在单位、人才服务机构或公共地址上，与家庭户只差落户地址。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 它照样能办身份证、结婚登记和子女相关事项。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-12">不要做什么</h2>
+<ul>
+<li>不要把户口迁移证一直放在自己手里。证件有有效期，过期要回原籍重新开。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>不要以为落了集体户就等于有房。集体户是地址登记，不是产权。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>不要等到要用的时候才办。迁出、迁入、制证都有时限，卡在报名或入学节点上很难救。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>不要拿 A 市的择业期算法套 B 市。广州博士是五年，本科硕士是两年；天津统一按两年。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>不要跳过迁出直接去迁入地。除跨省通办和规定的简化情形外，两头手续都要走。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-13">证据与记录</h2>
+<ul>
+<li>毕业证书和学位证书，记下落款日期，这是择业期的起算点。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>户口迁移证原件，核对迁往地址、有效期、印章。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>人才市场同意落户介绍信，或单位同意落户声明。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>无房证明，落人才集体户通常要用。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>准予迁入证明、登记户口通知书、受理回执，全部拍照留存。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+</ul>
+<h2 id="section-14">常见问题</h2>
+<p><strong>毕业时没迁户口，现在还能迁吗？</strong> 能，但走的是就业地或原籍的迁移规则，不再享受应届生通道的宽松条件，要看迁入地当年政策。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p><strong>集体户能一直挂着吗？</strong> 各地规定不同。多数地方要求在本市有住房后迁出，具体问户籍窗口。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<p><strong>跨省通办还要回老家吗？</strong> 大中专学生毕业户口迁移属于跨省通办范围，向迁入地申请即可，不必两头跑。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>两年怎么算，按报到日吗？</strong> 不按报到日。按毕业证书落款日或签发日，天津明确按自然日计算。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p><strong>落户要收费吗？</strong> 安徽那个县的指南写明免费办理。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 其他地方以窗口公示为准。</p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中华人民共和国户口登记条例</span><span class="source-meta">全国人民代表大会常务委员会 · 1958-01-09</span><span class="source-meta">第十条公民迁出本户口管辖区，由本人或户主在迁出前申报迁出登记、领取迁移证件、注销户口；第十三条公民迁移从到达迁入地起，城市3日以内、农村10日以内，由本人或户主持迁移证件申报迁入登记、缴销迁移证件；无迁移证件的复员转业退伍军人、回国华侨留学生、被释放人员凭相应证件申报。</span><a class="source-url" href="https://app.mps.gov.cn/gdnps/n2257048/n7387898/n7415293/n7415336/c9175143/part/9175247.pdf" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">户口迁移政策全面放开放宽，高频户籍业务实现全国“跨省通办”</span><span class="source-meta">公安部 · 2024-01-01</span><span class="source-meta">2023年户口迁移政策全面放开放宽，城区常住人口300万以下城市落户限制基本取消，300万以上城市落户条件有序放宽；全国范围已实现户口迁移、开具户籍类证明、首次申领居民身份证、申领临时居民身份证“跨省通办”；跨省通办户口迁移包括工作调动、大中专院校录取学生、大中专学生毕业、夫妻投靠、父母投靠子女5项，申请人在迁入地一站式办理；青岛租房即可落户、大连取消积分落户等地方举措。</span><a class="source-url" href="https://www.mps.gov.cn:8080/n2255079/n4876594/n4974590/n4974593/c9412976/content.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">人才户口迁入（大中专院校毕业生落集体户）办理流程</span><span class="source-meta">泾县人民政府 · 2024-06-01</span><span class="source-meta">地方办事指南示例：申请人为大中专院校毕业生、毕业时间在2年以内，在拟迁入地无合法稳定住所、选择落户集体户；材料为居民户口簿或户口迁移证、毕业证书、人才市场同意落户介绍信（落人才市场集体户的提供）；派出所窗口当场办结、免费。仅作地方示例。</span><a class="source-url" href="https://www.ahjx.gov.cn/OpennessContent/show/2799819.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">普通高校全日制学历应届毕业生来津落户</span><span class="source-meta">天津市公安局 · 2023-07-14</span><span class="source-meta">地方办事指南示例：普通高校全日制大专及以上学历的外省市户籍应届毕业生，自毕业证书签发之日起按自然日计算不超过两年，可凭户口迁移申请书、身份证、户口迁移证或户口簿、学历认证报告及毕业证（研究生另交学位证）申请；材料齐全5个工作日内开具准予迁入证明或登记户口通知书；单位无集体户的可落单位注册地所在区人才集体户，由单位申报。</span><a class="source-url" href="https://ga.tj.gov.cn/bmfw/bszn/renkou/202307/t20230714_6353677.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">接收普通高校应届毕业生入户办理须知</span><span class="source-meta">广州市公安局 · 2025-06-01</span><span class="source-meta">地方办事指南示例：博士研究生学历或博士学位50周岁以下、硕士研究生学历或硕士学位45周岁以下、全日制本科并有学士学位40周岁以下，在本市用人单位接收可迁入；择业期从毕业（学位）证书落款日期起算，硕士本科2年、博士5年；入户地址按自有产权住宅、政府或单位产权住宅、单位集体户或人力资源市场集体户、单位注册地公共集体户顺序登记。</span><a class="source-url" href="https://gaj.gz.gov.cn/gkmlpt/content/11/11017/post_11017342.html" rel="noopener noreferrer">官方原文</a></li></ol></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,472个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">落户地址怎么排</a>
+<a href="#section-6">集体户是什么</a>
+<a href="#section-7">具体怎么做</a>
+<a href="#section-8">跨省通办能省哪一步</a>
+<a href="#section-9">情形分支</a>
+<a href="#section-10">去哪里求助</a>
+<a href="#section-11">常见错版与谣言</a>
+<a href="#section-12">不要做什么</a>
+<a href="#section-13">证据与记录</a>
+<a href="#section-14">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

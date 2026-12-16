@@ -1,0 +1,102 @@
+guide: electrician-certificates
+claims:
+  - id: c1
+    priority: P0
+    claim: 特种作业操作证有效期为6年，在全国范围内有效，实体证书和电子证书具有同等效力；有效期届满需继续从事特种作业的，应在届满前6个月内完成安全技术理论培训和理论考试，并在届满前60日内申请换证；未换证的届满时失效，失效未超过1年按换证办理、超过1年按首次取证办理，失效期间不得从事特种作业。
+    sources: [src-mem-special-work-regulation-2026]
+    locator: 第二十三条、第二十七条、第二十九条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 特种作业人员必须经专门的安全技术培训并考核合格，取得特种作业操作证后方可上岗作业；单位使用未取得操作证人员上岗，或未严格核查证书真实性、有效性，安排使用伪造、变造或他人操作证人员作业的，责令限期改正处10万元以下罚款，逾期未改责令停产停业整顿并处10万元以上20万元以下罚款，直接责任人处2万元以上5万元以下罚款。
+    sources: [src-mem-special-work-regulation-2026, src-work-safety-law-2021]
+    locator: 应急管理部令第19号第四条、第四十条；安全生产法第三十条、第九十七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 特种作业人员以欺骗、贿赂、作弊等不正当手段取得操作证的，撤销证书并自撤销之日起3年内不得再次申请，另处5000元以上2万元以下罚款；特种作业人员不得出租、出借操作证，不得非法使用他人操作证；任何单位和个人不得伪造、变造、买卖操作证。
+    sources: [src-mem-special-work-regulation-2026]
+    locator: 第三十四条、第三十七条、第四十五条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P1
+    claim: 已取得中等职业学校及以上学历、申请与所学专业相应特种作业操作证的，经考核发证机关同意可免予安全技术培训；持有合法有效的职业技能等级证书、申请与职业技能相应特种作业操作证的，可以免予安全技术培训。
+    sources: [src-mem-special-work-regulation-2026]
+    locator: 第九条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 依法取得住房城乡建设部门、市场监管部门等颁发的建筑施工特种作业操作证、特种设备作业人员证的人员，申请应急管理部门颁发的相应特种作业操作证的具体办法，另行制定。
+    sources: [src-mem-special-work-regulation-2026]
+    locator: 第二十五条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 2026年6月1日起施行的《特种作业目录》分应急管理类、建筑施工类两部分，共21个作业类别、81个操作项目；取得有效高压电工作业证书的人员可以从事低压电工作业；取得有效电工作业、焊接与热切割作业证书的人员，在从事本职工作时可以不再考取高处作业证书；建筑电工属建筑施工类，指在房屋市政工程施工中从事低压配电系统的安装、检查、维修、拆除作业。
+    sources: [src-special-work-catalog-2026]
+    locator: 目录结构与互通互认规定；建筑施工类第12项建筑电工
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 建筑施工特种作业操作资格证书在全国范围内有效，有效期为3年，实行电子证照；届满需延续的应在届满30个工作日前申请延期复核，经复核通过延续3年；首次取得证书人员正式上岗前用人单位应安排不少于6个月实习操作，实习期内不得独立作业；违法违章实行记分管理，累积记分达到12分的不予延期。
+    sources: [src-mohurd-construction-special-work-2025]
+    locator: 第十三条、第十四条、第十七条、第二十二条、第三十四条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 用人单位使用未取得资格证书人员从事建筑施工特种作业的，责令限期改正处10万元以下罚款，逾期未改责令停业整顿并处10万元以上20万元以下罚款，直接责任人处2万元以上5万元以下罚款；以欺骗、贿赂、考核作弊取得证书的撤销并3年内不得再申请；涂改、倒卖、出租、出借或以其他形式非法转让证书的警告并处1万元以上3万元以下罚款。
+    sources: [src-mohurd-construction-special-work-2025]
+    locator: 第三十五条、第三十七条、第三十八条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 水平评价类技能人员职业资格全部退出国家职业资格目录，推行社会化职业技能等级认定，由公开遴选的社会培训评价组织和用人单位开展，政府不再颁发职业技能等级证书；准入类继续实行职业资格目录管理。
+    sources: [src-mohrss-skill-level-exit-2020]
+    locator: 政策解读正文
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c10
+    priority: P1
+    claim: 厦门某光学公司使用伪造低压电工操作证案：2025年11月检查发现潘某所持低压电工操作证系伪造，公司被警告并罚款1.2万元，潘某被警告并罚款1200元，伪造证件线索移送公安机关；山东滨州邹平某药业无证从事加氢作业，公司被罚款4.5万元。
+    sources: [src-mem-training-cases-2026]
+    locator: 案例1、案例2
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

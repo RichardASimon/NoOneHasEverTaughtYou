@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="个税 APP 能查 2019 年起的收入纳税明细，被任职、被收入可在线申诉；对外提交的是带验证的《纳税记录》，手机截图只能自查。背调、贷款、落户都用得上，跨阶段一次说清。">
+<title>个税 APP 与纳税记录：收入明细、申诉和背调截图 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>个税 APP 与纳税记录：收入明细、申诉和背调截图</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">金钱与消费</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">个税 APP 与纳税记录：收入明细、申诉和背调截图</h1>
+      <p class="lead">个税 APP 能查 2019 年起的收入纳税明细，被任职、被收入可在线申诉；对外提交的是带验证的《纳税记录》，手机截图只能自查。背调、贷款、落户都用得上，跨阶段一次说清。</p>
+      <div class="byline"><span>编辑组</span><span>约7分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>先分清三种东西：APP 里的<strong>收入纳税明细</strong>是本人自查；<strong>纳税记录</strong>是对外出具的凭证；<strong>异议申诉</strong>是发现不对时改记录。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>查记录前先实名登录，只查自己的。收入纳税明细从 2019 年起的全国申报数据都能看到。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li>发现陌生单位先别急着申诉，有三种情况可能属正常，先和扣缴单位核实。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>要给银行、签证或入职背调交材料，先问对方要明细还是《纳税记录》。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>APP 上的收入就是我到手工资——收入纳税明细里的收入是申报的收入额，旁边还有已申报税额。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>按个人所得税法，综合所得是收入额减除费用六万元以及专项扣除、专项附加扣除和其他扣除后的余额再计税，到手还要再扣你个人缴的社保和公积金。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第六条）</p>
+<p>查不到就是没交——APP 里可查的是 2020 年 1 月 1 日起开放的 2019 年及以后全国申报记录；2018 年及以前的缴退税情况，仍由税务机关开《税收完税证明》。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（第一条）<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第一条）</p>
+<p>陌生公司挂着没关系——任职受雇信息、收入纳税明细、办税权限与实际不符的，可以就不实信息发起异议申诉，分被任职、被财务（办税权限）、被收入三类。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>离职后被原单位挂着就是冒用——离职时间与申诉时间间隔不超过两个月、单位改了名称、单位是代发工资并申报的劳务派遣方，这三种可能属正常，建议先与扣缴单位核实。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>申诉类型随便选——申诉要按真实情况选“从未在职”或“曾经在职”，选曾经在职还要填离职日期；乱选会被视为申诉不实。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>截图就能当证明——2019 年 1 月 1 日起，税款所属期为 2019 年及以后的个税缴退税证明，不再开《税收完税证明》文书式，改为开《纳税记录》。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第一条）纳税记录由税务机关提供验证服务，APP 明细是本人查询页面，两者用途不同。</p>
+<p>纳税记录只能去大厅开——电子税务局、手机 APP、办税服务厅都能申请开具；还可以委托他人，带委托人和受托人有效身份证件原件、书面授权到大厅代开。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第三、四条）</p>
+<h2 id="section-3">适用边界</h2>
+<p>本文讲个人所得税 APP 与自然人电子税务局里的收入纳税明细、任职受雇信息、异议申诉，以及对外使用的《纳税记录》。年度汇算怎么算、专项附加扣除怎么填，在个税汇算那一页。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十一条）</p>
+<p>本文不替任何机构定“能不能凭纳税记录放贷、办签证、录用”。用不用、认哪种，由接收方按自己的规则决定；你能做的是把可验证的凭证备齐、把申诉记录留好。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第六、七条）</p>
+<h2 id="section-4">具体怎么做</h2>
+<p>第一步，查任职受雇。登录个人所得税 APP，在个人信息里看任职受雇信息，核对单位名称、任职日期、离职日期是否与事实一致。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>第二步，查收入纳税明细。选年度和所得类型。综合所得四项包括工资薪金、劳务报酬、稿酬、特许权使用费，工资薪金里还含全年一次性奖金、解除劳动合同一次性补偿金等。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>第三步，逐月看明细。点开记录能看到所得项目、申报日期和税款所属期、收入、已申报税额、扣缴义务人和主管税务机关。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>第四步，确认要不要申诉。先排除三种正常情形；确实不实的，按「我的—任职受雇」或「收入纳税明细」进入申诉，选真实类型并写好补充说明。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>第五步，跟进度。曾经在职的申诉先推给扣缴单位，单位反馈不属实就转给主管税务机关；从未在职的直接推给主管税务机关。在异议申诉模块看进度，未办结可以撤销。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>第六步，开正式凭证。需要对外证明时，开《纳税记录》：在 APP 或电子税务局选起止年月，生成后保存；也可到办税服务厅开。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第三条）</p>
+<p>第七步，核对与验证。拿到记录先看姓名、证件号、税款所属期和金额；有异议可向记录列明的税务机关申请核实，接收方也可通过税务机关提供的验证服务核验。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第五、六条）</p>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>情形</th>
+<th>怎么处理</th>
+</tr></thead><tbody>
+<tr>
+<td>发现没去过的公司给我申报了收入</td>
+<td>先在收入纳税明细里核实是否同时有收入记录，再对任职和收入一并申诉</td>
+</tr>
+<tr>
+<td>刚离职不满两个月，原单位还显示</td>
+<td>属可能正常情形，先联系原单位确认是否办完离职和申报变更</td>
+</tr>
+<tr>
+<td>单位改名了，任职单位看着陌生</td>
+<td>先查是否同一统一社会信用代码，属正常更名可不用申诉</td>
+</tr>
+<tr>
+<td>是劳务派遣方在申报</td>
+<td>劳务派遣代发工资并申报属可能正常情形，和用工单位核对</td>
+</tr>
+<tr>
+<td>目前在职但收入金额不对</td>
+<td>不能提交申诉，找扣缴单位核实并更正申报</td>
+</tr>
+<tr>
+<td>离职后被原单位继续申报收入</td>
+<td>选曾经在职，填准离职日期，说明离职后未从该单位取得收入</td>
+</tr>
+<tr>
+<td>申诉不成功</td>
+<td>信息保留，可发起异议申诉复核；仍不服可走行政复议或诉讼</td>
+</tr>
+<tr>
+<td>要开 2018 年及以前的证明</td>
+<td>到办税服务厅开《税收完税证明》文书式</td>
+</tr>
+<tr>
+<td>2019 年及以后对外证明</td>
+<td>开《纳税记录》，可电子税务局、APP 或大厅办理</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">常见错版与谣言</h2>
+<ul>
+<li>"个税 APP 里的收入就是到手工资。" 那只是申报收入，还要减除各项扣除和个人缴纳的社保公积金才到手里。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup><sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li>"APP 里没有记录就是单位没交税。" 2019 年及以后可查，2018 年及以前要开完税证明；确实没申报才会查不到。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>"被陌生公司挂名不用管。" 被任职、被收入、被财务都能申诉。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>"离职后被原单位挂着就是被冒用。" 离职两个月内、单位更名、劳务派遣代发代报都可能是正常情形。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>"申诉类型随便选。" 必须按真实情况选，选错被视为申诉不实。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>"截图就能当收入证明。" 对外用的是《纳税记录》，带验证服务。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>"纳税记录就是完税证明，哪年都能开完税证明。" 2019年及以后所属期只开《纳税记录》，2018年及以前才开完税证明。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>"纳税记录只能本人去大厅开。" 电子税务局、APP、大厅都能开，还能委托代开。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-7">不要做什么</h2>
+<ul>
+<li>不要把个税 APP 的账号、密码、短信验证码交给中介或“代办收入证明”的人。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>不要为贷款、签证或落户伪造、PS 收入纳税明细或纳税记录。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第六、七条）</li>
+<li>不要为了“注销”陌生任职而随意选申诉类型，先核实再提交。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>不要放着不实收入不管。被收入会影响年度汇算的总收入和应纳税额，也会影响以纳税记录为准的审核。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第二条）</li>
+<li>不要以为单位申报后税务机关会主动告诉你所有异常。要自己每年查一遍任职受雇和收入明细。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十条）</li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>保存收入纳税明细的年度汇总和逐月截图，带扣缴单位名称和申报日期。</li>
+<li>保存申诉提交记录、申诉编号、受理状态和反馈结果截图。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>保存《纳税记录》电子版或纸质件，以及记录上的验证信息。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>保存与单位沟通更正申报的邮件、聊天记录和更正后的明细。</li>
+<li>保存银行、签证、入职要求材料的通知原文。</li>
+</ul>
+<h2 id="section-9">去哪里求助</h2>
+<ul>
+<li>个人所得税 APP 与自然人电子税务局（etax.chinatax.gov.cn）在线办理和查看进度。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>办税服务厅：开具 2018 年及以前完税证明、实名认证、代开纳税记录。</li>
+<li>12366 纳税缴费服务热线：政策、操作和申诉进度咨询。</li>
+<li>主管税务机关：对记录有异议申请核实。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第五条）</li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<p>问：收入纳税明细从哪一年开始能查？<br>答：APP 可查全国范围内 2019 年起的申报记录，2020 年 1 月 1 日起开放查询。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>问：明细里的“已申报税额”是我要补的税吗？<br>答：是扣缴义务人已申报的税额，不是待补金额；年度汇算要不要补退，以汇算结果为准。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>问：申诉成功后记录会怎样？<br>答：任职申诉成功后该单位不再显示在任职受雇信息中；收入申诉成功后该笔收入不计入年度汇算总收入。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>问：申诉被驳回还能怎么办？<br>答：可发起异议申诉复核，仍不服可依法申请行政复议或提起行政诉讼。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中华人民共和国个人所得税法（2018年第七次修正）</span><span class="source-meta">全国人民代表大会常务委员会 · 2018-08-31</span><span class="source-meta">2018-08-31 第七次修正，2019-01-01 施行。第二条 九项所得，第一至第四项（工资薪金、劳务报酬、稿酬、特许权使用费）为综合所得，居民个人按纳税年度合并计算。第六条 居民个人综合所得以每一纳税年度收入额减除费用六万元以及专项扣除、专项附加扣除和依法确定的其他扣除后的余额为应纳税所得额。第九条 以所得人为纳税人、支付所得的单位或个人为扣缴义务人，有中国公民身份号码的以身份号码为纳税人识别号。第十条 扣缴义务人应办理全员全额扣缴申报，并向纳税人提供其个人所得和已扣缴税款等信息。第十一条 居民个人综合所得按年计算，有扣缴义务人的由扣缴义务人按月或按次预扣预缴，需汇算清缴的在次年三月一日至六月三十日内办理。只转述。</span><a class="source-url" href="https://www.chinatax.gov.cn/n810219/n810744/n3752930/n3752974/c3970366/content.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">国家税务总局关于将个人所得税《税收完税证明》（文书式）调整为《纳税记录》有关事项的公告（2018年第55号）</span><span class="source-meta">国家税务总局 · 2018-12-05</span><span class="source-meta">自 2019-01-01 起，税款所属期 2019-01-01（含）以后的个税缴（退）税情况证明，不再开《税收完税证明》（文书式），改为开《纳税记录》；2018-12-31（含）以前仍开完税证明。纳税人在 2019-01-01 以后取得应税所得并经扣缴义务人全员全额扣缴申报，或自行申报的，不论是否实际缴纳税款均可申请开具。可通过电子税务局、手机 APP、办税服务厅申请；可委托他人（身份证件原件加书面授权）代开。记录有异议可向记录列明的税务机关申请核实；税务机关提供验证服务，支持电子税务局、手机 APP 验证；2019-01-01 施行。只转述。</span><a class="source-url" href="https://www.chinatax.gov.cn/chinatax/n810341/n810765/n3359382/201812/c4183165/content.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">个人所得税异议申诉（纳税人版、扣缴义务人版）</span><span class="source-meta">国家税务总局上海市税务局 · 2025-04-15</span><span class="source-meta">2025-04-15 发布，来源金山区税务局。发现任职受雇信息、收入纳税明细、办税权限与实际不符可申诉，分被任职、被财务（办税权限）、被收入三类。三种情形可能属正常无需申诉：离职时间与申诉时间间隔不超过2个月、单位变更名称、单位是代发工资并申报的劳务派遣方。申诉类型须真实选「从未在职」或「曾经在职」，曾经在职须填离职日期，补充说明至少5个字符；乱选被视为申诉不实。流程：「曾经在职」推送扣缴单位，单位反馈属实即成功，反馈不属实转主管税务机关调查；「从未在职」直接推送主管税务机关。申诉成功后任职信息不再显示该单位、收入记录不计入年度汇算总收入、不实办税权限解除；不成功均保留，可申请异议申诉复核。只转述。</span><a class="source-url" href="https://shanghai.chinatax.gov.cn/jstax/ztzl/yshj/sycz/202512/t478543.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">新年新功能——个税APP可以查询2019年度个人收入纳税明细啦！</span><span class="source-meta">国家税务总局广西壮族自治区税务局 · 2020-01-09</span><span class="source-meta">2019-11-01 个人所得税 WEB 端开放申报记录查询；2020-01-01 起个人所得税 APP 开放收入纳税明细查询，可查全国范围申报所属期 2019 年起的已申报收入。可查所得类型为综合所得四项：工资薪金所得（含正常工资薪金、全年一次性奖金收入、内退一次性补偿金、解除劳动合同一次性补偿金、个人股权激励收入、年金领取、提前退休一次性补贴等）、劳务报酬所得（含一般劳务报酬、保险营销员佣金、证券经纪人佣金等）、稿酬所得、特许权使用费所得。可按年度、所得类型勾选；明细展示所得项目、申报日期及税款所属期、收入及应补（退）税额、扣缴义务人、主管税务机关；可不实申报信息提异议申诉。只转述。</span><a class="source-url" href="https://guangxi.chinatax.gov.cn/xwdt/swxw/202001/t20200109_288704.html" rel="noopener noreferrer">官方原文</a></li></ol></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,342个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

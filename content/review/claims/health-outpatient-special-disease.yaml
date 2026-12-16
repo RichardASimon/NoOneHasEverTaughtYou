@@ -1,0 +1,72 @@
+guide: health-outpatient-special-disease
+claims:
+  - id: c1
+    priority: P0
+    claim: 自2024年12月1日起，全国统一上线跨省直接结算的门诊慢特病共十种，为高血压、糖尿病、恶性肿瘤门诊放化疗、尿毒症透析、器官移植术后抗排异治疗、慢性阻塞性肺疾病、类风湿关节炎、冠心病、病毒性肝炎、强直性脊柱炎。
+    sources: [src-outpatient-special-disease-2024]
+    locator: 政策解读第二部分、国家医保局2024-12-01上线公告
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 跨省直接结算只是结算方式变化，不改变参保地原有的门诊慢特病保障病种范围。参保地有相应病种待遇的方可享受，没有的按规定按普通门诊费用跨省直接结算办理。
+    sources: [src-outpatient-special-disease-2024]
+    locator: 政策解读第三部分第一项
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 参保人须先按参保地规定申请医保门诊慢特病待遇认定，认定后才能享受跨省直接结算服务。
+    sources: [src-outpatient-special-disease-2024]
+    locator: 国家医保局2024-12-01上线公告第二项
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c4
+    priority: P1
+    claim: 可在国家医保服务平台 APP 的异地备案专区，通过异地就医更多查询栏目查看本人的门慢特资格和参保地的门慢特告知书，并通过异地联网定点医药机构查询确认医院开通的病种。
+    sources: [src-outpatient-special-disease-2024]
+    locator: 国家医保局2024-12-01上线公告第二项至第四项
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 在已开通门诊慢特病跨省直接结算的定点医疗机构就医时，参保人应在挂号、就诊、结算环节主动告知跨省就医身份和享受的病种待遇。
+    sources: [src-outpatient-special-disease-2024]
+    locator: 国家医保局2024-12-01上线公告第五项
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c6
+    priority: P1
+    claim: 参保地要求参保人在本人选定的门诊慢特病定点医疗机构就医，或对就医机构有等级要求的，参保人应按参保地规定执行。
+    sources: [src-outpatient-special-disease-2024]
+    locator: 国家医保局2024-12-01上线公告第四项特别提示
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: 职工医保普通门诊统筹覆盖全体参保人员，政策范围内支付比例从百分之五十起步，并可适当向退休人员倾斜；门诊慢特病病种范围由统筹地区按基金承受能力逐步扩大。
+    sources: [src-outpatient-coinsurance-2021]
+    locator: 二（三）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review

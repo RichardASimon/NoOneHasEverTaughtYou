@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="五保户就是特困人员供养：无劳动能力、无生活来源、没法定义务人或义务人没能力。本文跨失能、患病到高龄，写清认定、集中还是分散供养、临时救助怎么申请。">
+<title>五保户和临时救助：谁算特困、谁来养、急难时怎么开口 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>五保户和临时救助：谁算特困、谁来养、急难时怎么开口</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">情形分支</a>
+<a href="#section-7">去哪里求助</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">中年</span><span class="chip">金钱与消费</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">五保户和临时救助：谁算特困、谁来养、急难时怎么开口</h1>
+      <p class="lead">五保户就是特困人员供养：无劳动能力、无生活来源、没法定义务人或义务人没能力。本文跨失能、患病到高龄，写清认定、集中还是分散供养、临时救助怎么申请。</p>
+      <div class="byline"><span>编辑组</span><span>约6分钟</span><span>CN-mainland示例</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h1 id="section-1">五保户和临时救助：谁算特困、谁来养、急难时怎么开口</h1>
+<h2 id="section-2">先做这一步</h2>
+<ul>
+<li>先按三把尺子量：有没有劳动能力、有没有生活来源、有没有人该养你。三条同时满足才进特困供养。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>有人要养你，不代表一定过不了。看的是这个人有没有履行义务的能力。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>把材料找齐：身份证、户口本、收入财产声明、赡养扶养抚养情况说明、承诺书，残疾的带上残疾人证。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>突然遭灾、得了大病、家里撑不住的，直接去乡镇（街道）问临时救助，别等日子过不去才开口。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-3">你会遇到什么</h2>
+<p><strong>五保户的正式名字是特困人员供养。</strong> 国家对无劳动能力、无生活来源且无法定赡养、抚养、扶养义务人，或者其法定义务人无履行义务能力的老年人、残疾人以及未满 16 周岁的未成年人，给予特困人员供养。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>无劳动能力看年龄和残疾等级。</strong> 60 周岁以上的老年人、未满 16 周岁的未成年人属于无劳动能力。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 残疾等级为一、二、三级的智力、精神残疾人，一、二级的肢体残疾人，一级的视力残疾人也算。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>无生活来源看收入低于低保线、财产合规。</strong> 收入低于当地低保标准，且财产符合当地特困人员财产状况规定，认定为无生活来源。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 中央确定的城乡居民基础养老金、基本医疗保险等社会保险、优待抚恤金、高龄津贴，不计入收入。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>义务人没能力，也算没有义务人。</strong> 法定义务人本身是特困人员、60 周岁以上的低保对象、70 周岁以上且收入低于当地上年人均可支配收入并财产合规的老年人等情形，认定为无履行义务能力。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>供养不只是给钱。</strong> 供养内容包括提供基本生活条件、对生活不能自理的给予照料、提供疾病治疗、办理丧葬事宜。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 可以在供养服务机构集中供养，也可以在家分散供养，本人可以自行选择。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>临时救助是救急的。</strong> 因火灾、交通事故等意外，家庭成员突发重大疾病，基本生活暂时出现严重困难的家庭，可以申请临时救助。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 生活必需支出突然增加、超出家庭承受能力的最低生活保障家庭，以及其他特殊困难家庭，也在范围内。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>临时救助分两种。</strong> 按困难情形分急难型和支出型。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 急难型是突发意外、大病，基本生活暂时严重困难、需要立即救助的家庭和个人。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 支出型是教育、医疗等必需支出突然增加，超出家庭承受能力，收入又不够低保的家庭。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p><strong>急难型可以先救助后补手续。</strong> 对急难型，可以简化家庭经济状况核对、民主评议和公示等环节，直接先行救助，事后再登记信息、补齐经办手续。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 支出型要按申请、受理、审核、审批的完整程序走。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<h2 id="section-4">适用边界</h2>
+<ul>
+<li>特困供养和低保不能同时吃。同时符合特困条件和孤儿、事实无人抚养儿童认定条件的未成年人，选了孤儿保障，就不再认定为特困。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>分散供养的特困人员，房子和承包地不因供养身份被收走；供养形式本人选。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>特困人员不再符合条件的，要终止供养并公示。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>临时救助标准、金额和审批层级由县级以上地方政府定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 同一件事不能反复申请同一笔救助。</li>
+<li>有劳动能力却不工作的，不按特困供养兜底；该走低保、就业救助和临时救助的，按对应渠道。</li>
+<li>本文讲特困供养和临时救助的一般规则，不写各地金额。</li>
+</ul>
+<h2 id="section-5">具体怎么做</h2>
+<ol>
+<li><strong>本人或代办人申请。</strong> 由本人向户籍所在地乡镇（街道）提出书面申请，本人申请有困难的，可以委托村（居）委会或他人代办。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>走完调查和公示。</strong> 审批程序适用低保的申请程序：受理、调查核实、公示，再报县级民政部门审批。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>等确认，从次月起享受。</strong> 县级民政部门确认后，从确认之日下月起给予救助供养待遇。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>选供养形式。</strong> 集中供养或分散供养，由本人选择。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>条件变了要报告。</strong> 不再符合供养条件的，村（居）委会或供养服务机构会告知乡镇（街道），审核后终止供养并公示。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>急难时申请临时救助。</strong> 向乡镇（街道）提出，经审核、公示后由县级民政部门审批；金额较小的可委托乡镇（街道）审批。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 情况紧急的可以简化手续。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>不服走复议或诉讼。</strong> 对社会救助管理部门的处理不服，可以申请行政复议或提起行政诉讼。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ol>
+<h2 id="section-6">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的情况</th>
+<th>找谁</th>
+<th>结果</th>
+</tr></thead><tbody>
+<tr>
+<td>60 岁以上、无收入、无子女</td>
+<td>户籍地乡镇（街道）</td>
+<td>可能符合特困供养，可集中也可分散<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>有子女但子女重残无收入</td>
+<td>乡镇（街道）</td>
+<td>认定子女无履行义务能力，不影响特困认定<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>未满 16 周岁无人抚养</td>
+<td>乡镇（街道）</td>
+<td>符合条件可纳入特困供养，或按孤儿、事实无人抚养儿童政策<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>已进特困供养</td>
+<td>村（居）委会、供养服务机构</td>
+<td>集中或分散供养，本人选<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>家里突发火灾、大病</td>
+<td>乡镇（街道）</td>
+<td>可申请临时救助，紧急情况简化手续<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>临时救助金额小</td>
+<td>乡镇（街道）</td>
+<td>县级民政部门可委托乡镇（街道）审批<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+</tbody></table></div>
+<h2 id="section-7">去哪里求助</h2>
+<ul>
+<li><strong>户籍地乡镇（街道）</strong>：特困供养和临时救助的申请受理。</li>
+<li><strong>县级民政部门</strong>：审核确认、供养标准、临时救助审批。</li>
+<li><strong>村（居）民委员会</strong>：申请代办、困难发现、公示。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>供养服务机构</strong>：集中供养的照料、护理与丧葬事宜。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>12345 政务服务热线</strong>：问当地特困供养标准和临救材料。</li>
+<li><strong>12348 公共法律服务热线</strong>：终止供养不服、追索照料费用的法律帮助。</li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>身份证、户口本、残疾证、低保证明或低收入认定材料。</li>
+<li>收入、财产声明和授权核对书，法定义务人身份及能力材料。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>火灾、事故、诊断证明、住院票据等急难证明。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>申请受理回执、公示材料、供养协议、集中或分散供养确认。</li>
+<li>待遇发放记录，终止供养的书面告知。</li>
+<li>临时救助审批材料、发放凭证。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-9">常见错版与谣言</h2>
+<ul>
+<li><strong>“五保户就是低保户，只是叫法老一点。”</strong> 特困供养要同时具备无劳动能力、无生活来源、无义务人或义务人无能力；低保只看人均收入和财产。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>“有儿有女就不能算特困，想都别想。”</strong> 义务人无履行义务能力的，照样可以认定。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>“不到 60 岁就不算无劳动能力。”</strong> 未满 16 周岁和几类重度残疾人不受 60 岁限制。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>“成了特困人员，就只能送敬老院集中住。”</strong> 集中还是分散，本人可以选。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>“临时救助是低保户专属，不是低保户不能申请。”</strong> 急难型和支出型都可以申请，急难型还可先行救助。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> <sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>“临时救助审批慢，急难要等一个月。”</strong> 紧急情况可简化手续，金额小的可委托乡镇（街道）审批。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>“高龄津贴和基础养老金也要算收入，会卡住特困认定。”</strong> 基础养老金、社会保险、优待抚恤金、高龄津贴不计入。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">社会救助暂行办法（国务院令第649号，2019年修订）</span><span class="source-meta">国务院 · 2014-02-21</span><span class="source-meta">2014-02-21 国务院令第649号公布，2014-05-01 施行，2019-03-02 修订。第九条 最低生活保障条件（共同生活家庭成员人均收入低于当地低保标准且财产状况符合规定）；第十条 低保标准由省级或设区市级政府确定公布并适时调整；第十一条 申请程序（向户籍地乡镇、街道书面申请，入户调查、邻里访问、信函索证、群众评议、信息核查，公示，县级民政审批）；第十二条 按差额按月发放；第十三条 家庭状况变化及时告知、定期核查、增发减发停发并书面说明理由；第十四条 特困人员供养范围（无劳动能力、无生活来源且无法定赡养抚养扶养义务人或其无履行义务能力的老年人、残疾人、未满 16 周岁未成年人）；第十五条 供养内容（基本生活条件、照料、疾病治疗、丧葬事宜）；第十六条 申请与审批；第十八条 终止供养并公示；第十九条 集中供养或分散供养，本人可自行选择；第四十五条 有劳动能力未就业成员无正当理由连续 3 次拒绝介绍工作，减发或停发本人低保金；第四十七条 临时救助情形（火灾、交通事故等意外、突发重大疾病导致基本生活暂时严重困难，或必需支出突然增加超出承受能力的低保家庭，其他特殊困难家庭）；第四十八条 申请、审核、公示、审批，金额较小可委托乡镇审批，紧急情况可简化；第六十五条 不服可申请行政复议或提起行政诉讼；第六十八条 骗取社会救助资金物资服务的，停止救助、责令退回，可处非法获取款额或物资价值 1 倍以上 3 倍以下罚款，构成违反治安管理行为的依法给予治安管理处罚。第三十三条至第三十六条 教育救助：义务教育阶段就学的最低生活保障家庭成员、特困供养人员给予教育救助，高中阶段（含中等职业教育）、普通高等教育阶段就学的以及不能入学接受义务教育的残疾儿童根据实际情况给予适当教育救助，方式包括减免费用、发放助学金、给予生活补助、安排勤工助学，标准由省级政府定，向就读学校申请。第三十七条至第四十一条 住房救助：对符合规定标准的住房困难的最低生活保障家庭、分散供养的特困人员给予住房救助，通过配租公共租赁住房、发放住房租赁补贴、农村危房改造等方式实施，住房困难标准和救助标准由县级以上地方政府确定公布；城镇家庭申请由乡镇（街道）或直接向县级住房保障部门提出，经县级民政部门审核家庭收入、财产状况和住房保障部门审核住房状况并公示后，由住房保障部门优先给予保障；农村家庭按县级以上政府有关规定执行。只转述。</span><a class="source-url" href="https://www.gov.cn/gongbao/content/2019/content_5468952.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">民政部关于印发《特困人员认定办法》的通知（民发〔2021〕43号）</span><span class="source-meta">民政部 · 2021-04-26</span><span class="source-meta">民发〔2021〕43号，2021-04-26 印发，2021-07-01 施行。第三条 县级民政部门负责审核确认，乡镇（街道）负责受理初审；第四条 同时具备无劳动能力、无生活来源、无法定赡养抚养扶养义务人或其法定义务人无履行义务能力的老年人、残疾人、未成年人纳入特困供养；第五条 无劳动能力：60 周岁以上老年人、未满 16 周岁未成年人、残疾等级为一二三级智力精神残疾人及一二级肢体残疾人、一级视力残疾人；第六条 无生活来源指收入低于当地低保标准且财产符合规定，中央确定的城乡居民基础养老金、基本医疗保险等社会保险和优待抚恤金、高龄津贴不计入；第八条 法定义务人无履行义务能力的情形（特困人员、60 周岁以上低保对象、70 周岁以上且收入低于当地上年人均可支配收入并财产合规的老年人、重度残疾人和三级智力精神残疾人且收入财产合规、无民事行为能力或被宣告失踪或在监狱服刑且财产合规等）；第九条 同时符合特困与孤儿、事实无人抚养儿童条件的未成年人，选择孤儿保障后不再认定为特困；终止供养情形与程序（第二十四至二十七条）。只转述。</span><a class="source-url" href="https://www.gov.cn/zhengce/zhengceku/2021-05/09/content_5605472.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">民政部 财政部关于进一步加强和改进临时救助工作的意见（民发〔2018〕23号）</span><span class="source-meta">民政部、财政部 · 2018-01-23</span><span class="source-meta">民发〔2018〕23号，2018-01-23。按困难情形把临时救助对象分为急难型与支出型：急难型主要包括因火灾、交通事故等意外事件、家庭成员突发重大疾病及遭遇其他特殊困难，导致基本生活暂时出现严重困难、需要立即采取救助措施的家庭和个人；支出型主要包括因教育、医疗等生活必需支出突然增加超出家庭承受能力，导致基本生活一定时期内出现严重困难的家庭，原则上家庭人均可支配收入低于当地上年度人均可支配收入且财产状况符合规定。急难型可简化家庭经济状况核对、民主评议和公示等环节，开展“先行救助”，事后登记补齐手续；支出型严格执行申请、受理、审核、审批程序；全面落实县级民政部门委托乡镇（街道）审批，合理设定并提高乡镇（街道）审批额度；标准可与低保标准挂钩，分类分档，重大生活困难一事一议；救助方式包括发放救助金、实物和转介服务，急难型可一次审批、分阶段救助；推动乡镇（街道）建立临时救助备用金制度。只转述。</span><a class="source-url" href="https://www.mca.gov.cn/gdnps/pc/content.jsp?id=1662004999980008086&amp;mtype=4" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">本文为原创转述，供养标准和临时救助标准以当地民政部门答复为准。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,021个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">情形分支</a>
+<a href="#section-7">去哪里求助</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

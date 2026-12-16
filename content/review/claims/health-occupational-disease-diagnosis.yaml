@@ -1,0 +1,122 @@
+guide: health-occupational-disease-diagnosis
+claims:
+  - id: c1
+    priority: P0
+    claim: 职业病诊断由取得《医疗机构执业许可证》的医疗卫生机构承担，承担诊断的机构不得拒绝劳动者进行职业病诊断的要求。
+    sources: [src-occupational-disease-law-2018]
+    locator: 第四章第四十三条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 劳动者可以在用人单位所在地、本人户籍所在地或者经常居住地的职业病诊断机构进行职业病诊断。
+    sources: [src-occupational-disease-diagnosis-2021]
+    locator: 第三章第十九条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 用人单位应当承担职业病诊断、鉴定的费用和疑似职业病病人在诊断、医学观察期间的费用。
+    sources: [src-occupational-disease-diagnosis-2021]
+    locator: 第一章第六条第三项
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 职业病诊断机构进行诊断时应当书面通知用人单位提供资料，用人单位应当在接到通知后十日内如实提供。
+    sources: [src-occupational-disease-diagnosis-2021]
+    locator: 第三章第二十三条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 经卫生健康主管部门督促，用人单位仍不提供工作场所职业病危害因素检测结果、职业健康监护档案等资料或者提供资料不全的，职业病诊断机构应当结合劳动者临床表现、辅助检查结果、职业史与职业病危害接触史，并参考劳动者自述或工友旁证资料、有关部门日常监督检查信息，作出职业病诊断结论。
+    sources: [src-occupational-disease-diagnosis-2021]
+    locator: 第三章第二十八条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 没有证据否定职业病危害因素与病人临床表现之间的必然联系的，应当诊断为职业病。
+    sources: [src-occupational-disease-law-2018]
+    locator: 第四章第四十六条第二款
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: 材料齐全的情况下，职业病诊断机构应当在收齐材料之日起三十日内作出诊断结论。
+    sources: [src-occupational-disease-diagnosis-2021]
+    locator: 第三章第二十条第一款
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 职业病诊断证明书一式五份，劳动者一份、用人单位所在地县级卫生健康主管部门一份、用人单位两份、诊断机构存档一份，并应当于出具之日起十五日内送达。
+    sources: [src-occupational-disease-diagnosis-2021]
+    locator: 第三章第三十条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c9
+    priority: P0
+    claim: 当事人对职业病诊断有异议的，可以在接到诊断证明书之日起三十日内向作出诊断的机构所在地设区的市级卫生健康主管部门申请鉴定；对市级鉴定结论不服的，可以在接到鉴定书之日起十五日内向省级卫生健康主管部门申请再鉴定，省级鉴定为最终鉴定。
+    sources: [src-occupational-disease-diagnosis-2021]
+    locator: 第四章第三十四条、第三十五条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c10
+    priority: P1
+    claim: 职业病鉴定办事机构应当在受理鉴定申请之日起四十日内组织鉴定、形成鉴定结论，并出具职业病诊断鉴定书。
+    sources: [src-occupational-disease-diagnosis-2021]
+    locator: 第四章第四十四条第三款
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c11
+    priority: P0
+    claim: 确认劳动者职业史、职业病危害接触史时，当事人对劳动关系、工种、工作岗位或者在岗时间有争议的，职业病诊断机构应当告知当事人依法向用人单位所在地的劳动人事争议仲裁委员会申请仲裁。
+    sources: [src-occupational-disease-diagnosis-2021]
+    locator: 第三章第二十七条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c12
+    priority: P1
+    claim: 劳动者对用人单位提供的工作场所职业病危害因素检测结果等资料有异议，或者因用人单位解散、破产而无单位提供资料的，职业病诊断机构应当提请卫生健康主管部门调查，该部门应当自接到申请之日起三十日内作出判定，判定前诊断机构应当中止诊断。
+    sources: [src-occupational-disease-diagnosis-2021]
+    locator: 第三章第二十五条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review

@@ -1,0 +1,92 @@
+guide: inheritance-and-property-transfer
+claims:
+  - id: c1
+    priority: P0
+    claim: 继承开始后，按照法定继承办理；有遗嘱的，按照遗嘱继承或者遗赠办理；有遗赠扶养协议的，按照协议办理。
+    sources: [src-civil-code-full]
+    locator: 第一千一百二十三条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 法定继承第一顺序为配偶、子女、父母，第二顺序为兄弟姐妹、祖父母、外祖父母；有第一顺序继承人的，第二顺序继承人不继承。子女包括婚生子女、非婚生子女、养子女和有扶养关系的继子女，父母包括生父母、养父母和有扶养关系的继父母。
+    sources: [src-civil-code-full]
+    locator: 第一千一百二十七条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 被继承人的子女先于被继承人死亡的，由被继承人子女的直系晚辈血亲代位继承；被继承人的兄弟姐妹先于被继承人死亡的，由兄弟姐妹的子女代位继承；丧偶儿媳对公婆、丧偶女婿对岳父母尽了主要赡养义务的，作为第一顺序继承人。
+    sources: [src-civil-code-full]
+    locator: 第一千一百二十八条、第一千一百二十九条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 同一顺序继承人继承遗产的份额一般应当均等；对生活有特殊困难又缺乏劳动能力的应当照顾，尽主要扶养义务或与被继承人共同生活的可以多分，有扶养能力和条件却不尽义务的应当不分或者少分；继承人协商同意也可以不均等。
+    sources: [src-civil-code-full]
+    locator: 第一千一百三十条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 夫妻共同所有的财产，除有约定外，遗产分割时应先将共同所有财产的一半分出为配偶所有，其余为被继承人的遗产；遗产分割时应保留胎儿的继承份额；遗嘱应当为缺乏劳动能力又没有生活来源的继承人保留必要的遗产份额。
+    sources: [src-civil-code-full]
+    locator: 第一千一百五十三条、第一千一百五十五条、第一千一百四十一条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 分割遗产应当清偿被继承人依法应当缴纳的税款和债务，但应为缺乏劳动能力又没有生活来源的继承人保留必要的遗产；继承人以所得遗产实际价值为限清偿，超过部分自愿偿还的不在此限，放弃继承的可以不负清偿责任。
+    sources: [src-civil-code-full]
+    locator: 第一千一百五十九条、第一千一百六十一条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 继承开始后，继承人放弃继承的，应当在遗产处理前以书面形式作出放弃继承的表示；没有表示的，视为接受继承。
+    sources: [src-civil-code-full]
+    locator: 第一千一百二十四条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c8
+    priority: P0
+    claim: 《不动产登记暂行条例实施细则》第十四条对因继承取得不动产申请登记并无强制公证规定，可提交死亡证明、遗嘱或全部法定继承人关于不动产分配的协议、亲属关系材料，也可提交经公证的材料或生效法律文书；司法部已废止《关于房产登记管理中加强公证的联合通知》，继承权公证由当事人自行选择。
+    sources: [src-mnr-inheritance-2018]
+    locator: 答复函正文第一、二段
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 非公证继承需提交全部继承人身份证明、被继承人死亡证明、亲属关系证明、放弃继承声明（在登记机构人员见证下签署）、不动产权属材料、全部遗嘱或遗赠扶养协议、夫妻财产约定等；因继承登记复杂，登记机构需全部法定继承人共同到场查验或询问。
+    sources: [src-mnr-inheritance-2018]
+    locator: 答复函正文第三段
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review

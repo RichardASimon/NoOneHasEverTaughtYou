@@ -1,0 +1,92 @@
+guide: property-fee-and-maintenance-fund
+claims:
+  - id: c1
+    priority: P0
+    claim: 建筑物及其附属设施的维修资金属于业主共有，经业主共同决定，可以用于电梯、屋顶、外墙、无障碍设施等共有部分的维修、更新和改造；筹集、使用情况应当定期公布；紧急情况下业主大会或者业主委员会可以依法申请使用。
+    sources: [src-civil-code-full]
+    locator: 第二百八十一条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 业主共同决定事项须由专有部分面积占比三分之二以上且人数占比三分之二以上的业主参与表决；筹集维修资金、改建重建、改变共有部分用途或利用共有部分经营，须经参与表决面积和人数各四分之三以上同意；使用维修资金等其他事项，须经参与表决面积和人数各过半数同意。
+    sources: [src-civil-code-full]
+    locator: 第二百七十八条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 商品住宅业主、非住宅业主按建筑面积交存首期住宅专项维修资金，每平方米数额为当地住宅建筑安装工程每平方米造价的 5% 至 8%，由市县住建部门合理确定、公布并适时调整。
+    sources: [src-maintenance-fund-2007]
+    locator: 第七条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 业主应在办理房屋入住手续前将首期住宅专项维修资金存入专户；未按规定交存的，开发建设单位或者公有住房售房单位不得将房屋交付购买人。
+    sources: [src-maintenance-fund-2007]
+    locator: 第十二条、第十三条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 业主大会成立前，商品住宅业主交存的维修资金由物业所在地市县住建部门代管，以物业管理区域为单位设账、按房屋户门号设分户账；分户账面余额不足首期交存额 30% 的，应当及时续交。
+    sources: [src-maintenance-fund-2007]
+    locator: 第十条、第十七条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 住宅专项维修资金划转业主大会管理前使用，需列支范围内专有部分占建筑物总面积三分之二以上且占总人数三分之二以上的业主讨论通过，经主管部门审核同意后由专户管理银行划转；危及房屋安全等紧急情况按应急列支程序办理。
+    sources: [src-maintenance-fund-2007]
+    locator: 第二十二条、第二十四条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: 四类费用不得从住宅专项维修资金中列支：应由建设单位或施工单位承担的共用部位共用设施设备维修更新改造费用；应由供水供电供气供热通讯有线电视等单位承担的管线设施设备维修养护费用；因人为损坏应由当事人承担的修复费用；物业服务合同约定应由物业服务企业承担的维修养护费用。
+    sources: [src-maintenance-fund-2007]
+    locator: 第二十五条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 业主应根据物业服务合同约定交纳物业服务费用；已竣工但尚未出售或者尚未交给物业买受人的物业，物业服务费用由建设单位交纳；业主与物业使用人约定由使用人交纳的，业主负连带交纳责任。
+    sources: [src-property-management-2007]
+    locator: 第四十一条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 房屋所有权转让时，业主应向受让人说明住宅专项维修资金交存和结余情况并出具有效证明，该房屋分户账中结余的维修资金随房屋所有权同时过户；管理单位应每年至少一次核对账目并向业主公布交存、使用、增值收益和结存情况。
+    sources: [src-maintenance-fund-2007]
+    locator: 第二十八条、第三十条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review

@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="每月交的物业费，和买房时那笔维修资金，是两笔完全不同的钱。前者给公司，后者进专户、属全体业主。本文跨 26 至 70 岁，说清怎么查账、动用要走几票、哪些费用不能从这里出。">
+<title>物业费与维修资金：钱在谁手里 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>物业费与维修资金：钱在谁手里</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">物业费：交给谁、谁该交</a>
+<a href="#section-6">维修资金：交多少、存哪里</a>
+<a href="#section-7">动用要走几票</a>
+<a href="#section-8">具体怎么做</a>
+<a href="#section-9">哪些钱不能从这里出</a>
+<a href="#section-10">去哪里求助</a>
+<a href="#section-11">常见错版与谣言</a>
+<a href="#section-12">不要做什么</a>
+<a href="#section-13">证据与记录</a>
+<a href="#section-14">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">成家立业</span><span class="chip">居住与出行</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">物业费与维修资金：钱在谁手里</h1>
+      <p class="lead">每月交的物业费，和买房时那笔维修资金，是两笔完全不同的钱。前者给公司，后者进专户、属全体业主。本文跨 26 至 70 岁，说清怎么查账、动用要走几票、哪些费用不能从这里出。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h1 id="section-1">物业费与维修资金：钱在谁手里</h1>
+<h2 id="section-2">先做这一步</h2>
+<ul>
+<li>分清两笔钱：物业费交给物业服务企业，是买服务；专项维修资金存在专户，属全体业主共有。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>找出你家那笔维修资金的分户账余额。房屋转让时，余额随所有权一并过户，卖房前必须说清。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>问业委会或物业要最近一次的账目公布。维修资金的筹集、使用情况应当定期公布。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-3">你会遇到什么</h2>
+<p>住进小区以后，你会持续交两笔钱，但很少有人把它们分开讲。</p>
+<p>物业费是按合同买服务，交了就花掉了。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 专项维修资金不是消费，它是业主共有的钱，专门用于保修期满后共用部位、共用设施设备的维修和更新改造，不得挪作他用。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>这笔钱的第一层信息差在交存环节。商品住宅业主按建筑面积交存，首期数额为当地住宅建筑安装工程每平方米造价的 5% 至 8%，具体标准由市县住建部门确定并公布。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 很多人交过，却不知道自己交了多少、存在哪家银行。</p>
+<p>第二层在账目。管理规定要求每年至少核对一次账目，并向业主公布交存、使用、增值收益和结存情况。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 公布是义务，但你不问，往往就看不到。</p>
+<p>第三层在动用。谁能决定用、要几票，规则在 2021 年之后变过一次。</p>
+<h2 id="section-4">适用边界</h2>
+<p>本文讲商品住宅与售后公有住房的专项维修资金，以及物业服务费的交付义务。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>不涉及老旧小区改造的财政补助、加装电梯的补贴政策，也不涉及物业服务合同的解除与选聘程序，那些按《物业管理条例》和当地细则办理。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>首期交存标准、专户管理银行、应急使用流程由各市县确定。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<h2 id="section-5">物业费：交给谁、谁该交</h2>
+<p>业主应当根据物业服务合同的约定交纳物业服务费用。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>已竣工但尚未出售，或者尚未交给物业买受人的物业，物业服务费用由建设单位交纳。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 这一条对收房延期的业主有用：房子没交到你手上，费用不该你出。</p>
+<p>业主与物业使用人约定由使用人交的，从其约定，业主负连带交纳责任。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 出租房常见这种安排，但连带两个字意味着物业仍可以找业主。</p>
+<p>物业服务企业接受委托代收水电气等费用的，不得向业主收取手续费等额外费用。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<h2 id="section-6">维修资金：交多少、存哪里</h2>
+<p>交存范围是住宅，以及住宅小区内的非住宅、与单幢住宅结构相连的非住宅。一个业主所有且与其他物业不具有共用部位、共用设施设备的除外。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>首期交存额按建筑面积计算，为当地住宅建筑安装工程每平方米造价的 5% 至 8%。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>交存时间点是办理房屋入住手续前，存入专户。未按规定交存的，建设单位或售房单位不得将房屋交付购买人。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>业主大会成立前，这笔钱由物业所在地市县住建部门代管，以物业管理区域为单位设账，按房屋户门号设分户账。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>余额不足时要续交：分户账面余额不足首期交存额 30% 的，应当及时续交。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<h2 id="section-7">动用要走几票</h2>
+<p>这是最容易记错的一段，因为规则换过。</p>
+<p>《民法典》要求：业主共同决定事项，应当由专有部分面积占比三分之二以上且人数占比三分之二以上的业主参与表决。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>在这个参与门槛之上，分两档。筹集维修资金、改建重建、改变共有部分用途或利用共有部分经营，需参与表决的面积和人数各四分之三以上同意。使用维修资金等其他事项，需参与表决的面积和人数各过半数同意。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>也就是说，动用（使用）比筹集容易，前者是参与表决的双过半，后者是双四分之三。</p>
+<p>《住宅专项维修资金管理办法》写的是另一套：划转业主大会管理前使用，需列支范围内专有部分占总面积三分之二以上且占总人数三分之二以上的业主讨论通过。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 它与《民法典》的表述不同，实践中以《民法典》为准，具体流程看当地细则。</p>
+<p>紧急情况另有通道：需要立即维修的，按规定的应急列支程序办理。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 《民法典》也明确，紧急情况下业主大会或业主委员会可以依法申请使用。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<h2 id="section-8">具体怎么做</h2>
+<ol>
+<li><strong>查分户账。</strong> 持身份证明和权属证明，到专户管理银行或住建部门查询交存、使用、结存。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>要年度公布。</strong> 管理单位应每年至少一次核对账目并向业主公布。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>核对公共收益去向。</strong> 利用共用部位经营的收益，应主要用于补充专项维修资金。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>参与表决。</strong> 收到表决通知后按面积和人数双维度投票，注意是"参与表决"的基数，不是全体业主。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>紧急维修先报。</strong> 电梯困人、外墙脱落、屋顶渗漏等危及安全的情形，走应急列支。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>卖房时办过户。</strong> 转让时向受让人说明交存和结余情况并出具有效证明，余额随所有权过户。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+</ol>
+<h2 id="section-9">哪些钱不能从这里出</h2>
+<p>管理办法列了四类不得列支的费用。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<ol>
+<li>依法应由建设单位或施工单位承担的共用部位、共用设施设备维修更新改造费用。</li>
+<li>依法应由供水、供电、供气、供热、通讯、有线电视等单位承担的管线和设施设备维修养护费用。</li>
+<li>因人为损坏产生的修复费用，应由当事人承担。</li>
+<li>物业服务合同约定应由物业服务企业承担的维修养护费用。</li>
+</ol>
+<p>记住这四条的用处很直接：物业说"这笔要从维修资金出"，你可以先对一下。</p>
+<h2 id="section-10">去哪里求助</h2>
+<ul>
+<li><strong>账目查询</strong>：专户管理银行、市县住建部门维修资金管理机构。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>物业费争议</strong>：当地住建部门、街道办事处、12345。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>业委会成立</strong>：街道（乡镇）指导，住建部门协助。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>诉讼</strong>：业主大会或业委会决定侵害业主合法权益的，受侵害业主可请求人民法院撤销。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-11">常见错版与谣言</h2>
+<ul>
+<li><strong>"维修资金是物业公司的钱，他们想怎么用就怎么用。"</strong> 这笔钱属全体业主共有，存专户、按幢建账，动用要经业主表决。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 物业只是申请人，不是所有人。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>"维修资金没交也能先收房，以后再补。"</strong> 未交存首期维修资金的，开发建设单位不得交付房屋。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 这条写在交房环节，不是一句提醒。</li>
+<li><strong>"把钱交给物业代收最省事。"</strong> 维修资金要进专户，个人收款码、白条收据都不是合规路径。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 两高 2025 年 12 月发布的典型案例里，一名干部正是用个人收款码收取维修资金、开白条代替专用收据，十年截留九百余万元，被判十一年六个月。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 交钱时看两样：账户是不是专户，收据是不是专用票据。</li>
+</ul>
+<h2 id="section-12">不要做什么</h2>
+<ul>
+<li>不要把维修资金当成物业公司的钱。它属业主共有。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>不要以为没成立业委会就没人管。成立前由住建部门代管，账仍在。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>不要用维修资金付日常养护。日常维修养护属物业费覆盖范围。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>不要忽视续交通知。余额低于首期 30% 时应及时续交，否则大修时无钱可用。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>不要放弃对公共收益的主张。电梯广告、场地租赁的收入主要补充进这笔钱。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-13">证据与记录</h2>
+<ul>
+<li>首期维修资金交存票据，记金额与专户银行。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>历年分户账查询单与年度公布材料。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>物业服务合同、收费公示、缴费凭证。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>业主大会表决票与决议、业委会备案回执。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>房屋转让时的维修资金过户证明。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+</ul>
+<h2 id="section-14">常见问题</h2>
+<p><strong>维修资金是买房时交一次就完了吗？</strong> 不是。首期交存之后，分户账余额不足首期 30% 时要续交。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p><strong>没成立业委会，这笔钱谁管？</strong> 由物业所在地市县住建部门代管，专户存储、按户设账。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p><strong>物业能把维修资金拿去补物业费亏空吗？</strong> 不能。专项用于保修期满后共用部位、共用设施设备的维修和更新改造，不得挪作他用。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p><strong>电梯坏了要用钱，等业主大会表决来得及吗？</strong> 危及房屋安全等紧急情况有应急列支程序；《民法典》也允许业主大会或业委会在紧急情况下依法申请使用。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>表决到底要几票？</strong> 先看参与门槛：面积和人数各三分之二以上业主参与。再看事项：使用维修资金为参与表决双过半，筹集为双四分之三。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中华人民共和国民法典</span><span class="source-meta">国家统计局（转载国家法律法规数据库文本） · 2020-05-28</span><span class="source-meta">2021-01-01 施行。物权编第二百七十一条业主专有部分所有权与共有部分共有和共同管理权；第二百七十八条业主共同决定九项事项，须专有部分面积和人数各三分之二以上业主参与表决；筹集维修资金、改建重建、改变共有部分用途或利用共有部分经营（第六至八项）须参与表决面积和人数各四分之三以上同意，使用维修资金等其他事项为参与表决的双过半；第二百八十一条维修资金属业主共有，经业主共同决定可用于电梯屋顶外墙无障碍设施等共有部分维修更新改造，筹集使用情况应定期公布，紧急情况下业主大会或业主委员会可依法申请使用；第二百八十四条业主可自行管理或委托物业服务企业；合同编第五百八十六条定金担保、数额不得超过主合同标的额 20%、超过部分不产生定金效力；第五百八十七条定金罚则（给付方违约无权请求返还、收受方违约双倍返还）；婚姻家庭编第一千零七十六条协议离婚应签书面协议并亲自申请；第一千零七十七条三十日冷静期内任何一方可撤回、期满后三十日内双方应亲自申请发证、未申请视为撤回；第一千零七十八条查明自愿并已协商一致予以登记；继承编第一千一百二十三条法定继承与遗嘱继承遗赠扶养协议的顺位；第一千一百二十七条法定继承顺序（第一顺序配偶子女父母，第二顺序兄弟姐妹祖父母外祖父母）；第一千一百二十九条尽主要赡养义务的丧偶儿媳女婿为第一顺序继承人；第一千一百三十条同一顺序一般均等及照顾多分少分规则；第一千一百四十一条必留份；第一千一百四十五条遗产管理人产生顺序；第一千一百五十五条胎儿预留份；第一千一百五十九条分割遗产应清偿税款债务并为双无继承人保留必要遗产；第一千一百六十一条以所得遗产实际价值为限清偿。网页发布日期为 2025-03-12，不是法律施行日期。</span><a class="source-url" href="https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">物业管理条例（国务院令第504号修订）</span><span class="source-meta">国务院 · 2007-08-26</span><span class="source-meta">第六条业主九项权利含监督专项维修资金管理和使用；第七条业主六项义务含按时交纳物业服务费用；第十一条业主共同决定事项含筹集和使用专项维修资金、改建重建；第十二条筹集使用专项维修资金和改建重建需专有部分占总面积 2/3 以上且占总人数 2/3 以上业主同意；第四十一条业主应按合同交纳物业服务费、已竣工未售物业由建设单位交纳；第五十三条住宅物业业主应交纳专项维修资金、属业主所有、专项用于保修期满后共用部位共用设施设备维修更新改造；第五十四条利用共用部位经营需征得相关业主业主大会物业服务企业同意、收益主要用于补充专项维修资金。</span><a class="source-url" href="https://www.gov.cn/flfg/2007-08/31/content_733267.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">住宅专项维修资金管理办法（建设部、财政部令第165号）</span><span class="source-meta">建设部、财政部 · 2007-12-04</span><span class="source-meta">第二条定义（保修期满后共用部位共用设施设备维修更新改造）；第三条共用部位与共用设施设备范围；第七条首期交存额为当地住宅建筑安装工程每平方米造价的 5% 至 8%，由市县主管部门确定公布；第十二条业主应在办理入住手续前存入专户；第十三条未交存不得交付房屋；第十七条分户账面余额不足首期交存额 30% 应及时续交；第二十二条划转业主大会前使用需专有部分占总面积 2/3 以上且占总人数 2/3 以上业主讨论通过，经主管部门审核后由银行划转；第二十四条危及房屋安全等紧急情况的列支程序；第二十五条四类费用不得列支；第二十八条房屋转让时余额随所有权过户；第三十条每年至少一次核对账目并向业主公布交存使用增值结存情况。</span><a class="source-url" href="https://www.gov.cn/gongbao/content/2008/content_1071849.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">最高人民法院 最高人民检察院联合发布依法惩治群众身边腐败犯罪典型案例（周某某贪污、挪用公款案）</span><span class="source-meta">最高人民法院 · 2025-12-09</span><span class="source-meta">2025-12-09 两高联合发布 5 件群众身边腐败犯罪典型案例之首。周某某原系湖南某县住房保障服务中心市场服务办公室主任，2012-04 至 2022-12 利用负责收取、管理物业专项维修资金职务便利，用个人收款码收款、开虚假收据和白条代替专用收据、截留不入账，侵吞 993 万元；2015-06 至 2018-09 挪用 172 万元超三个月未还。2023-12-04 东安县法院以贪污罪判 11 年、罚金 100 万元，以挪用公款罪判 8 个月，数罪并罚执行 11 年 6 个月、罚金 100 万元。案涉 3000 余户近万人、证据 2000 余份；与前妻假离婚转移财产，经释法说理上交 1062 万元。用于说明维修资金虽在专户、仍可能被经手人截留，业主查账与专户直缴的意义。</span><a class="source-url" href="https://www.court.gov.cn/zixun/xiangqing/483631.html" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">表决规则以《民法典》第二百七十八条为准，与 165 号令表述不一致处已在正文注明；本文为原创转述。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,415个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">物业费：交给谁、谁该交</a>
+<a href="#section-6">维修资金：交多少、存哪里</a>
+<a href="#section-7">动用要走几票</a>
+<a href="#section-8">具体怎么做</a>
+<a href="#section-9">哪些钱不能从这里出</a>
+<a href="#section-10">去哪里求助</a>
+<a href="#section-11">常见错版与谣言</a>
+<a href="#section-12">不要做什么</a>
+<a href="#section-13">证据与记录</a>
+<a href="#section-14">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

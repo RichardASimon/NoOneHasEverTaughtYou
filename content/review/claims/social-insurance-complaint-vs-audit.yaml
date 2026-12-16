@@ -1,0 +1,102 @@
+guide: social-insurance-complaint-vs-audit
+claims:
+  - id: c1
+    priority: P0
+    claim: 用人单位未按时足额缴纳社会保险费的，由社会保险费征收机构责令限期缴纳或者补足，并自欠缴之日起按日加收万分之五的滞纳金；逾期仍不缴纳的，由有关行政部门处欠缴数额一倍以上三倍以下的罚款；职工应当缴纳的社会保险费由用人单位代扣代缴。
+    sources: [src-social-insurance-law]
+    locator: 第八十六条、第六十条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 用人单位逾期仍未缴纳或补足社会保险费的，征收机构可查询存款账户并申请划拨；未足额缴纳且未提供担保的，可申请人民法院扣押、查封、拍卖其财产抵缴。
+    sources: [src-social-insurance-law]
+    locator: 第六十三条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 任何组织或者个人有权对违反社会保险法律、法规的行为进行举报、投诉；属于本部门职责的应依法处理，不属于的应书面通知并移交有权处理的部门、机构。
+    sources: [src-social-insurance-law]
+    locator: 第八十二条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 任何组织或者个人对违反劳动保障法律的行为有权向劳动保障行政部门举报；劳动者认为用人单位侵犯其劳动保障合法权益的，有权投诉；应为举报人保密，对举报属实、为查处重大违法行为提供主要线索和证据的举报人给予奖励。
+    sources: [src-labor-security-supervision-regulation-2004]
+    locator: 第九条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 劳动保障行政部门对用人单位参加各项社会保险和缴纳社会保险费的情况实施劳动保障监察；对用人单位的监察由用工所在地县级或设区的市级劳动保障行政部门管辖，调查应自立案之日起60个工作日内完成，复杂可延长30个工作日。
+    sources: [src-labor-security-supervision-regulation-2004]
+    locator: 第十一条、第十三条、第十七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 违反劳动保障法律的行为在2年内未被劳动保障行政部门发现、也未被举报投诉的，不再查处；期限自行为发生之日起计算，有连续或继续状态的自行为终了之日起计算。
+    sources: [src-labor-security-supervision-regulation-2004]
+    locator: 第二十条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 社会保险基金监督举报指反映机构、单位、个人涉嫌欺诈骗取、套取或挪用贪占社会保险基金情形的行为；应通过劳动争议处理、劳动保障监察投诉、行政争议处理等途径解决的不适用该办法；举报人可实名或匿名，提倡实名；收到后5个工作日内审查，自受理之日起60个工作日内办结，复杂可延长不超过30个工作日；实名举报人可要求答复；查证属实为基金挽回或减少重大损失的按规定对实名举报人予以奖励。
+    sources: [src-social-insurance-fund-whistleblowing-2023]
+    locator: 第六条、第十一条、第十五条、第二十一条、第二十七条、第三十条、第三十七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P0
+    claim: 社会保险稽核采取日常稽核、重点稽核和举报稽核等方式；对不按规定缴纳社会保险费的行为，任何单位和个人有权举报，经办机构应及时受理举报并进行稽核；缴费情况稽核内容包括缴费人数与基数是否符合规定、是否按时足额缴纳、欠缴补缴情况；少报瞒报缴费基数和缴费人数的，经办机构责令改正，拒不改正报劳动保障行政部门依法处罚。
+    sources: [src-social-insurance-audit-2003]
+    locator: 第八条、第九条、第十一条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 用人单位与劳动者约定或者劳动者向用人单位承诺无需缴纳社会保险费的，人民法院应当认定该约定或者承诺无效；用人单位未依法缴纳社会保险费，劳动者依劳动合同法第三十八条第一款第三项请求解除并要求经济补偿的，人民法院依法予以支持；用人单位补缴后请求劳动者返还已支付的社保费补偿的，人民法院依法予以支持。
+    sources: [src-labor-dispute-interpretation-2-2025]
+    locator: 第十九条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c10
+    priority: P1
+    claim: 用人单位违反劳动保障法律对劳动者造成损害的依法承担赔偿责任，赔偿争议按劳动争议处理；劳动争议申请仲裁的时效为一年，从知道或应当知道权利被侵害之日起计算。
+    sources: [src-labor-security-supervision-regulation-2004, src-labor-dispute-arbitration-2007]
+    locator: 劳动保障监察条例第二十一条；调解仲裁法第二十七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

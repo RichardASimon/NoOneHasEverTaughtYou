@@ -1,0 +1,30 @@
+guide: mil-enlistment-registration-vs-application
+claims:
+  - id: c1
+    priority: P0
+    claim: 当年12月31日前年满18周岁的男性公民属于初次兵役登记对象；登记不等于已经取得应征资格。
+    sources: [src-conscription-registration, src-conscription-2026-inner-mongolia]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 兵役登记与应征报名是不同事项；有参军意向的可进入应征报名，无当年意愿的可按官方选项只办理登记。
+    sources: [src-conscription-application, src-conscription-2026-inner-mongolia]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 内蒙古自治区2026年度兵役登记时间为1月1日至10月31日；该时间只能作为地方执行示例。
+    sources: [src-conscription-2026-inner-mongolia]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 应征报名页面提交成功只代表完成当前操作，不代表体检、政治考核或定兵已经通过。
+    sources: [src-conscription-application]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

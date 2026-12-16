@@ -1,0 +1,82 @@
+guide: new-home-contract-and-deposit
+claims:
+  - id: c1
+    priority: P0
+    claim: 定金合同自实际交付定金时成立；定金数额由当事人约定，但不得超过主合同标的额的 20%，超过部分不产生定金效力。给付定金一方不履行债务或者履行不符合约定致使不能实现合同目的的，无权请求返还；收受定金一方违约的，应当双倍返还。
+    sources: [src-civil-code-full]
+    locator: 第五百八十六条、第五百八十七条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 商品住房项目实行预售的，单体建筑应完成主体结构封顶，具体条件由各地根据实际情况确定；本通知施行前已取得建设工程规划许可证的项目，实行预售的，预售条件和预售资金监管按原有政策执行。
+    sources: [src-home-sale-2026]
+    locator: 一（一）、一（三）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 购房人支付的首付款、个人住房贷款等购房资金应全部存入资金监管账户；商品住房项目竣工验收、水电气热等配套设施具备交付条件后，解除资金监管；开发企业违约不能按期交房的，购房人有权按合同约定解除购房合同，开发企业须退还购房资金并承担违约责任。
+    sources: [src-home-sale-2026]
+    locator: 一（二）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 本通知施行之日起，新出让土地的商品住房项目和已出让土地未取得建设工程规划许可证的项目，优先选择现房销售；已取得建设工程规划许可证的项目，鼓励实行现房销售。现房销售实行备案管理，所销售房屋及建设用地使用权应无抵押、查封等限制交易情形。
+    sources: [src-home-sale-2026]
+    locator: 二（一）、二（二）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c5
+    priority: P1
+    claim: 实行现房销售的项目，在取得建筑工程施工许可证后，开发企业可与购房人签订购房定金合同，依法收取少量定金，定金进监管账户，房屋具备交付条件后解除定金监管；开发企业违约不能按期交房的，购房人有权按合同约定提出解除定金合同，开发企业依法返还定金并承担违约责任。
+    sources: [src-home-sale-2026]
+    locator: 二（三）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c6
+    priority: P1
+    claim: 现房销售前一般应办理房屋首次登记；优化买卖合同网签、不动产登记、抵押贷款办理等环节流程，推动商品住房交付时购房人同步取得不动产权证书。
+    sources: [src-home-sale-2026]
+    locator: 三（四）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 开发企业进行商品房预售应当向承购人出示《商品房预售许可证》，售楼广告和说明书应载明批准文号；未取得许可证的不得预售。开发企业应自签约之日起 30 日内办理商品房预售合同登记备案，各地逐步推行网上登记备案。
+    sources: [src-pre-sale-2004]
+    locator: 第九条、第十条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 预售商品房交付使用之日起 90 日内，承购人应办理权属登记手续，开发企业应予以协助；因开发企业原因导致承购人未能在 90 日内取得权属证书的，除特殊约定外开发企业承担违约责任。
+    sources: [src-pre-sale-2004]
+    locator: 第十二条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review

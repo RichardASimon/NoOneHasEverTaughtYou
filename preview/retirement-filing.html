@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="退休不是到生日自动发钱。本文面向成年读者说清延迟退休后的年龄算法、最低缴费年限、弹性提前与延迟、申请材料，以及每年一次的养老金资格认证。">
+<title>退休办理与养老金认证：提前多久、找谁办 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>退休办理与养老金认证：提前多久、找谁办</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">去哪里求助</a>
+<a href="#section-7">常见错版与谣言</a>
+<a href="#section-8">不要做什么</a>
+<a href="#section-9">证据与记录</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">退休</span><span class="chip">金钱与消费</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">退休办理与养老金认证：提前多久、找谁办</h1>
+      <p class="lead">退休不是到生日自动发钱。本文面向成年读者说清延迟退休后的年龄算法、最低缴费年限、弹性提前与延迟、申请材料，以及每年一次的养老金资格认证。</p>
+      <div class="byline"><span>编辑组</span><span>约6分钟</span><span>深圳、常州示例</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>先算自己的法定退休年龄：2025 年起按出生年月和原退休年龄逐月延迟，不是统一加三岁。</li>
+<li>查养老保险累计缴费年限，确认是否达到当年最低缴费年限。</li>
+<li>提前 3 至 6 个月问单位人事或当地社保经办机构，确认申请时间、材料和停保安排。</li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>领养老金要同时满足两个条件：达到法定退休年龄，累计缴费达到最低缴费年限。2030 年以前，按月领取基本养老金的最低缴费年限为 15 年；从 2030 年 1 月 1 日起，逐步提高到 20 年，每年提高 6 个月。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>退休年龄从 2025 年 1 月 1 日起渐进延迟：男职工和原来 55 周岁退休的女职工，每 4 个月延迟 1 个月，最后分别延到 63 周岁和 58 周岁。原来 50 周岁退休的女职工，每 2 个月延迟 1 个月，最后延到 55 周岁。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>所以“我明年满 60 就能退”这句话已经不一定成立。要以自己的出生年月、原法定退休年龄和延迟节奏逐月推算，不能按整岁估算。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>还有弹性空间：缴费年限够的，可以自愿弹性提前退休，最多提前 3 年。但提前之后的年龄，不能低于原来的法定退休年龄（女职工 50 周岁、55 周岁，男职工 60 周岁）。到了法定退休年龄，和单位协商一致，还可以弹性延迟退休，最多 3 年。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<h2 id="section-3">适用边界</h2>
+<p>本文讲企业职工基本养老保险的退休办理与资格认证，不涉及机关事业单位职业年金、城乡居民养老保险、特殊工种提前退休和病残津贴的单独规则。地方经办流程差别挺大。本文拿深圳、常州举例，不代表全国统一的材料清单。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup><sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<p>选择弹性提前退休的，常州 12333 答复要求至少在选择退休时间前 3 个月以书面形式告知单位；这是地方经办口径，其他城市是否同样要求，要向当地社保机构确认。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<h2 id="section-4">具体怎么做</h2>
+<ol>
+<li><strong>算年龄</strong>：按出生年月对照延迟节奏，算出自己的法定退休年龄；再用弹性提前或延迟规则算出可选区间。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>查缴费年限</strong>：通过国家社会保险公共服务平台、掌上 12333 或电子社保卡查累计缴费；有视同缴费年限的，提前做历史信息审核。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>选退休时间</strong>：按时、弹性提前或弹性延迟三选一；弹性延迟要与单位协商一致并书面明确。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>提交申请</strong>：单位或本人不晚于选定的退休时间当月提交领取基本养老金申请；养老金从审核通过的次月开始发放。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li><strong>办停保</strong>：养老保险费缴到办理退休当月，次月不再缴；单位参保的由单位办减员，个人参保的自行停保。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li><strong>交材料</strong>：常见材料包括待遇申报表、退休时间申请书、身份证、户口簿、加载金融功能的社会保障卡；有视同缴费年限的还要人事档案等材料。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>做资格认证</strong>：领取养老金后每年认证一次；可在上次认证后 12 个自然月内任意时间办理，材料为无，网上即时办结、免费。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup><sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>认证方式</strong>：人脸识别（掌上 12333、国家社会保险公共服务平台、电子社保卡）、境外“中国领事”APP、高龄或行动不便人员申请上门、社保经办机构数据比对。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+</ol>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的情况</th>
+<th>怎么办</th>
+<th>注意</th>
+</tr></thead><tbody>
+<tr>
+<td>缴费满最低年限、到法定年龄</td>
+<td>按时退休</td>
+<td>不晚于退休时间当月申请 <sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></td>
+</tr>
+<tr>
+<td>想早退几年</td>
+<td>弹性提前，最长 3 年</td>
+<td>不得低于原法定退休年龄；常州要求提前 3 个月书面告知 <sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup><sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></td>
+</tr>
+<tr>
+<td>单位想留你</td>
+<td>弹性延迟，最长 3 年</td>
+<td>必须协商一致，不得强制 <sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>缴费不满最低年限</td>
+<td>延长缴费或一次性缴费</td>
+<td>达到年限后再按月领取 <sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>有视同缴费年限</td>
+<td>提前做历史信息审核</td>
+<td>需要人事档案、招工表、工资表等 <sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+</tr>
+<tr>
+<td>人在外地或国外</td>
+<td>异地自助认证</td>
+<td>境外可用“中国领事”APP <sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup><sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>忘了认证</td>
+<td>尽快补认证</td>
+<td>可能暂停发放，补认证后恢复并补发 <sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">去哪里求助</h2>
+<ul>
+<li><strong>退休条件与缴费</strong>：12333、国家社会保险公共服务平台、电子社保卡。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>单位职工</strong>：单位人事或社保经办人，确认停保、申报、档案材料。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li><strong>灵活就业人员</strong>：参保地社保经办机构或政务服务中心。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>资格认证</strong>：掌上 12333、国家社会保险公共服务平台、电子社保卡、国家政务服务平台。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>行动不便</strong>：向社保经办机构申请上门认证。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+</ul>
+<h2 id="section-7">常见错版与谣言</h2>
+<ul>
+<li><strong>"到了生日，养老金就自动打到卡上。"</strong> 要提出申领、经审核后才计发。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 钱到账之后，每年还要做一次待遇资格认证，忘了会被暂停发放。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>"缴满十五年就能退休。"</strong> 退休要同时满足年龄和缴费年限两个条件。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 延迟退休之后，法定退休年龄按出生年月对应表算，同龄不同月都可能差几个月。</li>
+</ul>
+<h2 id="section-8">不要做什么</h2>
+<ul>
+<li>不要按整岁估算退休时间；延迟节奏是按月递增的。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>不要退休次月还继续缴养老保险；多缴部分要办退费。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>不要等养老金停发才认证；超过 12 个月未认证可能暂停发放。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>不要相信“代认证”“包过”收费服务；资格认证免费且可自助办理。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>不要伪造档案或视同缴费材料；退休审核会核对原始档案。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+</ul>
+<h2 id="section-9">证据与记录</h2>
+<ul>
+<li>身份证、户口簿、社会保障卡（金融账户已激活）。</li>
+<li>退休时间申请书、基本养老保险待遇申报表。</li>
+<li>人事档案、招工表、工资表、服兵役等视同缴费材料。</li>
+<li>缴费记录、个人权益记录单。</li>
+<li>退休审批表、待遇核定表。</li>
+<li>资格认证记录、养老金到账流水。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup><sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<p><strong>延迟退休是所有人都延 3 年吗？</strong> 不是。按原退休年龄和出生年月逐月延迟，男职工最终到 63 周岁，原 55 周岁女职工到 58 周岁，原 50 周岁女职工到 55 周岁。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>最低缴费年限还是 15 年吗？</strong> 2030 年以前是 15 年；2030 年起逐步提高到 20 年，每年提高 6 个月。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>弹性提前退休要单位同意吗？</strong> 条例口径是职工自愿选择；地方经办可能要求提前书面告知单位，具体看当地流程。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup><sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<p><strong>资格认证要交材料吗？</strong> 12333 办事指南写的是材料无、网上办理、即时办结、免费。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">全国人民代表大会常务委员会关于实施渐进式延迟法定退休年龄的决定</span><span class="source-meta">全国人民代表大会常务委员会 · 2024-09-13</span><span class="source-meta">2025-01-01起施行；男职工60→63、原55周岁女职工55→58（每4个月延1个月），原50周岁女职工50→55（每2个月延1个月）；2030-01-01起最低缴费年限15年逐步提至20年、每年提高6个月；弹性提前最长3年且不低于原法定年龄，弹性延迟最长3年需协商一致。</span><a class="source-url" href="https://www.mohrss.gov.cn/SYrlzyhshbzb/ztzl/zt202409/qwfb/202409/t20240913_525781.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">领取养老金人员待遇资格认证办事指南</span><span class="source-meta">人力资源社会保障部（12333全国人社政务服务平台） · 2024-01-01</span><span class="source-meta">办理材料无；网上办理；即时办结；免费；可异地自助认证；入口包括掌上12333、国家社会保险公共服务平台、电子社保卡、国家政务服务平台。</span><a class="source-url" href="https://www.12333.gov.cn/rsbggfwwt/api/itemLibrary/category/getBasicInfosKstb?basicInfosId=179f53fd37e0f4ef776d88d4199848d9&amp;page=1&amp;limit=10&amp;HPPROTID=b314c830" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">领取养老金资格认证，可在上次认证后一年内任意时间进行</span><span class="source-meta">人力资源社会保障部 · 2023-01-31</span><span class="source-meta">取消集中认证；可在上次认证后12个自然月内任意时间认证；人脸识别、境外“中国领事”、上门认证、大数据比对；超期未认证可能暂停发放，补认证后恢复并补发（以经办机构为准）。</span><a class="source-url" href="https://www.mohrss.gov.cn/wap/xw/rsxw/202301/t20230131_494089.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">办理企业职工基本养老金申领（退休）手续需要提交什么材料？</span><span class="source-meta">深圳市社会保险基金管理局 · 2024-06-01</span><span class="source-meta">地方材料清单示例：待遇申报表、退休时间申请书、身份证、户口簿、加载金融功能的社会保障卡、历史信息审核材料、委托书等；各地清单以经办机构为准。</span><a class="source-url" href="https://hrss.sz.gov.cn/szsi/gzfw/ywzsk/ylbs/ylbxdyyw/content/post_11974205.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">咨询普通职工办理退休具体流程及注意事项（常州12333答复）</span><span class="source-meta">常州市人力资源和社会保障局 · 2025-06-01</span><span class="source-meta">地方流程示例：填写退休时间申请书；自愿弹性提前退休至少提前3个月书面告知单位；单位办理退工停保与退休申报；打印审批表签字盖章；窗口递交档案等材料。</span><a class="source-url" href="https://rsj.changzhou.gov.cn/index.php?a=show&amp;id=68153&amp;m=letter" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">本文为原创转述；具体材料与时限以参保地经办机构为准。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约1,740个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">去哪里求助</a>
+<a href="#section-7">常见错版与谣言</a>
+<a href="#section-8">不要做什么</a>
+<a href="#section-9">证据与记录</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

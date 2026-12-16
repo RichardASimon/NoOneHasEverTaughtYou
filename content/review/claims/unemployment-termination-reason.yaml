@@ -1,0 +1,142 @@
+guide: unemployment-termination-reason
+claims:
+  - id: c1
+    priority: P0
+    claim: 领取失业保险金须同时满足三个条件：失业前用人单位和本人已缴纳失业保险费满一年；非因本人意愿中断就业；已办理失业登记并有求职要求。
+    sources: [src-social-insurance-law, src-unemployment-insurance-1999]
+    locator: 社会保险法第四十五条；失业保险条例第十四条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 非因本人意愿中断就业包括六种情形：依劳动合同法第四十四条第一、四、五项终止；用人单位依第三十九、四十、四十一条解除；用人单位依第三十六条向劳动者提出并协商一致解除；用人单位提出解除聘用合同或被辞退、除名、开除；劳动者依第三十八条解除；法律、法规、规章规定的其他情形。
+    sources: [src-social-insurance-impl-2011]
+    locator: 实施《中华人民共和国社会保险法》若干规定第十三条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 用人单位与劳动者协商一致可以解除劳动合同；劳动者在用人单位未及时足额支付劳动报酬、未依法缴纳社会保险费等情形下可以解除劳动合同。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 劳动合同法第三十六条、第三十八条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P1
+    claim: 劳动合同因期满、用人单位被依法宣告破产、被吊销营业执照责令关闭撤销或决定提前解散等情形终止。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 劳动合同法第四十四条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P1
+    claim: 失业人员领取失业保险金后重新就业的，再次失业时缴费时间重新计算；当期不符合领金条件的，原有缴费时间予以保留，重新就业并参保的累计计算。
+    sources: [src-social-insurance-impl-2011]
+    locator: 实施《中华人民共和国社会保险法》若干规定第十四条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 用人单位在终止或者解除劳动合同时拒不向职工出具证明，导致职工无法享受社会保险待遇的，用人单位应当依法承担赔偿责任。
+    sources: [src-social-insurance-impl-2011]
+    locator: 实施《中华人民共和国社会保险法》若干规定第十九条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: 职工与用人单位发生社会保险争议，可申请调解、仲裁、提起诉讼，也可要求社会保险行政部门或社会保险费征收机构依法处理。
+    sources: [src-social-insurance-impl-2011, src-social-insurance-law]
+    locator: 实施《中华人民共和国社会保险法》若干规定第二十七条；社会保险法第八十二条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P0
+    claim: 失业人员可凭社会保障卡或身份证件向参保地经办机构申领失业保险金；经办机构认定失业状态通过内部系统比对、核实用人单位已停止缴费即可确认，不得要求提供终止或解除劳动关系证明、失业登记证明等材料。
+    sources: [src-mohrss-unemployment-smooth-2020]
+    locator: 人社厅发〔2020〕24号第二条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 经办机构不得增加失业人员义务，不得附加和捆绑培训等条件，不得以超过 60 日申领期限为由拒发失业保险金；申领失业保险金应当同时办理失业登记。
+    sources: [src-mohrss-unemployment-smooth-2020]
+    locator: 人社厅发〔2020〕24号第四条、第五条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c10
+    priority: P1
+    claim: 用人单位错误填报离职原因，有且只有一次修改机会；需提交营业执照复印件、法人代表授权委托书、被授权人身份证复印件、错误填报原因说明（含真实性承诺及法律责任）及证明用人单位主动解除劳动关系的材料，到当地失业保险金经办机构线下申请。
+    sources: [src-sanya-unemployment-reason-fix-2026]
+    locator: 三亚市人社局 2026-10-14 工单答复（编号 20261014122621）
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c11
+    priority: P1
+    claim: 对用人单位申报的离职原因有异议的，可依法向劳动仲裁部门申请仲裁，通过法律途径主张相关失业待遇。
+    sources: [src-sanya-unemployment-reason-fix-2026]
+    locator: 三亚市人社局 2026-10-14 工单答复；2026-11-03 同类工单答复
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c12
+    priority: P1
+    claim: 用人单位应当在解除或者终止劳动合同时出具解除或者终止劳动合同的证明；未出具的，由劳动行政部门责令改正，给劳动者造成损害的应当承担赔偿责任。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 劳动合同法第五十条、第八十九条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c13
+    priority: P1
+    claim: 重新就业后再次失业的，缴费时间重新计算，领取失业保险金的期限与前次失业应领取而尚未领取的期限合并计算，最长不超过二十四个月。
+    sources: [src-unemployment-insurance-1999, src-social-insurance-law]
+    locator: 失业保险条例第十七条；社会保险法第四十六条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c14
+    priority: P1
+    claim: 失业人员在领取失业保险金期间参加职工基本医疗保险，应当缴纳的基本医疗保险费从失业保险基金中支付，个人不缴纳。
+    sources: [src-social-insurance-law]
+    locator: 社会保险法第四十八条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

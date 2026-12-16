@@ -1,0 +1,30 @@
+guide: edu-vocational-internship-agreement
+claims:
+  - id: c1
+    priority: P0
+    claim: 岗位实习前必须签订学校、实习单位、学生三方协议，未按规定签订不得安排实习；学生还应取得监护人（或家长）签字的知情同意。
+    sources: [src-vocational-internship-rules]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 一年级在校学生和未满16周岁学生不得安排岗位实习，未成年学生不得从事禁忌劳动；特殊岗位例外须事先报上级主管部门备案，不能由企业口头决定。
+    sources: [src-vocational-internship-rules, src-minors-protection-law]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 规定禁止强制职业学校把学生安排到指定单位实习，严禁以营利为目的组织实习；学生与家长明确不同意学校安排的，可自行选择符合条件的单位，经学校审核后实施。
+    sources: [src-vocational-internship-rules]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c4
+    priority: P1
+    claim: 实习单位应给予适当报酬；符合相对独立参与实际工作等条件时，按规定确定报酬下限，以货币直接支付，周期原则上不超过1个月；实习责任保险费不得向学生收取或从报酬抵扣。
+    sources: [src-vocational-internship-rules]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

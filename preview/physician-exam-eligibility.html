@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="医师资格考试分执业医师和执业助理医师两级，学历、专业和试用期满一年是门槛；专科毕业要先取得助理资格并执业满二年才能升执业。从在校到工作跨阶段，报名、审核、合格线和常见错话一次说清。">
+<title>医师资格考试报考：学历、试用期和助理升执业年限 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>医师资格考试报考：学历、试用期和助理升执业年限</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">大学</span><span class="chip">工作与职业</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">医师资格考试报考：学历、试用期和助理升执业年限</h1>
+      <p class="lead">医师资格考试分执业医师和执业助理医师两级，学历、专业和试用期满一年是门槛；专科毕业要先取得助理资格并执业满二年才能升执业。从在校到工作跨阶段，报名、审核、合格线和常见错话一次说清。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>先看学历和专业。医师资格考试分执业医师和执业助理医师两级，学历门槛写在医师法里。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第九条、第十条）</li>
+<li>再算试用期。本科以上学历报执业医师，要在执业医师指导下在医疗卫生机构参加医学专业工作实践满一年。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第九条）</li>
+<li>专科毕业想直接报执业医师，走不通。先取得执业助理医师资格，再到医疗卫生机构执业满二年。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第九条）</li>
+<li>报名只走国家医学考试网，别把材料交给代报名机构。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>学医的就能考医师资格证——先看学历层次和专业是否在报名资格规定的范围里。临床、口腔、公共卫生、中医等类别各有对应的医学专业学历要求。护理学、药学、医学技术这类学历，不能拿来报临床类别医师资格。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第六条）</p>
+<p>本科毕业那年就能考执业医师——本科以上学历要在执业医师指导下，在医疗卫生机构参加医学专业工作实践满一年。应届毕业生报名时先交试用证明，再在当年八月三十一日前补交试用期满一年并考核合格的证明。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第三条）</p>
+<p>随便找个诊所或药店盖章就行——试用机构得是符合规定的医疗、预防、保健机构，试用期考核合格证明只对当年考试有效。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第二、三条）</p>
+<p>助理干满两年就自动升执业——不会自动升。专科毕业要先拿到执业助理医师执业证书，再在医疗卫生机构执业满二年，才有资格报名执业医师资格考试。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第九条）助理升执业的年限算法，另见《助理医师升执业医师》一页。</p>
+<p>考试卡通过率，考到分数线也可能被刷——医学综合考试实行固定合格分数线。自二〇一六年起，临床、公共卫生、中医、中西医结合等类别就已固定，执业医师三百六十分，执业助理医师一百八十分。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 二〇二六年公告延续了这一口径，民族医个别专业单列。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 国家没有按比例录取的规则。通过率只是结果，拿去做高校和培训基地的质量评价。<sup class="citation"><a href="#source-8" aria-label="查看来源8">[8]</a></sup>（第十四项）</p>
+<p>实践技能过了，成绩能一直留着——在国家实践技能考试基地参加实践技能考试且成绩合格的，成绩两年有效。医学综合考试没有类似的滚动说法。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>中专毕业还能随便考——医师法规定的报考学历是高等学校相关医学专业专科以上。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第九条、第十条）已经取得助理资格的中专学历人员按考区过渡口径处理。二〇二六年河北考区要求中专学历人员在二〇二一年八月二十日前完成注册。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<p>规培期间不能报名——规培学员在规培基地所在地考点报名，由基地提供名单并标注专硕规培或社会规培。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<h2 id="section-3">适用边界</h2>
+<p>本文讲执业医师资格考试和执业助理医师资格考试的报考条件、报名流程、考试安排与合格线。它不管医师执业注册、多点执业和执业范围，那些内容在《医师执业注册》一页。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第九条、第十条、第十二条）</p>
+<p>乡村全科执业助理医师是单独类别。报考者要在乡镇卫生院或村卫生室工作满一年且考核合格，还要符合临床或中医类别的学历要求。取得资格后限定在乡镇卫生院或村卫生室执业，符合条件后可以再报临床或中医类别执业医师。<sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></p>
+<h2 id="section-4">具体怎么做</h2>
+<p>第一步，对学历。本科以上报执业医师，专科报执业助理医师。专升本、成人教育、自学考试、网络教育、初中起点五年制、中职中专等学历，按报名资格规定逐类审核。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第六条）</p>
+<p>第二步，对专业和类别。报考类别要和你的医学学历一致，也要和将来的执业方向一致。临床、口腔、公共卫生、中医类别之间不能随意跨报。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第五条）</p>
+<p>第三步，攒试用期。在符合规定的医疗卫生机构，在执业医师指导下参加医学专业工作实践满一年。换过机构的，试用时间可以累计。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第三条）</p>
+<p>第四步，准备材料。身份证件、学历证明、试用期考核合格证明、应届生承诺书，以及考区要求的其他材料。中专学历还要省级教育行政部门的学历认证报告。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<p>第五步，网上报名。二〇二六年网上报名从一月二十九日十时开始，到二月十一日二十四时结束。现场审核在二月二十七日到三月十二日。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 各考区的审核安排和截止日期不一样，以本地通知为准。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></p>
+<p>第六步，看清考试结构。先考实践技能，再考医学综合。实践技能六十分合格，在基地考试合格的成绩两年有效。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>第七步，盯住合格线。二〇二六年综合笔试除民族医个别专业外，执业医师三百六十分，执业助理医师一百八十分。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 临床类别和中医类别具有规定学历中医，还安排医学综合考试第二试。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>情形</th>
+<th>怎么处理</th>
+</tr></thead><tbody>
+<tr>
+<td>本科临床医学应届毕业</td>
+<td>先交试用证明，当年八月三十一日前补交满一年考核合格证明，再参加综合笔试</td>
+</tr>
+<tr>
+<td>专科临床医学毕业</td>
+<td>先考执业助理医师；取得助理资格并执业满二年后，再报执业医师</td>
+</tr>
+<tr>
+<td>护理、药学、医学技术学历</td>
+<td>不能报临床类别医师资格，先查报名资格规定的学历审核条款</td>
+</tr>
+<tr>
+<td>成人教育或自考医学学历</td>
+<td>二〇〇二年十一月后入学的成人学历，除入学前已取得助理且专业一致外，一般不作为报考依据</td>
+</tr>
+<tr>
+<td>在读专业学位研究生</td>
+<td>以本科学历报考要完成一年临床实习；专业学位研究生学历可作报考依据，毕业当年要补交毕业证</td>
+</tr>
+<tr>
+<td>规培学员</td>
+<td>在规培基地所在地考点报名，由基地提供名单并标注规培类型</td>
+</tr>
+<tr>
+<td>中专学历人员</td>
+<td>医师法已把报考学历提到高等学校专科以上，老中专按考区过渡口径审核</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">常见错版与谣言</h2>
+<ul>
+<li>"学医的就能考医师资格证，什么专业都行。" 报考类别要与医学学历一致，护理学、药学、医学技术等学历不能报临床类别医师资格。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>"本科毕业当年就能直接考执业医师。" 本科以上学历要在执业医师指导下实践满一年；应届生当年八月三十一日前补交满一年考核合格证明。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup><sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>"试用期随便找个诊所或药店盖章就行。" 试用机构须是符合规定的医疗、预防、保健机构，试用期考核合格证明只对当年考试有效。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>"医师资格考试卡通过率，考到分数线也可能被刷。" 医学综合考试实行固定合格分数线，除民族医等个别类别外执业医师360分、执业助理医师180分；通过率只是质量评价指标。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup><sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup><sup class="citation"><a href="#source-8" aria-label="查看来源8">[8]</a></sup></li>
+<li>"实践技能考过就一劳永逸，成绩永久有效。" 在国家实践技能考试基地参加考试且成绩合格的，成绩两年有效。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>"中专毕业还能随便考执业医师。" 医师法规定的报考学历是高等学校相关医学专业专科以上；已取得助理资格的中专学历人员按考区过渡口径审核。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup><sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>"规培学员在规培期间不能报名医师资格考试。" 规培学员在规培基地所在地考点报名，由基地提供名单并标注规培类型。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+</ul>
+<h2 id="section-7">不要做什么</h2>
+<ul>
+<li>不要伪造学历、试用证明或工作证明。审核发现后当年成绩无效，两年内不得报考；替考会被终身禁考，还可能触犯刑法。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li>不要把报名和审核交给包过、代报名机构。报名入口是国家医学考试网。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>不要按通过率传言押题或换专业。合格线是固定分数线。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>不要以为实践技能合格就万事大吉。医学综合笔试仍要单独过线。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>保存毕业证、学位证、学历认证报告和学信网验证材料。</li>
+<li>保存试用期考核合格证明、执业助理医师执业证书和注册变更记录。</li>
+<li>保存报名信息表、现场审核回执、缴费凭证和成绩单。</li>
+<li>保存考区公告和考点通知，年限截止日按考区口径核对。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup><sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+</ul>
+<h2 id="section-9">去哪里求助</h2>
+<ul>
+<li>报名与考试信息：国家医学考试网（www.nmec.org.cn）、国家卫生健康委网站、国家中医药管理局网站。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>报名资格审核：报名所在地考点办公室、市级卫生健康委。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>学历认证：省级教育行政部门或指定学历认证平台。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>违规处理与申诉：按考区公告公布的渠道提出。</li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<p>问：执业医师和执业助理医师考试是同一天吗？<br>答：不是同一场考试。两者分开报名、分开考试，报考条件也不同。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>问：实践技能在非基地考试，成绩能两年有效吗？<br>答：只有国家实践技能考试基地参加考试且成绩合格的，成绩才两年有效。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>问：二〇二五年实践技能合格但综合没过，二〇二六年还要考技能吗？<br>答：在基地考试合格且成绩在有效期内的，二〇二六年报名、审核并缴费后，可直接参加综合笔试。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>问：考试通过后就拿到医师执业证书了吗？<br>答：没有。考试合格发医师资格证书，还要另办执业注册。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十二条、第十三条）</p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中华人民共和国医师法</span><span class="source-meta">全国人民代表大会常务委员会 · 2021-08-20</span><span class="source-meta">2021-08-20 通过，2022-03-01 施行，同时废止执业医师法。第八条国家实行医师资格考试制度，分执业医师资格考试和执业助理医师资格考试；第九条执业医师报考条件（本科以上学历在执业医师指导下实践满一年；专科学历取得执业助理医师执业证书后在医疗卫生机构执业满二年）；第十条执业助理医师报考条件（专科以上学历在执业医师指导下实践满一年）；第十一条中医师承或确有专长考核；第十二条资格证书；第十三条执业注册（受理后20个工作日内准予注册，未注册取得医师执业证书不得从事医师执业活动）；第十四条按注册的执业地点、执业类别、执业范围执业；第十五条两个以上机构定期执业应确定一个主执业机构；第十六条不予注册五种情形；第十七条注销注册六种情形；第十八条变更注册（参加规范化培训、进修、对口支援、会诊等可不办理变更）；第二十条个体行医须执业医师注册后在医疗卫生机构中执业满五年；第三十四条执业助理医师应在执业医师指导下按照注册的执业类别、执业范围执业，在乡、民族乡、镇和村医疗卫生机构以及艰苦边远地区县级医疗卫生机构中执业的执业助理医师可独立从事一般执业活动；第三十八条国家建立健全住院医师规范化培训制度，保障培训期间待遇，严格培训过程管理和结业考核；第四十一条定向培养、委托培训签订协议约定待遇、服务年限、违约责任；第五十七条超范围执业罚则；第五十九条非医师行医罚则。只转述。</span><a class="source-url" href="http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313104.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">医师资格考试报名资格规定（2014版）（国卫医发〔2014〕11号）</span><span class="source-meta">国家卫生计生委、教育部、国家中医药管理局 · 2014-03-18</span><span class="source-meta">2014-03-18 印发。第三条试用期考核证明：报名提交与报考类别相一致的试用期满1年并考核合格的证明；应届毕业生报名时提交试用证明，并于当年8月31日前提交试用期满1年并考核合格证明；试用期考核合格证明当年有效；考生报考时应在与报考类别相一致的医疗、预防、保健机构试用时间或累计（含多个机构）试用时间满1年。第五条报考类别：执业助理医师达到报考执业医师规定的可报考，类别应与助理资格类别一致；报考相应类别应具备相一致的医学学历。第六条学历审核：研究生（2015-01-01以后入学的学术学位研究生学历不作为报考依据；临床医学护理学学术学位、临床医学护理领域专业学位不作为报考依据）、本科（五年及以上学制临床医学等专业、五年制口腔、五年制预防、五年制中医等）、高职专科（2005-01-01以后入学的临床医学类专业；2014-01-01以后入学的初中起点5年制医学专业不作为报考依据）、中职中专（2010-09-01以后入学的农村医学专业可报临床助理并限定村卫生室，确有需要可到乡镇卫生院；2000-09-25至2010-12-31入学的卫生保健专业可报临床助理；2011-01-01以后入学的其他中职专业不作为报考依据；卫生职业高中学历不作为报考依据）、成人教育学历（2002-11-01以后入学的成人高等教育、自考、远程教育医学学历，除入学前已取得助理且专业一致外不作为报考依据；2001-09-01以后入学的成人中专不作为报考依据）、西医学中医、师承与确有专长、其他。第九条2006版同时废止。本规定依据执业医师法制定，2026年考区通知仍以符合本规定为报名条件。只转述。</span><a class="source-url" href="https://www.nhc.gov.cn/wjw/c100175/201403/84c34a43389c43e38da58c3681fc0ccf.shtml" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">国家卫生健康委员会医师资格考试委员会公告（2026年第1号）</span><span class="source-meta">国家卫生健康委员会医师资格考试委员会 · 2026-01-23</span><span class="source-meta">2026年 第1号，2026-01-23。2026-01-29 10时至02-11 24时网上报名；现场审核2026-02-27至03-12；实践技能考试合格分数线60分，在国家实践技能考试基地参加考试且成绩合格者成绩两年有效；医学综合考试第一试实行计算机化考试（部分民族医纸笔），除藏医、蒙医、维医、哈萨克医、中医(壮医)专业外执业医师合格分数线360分、执业助理医师180分；2026年临床类别、中医类别具有规定学历中医实施医学综合考试第二试，第二试网上报名及缴费9月20日至26日；第一试9月19日开通成绩查询，第二试11月27日开通；临床、口腔、公共卫生类别和乡村全科执业助理医师医学人文部分启用修订后考试大纲；报名资格有关规定可查国家卫生健康委、国家中医药管理局、国家医学考试网、中国中医药考试认证网。只转述。</span><a class="source-url" href="https://www.nhc.gov.cn/yzygj/c100067/202601/134520df641b4e99b8f8db7c64abc7f3.shtml" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">国家卫生计生委医师资格考试委员会关于2016年医师资格考试医学综合笔试合格分数线的通知（国卫医考委发〔2016〕7号）</span><span class="source-meta">国家卫生计生委医师资格考试委员会 · 2016-12-02</span><span class="source-meta">2016-12-02，经医师资格考试委员会2016-12-02全体会议决定。自2016年起医学综合笔试部分类别执行固定合格分数线：临床执业医师360、临床执业助理医师180、公共卫生执业医师360、公共卫生执业助理医师180、具有规定学历的中医执业医师360、具有规定学历的中医执业助理医师180、师承或确有专长中医执业医师360、师承或确有专长中医执业助理医师180、中西医结合执业医师360、中西医结合执业助理医师180。2016年口腔执业医师、口腔执业助理医师、乡村全科执业助理医师、中医类别民族医执业医师、民族医执业助理医师不执行固定合格分数线政策（2016年口腔执业360、口腔助理184、乡村全科助理170，民族医单列）。只转述。</span><a class="source-url" href="https://www.nhc.gov.cn/yzygj/c100068/201612/a7e0c08aad1e4f76b35b01cce26a1dc8.shtml" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">邢台市卫生健康委员会关于2026年医师资格考试报名审核工作的通知</span><span class="source-meta">邢台市卫生健康委员会 · 2026-01-28</span><span class="source-meta">2026-01-28 发布。网上报名2026-01-29 10时至02-11 24时（国家医学考试网），现场审核2026-02-27至03-12；符合《医师资格考试报名资格规定（2014版）》均可报名；提供虚假材料按《医师资格考试违纪违规处理规定（2014版）》和刑法修正案（九）处理；报考执业医师须按取得执业助理医师执业证书时间计算连续工作时间，专科学历须2024-08-20（含）前注册、中专学历须2021-08-20（含）前注册方可报考2026年考试，助理执业期间有变更记录导致注册时间不满足报考年限的需提交首次执业注册证明；乡村全科执业助理医师须在乡镇卫生院或村卫生室工作满一年且考核合格并符合2014版规定临床和中医类别学历要求，取得资格后在学历、专业、注册年限等符合规定条件下可报考临床或中医类别执业医师；《试用期考核合格证明》仅考试当年有效；助理申报执业医师须提交《执业助理医师报考执业医师执业期满考核证明》，涉及多个单位须每单位一份并附医疗机构执业许可证副本、带教老师执业证书复印件；规培学员在规培基地所在地考点报名，基地提供名单并在试用期考核合格证明标注XX级专硕规培或XX级社会规培；2003年（含）以后毕业的中专学历须提交省级教育行政部门学历认证报告。只转述。</span><a class="source-url" href="https://wsjkw.xingtai.gov.cn/content.php?id=8972" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-6"><span class="source-number">6</span><span class="source-title">2026年医师资格考试考生报名资格审核须知（凉山彝族自治州卫生健康委员会）</span><span class="source-meta">凉山彝族自治州卫生健康委员会 · 2026-02-02</span><span class="source-meta">2026-02-02 发布。审核中发现利用伪造证件、证明及其他虚假材料报名的，按《医师资格考试违纪违规处理规定（2014版）》当年考试成绩无效、2年内不得报考医师资格；代替他人或让他人代替自己参加考试的，按刑法修正案（九）处理并终身不得报考医师资格。专科学历和中专学历升报执业医师须按取得执业助理医师执业证书时间计算连续工作时间：专科须2024-08-31前注册、中专须2021-08-31前注册方可报考2026年考试（截止日与河北考区不同，以当地考区公告为准）。报考乡村全科执业助理医师须在乡镇卫生院或村卫生室工作满一年且考核合格，并符合2014版规定临床、中医、中西医类别学历要求；取得乡村全科执业助理医师资格后在学历和专业符合规定条件下可报考临床或中医类别执业医师。只转述。</span><a class="source-url" href="https://wjw.lsz.gov.cn/zfxxgk/fdzdgknr/tzgg_30779/202602/t20260202_2940868.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-7"><span class="source-number">7</span><span class="source-title">关于2026年医师资格考试网上报名与资格审核确认工作的公告（沧州市卫生健康委员会）</span><span class="source-meta">沧州市卫生健康委员会 · 2026-01-29</span><span class="source-meta">2026-01-29，依据国家卫生健康委医师资格考试委员会公告（2026年第1号）。2026年网上报名时间为2026-01-29 10时至02-11 24时；报考乡村全科执业助理医师须同时满足：已在乡镇卫生院或村卫生室工作满一年且考核合格；符合《医师资格考试报名资格规定（2014版）》中报考临床和中医类别医师资格的学历要求；取得乡村全科执业助理医师资格的人员，在学历、专业、注册年限等符合规定条件下，可以报考临床或中医类别执业医师。只转述。</span><a class="source-url" href="https://wsjkw.cangzhou.gov.cn/wjw/c120173/202601/815b9c67e010452784caef04e0ed65c1.shtml" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-8"><span class="source-number">8</span><span class="source-title">国务院办公厅关于加快医学教育创新发展的指导意见（国办发〔2020〕34号）</span><span class="source-meta">国务院办公厅 · 2020-09-17</span><span class="source-meta">2020-09-17。第（十四）项：将医师资格和护士执业资格考试通过率作为评价医学人才培养质量的重要内容，对资格考试通过率连续3年低于50%的高校予以减招；将住培结业考核通过率、年度业务水平测试结果作为住培基地质量评估核心指标，对住培结业理论考核通过率连续2年排名全国后5%位次的专业基地予以减招。第（十六）项：对面向社会招收的培训对象，住培基地依法与其签订劳动合同，明确培训期间双方权利义务，劳动合同到期后依法终止，培训对象自主择业；面向社会招收的普通高校应届毕业生培训对象培训合格当年在医疗卫生机构就业的，在招聘、派遣、落户等方面按当年应届毕业生同等对待；对经住培合格的本科临床医师，在人员招聘、职称晋升、岗位聘用、薪酬待遇等方面与临床医学、中医专业学位硕士研究生同等对待（两个同等对待）。只转述。</span><a class="source-url" href="https://www.gov.cn/zhengce/content/2020-09/23/content_5546373.htm" rel="noopener noreferrer">官方原文</a></li></ol></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,666个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

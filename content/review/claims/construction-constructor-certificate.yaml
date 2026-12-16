@@ -1,0 +1,102 @@
+guide: construction-constructor-certificate
+claims:
+  - id: c1
+    priority: P0
+    claim: 从事建筑活动的专业技术人员，应当依法取得相应的执业资格证书，并在执业资格证书许可的范围内从事建筑活动。
+    sources: [src-construction-law-2019]
+    locator: 建筑法第十四条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 注册建造师分为一级注册建造师和二级注册建造师；取得资格证书的人员经过注册方能以注册建造师的名义执业；未取得注册证书和执业印章的，不得担任大中型建设工程项目的施工单位项目负责人，不得以注册建造师的名义从事相关活动。
+    sources: [src-constructor-regulation-153]
+    locator: 第三条、第五条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 注册证书与执业印章有效期为3年；注册有效期满需继续执业的，应当在有效期届满30日前申请延续注册，延续注册的有效期为3年；初始注册可自资格证书签发之日起3年内提出，逾期未申请的须符合本专业继续教育要求。
+    sources: [src-constructor-regulation-153]
+    locator: 第十条、第十一条、第十二条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 申请在两个或者两个以上单位注册的、未达到继续教育要求的、被吊销注册证书自处罚决定之日起不满2年的、年龄超过65周岁的，不予注册；注册有效期满且未延续注册或年龄超过65周岁的，注册证书和执业印章失效。
+    sources: [src-constructor-regulation-153]
+    locator: 第十五条、第十六条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P1
+    claim: 在注册有效期内变更执业单位的，应当与原聘用单位解除劳动关系并办理变更注册，变更注册后仍延续原注册有效期；每一注册有效期内继续教育必修课和选修课各为60学时。
+    sources: [src-constructor-regulation-153]
+    locator: 第十三条、第二十三条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 注册建造师不得允许他人以自己的名义从事执业活动，不得同时在两个或者两个以上单位受聘或者执业，不得涂改、倒卖、出租、出借或以其他形式非法转让资格证书、注册证书和执业印章。
+    sources: [src-constructor-regulation-153]
+    locator: 第二十六条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: 隐瞒有关情况或者提供虚假材料申请注册的，不予受理或不予注册并给予警告，1年内不得再次申请注册；以欺骗、贿赂等不正当手段取得注册证书的，撤销注册，3年内不得再次申请注册并处以罚款；有第二十六条所列行为的，给予警告、责令改正并处罚款。
+    sources: [src-constructor-regulation-153]
+    locator: 第三十三条、第三十四条、第三十七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P0
+    claim: 住房城乡建设部、人力资源社会保障部开展工程建设领域专业技术人员违规“挂证”专项治理，治理对象包括建造师等注册单位与实际工作单位不一致、出租出借注册执业资格证书的行为；结合社保缴费、住房公积金缴存信息比对，对违规挂证人员撤销注册许可、3年内不得再次申请注册。
+    sources: [src-mohurd-hang-cert-2024]
+    locator: 建办市函〔2024〕283号第一部分、第二部分
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 自2022年起一级建造师报考工作年限为：工程类或工程经济类大专满4年，工学门类、管理科学与工程类本科满3年，硕士满2年，博士满1年；二级建造师报名条件为工程类或工程经济类中等专科以上学历并从事施工管理工作满2年。
+    sources: [src-guizhou-yijian-exam-2022, src-guangzhou-erjian-exam-2026]
+    locator: 贵州省2022年度一建报名通知（报考条件）；广州市2026年度二建报考问答（报考条件）
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c10
+    priority: P1
+    claim: 住房和城乡建设部2025年9月撤销行政许可决定书载明，某人在中国石油天然气股份有限公司长庆油田分公司工作期间，违规将一级建造师执业资格证书注册在庆阳华鑫安装工程有限公司，被认定以欺骗等不正当手段取得注册证书，自撤销注册之日起3年内不得再次申请一级建造师注册。
+    sources: [src-mohurd-revoke-2025-42]
+    locator: 建督撤字〔2025〕42号
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

@@ -1,0 +1,178 @@
+guide: orphan-and-unattended-children
+claims:
+- id: c1
+  priority: P0
+  claim: 孤儿是指失去父母、查找不到生父母的未满 18 周岁的未成年人，由地方县级以上民政部门依据有关规定和条件认定。
+  sources:
+  - src-statecouncil-orphan-2010
+  locator: 国办发〔2010〕54号 一、拓展安置渠道，妥善安置孤儿
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c2
+  priority: P0
+  claim: 各省、自治区、直辖市政府按照不低于当地平均生活水平的原则合理确定孤儿基本生活最低养育标准，机构抚养孤儿养育标准应高于散居孤儿养育标准，并建立自然增长机制；中央财政安排专项资金给予补助。
+  sources:
+  - src-statecouncil-orphan-2010
+  locator: 二、（一）建立孤儿基本生活保障制度
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c3
+  priority: P0
+  claim: 事实无人抚养儿童是指父母双方均符合重残、重病、服刑在押、强制隔离戒毒、被执行其他限制人身自由措施、失联情形之一的儿童，或者父母一方死亡或失踪、另一方符合上述情形之一的儿童。
+  sources:
+  - src-mca-unattended-children-2019
+  locator: 民发〔2019〕62号 一、明确保障对象
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c4
+  priority: P0
+  claim: 重残是指一级二级残疾或三级四级精神、智力残疾；失联是指失去联系且未履行监护抚养责任 6 个月以上；服刑在押、强制隔离戒毒或被执行其他限制人身自由措施的期限在 6 个月以上；死亡指自然死亡或人民法院宣告死亡，失踪指人民法院宣告失踪。
+  sources:
+  - src-mca-unattended-children-2019
+  locator: 一、明确保障对象（第二段）
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c5
+  priority: P0
+  claim: 困境儿童包括因家庭贫困导致生活、就医、就学等困难的儿童，因自身残疾导致康复、照料、护理和社会融入等困难的儿童，以及因家庭监护缺失或监护不当遭受虐待、遗弃、意外伤害、不法侵害等导致人身安全受到威胁或侵害的儿童。
+  sources:
+  - src-statecouncil-difficult-children-2016
+  locator: 国发〔2016〕36号 导语
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c6
+  priority: P0
+  claim: 对无法定抚养人的儿童纳入孤儿保障范围；对无劳动能力、无生活来源、法定抚养人无抚养能力的未满 16 周岁儿童纳入特困人员救助供养范围；法定抚养人有抚养能力但家庭经济困难的，符合最低生活保障条件的纳入低保并适当提高救助水平；遭遇突发性、紧迫性、临时性基本生活困难的，实施临时救助时适当提高对儿童的救助水平。
+  sources:
+  - src-statecouncil-difficult-children-2016
+  locator: 二、（一）保障基本生活
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c7
+  priority: P1
+  claim: 对困难的重病、重残儿童，城乡居民基本医疗保险和大病保险给予适当倾斜，医疗救助对符合条件的适当提高报销比例和封顶线；对最低生活保障家庭儿童、重度残疾儿童参加城乡居民基本医疗保险的个人缴费部分给予补贴。
+  sources:
+  - src-statecouncil-difficult-children-2016
+  locator: 二、（二）保障基本医疗
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c8
+  priority: P1
+  claim: 义务教育阶段的孤儿寄宿生全面纳入生活补助范围；在普通高中、中等职业学校、高等职业学校和普通本科高校就读的孤儿，纳入国家资助政策体系优先予以资助；孤儿成年后仍在校就读的，继续享有相应政策。
+  sources:
+  - src-statecouncil-orphan-2010
+  locator: 二、（三）落实孤儿教育保障政策
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c9
+  priority: P0
+  claim: 事实无人抚养儿童监护人或受监护人委托的近亲属填写申请表，向儿童户籍所在地乡镇人民政府（街道办事处）提出申请；情况特殊的，可由儿童所在村（居）民委员会提出申请；乡镇（街道）一般采取部门信息比对的方式查验，自收到申请之日起 15 个工作日内作出查验结论；为保护儿童隐私，不宜设置公示环节。
+  sources:
+  - src-mca-unattended-children-2019
+  locator: 二、（一）申请、（二）查验
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c10
+  priority: P0
+  claim: 县级民政部门自收到申报材料及查验结论之日起 15 个工作日内作出确认；符合条件的，从确认的次月起纳入保障范围，同时将有关信息录入全国儿童福利信息管理系统；不符合保障条件的，应当书面说明理由。
+  sources:
+  - src-mca-unattended-children-2019
+  locator: 二、（三）确认
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c11
+  priority: P0
+  claim: 事实无人抚养儿童基本生活补贴标准按与当地孤儿保障标准相衔接的原则确定；已获得最低生活保障金、特困人员救助供养金或者困难残疾人生活补贴且未达到补贴标准的补差发放，其他事实无人抚养儿童按补贴标准全额发放；已全额领取补贴的儿童家庭申请低保或特困的，补贴不计入家庭收入，享受低保或特困后根据人均救助水平重新计算、补差发放。
+  sources:
+  - src-mca-unattended-children-2019
+  locator: 三、（一）强化基本生活保障
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c12
+  priority: P1
+  claim: 已全额领取事实无人抚养儿童补贴的残疾儿童不享受困难残疾人生活补贴，可同时享受重度残疾人护理补贴及康复救助等相关政策；事实无人抚养儿童参照孤儿纳入教育资助范围，成年后仍在校就读的按国家有关规定享受相应政策。
+  sources:
+  - src-mca-unattended-children-2019
+  locator: 三、（一）强化基本生活保障、（二）加强医疗康复保障、（三）完善教育资助救助
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c13
+  priority: P1
+  claim: 规定保障情形发生变化的，监护人或受委托的亲属、村（居）民委员会应当及时告知乡镇（街道）；对不再符合规定保障情形的，应当及时终止保障资格；对有能力履行抚养义务而拒不抚养的父母，民政部门可依法追索抚养费；对骗取保障资金等失信行为记入信用记录并实施联合惩戒。
+  sources:
+  - src-mca-unattended-children-2019
+  locator: 二、（四）终止；三、（四）督促落实监护责任；四、（三）加强监督管理
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c14
+  priority: P0
+  claim: 孤儿、事实无人抚养儿童认定采取任意地受理申请、户籍地负责审核的形式办理，申请人可向全国范围内任意乡镇人民政府（街道办事处）提出，不受户籍地限制；自 2021 年 6 月 30 日起实施。
+  sources:
+  - src-mca-orphan-crossprovince-2021
+  locator: 民办发〔2021〕10号 二、主要任务（一）优化申请方式
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c15
+  priority: P1
+  claim: 跨省通办按异地代收代办方式办理：受理地乡镇（街道）在材料收齐之日起 3 个工作日内推送至户籍地；户籍地乡镇（街道）自收到推送材料之日起 15 个工作日内提出初步意见并报县级民政部门；县级民政部门在 15 个工作日内完成审核并反馈受理地，受理地收到结果后 3 个工作日内告知申请人。
+  sources:
+  - src-mca-orphan-crossprovince-2021
+  locator: 二、主要任务（二）规范办理流程
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c16
+  priority: P1
+  claim: 同时符合特困人员供养与孤儿、事实无人抚养儿童条件的未成年人，选择孤儿保障后不再认定为特困人员。
+  sources:
+  - src-mca-extreme-poverty-recognition-2021
+  locator: 特困人员认定办法第九条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review

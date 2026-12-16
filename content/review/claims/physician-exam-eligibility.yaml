@@ -1,0 +1,126 @@
+guide: physician-exam-eligibility
+claims:
+- id: c1
+  priority: P0
+  claim: 医师资格考试分执业医师和执业助理医师两级。本科及以上学历考执业医师，须在执业医师指导下在医疗卫生机构参加医学专业工作实践满一年；专科学历考执业医师，须先取得执业助理医师执业证书，再在医疗卫生机构执业满二年。
+  sources:
+  - src-physician-law-2021
+  locator: 《中华人民共和国医师法》第九条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c2
+  priority: P0
+  claim: 专科以上学历考执业助理医师，须在执业医师指导下在医疗卫生机构参加医学专业工作实践满一年；以师承方式学习中医或经多年中医医术实践的，按师承和确有专长有关规定报考。
+  sources:
+  - src-physician-law-2021
+  locator: 《中华人民共和国医师法》第十条、第十一条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c3
+  priority: P0
+  claim: 报名资格按学历类别审核：2015-01-01 后入学的学术学位研究生学历、护理学及护理领域学历不作为报考依据；高职须 2005-01-01 后入学的临床医学类专业，2014-01-01 后入学的初中起点 5 年制高职不认；中职 2010-09-01 后入学的农村医学可报临床助理医师并限定在村卫生室工作，2011-01-01 后入学的其他中职不认，卫生职业高中不认；2002-11-01 后入学的成人高等教育、自考、远程医学学历，除入学前已取得助理资格且专业一致外不作为报考依据；2001-09-01 后入学的成人中专不作为报考依据。
+  sources:
+  - src-physician-exam-rules-2014
+  locator: 国卫医发〔2014〕11号《医师资格考试报名资格规定（2014版）》第六条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c4
+  priority: P1
+  claim: 试用期考核合格证明须与报考类别一致，试用期满 1 年且考核合格，只对当年考试有效；应届毕业生报名时先交试用证明，并在当年 8 月 31 日前补交试用期满 1 年考核合格证明；在多个机构试用的时间可以累计。
+  sources:
+  - src-physician-exam-rules-2014
+  locator: 国卫医发〔2014〕11号第三条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c5
+  priority: P0
+  claim: 2026 年医师资格考试：网上报名 2026-01-29 10:00 至 02-11 24:00；现场审核 02-27 至 03-12；实践技能考试 60 分合格，在国家实践技能考试基地考试且成绩合格的，成绩两年有效；医学综合考试为机考（民族医为纸笔），除藏医、蒙医、维医、哈萨克医、中医(壮医)外执业医师 360 分、执业助理医师 180 分；临床类别和中医类别规定学历类别设第二试，第二试报名缴费 09-20 至 09-26。
+  sources:
+  - src-nhc-physician-exam-2026
+  - src-xingtai-physician-exam-2026
+  locator: 国家卫生健康委医师资格考试委员会公告（2026年第1号）
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c6
+  priority: P0
+  claim: 自 2016 年起，医师资格考试医学综合笔试实行固定合格分数线：临床执业 360 分、助理 180 分；公共卫生执业 360 分、助理 180 分；中医规定学历 360 分、助理 180 分；师承确有专长中医 360 分、助理 180 分；中西医结合 360 分、助理 180 分；2016 年口腔、乡村全科、民族医不执行固定分数线（当年口腔执业 360 分、助理 184 分，乡村全科助理 170 分）。
+  sources:
+  - src-nhc-physician-exam-fixed-line-2016
+  locator: 国卫医考委发〔2016〕7号
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c7
+  priority: P0
+  claim: 报名提交虚假材料：当年考试成绩无效，2 年内不得报考医师资格；由他人代替考试，按刑法修正案（九）处理，并终身不得报考医师资格。
+  sources:
+  - src-liangshan-physician-exam-2026
+  locator: 凉山州卫生健康委员会2026年医师资格考试报名审核须知（2026-02-02）
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c8
+  priority: P1
+  claim: 2026 年报考年限截止日各考区不同：河北考区要求专科学历在 2024-08-20（含）前注册、中专学历在 2021-08-20（含）前注册；凉山考区要求专科学历在 2024-08-31 前注册、中专学历在 2021-08-31 前注册。
+  sources:
+  - src-xingtai-physician-exam-2026
+  - src-liangshan-physician-exam-2026
+  locator: 邢台市卫生健康委员会2026-01-28通知；凉山州卫生健康委员会2026-02-02须知
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c9
+  priority: P1
+  claim: 报考乡村全科执业助理医师须在乡镇卫生院或村卫生室工作满一年且考核合格，并具备临床或中医类别的学历要求；取得资格后限定在乡镇卫生院或村卫生室执业，符合条件后可报考临床或中医类别执业医师资格考试。
+  sources:
+  - src-cangzhou-medical-exam-2026
+  - src-xingtai-physician-exam-2026
+  locator: 沧州市2026年医师资格考试报名审核通知；邢台市2026-01-28通知
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c10
+  priority: P1
+  claim: 规培学员在规培基地所在地的考点报名，由基地提供名单并标注「XX级专硕规培」「XX级社会规培」。
+  sources:
+  - src-xingtai-physician-exam-2026
+  locator: 邢台市卫生健康委员会2026-01-28通知
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c11
+  priority: P1
+  claim: 医师资格考试通过率连续 3 年低于 50% 的高校，调减招生规模；住院医师规范化培训结业理论考核通过率连续 2 年排名全国后 5% 的专业基地，调减招生规模。
+  sources:
+  - src-medical-edu-reform-2020
+  locator: 国办发〔2020〕34号第（十四）项
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review

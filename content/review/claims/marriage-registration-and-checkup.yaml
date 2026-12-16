@@ -1,0 +1,82 @@
+guide: marriage-registration-and-checkup
+claims:
+  - id: c1
+    priority: P0
+    claim: 申请结婚登记的内地居民应当出具本人居民身份证，以及本人无配偶并与对方当事人没有直系血亲和三代以内旁系血亲关系的签字声明；婚姻登记机关核对证件、询问情况并联网核对身份与婚姻状况后，符合条件的当场登记发证。
+    sources: [src-marriage-registration-2025]
+    locator: 第八条第一款、第十条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 婚姻登记条例第八条规定的结婚登记材料只有身份证与签字声明两项，未将婚前医学检查证明列为登记材料。
+    sources: [src-marriage-registration-2025]
+    locator: 第八条第一款
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 母婴保健法规定男女双方在结婚登记时应当持有婚前医学检查证明或者医学鉴定证明；与婚姻登记条例第八条的材料清单存在不一致，本文如实并列。
+    sources: [src-maternal-health-law]
+    locator: 第十二条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 婚前医学检查包括对严重遗传性疾病、指定传染病、有关精神病的检查，医疗保健机构应当出具婚前医学检查证明；指定传染病指传染病防治法规定的艾滋病、淋病、梅毒、麻风病及医学上认为影响结婚和生育的其他传染病，有关精神病指精神分裂症、躁狂抑郁型精神病及其他重型精神病。
+    sources: [src-maternal-health-law]
+    locator: 第八条、第三十八条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 经婚前医学检查，患指定传染病在传染期内或者有关精神病在发病期内的，医师应当提出医学意见，准备结婚的男女双方应当暂缓结婚；对诊断患医学上认为不宜生育的严重遗传性疾病的，医师应说明情况提出医学意见，经双方同意采取长效避孕措施或施行结扎手术后不生育的可以结婚。
+    sources: [src-maternal-health-law]
+    locator: 第九条、第十条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 一方患有重大疾病的，应当在结婚登记前如实告知另一方；不如实告知的，另一方可以向人民法院请求撤销婚姻。
+    sources: [src-marriage-registration-2025]
+    locator: 第十二条第二款
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: 婚姻登记机关办理婚姻登记不得收取费用，并对工作中知悉的个人隐私、个人信息予以保密；从事母婴保健工作的人员应当严格遵守职业道德、为当事人保守秘密。
+    sources: [src-marriage-registration-2025, src-maternal-health-law]
+    locator: 条例第六条第二款、第三款；母婴保健法第三十四条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 未到法定结婚年龄、非男女双方完全自愿、一方或双方已有配偶、属于直系血亲或三代以内旁系血亲的，婚姻登记机关不予登记。
+    sources: [src-marriage-registration-2025]
+    locator: 第九条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review

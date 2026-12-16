@@ -1,0 +1,102 @@
+guide: money-huiminbao-boundary
+claims:
+  - id: c1
+    priority: P0
+    claim: 保险公司开展城市定制型商业医疗保险业务，应遵循商业健康保险经营规律，实行市场化运作，按持续经营和风险可控原则制定保障方案。
+    sources: [src-cbirc-customized-medical-insurance-2020]
+    locator: 一、发挥市场作用 服务民生保障（一）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 保险公司开展定制医疗保险业务应严格做好风险提示，对保障责任、免赔金额、理赔流程等信息如实充分说明。
+    sources: [src-cbirc-customized-medical-insurance-2020]
+    locator: 二、坚持稳健经营 提供专业服务（六）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 监管机构重点查处夸大宣传、虚假承诺、误导消费者、拖赔惜赔、冒用政府名义进行虚假宣传等行为。
+    sources: [src-cbirc-customized-medical-insurance-2020]
+    locator: 三、压实主体责任 规范经营行为（八）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 短期健康保险不得保证续保，含续保责任的应在条款中明确表述为不保证续保，保险期间届满需重新申请投保并经保险人同意；不得使用自动续保、承诺续保、终身限额等易与长期健康保险混淆的词句。
+    sources: [src-cbirc-short-term-health-insurance-2021]
+    locator: 第三条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c5
+    priority: P1
+    claim: 短期健康保险产品应当在条款中对保险期间、保险责任、责任免除、理赔条件、等待期、保险金额、免赔额、赔付比例等关键信息作清晰、明确、无歧义的表述。
+    sources: [src-cbirc-short-term-health-insurance-2021]
+    locator: 第二条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 费用补偿型健康保险遵循损失补偿原则，发生的医疗费用不能重复理赔。
+    sources: [src-cbirc-short-term-health-insurance-2021]
+    locator: 答记者问 五、对消费者选购健康保险产品的建议
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 2027年度北京普惠健康保医保内责任免赔额为健康人群15000元、特定既往症人群为当年北京市基本医疗大病保险起付标准金额30404元；给付比例为15000元至30404元（含）25%，30404元以上80%，特定既往症人群40%。
+    sources: [src-beijing-puhui-plan-2027]
+    locator: 保障计划表 免赔额、给付比例
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c8
+    priority: P0
+    claim: 被保险人为北京市基本医疗保险参保人；每位被保险人限投一份，超出一份的部分保险公司不承担保险责任；已就诊但未进行基本医疗保险结算的，本产品不承担保险责任；保障期间内中断基本医保参保或欠缴费，仅承担基本医保待遇生效期间发生的费用。
+    sources: [src-beijing-puhui-plan-2027]
+    locator: 保障计划表 特别约定第1、2、3项
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 2027年度北京普惠健康保保费195元每人每年，累计保额350万元，不限年龄、户籍、职业和健康状况，参保截止2026年12月31日，保障期间为2027年全年。
+    sources: [src-beijing-puhui-news-2026, src-beijing-puhui-plan-2027]
+    locator: 首都之窗报道第一、二、三段；保障计划表 保费、投保时间、保险期间
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c10
+    priority: P1
+    claim: 该产品由北京市医疗保障局、中共北京市委金融委员会办公室共同指导，国家金融监督管理总局北京监管局严格监督，定位为衔接北京基本医保的普惠型商业补充医疗保险。
+    sources: [src-beijing-puhui-news-2026]
+    locator: 报道第一段
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review

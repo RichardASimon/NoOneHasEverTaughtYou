@@ -1,0 +1,102 @@
+guide: maternity-protection-and-dismissal
+claims:
+  - id: c1
+    priority: P0
+    claim: 女职工在孕期、产期、哺乳期的，用人单位不得依照劳动合同法第四十条、第四十一条的规定解除劳动合同；劳动合同期满时有第四十二条情形的，应当续延至相应情形消失时终止。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 第四十二条第四项、第四十五条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 用人单位不得因结婚、怀孕、产假、哺乳等情形，降低女职工的工资和福利待遇，限制其晋职、晋级、评聘专业技术职称和职务，辞退女职工，单方解除劳动（聘用）合同或者服务协议；女职工在怀孕以及依法享受产假期间合同期满的，期限自动延续至产假结束。
+    sources: [src-women-rights-law-2022]
+    locator: 第四十八条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 用人单位不得因女职工怀孕、生育、哺乳降低其工资、予以辞退、与其解除劳动或者聘用合同。
+    sources: [src-maternity-protection-2012]
+    locator: 第五条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 女职工在孕期不能适应原劳动的，用人单位应当根据医疗机构的证明，予以减轻劳动量或者安排其他能够适应的劳动；怀孕女职工在劳动时间内进行产前检查，所需时间计入劳动时间。
+    sources: [src-maternity-protection-2012]
+    locator: 第六条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 女职工生育享受产假天数与流产假天数按国家规定执行，产前可休十五天、难产增加十五天、多胞胎每多一个婴儿增加十五天；用人单位已参加生育保险的，生育津贴按用人单位上年度职工月平均工资由生育保险基金支付，未参加的按产假前工资由用人单位支付。
+    sources: [src-maternity-protection-2012]
+    locator: 第七条、第八条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 用人单位应当在每天的劳动时间内为哺乳期女职工安排一小时哺乳时间；女职工生育多胞胎的，每多哺乳一个婴儿每天增加一小时哺乳时间。
+    sources: [src-maternity-protection-2012]
+    locator: 第九条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: 在试用期中，除劳动者有第三十九条和第四十条第一项、第二项规定的情形外，用人单位不得解除劳动合同；用人单位在试用期解除劳动合同的，应当向劳动者说明理由。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 第二十一条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P0
+    claim: 用人单位违反本法规定解除或者终止劳动合同，劳动者要求继续履行的，用人单位应当继续履行；劳动者不要求继续履行或者劳动合同已经不能继续履行的，用人单位应当依照第四十七条经济补偿标准的二倍支付赔偿金。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 第四十八条、第八十七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c9
+    priority: P0
+    claim: 案例2：员工赵某月工资为基本工资3000元加项目岗位津贴14000元；告知怀孕后被公司未经协商宣布退出项目组、按3000元/月发放孕期工资，仲裁裁决按17000元/月补齐孕期工资差额，认定公司行为违反女职工劳动保护特别规定第五条、第六条与妇女权益保障法第四十八条第一款。
+    sources: [src-mohrss-labor-dispute-cases-4th-2025]
+    locator: 案例2（用人单位能否因女职工怀孕调岗降薪）
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c10
+    priority: P1
+    claim: 招录环节，用人单位不得进一步询问或者调查女性求职者婚育情况，不得将妊娠测试作为入职体检项目，不得将限制结婚、生育作为录用条件；违反的由人社部门责令改正，拒不改正或者情节严重的处一万元以上五万元以下罚款；人社部门应将性别歧视行为纳入劳动保障监察范围。
+    sources: [src-women-rights-law-2022, src-mohrss-nine-dept-hiring-2019]
+    locator: 第四十三条、第四十九条、第八十三条；九部门通知第二条、第三条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

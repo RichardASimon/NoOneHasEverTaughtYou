@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="建筑工地的安全员C证，是住建部门发的安全生产考核合格证书。证书3年有效，届满前3个月由本人通过受聘企业申请延续。证随人走，从入行到中年跨阶段都适用；挂靠出借会被罚，未履职导致事故的轻则暂扣、重则撤销。">
+<title>安全员 C 证：挂证不是外快，出事查的是你 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>安全员 C 证：挂证不是外快，出事查的是你</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">工作与职业</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">安全员 C 证：挂证不是外快，出事查的是你</h1>
+      <p class="lead">建筑工地的安全员C证，是住建部门发的安全生产考核合格证书。证书3年有效，届满前3个月由本人通过受聘企业申请延续。证随人走，从入行到中年跨阶段都适用；挂靠出借会被罚，未履职导致事故的轻则暂扣、重则撤销。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>翻开证书看三处：类别是 C1、C2 还是 C3；证书上写的是哪家受聘企业；有效期到哪一天。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>离职或换公司后，先确认证书有没有办变更。变更要通过新聘用企业向原考核机关申请。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十一条）</li>
+<li>证挂在外面的，对照处罚条款算一遍风险。出租、出借证书本身就要罚，事故责任还要另算。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十八条）</li>
+<li>留一份履职记录：隐患巡查、整改通知、制止违章的记录。真出事时，这是你履没履职的证据。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第二十五条）</li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>"安全员 C 证挂出去，一年好几千"——这话在工地群里并不少见。证书是住建部门发给个人的安全生产考核合格证书，但它的前提是"受聘于建筑施工企业"。挂到不干活的公司，本质是出借证书。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十条、第二十八条）</p>
+<p>2025 年 11 月，临沂市住建局发了一份核查通知。住建部依托全国工程质量安全监管信息平台发现，当地建筑施工企业的安管人员证书有异常变动 4 次及以上的问题，涉嫌证书挂靠。通知要求核查这些持证人的上下班签到、工资流水发放、工作资料签署。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>"证是公司的，出事公司扛"——安全员是个人持证、个人担责。安全生产法对"其他负责人和安全生产管理人员未履行安全生产管理职责"有单独的处罚条款。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第九十六条）</p>
+<h2 id="section-3">适用边界</h2>
+<ul>
+<li><strong>C 证是三类安管人员证之一。</strong> 住建部令把建筑施工企业主要负责人（A 类）、项目负责人（B 类）、专职安全生产管理人员（C 类）统称"安管人员"。C 类再分机械、土建、综合三类。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第九条）<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>报考有门槛。</strong> 申请专职安全生产管理人员考核，要年满 18 周岁未满 60 周岁、身体健康；中专（含高中、中技、职高）以上学历或初级以上职称；与所在企业有劳动关系并从事施工管理两年以上。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>证书 3 年有效。</strong> 有效期届满需延续的，本人通过受聘企业在届满前 3 个月内向原考核机关申请；延续的条件包括有效期内未因事故或违法受罚、信用档案无不良记录、完成规定培训学时。不符合条件的重新考核，不办理的自动失效。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十条）<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>人证要绑定。</strong> 变更受聘企业应先与原企业解除劳动关系，再由新企业申请变更；没办变更就上岗，会被责令限期改正并罚款。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十一条、第三十一条）</li>
+<li><strong>安全生产管理人员有法定职责。</strong> 制度规程、教育培训、危险源辨识、应急演练、排查隐患、制止违章、督促整改，七项写在安全生产法里。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第二十五条）</li>
+<li><strong>依法履职受保护。</strong> 单位不得因安全生产管理人员依法履行职责而降低其工资、福利等待遇，或解除劳动合同。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第二十六条）</li>
+</ul>
+<h2 id="section-4">具体怎么做</h2>
+<ol>
+<li><strong>报对类别。</strong> 干机械、起重设备相关安全管理的报 C1；土建类报 C2；想管全口的报 C3。新申请只能选一类，以后加考可申请综合类。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>确认受聘关系。</strong> 证书通过受聘企业申请、延续、变更。没有劳动关系就别挂名。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十一条）</li>
+<li><strong>记住延续时间。</strong> 届满前 3 个月内申请延续，准备好培训学时和信用记录。过期不办，证书自动失效。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>离职先办变更。</strong> 解除劳动关系后，通过新公司向原考核机关申请变更。5 个工作日内可办结。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十一条）</li>
+<li><strong>日常留痕。</strong> 巡查记录、整改通知、复查记录、制止违章的书面记录，按时间归档。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第二十五条）</li>
+<li><strong>被要求签字时看清内容。</strong> 不签与现场不符的隐患销项单，不在空白安全交底上补签。</li>
+<li><strong>被挂靠检查或被处罚，先要书面文书。</strong> 核对决定机关、事实与依据，再按程序陈述申辩或复议。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十一条、第三十二条）</li>
+</ol>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的情况</th>
+<th>先做什么</th>
+<th>注意什么</th>
+</tr></thead><tbody>
+<tr>
+<td>有公司找你"挂证"给钱</td>
+<td>直接拒绝</td>
+<td>出租出借证书可罚 1000 至 5000 元，异常变动会被核查</td>
+</tr>
+<tr>
+<td>从原公司离职</td>
+<td>让新公司办证书变更</td>
+<td>未办变更继续上岗会被罚款</td>
+</tr>
+<tr>
+<td>证书还有 2 个月到期</td>
+<td>立刻在系统提交延续</td>
+<td>届满前 3 个月内申请，逾期自动失效</td>
+</tr>
+<tr>
+<td>被安排签字确认"零隐患"</td>
+<td>核对现场再签</td>
+<td>未履职导致事故可能被吊销资格</td>
+</tr>
+<tr>
+<td>被公司停职因你坚持停工</td>
+<td>留好书面记录和证据</td>
+<td>不得因依法履责降低待遇或解除合同</td>
+</tr>
+<tr>
+<td>证书被暂扣或撤销</td>
+<td>索取书面决定，按程序救济</td>
+<td>一般事故暂扣 6 个月至 1 年，较大及以上撤销</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">常见错版与谣言</h2>
+<ul>
+<li>"安全员 C 证可以挂靠到别的公司，一年拿几千块租金。"——证书不得出租、出借，违者警告并处 1000 元以上 5000 元以下罚款；证书异常变动会被核查考勤、工资流水和工作资料签署。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十八条）<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li>"证借给别的公司，出了事故跟我没关系。"——专职安全生产管理人员未履职导致一般事故的暂扣证书 6 个月以上 1 年以下，导致较大及以上事故的撤销证书。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>"从公司离职，证书不用办变更，放着就行。"——未按规定办理证书变更的，责令限期改正并处 1000 元以上 5000 元以下罚款。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十一条）</li>
+<li>"C 证只是给公司凑数用的，挂个名不用真管。"——安全生产管理人员有七项法定职责，未履行的责令限期改正并处 1 万元以上 3 万元以下罚款。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第二十五条、第九十六条）</li>
+<li>"出了事故主要罚老板，安全员顶多被通报。"——其他负责人和安全生产管理人员未履职责导致事故的，暂停或吊销其与安全生产有关的资格，并处上一年年收入 20% 以上 50% 以下罚款。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第九十六条）</li>
+<li>"C 证考下来长期有效，过期再补就行。"——证书 3 年有效，届满前 3 个月内申请延续；不办理延续的证书自动失效。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第九条、第十条）<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>"C1、C2、C3 都差不多，随便报一个。"——C1 机械类、C2 土建类、C3 综合类，各自可从事的安全管理范围不同，新申请只能选一类。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-7">不要做什么</h2>
+<ul>
+<li>不要把证书借给任何公司"充数"。</li>
+<li>不要在离职后放任证书继续挂在原公司名下。</li>
+<li>不要在空白排查表、销项单上签字。</li>
+<li>不要因为单位施压就同意继续冒险作业。</li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>安全生产考核合格证书、电子证书</li>
+<li>劳动合同、社保记录、工资流水、考勤记录</li>
+<li>培训学时记录、企业年度培训证明</li>
+<li>日常巡查记录、隐患整改单、复查记录</li>
+<li>监管部门下发的整改通知、处罚决定书</li>
+</ul>
+<h2 id="section-9">去哪里求助</h2>
+<ul>
+<li>当地住房和城乡建设主管部门</li>
+<li>12345 政务服务热线</li>
+<li>全国工程质量安全监管信息平台及省级建设从业人员管理系统</li>
+<li>工会或法律援助热线 12348</li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<ol>
+<li><strong>C 证挂在外省公司，算不算挂靠？</strong></li>
+</ol>
+<p>证书变更受聘企业要解除劳动关系并办理变更。没在那家公司上班却一直把证挂在那里，被核查到就属于异常。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十一条）<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<ol>
+<li><strong>公司没给我安排培训，延续办不了怎么办？</strong></li>
+</ol>
+<p>延续条件包含完成规定学时的教育培训，部分省份还要提供县级以上住建部门培训学时证明。谁收你证、谁就要组织培训。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<ol>
+<li><strong>专职安全员被处罚后，能提前再考吗？</strong></li>
+</ol>
+<p>以欺骗、贿赂等不正当手段取得证书的，3 年内不得再次申请；被撤销证书的按考核机关决定执行。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十七条）</p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">建筑施工企业主要负责人、项目负责人和专职安全生产管理人员安全生产管理规定（住房城乡建设部令第17号）</span><span class="source-meta">住房和城乡建设部 · 2014-06-25</span><span class="source-meta">2014-06-25 公布，2014-09-01 施行。第八条考核合格20个工作日内核发安全生产考核合格证书并公告，不合格通过所在企业通知本人；第九条证书有效期3年，全国范围内有效；第十条有效期届满需延续的，本人通过受聘企业在届满前3个月内向原考核机关申请，准予延续的延续3年，条件为证书有效期内未因生产安全事故或违反本规定受行政处罚、信用档案无不良行为记录、已按规定参加企业和县级以上住建主管部门组织的安全生产教育培训；第十一条变更受聘企业应与原企业解除劳动关系并通过新企业申请变更，5个工作日内办理；第十二条遗失在公共媒体声明作废后补办；第十三条不得涂改、倒卖、出租、出借或以其他形式非法转让证书；第三章列主要负责人、项目负责人、专职安全生产管理人员的安全生产责任；第二十七条隐瞒或提供虚假材料申请考核1年内不得再次申请，以欺骗贿赂等不正当手段取得证书的撤销、3年内不得再次申请；第二十八条涂改、倒卖、出租、出借或以其他形式非法转让证书的，警告并处1000元以上5000元以下罚款；第三十条企业未设机构、未配专职人员、危大工程施工未安排专职人员现场监督、安管人员未取得考核合格证书的，责令限期改正，逾期未改责令停业整顿并处2万元以下罚款，导致不具备安全生产条件的暂扣或吊销安全生产许可证；第三十一条未按规定办理证书变更的，责令限期改正并处1000元以上5000元以下罚款；第三十二条主要负责人、项目负责人未按规定履职等，责令限期改正，逾期未改责令停业整顿，造成事故等严重后果的暂扣或吊销考核合格证书。只转述。</span><a class="source-url" href="https://www.mohurd.gov.cn/tsgb/gzk/art/2022/art_510602423.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">住房城乡建设部关于印发建筑施工企业主要负责人项目负责人和专职安全生产管理人员安全生产管理规定实施意见的通知</span><span class="source-meta">住房和城乡建设部 · 2015-12-10</span><span class="source-meta">2015-12-10 印发，浙江省住建厅转载。二、专职安全生产管理人员分机械、土建、综合三类，机械类从事起重机械、土石方机械、桩工机械等安全管理，土建类从事上述以外安全管理，综合类可从事全部；新申请只能选一类，机械类加考土建类合格可申请综合类，土建类加考机械类合格可申请综合类。三、申请专职安全生产管理人员考核条件：年满18周岁未满60周岁、身体健康；中专（含高中、中技、职高）及以上学历或初级及以上职称；与所在企业确立劳动关系、从事施工管理工作两年以上；经企业年度安全生产教育培训合格。五、证书封面：主要负责人红色、项目负责人绿色、专职安全生产管理人员蓝色。六、C1机械类、C2土建类、C3综合类。七、延续条件为有效期内未因生产安全事故或安全生产违法违规受行政处罚、信用档案无不良记录、企业年度培训合格且参加县级以上住建主管部门组织的培训满24学时；不符合的重新考核；不办理的证书自动失效。十一、专职安全生产管理人员未按规定履职导致一般生产安全事故的，暂扣证书6个月以上1年以下；主要负责人、项目负责人和专职安全生产管理人员未按规定履职导致较大及以上事故的，撤销证书。只转述。</span><a class="source-url" href="https://jst.zj.gov.cn/col/col1229749054/art/2025/art_8a2305f50f854d24af568b0caaec2fea.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">中华人民共和国安全生产法（2021年修正）</span><span class="source-meta">全国人民代表大会常务委员会 · 2021-06-10</span><span class="source-meta">2021-06-10 第三次修正。第二十四条矿山、金属冶炼、建筑施工、运输单位和危险物品生产、经营、储存、装卸单位应设置安全生产管理机构或配备专职安全生产管理人员；其他单位从业人员超过100人的应设置机构或配专职，100人以下的配专职或兼职。第二十五条安全生产管理机构及管理人员七项职责：拟订制度规程预案，组织或参与教育培训并如实记录，组织危险源辨识评估，组织或参与应急救援演练，检查安全生产状况及时排查隐患，制止和纠正违章指挥、强令冒险作业、违反操作规程，督促落实整改措施。第二十六条不得因安全生产管理人员依法履行职责而降低其工资、福利等待遇或解除劳动合同。第二十七条主要负责人和安全生产管理人员必须具备相应安全生产知识和管理能力，高危单位由主管部门考核合格且不得收费。第三十条特种作业人员必须经专门安全作业培训取得相应资格方可上岗。第九十四条主要负责人未履行职责责令限期改正处2万元以上5万元以下罚款，逾期处5万元以上10万元以下并责令停产停业整顿。第九十五条主要负责人未履职导致事故按上一年年收入40%、60%、80%、100%罚款。第九十六条其他负责人和安全生产管理人员未履职责令限期改正处1万元以上3万元以下罚款，导致事故的暂停或吊销其与安全生产有关的资格，并处上一年年收入20%以上50%以下罚款。第九十七条单位未按规定设机构配人员、高危单位负责人与安管人员未考核合格、特种作业人员未取得资格上岗等，责令限期改正处10万元以下罚款，逾期未改责令停产停业整顿并处10万元以上20万元以下，对直接负责的主管人员和其他直接责任人员处2万元以上5万元以下罚款。只转述。</span><a class="source-url" href="https://yjgl.hebei.gov.cn/portal/index/getPortalNewsDetails?id=ca3bbd5f-9130-4ad1-baed-3dca627f2384&amp;categoryid=77ea355e-d06a-4366-93e0-35018d6bc864" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">临沂市住房和城乡建设局关于核查整治一年来涉临企业异常变动四次及以上安管人员证书的通知（澎湃新闻转载）</span><span class="source-meta">临沂市住房和城乡建设局 · 2025-11-12</span><span class="source-meta">2025-11-12 通知，澎湃新闻转载。住房城乡建设部依托全国工程质量安全监管信息平台等发现临沂市建筑施工企业安全生产管理人员（ABC证人员）存在证书异常变动4次及以上问题，涉嫌证书挂靠；要求县区住建主管部门对涉事企业异常变动4次及以上安管人员的上下班签到、工资流水发放、工作资料签署等进行核查，对安管人员配备不足的责令限期整改，对安管人员数量为零的企业进行安全生产许可证动态考核；对查实挂靠行为的依规严厉查处；对一年内证书变更3次及以上的持证人员核查履职情况。只转述。</span><a class="source-url" href="https://thepaper.cn/newsDetail_forward_32007703" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">应急管理部公布一批安全生产培训考试领域典型案例</span><span class="source-meta">应急管理部 · 2026-11-27</span><span class="source-meta">2026-11-27 发布。案例1山东滨州邹平某药业无证加氢，2026-03-11 检查，依安全生产法第三十条第一款、第九十七条第七项罚公司4.5万元。案例2福建厦门某光学公司使用伪造低压电工操作证，2025-11 检查，依原30号令对该公司警告并罚1.2万元，对持假证潘某警告并罚1200元并移送公安线索。案例3浙江丽水景宁某机车部件公司主要负责人未考核，2026-03-23 检查，罚3.3万元。案例4四川阿坝州考试点人员组织考试作弊，已逮捕/取保候审。只转述。</span><a class="source-url" href="https://www.mem.gov.cn/xw/yjglbgzdt/202611/t20261127_740812.shtml" rel="noopener noreferrer">官方原文</a></li></ol></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,114个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

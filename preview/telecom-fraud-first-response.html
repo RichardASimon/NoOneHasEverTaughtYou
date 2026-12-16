@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="全年龄读者怀疑刚被骗时，先停止转账和共享屏幕，立即拨110并保存凭证，再联系银行或支付平台申请止付；96110用于预警劝阻、举报和咨询，不保证追回钱款。">
+<title>刚发现被骗后如何止损报警和保护账户 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>刚发现被骗后如何止损报警和保护账户</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">证据与记录</a>
+<a href="#section-6">情形分支</a>
+<a href="#section-7">去哪里求助</a>
+<a href="#section-8">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">大学</span><span class="chip">安全与风险</span><span class="chip">简短指南</span></div>
+      <h1 id="article-title">刚发现被骗后如何止损报警和保护账户</h1>
+      <p class="lead">全年龄读者怀疑刚被骗时，先停止转账和共享屏幕，立即拨110并保存凭证，再联系银行或支付平台申请止付；96110用于预警劝阻、举报和咨询，不保证追回钱款。</p>
+      <div class="byline"><span>编辑组</span><span>约5分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>停止继续转账、充值、借贷和共享屏幕；不再按对方指示操作手机或银行卡。</li>
+<li>立即拨打110报警，说明“疑似电信网络诈骗”、转账时间、金额和收款账户。</li>
+<li>同时通过银行客服电话或支付平台官方入口申请止付、账户限制或挂失。</li>
+<li>保存聊天、通话、转账凭证和对方账号；不要先删除记录或与骗子争吵。</li>
+<li>可拨打96110咨询、举报或配合预警劝阻；紧急报警仍拨110。</li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>常见信号包括自称公检法要求转到“安全账户”、客服主动退款、刷单返利、冒充熟人借钱，以及要求下载软件、共享屏幕或交出验证码。共同点是制造紧迫感、要求保密，把资金引向陌生账户。识别后应停止操作。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>发现被骗后容易慌乱、自责，甚至想联系对方谈回钱款。此时不要再周旋，也不要相信“先交手续费即可追回”。报警和止付越早越有利于处置，但止付、冻结或破案都不等于能追回钱款。</p>
+<h2 id="section-3">适用边界</h2>
+<p>本指南用于疑似电信网络诈骗的识别和止损，不描述骗术实施步骤，也不代替警方调查。收到可疑信息可举报、咨询并检查账户；已经转账、泄露密码验证码或被诱导借贷的，应报警并联系相关机构。未成年人遇到转账、共享屏幕或账户异常，应尽快告诉监护人，并由监护人陪同联系学校和警方；有人身危险时不要独自与对方周旋。</p>
+<p>银行卡、支付账户、U盾和密码不得出租、出借或出售。账户限制与解除按公安及金融机构规定办理，不信“内部关系解冻”。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup><sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<h2 id="section-4">具体怎么做</h2>
+<ol>
+<li><strong>断开操作</strong>：结束共享屏幕和远程控制，停止付款，不再“配合调查”。</li>
+<li><strong>立即报警</strong>：拨110，说明经过、损失和账号，记录报警时间、单位和回执编号。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>联系资金机构</strong>：通过银行卡背面、银行官方App或支付平台官方客服，申请紧急止付、暂停非柜面交易或挂失；不信搜索广告客服。</li>
+<li><strong>保护账户</strong>：用可信设备和官方入口修改支付、银行、邮箱及常用账号密码，退出陌生设备；不透露密码、验证码。</li>
+<li><strong>处理敏感信息</strong>：身份证、银行卡照片或人脸信息泄露时，告知警方和对应机构，按要求挂失、更换或核验。</li>
+<li><strong>识别96110</strong>：这是全国统一反诈预警劝阻咨询专线，用于劝阻、咨询和举报；属地显示和使用安排可能不同，不能替代110报警。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup><sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>配合后续</strong>：按警方要求提供材料，关注机构通知；不在网上“人肉”骗子或转发未经核实的信息。</li>
+</ol>
+<h2 id="section-5">证据与记录</h2>
+<p>保存对方手机号、微信或QQ账号、昵称、收款姓名账号、转账时间金额和流水号、聊天通话、网页链接、App来源、共享屏幕起止时间。原始记录备份，重要页面录屏；按受理方要求脱敏，不把完整银行卡号、验证码发到群里。</p>
+<h2 id="section-6">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>如果你的情况是……</th>
+<th>先做什么</th>
+<th>注意什么</th>
+</tr></thead><tbody>
+<tr>
+<td>刚转账，对方仍在联系</td>
+<td>挂断，拨110并联系银行止付</td>
+<td>不再转账“解冻费”“保证金”</td>
+</tr>
+<tr>
+<td>只泄露验证码，未发现扣款</td>
+<td>立即改密、检查账单并报警咨询</td>
+<td>泄露不等于没有损失</td>
+</tr>
+<tr>
+<td>银行卡或支付平台被限制</td>
+<td>通过官方客服查询并配合处理</td>
+<td>不信付费代办解冻</td>
+</tr>
+<tr>
+<td>家人被骗且情绪激动</td>
+<td>先确保人身安全，陪同报警</td>
+<td>不责备，不反复质问细节</td>
+</tr>
+<tr>
+<td>被诱导借了网贷</td>
+<td>保存借款和转账记录，一并报警</td>
+<td>不能自行忽略合法还款义务，应咨询机构处理</td>
+</tr>
+<tr>
+<td>收到96110来电</td>
+<td>接听并配合核实</td>
+<td>不因陌生号码一概挂断；紧急报警仍拨110<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>对方称“退款需屏幕共享”</td>
+<td>拒绝共享，走官方售后并举报</td>
+<td>屏幕共享可能暴露密码和验证码</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-7">去哪里求助</h2>
+<ul>
+<li><strong>紧急报警</strong>：110；有人身危险同时拨120。</li>
+<li><strong>预警劝阻、举报、咨询</strong>：96110；具体使用方式以属地说明为准。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>止付与账户保护</strong>：发卡银行、支付平台、贷款机构官方客服。</li>
+<li><strong>线索提交</strong>：按警方指定渠道提交聊天、转账和账号信息，不公开无关个人信息。</li>
+<li><strong>法律问题</strong>：咨询公安机关、法律援助机构或律师；对结果有疑问时依法查询、复议或诉讼，不信“包追回”。</li>
+</ul>
+<h2 id="section-8">常见错版与谣言</h2>
+<ul>
+<li><strong>"被骗了先自己找对方要，别急着报警。"</strong> 恰恰相反。钱转出去那一刻，最值钱的是时间：一边打 110 报警，一边联系银行或支付平台申请止付。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 自己跟对方周旋，只会给对方转走资金的时间。</li>
+<li><strong>"96110 是诈骗电话，别接。"</strong> 96110 是反诈预警劝阻专线。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 它打来，通常说明你正在被骗或已被盯上；接听、听劝阻不涉及任何转账操作。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 真警察不会让你把钱转到"安全账户"，这一点反过来可以用来辨别。</li>
+</ul>
+<ul>
+<li><strong>"征信有逾期，花点钱找中介就能洗白。"</strong> 个人征信由中国人民银行征信中心统一管理，任何机构和个人都无权删除、修改。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup> 最高检与公安部 2023 年 1 月联合发布的典型案例里，一名受害人被仿冒的"征信查询"网站引到假客服，对方以"清零借款额度才能修复"为由，让他先后借款转账五十四万余元。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup> 记录确实有误，走异议申请，全程不收费。</li>
+</ul><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中华人民共和国反电信网络诈骗法</span><span class="source-meta">工业和信息化部 · 现行官方文本</span><span class="source-meta">2022-12-01施行；用于账户禁止出借出租出售、紧急止付和执法协作框架。</span><a class="source-url" href="https://www.miit.gov.cn/jgsj/zfs/fl/art/2022/art_d30139b442a141f48f05775d8c0b3cee.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">如何有效防范电信网络诈骗</span><span class="source-meta">西藏自治区公安厅（来源：公安部） · 2025-08-29</span><span class="source-meta">用于不点链接、不信陌生来电、转账核实和被骗后保存证据并报警。</span><a class="source-url" href="http://gat.xizang.gov.cn/xwzx_3233/jfts_212/202508/t20250829_497600.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">96110是什么电话，都有哪些功能？</span><span class="source-meta">宁德市公安局 · 2024-07-30</span><span class="source-meta">用于96110全国统一专线及劝阻、咨询、举报三项功能；属地显示与服务安排仍按当地说明。</span><a class="source-url" href="https://www.ningde.gov.cn/hdjl/hdjlzsk/gaj_31139/202407/t20240730_1959885.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">“96110”反诈骗专用号码</span><span class="source-meta">北京市公安局 · 现行官方文本</span><span class="source-meta">用于96110预警劝阻、举报和咨询功能；紧急报警仍拨110，属地显示与使用规则另核。</span><a class="source-url" href="https://jtgl.beijing.gov.cn/jgj/lszt/659722/10897626/10897698/" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">支付结算：防范买卖账户违法行为，保障自身合法权益</span><span class="source-meta">中国人民银行南昌中心支行 · 现行官方文本</span><span class="source-meta">用于银行卡、支付账户、U盾和密码保管及闲置卡销户提示；具体惩戒与解冻按公安、银行规定。</span><a class="source-url" href="https://nanchang.pbc.gov.cn/nanchang/132421/3897073/index.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-6"><span class="source-number">6</span><span class="source-title">最高检公安部联合发布虚假征信类诈骗典型案例及防范建议</span><span class="source-meta">最高人民检察院、公安部 · 2023-01-19</span><span class="source-meta">最高检与公安部联合发布的虚假征信类诈骗手段与案例。手段含谎称逾期影响征信后要求转账“核查流水”、发送仿冒征信查询网站、以“注销借贷账户”为由诱导借款转账、以扣除违约金影响征信为由远程控制手机。案例：冯先生被诱导借款并转账 54 万余元；刘先生被诱导从多家平台借款 14 万余元转至指定账户。防范建议明确个人征信由中国人民银行征信中心统一管理，任何机构和个人无权删除、修改；认为记录有误可向报送机构或征信部门提出异议，不收费。用于说明“花钱洗白征信”这条错版。</span><a class="source-url" href="https://www.spp.gov.cn/xwfbh/wsfbt/202301/t20230119_599532.shtml" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">本文为原创转述。追回金额与时间取决于案件和处置情况，本文不作承诺。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>简短指南<br>约1,511个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">证据与记录</a>
+<a href="#section-6">情形分支</a>
+<a href="#section-7">去哪里求助</a>
+<a href="#section-8">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

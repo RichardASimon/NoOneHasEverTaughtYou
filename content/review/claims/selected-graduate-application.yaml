@@ -1,0 +1,52 @@
+guide: selected-graduate-application
+claims:
+  - id: c1
+    priority: P0
+    claim: 安徽 2026 年度计划选调 700 名，面向“高校一/二/三”全日制本科及以上应届毕业生和服务基层项目人员；定向生、委培生、专升本、独立学院本科毕业生不在选调范围。
+    sources: [src-anhui-xuandiao-2026]
+    locator: 公告“选调对象和计划”
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 河南 2026 年计划选调 1268 人（普通类 1104、法检专项 164），采取本人自愿报名、学校审核推荐、组织人事部门考试与考察相结合；最多填报 2 个志愿，普通类与法检专项不得交叉报考。
+    sources: [src-henan-xuandiao-2026]
+    locator: 通知“选调数量和资格条件”“选调程序”
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 河北 2026 年度计划招录 838 名，男女各占 50%；每人只能报考一个职位；已报考河北省 2026 年度公务员四级联考的人员不得同时兼报选调生。
+    sources: [src-hebei-xuandiao-2026]
+    locator: 公告“选调数量”“报名注意事项”
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c4
+    priority: P1
+    claim: 河北录用后档案寄送报考地市委组织部或雄安新区党群工作部，封面注明“选调生档案”。
+    sources: [src-hebei-xuandiao-2026]
+    locator: 公告“公示和录用”
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c5
+    priority: P1
+    claim: 选调生由各省单独组织，高校范围、报名网站、志愿数和与省考兼报规则各不相同，不能按外省公告准备。
+    sources: [src-anhui-xuandiao-2026, src-henan-xuandiao-2026, src-hebei-xuandiao-2026]
+    locator: 三地公告对比
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review

@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="一年一百多块，保额几百万，听着像白捡。本文跨 22 至 80 岁，讲清它是商业保险不是基本医保、免赔额与给付比例怎么算、为什么不能保证续保，以及哪些情况一分不赔。">
+<title>惠民保不是第二份医保：政府指导，商业承保 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>惠民保不是第二份医保：政府指导，商业承保</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">证据与记录</a>
+<a href="#section-7">情形分支</a>
+<a href="#section-8">去哪里求助</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">金钱与消费</span><span class="chip">简短指南</span></div>
+      <h1 id="article-title">惠民保不是第二份医保：政府指导，商业承保</h1>
+      <p class="lead">一年一百多块，保额几百万，听着像白捡。本文跨 22 至 80 岁，讲清它是商业保险不是基本医保、免赔额与给付比例怎么算、为什么不能保证续保，以及哪些情况一分不赔。</p>
+      <div class="byline"><span>编辑组</span><span>约5分钟</span><span>北京市示例</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h1 id="section-1">惠民保不是第二份医保：政府指导，商业承保</h1>
+<h2 id="section-2">先做这一步</h2>
+<ul>
+<li>记住它的正式名字：城市定制型商业医疗保险。它是商业保险，不是基本医保。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>先看基本医保在不在保。北京 2027 年度的计划表写明，被保险人得是北京市基本医保参保人。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>一年一买，不保证续保。条款里必须写"不保证续保"，不许写"自动续保"。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>先看免赔额，再看保额。保额三百万听着大，免赔额一万五才是你最先撞上的那面墙。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+</ul>
+<h2 id="section-3">你会遇到什么</h2>
+<p>先说定性。监管文件把它叫定制医疗保险，要求按商业健康保险的经营规律、市场化运作。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 政府可以指导、可以监督，但承保和赔付都在保险公司。</p>
+<p>再说门槛。北京 2027 年度：保费 195 元，累计保额 350 万元，不限年龄、户籍、职业和健康状况。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 便宜是真的，限制也是真的。</p>
+<p>第一个限制是免赔额。医保内责任的免赔额，健康人群 1.5 万元，特定既往症人群是当年大病保险起付标准 30404 元。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>第二个限制是比例。1.5 万元到 30404 元这一段报 25%。超过 30404 元的部分报 80%。特定既往症人群只有 40%。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>算一笔账就明白。医保目录内自付 2 万元。大病保险没有介入。减掉 1.5 万元免赔额，剩 5000 元，按 25% 报。到手 1250 元。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 花两万赔一千二，不是产品坏了，是它本来只兜大额。</p>
+<p>三个"不赔"要提前知道。没走基本医保结算的，不赔。保障期内医保断缴或欠费的，只赔待遇生效那段时间的费用。每人限投一份，多买的份数不赔。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>续保这件事，监管写得很清楚。短期健康险不得保证续保，条款和宣传材料里不许出现"自动续保""承诺续保""终身限额"。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 保险期间届满，要重新申请、经保险公司同意、再交一次保费。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>还有一个容易忽略的点：费用补偿型医疗险按损失补偿走，同一笔医疗费不能重复赔。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 惠民保和百万医疗都买了，不是两边各赔一遍。</p>
+<h2 id="section-4">适用边界</h2>
+<p>只讲制度边界，不推荐产品。哪家公司、哪个版本更划算，本文不评价。</p>
+<p>责任、免赔额、比例、特药清单每年都改，以当年条款和保障计划表为准。本文引的北京数字是 2027 年度。</p>
+<p>政府指导不等于政府兜底。监管把"冒用政府名义进行虚假宣传"列进了重点查处。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<h2 id="section-5">具体怎么做</h2>
+<ol>
+<li><strong>先确认基本医保在保。</strong> 断了就先补，惠民保接不上这个缺口。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>找官方入口。</strong> 政府门户、医保局公众号、产品官方公众号。陌生人发来的参保链接别点。</li>
+<li><strong>读三行。</strong> 免赔额、给付比例、既往症约定。这三行决定你赔不赔得到。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>看医院范围和特药清单。</strong> 特药要在指定机构开方、指定药店购买。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>结算先医保后商保。</strong> 基本医保不结算，商保不认这笔账。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>留好结算单。</strong> 医保结算单、发票、费用清单，理赔都要用。</li>
+</ol>
+<h2 id="section-6">证据与记录</h2>
+<p>参保凭证、电子保单、条款页截图，存在同一个文件夹。理赔时用医保结算单原件、发票、费用明细、出院记录。被拒赔的，要一份书面通知，看清它依据哪条责任免除。有这张纸，投诉和申诉才有落点。</p>
+<h2 id="section-7">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>如果你的情况是……</th>
+<th>先做什么</th>
+<th>注意什么</th>
+</tr></thead><tbody>
+<tr>
+<td>只想防一次大病</td>
+<td>先看免赔额高低</td>
+<td>一万五以下基本用不上<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>已经有既往症</td>
+<td>查既往症约定</td>
+<td>能保能赔，比例更低<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>单位有补充医疗</td>
+<td>先看单位报什么</td>
+<td>重复买容易白花钱<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>居民医保还没交</td>
+<td>先交居民医保</td>
+<td>没参保不能投保<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>想给父母买</td>
+<td>确认他们在保</td>
+<td>多数方案要求当地基本医保<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>今年错过参保期</td>
+<td>等下一个参保期</td>
+<td>一般没有补缴通道</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-8">去哪里求助</h2>
+<ul>
+<li><strong>当地医保局</strong>：这款产品是不是本地指导的、医保状态是否正常。</li>
+<li><strong>国家金融监督管理总局当地监管局</strong>：销售误导、虚假宣传、拖赔惜赔。</li>
+<li><strong>12378 银行保险消费者投诉热线</strong>：理赔争议、拒赔申诉。</li>
+<li><strong>产品官方客服</strong>：条款解释、理赔材料、特药目录。</li>
+<li><strong>12345</strong>：找不到官方入口时问一句。</li>
+</ul>
+<h2 id="section-9">常见错版与谣言</h2>
+<ul>
+<li><strong>"惠民保是政府发的，等于第二份医保。"</strong> 它是商业保险，监管要求按商业健康保险经营规律运作。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 政府指导、监管监督，不等于财政兜底。</li>
+<li><strong>"买了惠民保，居民医保就不用交了。"</strong> 投保前提就是当地基本医保在保，断缴期间的费用不赔。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>"住院花多少报多少。"</strong> 先扣免赔额，再按比例。自付两万、免赔一万五，按 25% 报，到手一千二百多元。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>"今年买了，明年自动续。"</strong> 短期健康险不得保证续保，条款里不许写"自动续保"。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中国银保监会办公厅关于规范保险公司城市定制型商业医疗保险业务的通知</span><span class="source-meta">中国银保监会办公厅 · 2021-05-28</span><span class="source-meta">成文日期 2021-05-28（常被引作银保监办发〔2020〕110号，本文书未在正文列出文号，故以标题与成文日期为准）。第一（一）条 保险公司开展定制医疗保险业务应遵循商业健康保险经营规律、实行市场化运作；第一（二）条 鼓励将医保目录外费用、健康管理服务纳入保障；第二（六）条 应严格做好风险提示，对保障责任、免赔金额、理赔流程如实充分说明，畅通咨询投诉渠道；第三（八）条 重点查处保障方案缺乏数据基础、夸大宣传、虚假承诺、误导消费者、拖赔惜赔、冒用政府名义进行虚假宣传等行为。</span><a class="source-url" href="https://www.nfra.gov.cn/cn/view/pages/rulesDetail.html?docId=987680" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">中国银保监会办公厅关于规范短期健康保险业务有关问题的通知（银保监办发〔2021〕7号）</span><span class="source-meta">中国银保监会办公厅 · 2021-01-11</span><span class="source-meta">第一条 短期健康保险指保险期间一年及以下且不含保证续保条款的健康保险；第三条 含续保责任的须明确写为“不保证续保”，保险期间届满需重新申请投保并经保险人同意，不得在条款与宣传材料中使用“自动续保”“承诺续保”“终身限额”等易与长期健康保险混淆的词句；第二条 条款须清晰列明保险期间、保险责任、责任免除、理赔条件、等待期、保险金额、免赔额、赔付比例；第五条 不得设定严重背离理赔经验数据基础的虚高保险金额；第八条 规范销售与投保提示。答记者问说明费用补偿型健康保险遵循损失补偿原则，发生的医疗费用不能重复理赔，不建议重复购买。</span><a class="source-url" href="https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=958198&amp;itemId=928&amp;generaltype=0" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">北京普惠健康保保障计划表（2027年度）</span><span class="source-meta">北京普惠健康保共保体（首都之窗发布） · 2026-11-04</span><span class="source-meta">2027年度保障计划表，已下载并逐格读取。参保人群为北京市基本医疗保险参保人（城镇职工、城乡居民）；保费195元/人，合计保额350万元，投保期2026-11-04至2026-12-31，保险期间2027全年，等待期0天，无年龄限制。医保内责任（自付一+自付二）免赔额：健康人群15000元，特定既往症人群为当年北京市基本医疗大病保险起付标准金额30404元；给付比例：15000元至30404元（含）25%，30404元以上80%，特定既往症人群40%；分项保额100万元。特别约定：每位被保险人限投一份，超出一份部分不承担；已就诊但未进行基本医疗保险结算的不承担保险责任；保障期间内中断基本医保参保或欠费，仅承担基本医保待遇生效期间发生的费用。</span><a class="source-url" href="https://www.beijing.gov.cn/fuwu/bmfw/bmzt/bjphjkb/bzfa/202511/P020261102530611422014.xlsx" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">2027年度北京普惠健康保正式开放参保 价格不变服务增加</span><span class="source-meta">北京市人民政府门户网站（首都之窗） · 2026-11-04</span><span class="source-meta">2026-11-04 发布。由北京市医疗保障局、中共北京市委金融委员会办公室共同指导，国家金融监督管理总局北京监管局监督；定位为衔接北京基本医保的普惠型商业补充医疗保险；保费195元/年、累计保额350万元；不限年龄、户籍、职业、健康状况；参保人群含北京市基本医保参保人、持北京户籍或居住证且参加异地医保的新市民、中央公费医疗人员及征地超转、医疗照顾、离休、军休等特定管理人群；支持职工医保个人账户为本人及符合条件的家人缴费；参保截止2026-12-31，保障期2027全年。</span><a class="source-url" href="https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202611/t20261104_4932184.html" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">本文为原创转述。具体责任以当年条款与保障计划表为准。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>简短指南<br>约1,334个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">证据与记录</a>
+<a href="#section-7">情形分支</a>
+<a href="#section-8">去哪里求助</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

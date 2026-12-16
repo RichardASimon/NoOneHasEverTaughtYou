@@ -1,0 +1,82 @@
+guide: credit-report-and-repair
+claims:
+  - id: c1
+    priority: P0
+    claim: 征信机构对个人不良信息的保存期限，自不良行为或者事件终止之日起为 5 年；超过 5 年的，应当予以删除。在不良信息保存期限内，信息主体可以对不良信息作出说明，征信机构应当予以记载。
+    sources: [src-credit-reporting-regulation-2013]
+    locator: 第十六条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 信息主体可以向征信机构查询自身信息；个人信息主体有权每年两次免费获取本人的信用报告。
+    sources: [src-credit-reporting-regulation-2013]
+    locator: 第十七条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 信息主体认为征信机构采集、保存、提供的信息存在错误、遗漏的，有权向征信机构或者信息提供者提出异议，要求更正；征信机构或者信息提供者应当自收到异议之日起 20 日内进行核查和处理，并将结果书面答复异议人。
+    sources: [src-credit-reporting-regulation-2013]
+    locator: 第二十五条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 信息主体认为征信机构或者信息提供者、信息使用者侵害其合法权益的，可以向所在地的国务院征信业监督管理部门派出机构投诉，受理投诉的机构应当自受理之日起 30 日内书面答复投诉人；也可以直接向人民法院起诉。
+    sources: [src-credit-reporting-regulation-2013]
+    locator: 第二十六条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 不良信息是指对信息主体信用状况构成负面影响的下列信息：信息主体在借贷、赊购、担保、租赁、保险、使用信用卡等活动中未按照合同履行义务的信息，对信息主体的行政处罚信息，人民法院判决或者裁定信息主体履行义务以及强制执行的信息，以及国务院征信业监督管理部门规定的其他不良信息。
+    sources: [src-credit-reporting-regulation-2013]
+    locator: 第四十四条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 被执行人未履行生效法律文书确定的义务，并有履行能力而拒不履行、以伪造证据或暴力威胁方法妨碍抗拒执行、以虚假诉讼虚假仲裁或隐匿转移财产等方法规避执行、违反财产报告制度、违反限制消费令、无正当理由拒不履行执行和解协议等情形之一的，人民法院应当将其纳入失信被执行人名单；纳入期限一般为二年，特定情形可以延长一至三年；符合法定情形的应当删除失信信息。
+    sources: [src-dishonest-list-2017]
+    locator: 第一条、第二条、第十条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 个人征信由中国人民银行征信中心统一管理，任何机构和个人无权删除、修改；认为征信记录有误，可向报送机构或征信部门提出异议，不收费。虚假征信类诈骗常见手法包括谎称逾期影响征信要求转账核查流水、发送仿冒征信查询网站、以注销借贷账户为由诱导借款转账、以扣除违约金影响征信为由远程控制手机。
+    sources: [src-spp-credit-repair-2023]
+    locator: 典型案例与防范建议
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 失信被执行人名单信息由最高人民法院统一向社会公布，并向政府相关部门、金融监管机构、金融机构、行业协会等通报，在政府采购、招标投标、融资信贷、资质认定等方面实施信用惩戒。
+    sources: [src-dishonest-list-2017]
+    locator: 第七条、第八条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review

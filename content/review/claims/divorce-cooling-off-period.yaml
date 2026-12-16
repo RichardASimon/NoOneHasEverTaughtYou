@@ -1,0 +1,92 @@
+guide: divorce-cooling-off-period
+claims:
+  - id: c1
+    priority: P0
+    claim: 夫妻双方自愿离婚的，应当签订书面离婚协议，并亲自到婚姻登记机关申请离婚登记；离婚协议应载明双方自愿离婚的意思表示和对子女抚养、财产以及债务处理等事项协商一致的意见。
+    sources: [src-civil-code-full, src-marriage-registration-2025]
+    locator: 民法典第一千零七十六条；条例第十三条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 自婚姻登记机关收到离婚登记申请之日起三十日内，任何一方不愿意离婚的，可以向婚姻登记机关撤回离婚登记申请。
+    sources: [src-civil-code-full]
+    locator: 第一千零七十七条第一款
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 前款期限届满后三十日内，双方应当亲自到婚姻登记机关申请发给离婚证；未申请的，视为撤回离婚登记申请。
+    sources: [src-civil-code-full, src-marriage-registration-2025]
+    locator: 民法典第一千零七十七条第二款；条例第十六条第二款
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 婚姻登记机关查明双方确实是自愿离婚，并已经对子女抚养、财产以及债务处理等事项协商一致的，予以登记，发给离婚证。
+    sources: [src-civil-code-full, src-marriage-registration-2025]
+    locator: 民法典第一千零七十八条；条例第十六条第一款
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 未达成离婚协议、属于无民事行为能力人或者限制民事行为能力人、结婚登记不是在中国内地办理的，婚姻登记机关不予受理离婚登记申请。
+    sources: [src-marriage-registration-2025]
+    locator: 第十四条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 申请离婚登记的内地居民应当出具本人居民身份证和结婚证。
+    sources: [src-marriage-registration-2025]
+    locator: 第十五条第一款
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: 离婚后男女双方自愿恢复婚姻关系的，应当依照条例规定到婚姻登记机关重新申请结婚登记。
+    sources: [src-marriage-registration-2025]
+    locator: 第十八条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 婚姻登记机关在办理离婚登记过程中可以根据情况及时对当事人开展心理辅导、调解等工作。
+    sources: [src-marriage-registration-2025]
+    locator: 第十七条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 夫妻一方要求离婚的，可以由有关组织进行调解或者直接向人民法院提起离婚诉讼；人民法院审理离婚案件应当进行调解，感情确已破裂、调解无效的应当准予离婚；经判决不准离婚后双方又分居满一年、一方再次起诉的，应当准予离婚。
+    sources: [src-civil-code-full]
+    locator: 第一千零七十九条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review

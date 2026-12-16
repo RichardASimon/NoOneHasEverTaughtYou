@@ -1,0 +1,92 @@
+guide: fire-facility-operator-certificate
+claims:
+  - id: c1
+    priority: P0
+    claim: 进行电焊、气焊等具有火灾危险作业的人员和自动消防系统的操作人员，必须持证上岗；消防设施维护保养检测、消防安全评估等消防技术服务机构的执业人员应当依法获得相应的资格；违反第二十一条第二款的，责令限期改正，逾期不改正的，对直接负责的主管人员和其他直接责任人员依法给予处分或者给予警告处罚。
+    sources: [src-fire-protection-law-2021]
+    locator: 第二十一条第二款、第三十四条、第六十七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 高层民用建筑消防控制室应当由其管理单位实行24小时值班制度，每班不应少于2名值班人员；值班操作人员应当依法取得相应等级的消防设施操作员职业资格证书，熟练掌握火警处置程序和要求。
+    sources: [src-high-rise-fire-safety-2021]
+    locator: 第二十六条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 未按规定落实消防控制室值班制度或者安排不具备相应条件的人员值班的，经营性单位处2000元以上10000元以下罚款，非经营性单位处500元以上1000元以下罚款。
+    sources: [src-high-rise-fire-safety-2021]
+    locator: 第四十七条第四项
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 消防设施操作员是准入类职业资格，职业技能鉴定属于消防救援机构实施的行政许可事项；2026年4月1日起全国统一启用电子证照，此前已发放的纸质证书继续有效，遗失或损毁可申请补发电子证照。
+    sources: [src-fire-rescue-bureau-interp-2026, src-fire-operations-standard-2026]
+    locator: 国家消防救援局政策解读；人社厅发〔2026〕23号标准公告
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 《消防设施操作员（2026年版）》国家职业标准自2026年10月1日起施行，原2019年版标准同时废止；2026年版标准取消"消防设施监控操作""消防设施检测维修保养"两个职业方向，整合职业功能，各等级技能要求总体下移，取得初级证书即可从事相应的消防控制室值班和消防设施维护保养检测工作。
+    sources: [src-fire-operations-standard-2026, src-fire-rescue-bureau-interp-2026]
+    locator: 人社厅发〔2026〕23号；国家消防救援局政策解读
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P1
+    claim: 2026年版标准施行后，依据2019年版标准取得的消防设施操作员证书、依据2008年版标准取得的建（构）筑物消防员证书继续有效，可作为相应等级的从业资格证明；2026年10月1日前报名审核通过的按2019年版标准鉴定，之后报名的按2026年版标准鉴定。
+    sources: [src-fire-operations-standard-2026]
+    locator: 人社厅发〔2026〕23号公告及标准过渡条款
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: 五级/初级工年满18周岁即可申报；四级/中级工需累计从事本职业或相关职业工作满5年，或取得五级/初级工职业资格证书后累计从事本职业工作满3年，或取得相关专业的中等职业学校、专科及以上普通高等学校毕业证书。
+    sources: [src-fire-operations-standard-2026]
+    locator: 《消防设施操作员（2026年版）》五级、四级申报条件
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 职业技能鉴定严格落实考培分离，培训参考时长属于指导性要求，参加培训及培训学时均不作为鉴定申报条件，符合申报条件的人员可直接报名参加鉴定。
+    sources: [src-fire-rescue-bureau-interp-2026, src-fire-operations-standard-2026]
+    locator: 国家消防救援局政策解读；人社厅发〔2026〕23号
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 2026年4月山东省德州市平原县某小区2名消防控制室值班人员均无职业资格证书，该单位被处罚款3000元；2025年10月28日贵州省清镇市某小区消防控制室值班人员无证，被处罚款3600元。
+    sources: [src-guiyang-fire-control-room-case-2026]
+    locator: 案例通报正文
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

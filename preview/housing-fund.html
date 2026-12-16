@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="公积金不是单位福利，是职工个人所有的钱。2026 年修订后提取情形扩到九项，租房、装修、物业费都写进去了。本文说清账户归属、缴存比例下限、九种提取情形、跨城转移，以及哪些操作会让你三年取不出来。">
+<title>公积金：这笔钱是你的，但取出来要认条款 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>公积金：这笔钱是你的，但取出来要认条款</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">去哪里求助</a>
+<a href="#section-7">常见错版与谣言</a>
+<a href="#section-8">不要做什么</a>
+<a href="#section-9">证据与记录</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">金钱与消费</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">公积金：这笔钱是你的，但取出来要认条款</h1>
+      <p class="lead">公积金不是单位福利，是职工个人所有的钱。2026 年修订后提取情形扩到九项，租房、装修、物业费都写进去了。本文说清账户归属、缴存比例下限、九种提取情形、跨城转移，以及哪些操作会让你三年取不出来。</p>
+      <div class="byline"><span>编辑组</span><span>约7分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>先在自己的公积金账户里看清三件事：月缴存额、账户状态、缴存地。换过城市的人，往往有两个账户。</li>
+<li>要取钱先对条款，不要对传言。条例列了九种可以提取的情形，不在里面的一律不行。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>单位不给缴、少缴，是可以投诉的，公积金中心会责令限期缴存，逾期可申请法院强制执行。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>先说归属，这一条最容易被误解。职工个人缴存的住房公积金和单位为职工缴存的住房公积金，都属于职工个人所有。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 它写在你的账户里，不是单位的一笔福利预算，也不是离职就归零的东西。</p>
+<p>再说缴存比例。职工和单位的缴存比例都不得低于上一年度月平均工资的 5%，也不得高于国家规定的最高比例。具体比例由住房公积金管理委员会拟订，经本级人民政府审核后报省级人民政府批准。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 所以同一个城市里比例可能是 5%，也可能是 12%，这不是单位随意定的，也不是全国统一的一档。</p>
+<p>这笔钱的规则，平时没人给你讲。多数人是租房想提钱、或者买房要贷款时才第一次打开公积金 APP，然后发现：不知道怎么算额度、不知道封存是什么状态、不知道换城市以后账户去哪了。而这些信息都写在条例和地方细则里，不在任何一门课里。</p>
+<p>2026 年 8 月 10 日国务院公布修改决定（国务院令第 844 号），2026 年 9 月 20 日起施行：提取情形由六项扩到九项，新增装修自住住房、支付自住住房物业费，还设了“国务院批准的其他住房消费情形”兜底。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 同时取消了过去租房提取“房租超出家庭工资收入规定比例”的门槛，贷款审查时限由 15 日缩短到 10 日，申请提取也不再需要单位核实和出具证明。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 这几条变化，知道的人还不多。</p>
+<h2 id="section-3">适用边界</h2>
+<p>本文讲条例层面的通用规则，不替代缴存城市的实施细则。缴存比例、贷款最高额度、提取所需材料、线上办理入口，由各地公积金管理委员会和管理中心确定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 具体到你这一笔能不能提、能提多少，以缴存地公积金中心答复为准。</p>
+<h2 id="section-4">具体怎么做</h2>
+<ol>
+<li><strong>确认账户唯一</strong>：每个职工只能有一个住房公积金账户。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 换过城市、换过单位的，先在线上查有没有重复账户。</li>
+<li><strong>看清账户状态</strong>：单位与职工终止劳动关系的，单位应当自劳动关系终止之日起 30 日内办理变更登记，并办理账户转移或者封存手续。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 封存不是注销，钱还在里面。</li>
+<li><strong>新单位要及时登记</strong>：单位录用职工的，应当自录用之日起 30 日内办理缴存登记，并办理账户设立或者转移手续。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 入职一个月还没看到缴存记录，就该问了。</li>
+<li><strong>对条款取钱</strong>：可以提取的情形共九项，逐项对：</li>
+</ol>
+<ul>
+<li>支付房租</li>
+<li>购买、建造、翻建、大修自住住房</li>
+<li>偿还购房贷款本息</li>
+<li>装修自住住房</li>
+<li>支付自住住房物业费</li>
+<li>离休、退休</li>
+<li>完全丧失劳动能力，并与单位终止劳动关系</li>
+<li>出境定居</li>
+<li>国务院批准的其他住房消费情形 <sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<ol>
+<li><strong>等审批</strong>：公积金中心应当自受理提取申请之日起 3 日内作出准予或不准提取的决定并通知申请人，准予的由受委托银行办理支付。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 申请时不需要所在单位先核实、也不再由单位出具提取证明。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>要贷款就早点申请</strong>：购买、建造、翻建、大修自住住房时可以申请公积金贷款，中心应自受理之日起 10 日内作出准予或不准贷款的决定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 贷款需要提供担保。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>换城市别丢账户</strong>：条例要求推动全国范围内缴存记录互信互认，转移接续、异地贷款等业务便捷办理。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 实际操作走全国公积金异地转移接续平台，入口在缴存地中心。</li>
+<li><strong>退休、出境、完全丧失劳动能力</strong>：这三种情形提取时，可以同时注销账户。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>人去世了</strong>：职工的继承人、受遗赠人可以提取账户内存储余额；无继承人又无受遗赠人的，余额纳入增值收益。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>灵活就业也能缴</strong>：个体工商户、非全日制从业人员及其他灵活就业人员，可以自愿缴存住房公积金，具体办法由设区的市级以上地方人民政府制定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>查账是你的权利</strong>：职工和单位有权查询缴存、提取情况，中心和受委托银行不得拒绝。对余额有异议，先申请银行复核；对复核结果不服，再申请中心重新复核。银行和中心应在收到申请之日起 5 日内书面答复。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ol>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的情况</th>
+<th>处理</th>
+<th>注意</th>
+</tr></thead><tbody>
+<tr>
+<td>租房住，想提钱</td>
+<td>按“支付房租”提取</td>
+<td>北京示例：无发票租房每月 2000 元 <sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>房子要装修</td>
+<td>按“装修自住住房”提取</td>
+<td>2026 年修订后写入的情形 <sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>每年交物业费</td>
+<td>按“支付自住住房物业费”提取</td>
+<td>同上，需自住住房 <sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>买房要贷款</td>
+<td>申请公积金贷款，10 日内出决定</td>
+<td>需提供担保 <sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>离职了</td>
+<td>账户转移或封存</td>
+<td>单位应在 30 日内办理 <sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>换城市工作</td>
+<td>走转移接续，别新开一个</td>
+<td>每人只能有一个账户 <sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>退休</td>
+<td>可提取并注销账户</td>
+<td>属第六项情形 <sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>出境定居</td>
+<td>可提取并注销账户</td>
+<td>属第八项情形 <sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>单位一直不缴</td>
+<td>向公积金中心投诉</td>
+<td>可责令限期缴存、申请强制执行 <sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>自由职业</td>
+<td>可自愿缴存</td>
+<td>办法由市级以上政府制定 <sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">去哪里求助</h2>
+<ul>
+<li><strong>提取、贷款、转移</strong>：缴存地住房公积金管理中心及其线上渠道。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>单位不缴、少缴</strong>：向公积金管理中心投诉，中心应当督促单位履行缴存登记、账户设立、足额缴存义务。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>账目对不上</strong>：先向受委托银行申请复核，再向中心申请重新复核，5 日内应书面答复。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>比例与额度争议</strong>：当地公积金管理委员会拟订、省级政府批准，可向中心问依据。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-7">常见错版与谣言</h2>
+<ul>
+<li><strong>"公积金是单位给的福利，效益不好就可以不缴。"</strong> 它是强制缴存的长期住房储金，不是奖金。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 单位与个人缴的两部分都归你个人所有，缴存比例有下限，不缴可以投诉。</li>
+<li><strong>"公积金只能买房，租房、装修、物业费都提不出来。"</strong> 2026 年 9 月 20 日起施行的修订把可提取情形从六项扩到九项，支付房租、装修自住住房、支付物业费都在其中。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 具体额度和材料仍按城市规定，先查本地办事指南再准备。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>"提取得先让单位开证明、盖章。"</strong> 修订后不再需要单位核实和出具证明，公积金中心受理后自己审核。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 还在找单位盖章的，是把旧流程当成了现规则。</li>
+</ul>
+<h2 id="section-8">不要做什么</h2>
+<ul>
+<li>不要用假合同、假发票、假材料提取。以欺诈、伪造证明材料或其他手段违法提取的，中心会责令限期退回，且 3 年内不得提取或申请公积金贷款；违法获得贷款的，5 年内不得提取或贷款。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>不要以为离职就能把钱全取出来。离职对应的处理是转移或封存，提取要落在九种情形里。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>不要让单位用“不缴公积金换现金”。缴存是单位的义务，不缴、少缴都会被责令限期缴存。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>不要换城市就新开账户。每人只能有一个账户，重复开户后要合并。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-9">证据与记录</h2>
+<ul>
+<li>缴存明细：每月个人与单位缴存额、缴存基数、比例。</li>
+<li>劳动合同上的工资约定，用来核对缴存基数。</li>
+<li>提取申请回执、审批结果、到账流水。</li>
+<li>贷款受理回执与决定书。</li>
+<li>转移接续的申请记录与到账记录。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<p><strong>公积金算工资吗？</strong> 不算工资，但钱归你个人所有，单位和个人缴的部分都进你的账户。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>单位按最低比例缴，合法吗？</strong> 不低于 5% 是下限，具体比例由当地管理委员会拟订并报省级政府批准，同城可能有统一档位。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>封存了还能提吗？</strong> 能，只要符合九种提取情形之一；封存只表示暂停缴存，钱仍在账户里。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>换城市后原来的钱怎么办？</strong> 办转移接续，条例已要求全国缴存记录互信互认、转移接续便捷办理。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>提取多久到账？</strong> 中心 3 日内作出决定，准予的由受委托银行办理支付。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">住房公积金管理条例（2026年8月10日第三次修订）</span><span class="source-meta">国务院 · 2026-08-10</span><span class="source-meta">第三条个人与单位缴存均属职工个人所有；第六条存贷利率由国务院决定；第十三条每个职工只能有一个账户；第十五条录用30日内缴存登记、终止劳动关系30日内转移或封存；第十八条缴存比例均不得低于5%且不得高于国家规定最高比例；第二十四条九项提取情形（含支付房租、装修自住住房、支付物业费、退休、完全丧失劳动能力、出境定居等）；第二十五条提取3日内决定；第二十六条贷款10日内决定；第三十一条全国互信互认、转移接续与异地贷款；第三十七条查询权与5日内书面答复复核；第三十九条单位不登记逾期处5万至30万元罚款；第四十一条欺诈提取退回并3年内不得提取或贷款、欺诈贷款5年；第四十九条灵活就业人员可自愿缴存。</span><a class="source-url" href="http://gjj.jgswj.zj.gov.cn/art/2025/3/28/art_1229443381_2192087.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">国务院关于修改《住房公积金管理条例》的决定（国务院令第844号）</span><span class="source-meta">国务院 · 2026-08-10</span><span class="source-meta">2026-07-31 国务院第93次常务会议通过，2026-08-10 公布，2026-09-20 起施行；第二十四条提取情形由六项扩为九项（新增装修自住住房、支付自住住房物业费，并设“国务院批准的其他住房消费情形”兜底）；第二十五条提取决定时限3日；第二十六条第二款贷款审查时限由15日缩短为10日；第六条存贷利率由国务院决定；第十八条缴存比例下限5%、上限为国家规定最高比例。</span><a class="source-url" href="https://www.mohurd.gov.cn/gongkai/fdzdgknr/zfhcxjsbwj/gkzhudongfalvfagui/gkzhudongfagui/art/2026/art_3b46683137ba46ae9fe04f75818672f1.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">无发票租房提取住房公积金（北京住房公积金管理中心办事指南）</span><span class="source-meta">北京住房公积金管理中心 · 2023-06-06</span><span class="source-meta">地方操作示例：连续足额缴存3个月（含）以上、本人及配偶在北京无自有住房且租房的可申请；无发票租房每月提取2000元；可经网上业务系统、APP、京通小程序或柜台办理；每名职工名下可持多家银行公积金用卡、每家限一张；事项到期需重新申请。不代表全国统一标准。</span><a class="source-url" href="https://www.beijing.gov.cn/fuwu/bmfw/bmzt/bjszfgjjtqzn/blzn/zftq/202306/t20230606_3124899.html" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">本文为原创转述；具体比例、额度、材料以缴存地公积金中心答复为准。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,367个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">去哪里求助</a>
+<a href="#section-7">常见错版与谣言</a>
+<a href="#section-8">不要做什么</a>
+<a href="#section-9">证据与记录</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

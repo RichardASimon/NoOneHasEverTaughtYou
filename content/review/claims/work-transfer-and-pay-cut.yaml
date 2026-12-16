@@ -1,0 +1,92 @@
+guide: work-transfer-and-pay-cut
+claims:
+  - id: c1
+    priority: P0
+    claim: 劳动合同应当具备工作内容和工作地点、工作时间和休息休假、劳动报酬等条款；用人单位与劳动者协商一致，可以变更劳动合同约定的内容，变更劳动合同应当采用书面形式，变更后的文本由双方各执一份。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 第十七条、第三十五条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 劳动合同订立时所依据的客观情况发生重大变化，致使劳动合同无法履行，经用人单位与劳动者协商未能就变更劳动合同内容达成协议的，用人单位提前三十日以书面形式通知劳动者本人或者额外支付劳动者一个月工资后，可以解除劳动合同。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 第四十条第三项
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 用人单位未及时足额支付劳动报酬的，劳动者可以解除劳动合同，用人单位应当向劳动者支付经济补偿；用人单位违反本法规定解除或者终止劳动合同的，应当依照经济补偿标准的二倍向劳动者支付赔偿金。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 第三十八条第二项、第四十六条第一项、第八十七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 因用人单位作出的开除、除名、辞退、解除劳动合同、减少劳动报酬、计算劳动者工作年限等决定而发生的劳动争议，用人单位负举证责任。
+    sources: [src-labor-dispute-interpretation-2021]
+    locator: 第四十四条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 用人单位与劳动者协商一致变更劳动合同，虽未采用书面形式，但已经实际履行口头变更的劳动合同超过一个月，变更后的内容不违反法律、行政法规且不违背公序良俗的，当事人以未采用书面形式为由主张变更无效的，人民法院不予支持。
+    sources: [src-labor-dispute-interpretation-2021]
+    locator: 第四十三条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P1
+    claim: 用人单位未按照劳动合同约定支付劳动报酬或者提供劳动条件、克扣或者无故拖欠工资等迫使劳动者提出解除劳动合同的，用人单位应当支付劳动报酬和经济补偿，并可支付赔偿金。
+    sources: [src-labor-dispute-interpretation-2021]
+    locator: 第四十五条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 劳动争议申请仲裁的时效期间为一年，从当事人知道或者应当知道其权利被侵害之日起计算。
+    sources: [src-labor-dispute-arbitration-2007]
+    locator: 第二十七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 判断调岗合理性可参考经营必要性、目的正当性、调整后的岗位劳动者能否胜任、工资待遇等劳动条件有无不利变更；单位承诺原工资待遇不变时，劳动者有服从合理调岗安排的义务，协商不成可依第四十条法定程序解除。工作地点被单方调远且未充分协商，劳动者未到岗不构成旷工，以旷工解除属违法解除。
+    sources: [src-chinajob-labor-change-cases-2021]
+    locator: 案例1、案例2点评及北京市高级人民法院、北京市劳动人事争议仲裁委员会《关于审理劳动争议案件法律适用问题的解答》第5条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c9
+    priority: P0
+    claim: 蓝越（化名）诉某科技公司案：员工月基本工资税前16000元，被单方调岗并降为税前8000元；法院认为公司应就调岗调薪的合法性及合理性举证，考核表无员工签字确认，公司未证明正当性，判付工资差额、绩效工资、未休年假工资及解除劳动关系经济补偿，两次诉讼合计437026.25元。
+    sources: [src-chinajob-transfer-paycut-case-2021]
+    locator: 全文
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

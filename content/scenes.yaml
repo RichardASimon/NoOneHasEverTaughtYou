@@ -1,0 +1,224 @@
+- id: preconception
+  title: 备孕与孕期检查
+  one_line: 从孕前咨询、产检到生育保险，先确认医学边界和属地办理路径。
+  status: auto
+  stages: [building]
+  domains: [health, nutrition, rights]
+  order: 1
+- id: newborn
+  title: 新生儿第一年
+  one_line: 喂养、睡眠安全、预防接种、发育观察和就医红线。
+  status: auto
+  stages: [infant]
+  domains: [nutrition, health, safety, sleep]
+  order: 2
+- id: starting-solids
+  title: 辅食添加
+  one_line: 从准备信号、第一口食物到过敏观察和进食安全。
+  status: auto
+  stages: [infant]
+  domains: [nutrition, health, safety]
+  order: 3
+- id: preschool-entry
+  title: 入托入园
+  one_line: 机构核验、分离焦虑、生活照护和入园健康检查。
+  status: auto
+  stages: [toddler, preschool]
+  domains: [learning, relationships, health]
+  order: 4
+- id: school-transition
+  title: 幼小衔接
+  one_line: 入学材料、作息调整、学习习惯、视力和分离焦虑。
+  status: auto
+  stages: [preschool, primary]
+  domains: [learning, sleep, body]
+  order: 5
+- id: primary-years
+  title: 小学适应与习惯
+  one_line: 作业节奏、睡眠、运动、同伴关系和日常安全。
+  status: auto
+  stages: [primary]
+  domains: [learning, sleep, digital, safety]
+  order: 6
+- id: child-growth
+  title: 近视、脊柱与体重
+  one_line: 筛查信号、正规检查、日常习惯和复查安排。
+  status: auto
+  stages: [preschool, primary, middle]
+  domains: [body, health, learning]
+  order: 7
+- id: puberty
+  title: 青春期身体与情绪
+  one_line: 身体变化、性教育边界、情绪识别、同伴和网络风险。
+  status: auto
+  stages: [primary, middle, high]
+  domains: [body, mind, relationships]
+  order: 8
+- id: middle-exam
+  title: 中考与升学分流
+  one_line: 招生信息核验、志愿选择、职业教育路径和情绪支持。
+  status: auto
+  stages: [middle]
+  domains: [learning, mind]
+  order: 9
+- id: high-school-years
+  title: 高中学习与压力
+  one_line: 选科、学习节奏、睡眠、心理压力和家庭沟通。
+  status: auto
+  stages: [high]
+  domains: [learning, sleep, mind]
+  order: 10
+- id: college-application
+  title: 高考志愿填报
+  one_line: 官方招生计划、专业了解、录取规则和防诈骗核验。
+  status: auto
+  stages: [high, college]
+  domains: [learning, digital]
+  order: 11
+- id: college-start
+  title: 大学入学与独立生活
+  one_line: 报到注册、绿色通道、学籍、档案、户口和第一笔生活费。
+  status: auto
+  stages: [college]
+  domains: [money, home, digital, safety]
+  order: 12
+- id: first-internship
+  title: 实习与兼职
+  one_line: 分清实习、见习和劳动关系，核对协议、报酬、安全和证据。
+  status: auto
+  stages: [high, college, early-career]
+  domains: [work, rights, safety]
+  order: 13
+- id: first-job
+  title: 第一份劳动合同
+  one_line: Offer、试用期、工资社保、工作记录和离职边界。
+  status: auto
+  stages: [college, early-career]
+  domains: [work, rights, money]
+  order: 14
+- id: first-paycheck
+  title: 第一个月工资与五险一金
+  one_line: 工资条、个税、社保、公积金和消费现金流。
+  status: auto
+  stages: [early-career]
+  domains: [money, work, rights]
+  order: 15
+- id: first-rent
+  title: 第一次租房
+  one_line: 从看房、签约、备案、入住到退押金的完整检查点。
+  status: auto
+  stages: [college, early-career, building]
+  domains: [home, money, rights]
+  order: 16
+- id: moving-city
+  title: 跨城搬家、档案与居住证
+  one_line: 工作、居住、档案、社保和证件迁移的衔接。
+  status: auto
+  stages: [college, early-career, building]
+  domains: [home, rights, money]
+  order: 17
+- id: health-crisis
+  title: 生病、情绪危机与受伤
+  one_line: 先判断紧急程度，再选择急救、门诊、热线或家属协同。
+  status: auto
+  stages: [infant, toddler, preschool, primary, middle, high, college, early-career, building, midlife, retirement, senior, longevity]
+  domains: [health, mind, safety]
+  order: 18
+- id: job-loss
+  title: 被欠薪、辞退与被迫离职
+  one_line: 保存证据、核对权益、选择投诉仲裁或法律咨询。
+  status: auto
+  stages: [early-career, building, midlife]
+  domains: [work, rights, money]
+  order: 19
+- id: fraud-harassment
+  title: 诈骗、骚扰与网暴
+  one_line: 识别风险、停止转账或接触、保存证据、报警和平台申诉。
+  status: auto
+  stages: [primary, middle, high, college, early-career, building, midlife, retirement, senior, longevity]
+  domains: [safety, digital, money]
+  order: 20
+- id: job-search
+  title: 求职、面试与 Offer
+  one_line: 招聘渠道、简历隐私、面试核验、合同和入职选择。
+  status: auto
+  stages: [college, early-career, building]
+  domains: [work, learning]
+  order: 21
+- id: consumer-dispute
+  title: 消费纠纷与大额支出
+  one_line: 合同、退货、预付卡、投诉举报和证据保存。
+  status: auto
+  stages: [college, early-career, building, midlife, retirement, senior, longevity]
+  domains: [money, rights, home]
+  order: 22
+- id: id-loss
+  title: 证件丢失与信息泄露
+  one_line: 挂失、账户保护、个人信息权利、投诉和信用风险处置。
+  status: auto
+  stages: [middle, high, college, early-career, building, midlife, retirement, senior, longevity]
+  domains: [rights, digital, money]
+  order: 23
+- id: first-home
+  title: 买房与房贷
+  one_line: 资格、产权、合同、贷款、验收和入住风险。
+  status: auto
+  stages: [building]
+  domains: [home, money, rights]
+  order: 24
+- id: first-car
+  title: 买车与用车
+  one_line: 预算、合同、保险、上牌、保养和事故处理。
+  status: auto
+  stages: [building, midlife]
+  domains: [home, money, safety]
+  order: 25
+- id: partnership
+  title: 婚恋与亲密关系
+  one_line: 同意边界、财产沟通、家庭暴力和法律保护。
+  status: auto
+  stages: [college, early-career, building, midlife]
+  domains: [relationships, money, rights]
+  order: 26
+- id: having-children
+  title: 生育与育儿
+  one_line: 孕产检查、生育保险、育儿分工和家庭支持。
+  status: auto
+  stages: [building]
+  domains: [health, money, relationships]
+  order: 27
+- id: career-moves
+  title: 晋升、跳槽与裁员
+  one_line: 职业评估、离职交接、竞业保密、社保和求职衔接。
+  status: auto
+  stages: [early-career, building, midlife]
+  domains: [work, money, mind]
+  order: 28
+- id: retirement-planning
+  title: 退休规划与办理
+  one_line: 养老金、医保、退休手续、生活安排和心理适应。
+  status: auto
+  stages: [midlife, retirement]
+  domains: [money, work, health, rights]
+  order: 29
+- id: eldercare
+  title: 父母养老与照护
+  one_line: 能力评估、就医协同、居家安全、长护险和照护分工。
+  status: auto
+  stages: [building, midlife, retirement, senior, longevity]
+  domains: [care, money, health, rights]
+  order: 30
+- id: midlife-health
+  title: 中年健康与体检
+  one_line: 慢病风险、体检选择、运动、睡眠和家庭照护平衡。
+  status: auto
+  stages: [midlife]
+  domains: [health, body, mind]
+  order: 31
+- id: end-of-life
+  title: 临终、遗产与身后事
+  one_line: 意愿沟通、安宁疗护、遗嘱、监护、账户和身后事项。
+  status: auto
+  stages: [retirement, senior, longevity]
+  domains: [care, rights, money, mind]
+  order: 32

@@ -1,0 +1,134 @@
+guide: affordable-rental-housing
+claims:
+- id: c1
+  priority: P0
+  claim: 国家住房保障体系以公租房、保障性租赁住房和共有产权住房为主体。
+  sources:
+  - src-statecouncil-affordable-rental-2021
+  locator: 国办发〔2021〕22号 导语部分
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c2
+  priority: P0
+  claim: 保障性租赁住房主要解决符合条件的新市民、青年人等群体的住房困难问题，以建筑面积不超过 70 平方米的小户型为主，租金低于同地段同品质市场租赁住房租金，准入和退出的具体条件、小户型的具体面积由城市人民政府按照保基本的原则合理确定。
+  sources:
+  - src-statecouncil-affordable-rental-2021
+  locator: 第二条 基础制度（一）明确对象标准
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c3
+  priority: P0
+  claim: 保障性租赁住房由政府给予土地、财税、金融等政策支持，坚持谁投资、谁所有，主要利用集体经营性建设用地、企事业单位自有闲置土地、产业园区配套用地和存量闲置房屋建设，适当利用新供应国有建设用地建设。
+  sources:
+  - src-statecouncil-affordable-rental-2021
+  locator: 第二条 基础制度（二）引导多方参与
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c4
+  priority: P0
+  claim: 保障性租赁住房不得上市销售或变相销售，严禁以保障性租赁住房为名违规经营或骗取优惠政策。
+  sources:
+  - src-statecouncil-affordable-rental-2021
+  locator: 第二条 基础制度（四）严格监督管理
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c5
+  priority: P1
+  claim: 城市人民政府对本地区发展保障性租赁住房负主体责任，省级人民政府负总责。
+  sources:
+  - src-statecouncil-affordable-rental-2021
+  locator: 第二条 基础制度（五）落实地方责任
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c6
+  priority: P1
+  claim: 利用非居住存量土地和非居住存量房屋建设保障性租赁住房，可由市县人民政府组织有关部门联合审查建设方案，出具保障性租赁住房项目认定书后办理立项、用地、规划、施工、消防等手续；取得项目认定书后比照适用住房租赁增值税、房产税等税收优惠，用水用电用气价格按居民标准执行。
+  sources:
+  - src-statecouncil-affordable-rental-2021
+  locator: 第三条 支持政策（二）简化审批流程、（四）降低税费负担并执行民用水电气价格
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c7
+  priority: P1
+  claim: 允许利用企事业单位自有土地建设保障性租赁住房，变更土地用途不补缴土地价款；产业园区配套用地面积占比上限由 7% 提高到 15%，提高部分主要用于建设宿舍型保障性租赁住房。
+  sources:
+  - src-statecouncil-affordable-rental-2021
+  locator: 第三条 支持政策（一）进一步完善土地支持政策
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c8
+  priority: P1
+  claim: 城市人民政府要建立健全住房租赁管理服务平台，加强对保障性租赁住房建设、出租和运营管理的全过程监督，强化工程质量安全监管。
+  sources:
+  - src-statecouncil-affordable-rental-2021
+  locator: 第二条 基础制度（四）严格监督管理
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c9
+  priority: P1
+  claim: 住房和城乡建设部办公厅、国家发展改革委办公厅、财政部办公厅对发展保障性租赁住房情况开展年度监测评价，围绕确定发展目标推进计划完成、建立工作机制落实支持政策、严格监督管理、取得工作成效四方面。
+  sources:
+  - src-mohurd-affordable-rental-supervision-2022
+  locator: 建办保〔2022〕49号 第一部分 年度重点监测评价内容及评分参考
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c10
+  priority: P0
+  claim: 凭保障性租赁住房项目认定书落实住房租赁房产税优惠和民用水电气价格；将项目纳入住房租赁管理服务平台统一管理，纳入工程质量安全监管。
+  sources:
+  - src-mohurd-affordable-rental-supervision-2022
+  locator: 第 8、9 项及“严格监督管理”部分
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c11
+  priority: P0
+  claim: 城市要结合实际明确保障性租赁住房准入和退出的具体条件、小户型的具体面积标准以及低租金的具体标准，确保符合小户型、低租金、面向新市民和青年人供应的要求；坚决防止上市销售或变相销售。
+  sources:
+  - src-mohurd-affordable-rental-supervision-2022
+  locator: “严格监督管理”部分
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c12
+  priority: P1
+  claim: 公共租赁住房是限定建设标准和租金水平，面向符合规定条件的城镇中等偏下收入住房困难家庭、新就业无房职工和在城镇稳定就业的外来务工人员出租的保障性住房。
+  sources:
+  - src-mohurd-public-rental-housing-2012
+  locator: 公共租赁住房管理办法第三条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review

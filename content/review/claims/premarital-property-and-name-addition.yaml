@@ -1,0 +1,92 @@
+guide: premarital-property-and-name-addition
+claims:
+  - id: c1
+    priority: P0
+    claim: 一方的婚前财产为夫妻一方的个人财产；夫妻可以约定婚姻关系存续期间所得的财产以及婚前财产归各自所有、共同所有或者部分各自所有、部分共同所有，约定应当采用书面形式，对双方具有法律约束力。
+    sources: [src-civil-code-full]
+    locator: 第一千零六十三条、第一千零六十五条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 民法典第一千零六十三条规定为夫妻一方的个人财产，不因婚姻关系的延续而转化为夫妻共同财产，但当事人另有约定的除外；夫妻一方个人财产在婚后产生的收益，除孳息和自然增值外，应认定为夫妻共同财产。
+    sources: [src-marriage-family-interp1-2020]
+    locator: 第三十一条、第二十六条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 婚前或者婚姻关系存续期间，当事人约定将一方所有的房产赠与另一方或者共有，赠与方在赠与房产变更登记之前撤销赠与，另一方请求判令继续履行的，人民法院可以按照民法典第六百五十八条的规定处理。
+    sources: [src-marriage-family-interp1-2020]
+    locator: 第三十二条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 婚前或者婚姻关系存续期间，一方将其所有的房屋转移登记至另一方或者双方名下，离婚诉讼中双方对房屋归属或者分割有争议且协商不成的，如果婚姻关系存续时间较短且给予方无重大过错，人民法院可以根据当事人诉讼请求判决该房屋归给予方所有，并结合给予目的、共同生活及孕育共同子女情况、离婚过错、对家庭的贡献大小以及离婚时房屋市场价格等因素，确定是否补偿及补偿数额；给予方有证据证明另一方存在欺诈、胁迫、严重侵害给予方或者其近亲属合法权益、对给予方有扶养义务而不履行等情形，请求撤销该民事法律行为的，人民法院依法予以支持。
+    sources: [src-marriage-family-interp2-2025]
+    locator: 第五条第二款、第三款
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 婚姻关系存续期间夫妻购置房屋由一方父母全额出资，赠与合同明确约定只赠与自己子女一方的按约定处理；没有约定或者约定不明确的，离婚分割夫妻共同财产时可以判决该房屋归出资人子女一方所有，并综合考虑共同生活及孕育共同子女情况、离婚过错、对家庭的贡献大小以及离婚时房屋市场价格等因素确定是否补偿及补偿数额；一方父母部分出资或者双方父母出资的，以出资来源及比例为基础判决归属并合理补偿。
+    sources: [src-marriage-family-interp2-2025]
+    locator: 第八条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 夫妻一方婚前签订不动产买卖合同、以个人财产支付首付款并在银行贷款、婚后用夫妻共同财产还贷、不动产登记于首付款支付方名下的，离婚时由双方协议处理；不能达成协议的，人民法院可以判决该不动产归登记一方，尚未归还的贷款为登记一方的个人债务，双方婚后共同还贷支付的款项及其相对应财产增值部分由登记一方对另一方进行补偿。
+    sources: [src-marriage-family-interp1-2020]
+    locator: 第七十八条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: 涉婚姻家庭纠纷典型案例中，陈某某婚后将婚前房屋加名至双方名下，房屋价值600万元、婚姻存续十余年，法院判房屋归陈某某并酌定补偿崔某某120万元；许某某父母全款购房后登记至夫妻双方名下，房屋价值30万元、婚姻存续较短且未生育，法院判房屋归许某某并酌定补偿范某某7万元。
+    sources: [src-spc-marriage-family-cases-2025]
+    locator: 案例一、案例二
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 婚姻关系存续期间夫妻之间变更土地、房屋权属免征契税；夫妻因离婚分割共同财产发生土地、房屋权属变更的免征契税。
+    sources: [src-deed-tax-law-2020, src-deed-tax-waiver-2021]
+    locator: 契税法第六条第四项；财政部 税务总局公告2021年第29号第一条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 离婚时夫妻的共同财产由双方协议处理；协议不成的，由人民法院根据财产的具体情况，按照照顾子女、女方和无过错方权益的原则判决。
+    sources: [src-civil-code-full]
+    locator: 第一千零八十七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

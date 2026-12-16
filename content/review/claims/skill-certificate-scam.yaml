@@ -1,0 +1,102 @@
+guide: skill-certificate-scam
+claims:
+  - id: c1
+    priority: P0
+    claim: 2017年9月人力资源社会保障部印发《关于公布国家职业资格目录的通知》，心理咨询师未列入目录，据此停止心理咨询师职业技能鉴定和职业资格证书有关工作；目录之外一律不得进行职业资格许可和认定。
+    sources: [src-mohrss-psych-answer-2020]
+    locator: 人社建字〔2020〕86号
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 2020年人社部办公厅印发通知，拟将水平评价类技能人员职业资格分批退出目录：人社部门和有关部门组织实施的14项（涉及29个职业）于2020年9月30日前第一批退出，其他部门组织实施的66项（涉及156个职业）于2020年12月31日前第二批退出；退出后不再由政府或其授权单位认定发证，转为社会化等级认定，由用人单位和相关社会组织颁发职业技能等级证书。
+    sources: [src-mohrss-skill-exit-notice-2020]
+    locator: 人社厅发〔2020〕80号第二条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 《国家职业资格目录（2021年版）》共72项，其中专业技术人员职业资格59项（准入类33项、水平评价类26项）、技能人员职业资格13项；73项水平评价类技能人员职业资格全部退出目录，不再由政府或其授权单位认定发证；退出前已发放的职业资格证书继续有效。
+    sources: [src-mohrss-catalog-2021-qa]
+    locator: 《国家职业资格目录（2021年版）》答记者问
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 职业技能等级证书与职业资格证书具有同等效力，可通过技能人才评价证书全国联网查询系统（zscx.osta.org.cn或jndj.osta.org.cn）查询；目录之外一律不得许可和认定职业资格，目录之内除准入类外一律不得与就业创业挂钩。
+    sources: [src-mohrss-catalog-2021-qa]
+    locator: 《国家职业资格目录（2021年版）》答记者问
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 健康管理师已列入人社厅发〔2020〕80号退出目录，不再由政府或其授权单位认定发证，转为社会化等级认定；仍有机构以人社部印制、国家卫健委认定、领补贴、积分落户等话术招生；《国家职业资格目录（2021年版）》不含健康管理师、心理咨询师、公共营养师。
+    sources: [src-ce-health-cert-report-2022, src-mohrss-skill-exit-notice-2020]
+    locator: 中国经济网转中国消费者报2022-03-03报道
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 中科院心理所《心理咨询基础项目合作机构管理细则》要求合作机构不得将项目混同于心理咨询师职业资格鉴定或认证，不得进行执业、从业资格或与就业挂钩的误导性宣传，不得承诺包过、就业、补贴、挂靠；参加基础培训取得合格证书者不具备心理咨询独立执业的能力。
+    sources: [src-cnr-psych-report-2023]
+    locator: 央广网2023-11-22报道
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: 人社部函〔2022〕25号部署技术技能类“山寨证书”专项治理，治理违规使用国家、全国、职业资格、岗位合格、专业技术职务等字样和标识，虚假或夸大宣传，无办学许可培训、非法颁发或伪造证书、不培训直接发证等，并建立培训机构和评价机构黑名单制度。
+    sources: [src-mohrss-shanzhai-2022]
+    locator: 人社部函〔2022〕25号第一部分、第二部分
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 人社部办公厅、中央网信办秘书局开展“山寨证书”网络治理，重点审核监测处置使用包过、代考、不过包退、速成、零基础包拿证、挂靠、挂证、轻松月入过万等字样的宣传。
+    sources: [src-mohrss-shanzhai-net-2022]
+    locator: 人社部办公厅、中央网信办秘书局2022-04-29通知第二部分
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 职业技能等级认定由经人社部门备案的用人单位和社会培训评价组织实施；可在技能人才评价工作网查询备案机构及可开展范围；凡宣传包过保过、快速拿证、交钱就能办证、网购直接买证、挂靠月入上万的均属虚假宣传。
+    sources: [src-yunnan-skill-cert-2022]
+    locator: 中国就业网2022-04-08报道
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c10
+    priority: P1
+    claim: 水平评价类技能人员职业资格退出目录后，由职业资格评价改为职业技能等级认定，政府主管部门制定职业分类、发布国家职业标准，用人单位和社会培训评价组织具体实施并颁发职业技能等级证书；心理治疗专业人员可通过卫生专业技术资格考试（心理治疗专业）和卫生系列职称评审实现职业发展。
+    sources: [src-mohrss-catalog-2021-qa, src-mohrss-psych-answer-2020]
+    locator: 《国家职业资格目录（2021年版）》答记者问；人社建字〔2020〕86号
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

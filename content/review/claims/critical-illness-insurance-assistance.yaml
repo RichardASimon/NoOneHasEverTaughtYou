@@ -1,0 +1,82 @@
+guide: critical-illness-insurance-assistance
+claims:
+  - id: c1
+    priority: P0
+    claim: 大病保险是对基本医保的补充保障，对参保人患大病发生的高额医疗费用，经基本医保按规定支付后个人负担的合规医疗费用给予保障；资金从城乡居民基本医保基金中划出一定比例或额度筹集，由商业保险机构承办，提供“一站式”即时结算。
+    sources: [src-critical-illness-2019]
+    locator: 医保函〔2019〕32 号答复第一部分；国办发〔2015〕57 号第二、四部分
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 2019 年大病保险支付比例提高到 60%，起付线降低并统一按上一年度居民人均可支配收入的 50% 确定，各地封顶线普遍设定在 30 万元至 50 万元之间，部分地区取消封顶线。
+    sources: [src-critical-illness-2019]
+    locator: 医保函〔2019〕32 号答复第一部分
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 对低保对象、特困人员和返贫致贫人口，大病保险起付标准降低 50%，支付比例提高 5 个百分点，并取消最高支付限额。
+    sources: [src-critical-illness-2021]
+    locator: 第（五）条后段及国办发〔2021〕42 号配套倾斜政策
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 医疗救助对象包括低保对象、特困人员、低保边缘家庭成员、纳入监测范围的农村易返贫致贫人口，以及不符合前三类条件但因高额医疗费用支出导致家庭基本生活出现严重困难的因病致贫重病患者。
+    sources: [src-critical-illness-2021]
+    locator: 第（一）条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 医疗救助按“先保险后救助”原则实施；救助费用主要覆盖救助对象在定点医药机构发生的住院费用、因慢性病需长期服药或患重特大疾病需长期门诊治疗的费用；基本医保、大病保险起付线以下的政策范围内个人自付费用按规定纳入救助保障。
+    sources: [src-critical-illness-2021]
+    locator: 第（三）条、第（四）条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 低保对象、特困人员原则上取消救助起付标准，暂不具备条件的地区起付标准不得高于上年居民人均可支配收入的 5%；低保边缘家庭成员按 10% 左右确定，因病致贫重病患者按 25% 左右确定；低保对象、特困人员符合规定的医疗费用可按不低于 70% 的比例救助，其他对象原则上略低于低保对象。
+    sources: [src-critical-illness-2021]
+    locator: 第（五）条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 全面建立依申请救助机制；已认定为低保对象、特困人员的直接获得医疗救助；门诊和住院救助共用年度救助限额。
+    sources: [src-critical-illness-2021]
+    locator: 第（八）条、第（六）条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 经基层首诊转诊的低保对象、特困人员在市域内定点医疗机构住院，实行“先诊疗后付费”，全面免除住院押金；未按规定转诊的救助对象，所发生医疗费用原则上不纳入医疗救助范围。
+    sources: [src-critical-illness-2021]
+    locator: 第（十三）条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review

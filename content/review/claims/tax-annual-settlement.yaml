@@ -1,0 +1,62 @@
+guide: tax-annual-settlement
+claims:
+  - id: c1
+    priority: P0
+    claim: 专项附加扣除共七项：子女教育、继续教育、大病医疗、住房贷款利息、住房租金、赡养老人、3 岁以下婴幼儿照护。
+    sources: [src-tax-deduction-2022]
+    locator: 第二条
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 纳税人次年需要由扣缴义务人继续办理扣除的，应在每年 12 月确认；未及时确认的，扣缴义务人次年 1 月起暂停扣除。
+    sources: [src-tax-deduction-2022]
+    locator: 第九条
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 汇算清缴期为次年 3 月 1 日至 6 月 30 日；大病医疗只能在汇算时自行申报扣除。
+    sources: [src-tax-deduction-2022]
+    locator: 第四条
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 两处以上工资薪金，同一扣除项目一个纳税年度内只能选择从一处扣除；换工作后原单位已享受的金额不得在新单位重复扣除。
+    sources: [src-tax-deduction-2022]
+    locator: 第四条、第五条
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 2023 年起 3 岁以下婴幼儿照护、子女教育均为每个子女每月 2000 元；赡养老人每月 3000 元，非独生子女每人分摊不超过 1500 元。
+    sources: [src-tax-standard-2023]
+    locator: 通知第一条至第三条
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c6
+    priority: P1
+    claim: 扣除资料应自法定汇算清缴期结束后保存五年；虚假填报会被责令改正，严重的纳入信用系统。
+    sources: [src-tax-deduction-2022]
+    locator: 第二十四条、第三十条
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review

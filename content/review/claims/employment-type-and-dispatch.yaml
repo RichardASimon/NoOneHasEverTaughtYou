@@ -1,0 +1,92 @@
+guide: employment-type-and-dispatch
+claims:
+  - id: c1
+    priority: P0
+    claim: 机构编制工作坚持刚性约束，明确编制就是法制，录（聘）用人员、配备干部、核拨人员经费等应当以机构编制为基本依据；对编制使用实行实名管理，机构编制管理应与组织人事、财政预算管理共享信息；严禁擅自超编录（聘）用、调任、转任人员。
+    sources: [src-institution-staffing-2019]
+    locator: 第三条第三项、第二十二条、第二十六条第三项
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 用工单位只能在临时性、辅助性或者替代性岗位上使用被派遣劳动者；临时性岗位指存续时间不超过 6 个月，辅助性岗位指为主营业务岗位提供服务的非主营业务岗位，替代性岗位指因脱产学习、休假等原因无法工作的一定期间内可由其他劳动者替代的岗位。
+    sources: [src-labor-dispatch-2014]
+    locator: 第三条第一款、第二款
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 用工单位决定使用被派遣劳动者的辅助性岗位，应当经职工代表大会或者全体职工讨论，提出方案和意见，与工会或者职工代表平等协商确定，并在用工单位内公示；使用的被派遣劳动者数量不得超过其用工总量的 10%，用工总量为订立劳动合同人数与被派遣劳动者人数之和。
+    sources: [src-labor-dispatch-2014]
+    locator: 第三条第三款、第四条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 劳务派遣单位应当依法与被派遣劳动者订立 2 年以上的固定期限书面劳动合同；用工单位应当向被派遣劳动者提供与工作岗位相关的福利待遇，不得歧视被派遣劳动者。
+    sources: [src-labor-dispatch-2014]
+    locator: 第五条、第九条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 被派遣劳动者在用工单位因工作遭受事故伤害的，由劳务派遣单位依法申请工伤认定并承担工伤保险责任，可与用工单位约定补偿办法，用工单位应协助调查核实；被派遣劳动者退回后无工作期间，劳务派遣单位应按不低于所在地最低工资标准按月支付报酬；跨地区派遣的，应在用工单位所在地参加社会保险并按当地规定缴费。
+    sources: [src-labor-dispatch-2014]
+    locator: 第十条、第十二条第二款、第十八条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 用人单位以承揽、外包等名义，按劳务派遣用工形式使用劳动者的，按照劳务派遣的规定处理。
+    sources: [src-labor-dispatch-2014]
+    locator: 第二十七条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 公益性岗位补贴享受人员范围为就业困难人员，重点是其中的大龄失业人员和零就业家庭成员；补贴期限除距法定退休年龄不足 5 年的可延长至退休外，其余人员最长不超过 3 年，以初次核定享受补贴时年龄为准；期满仍难就业的大龄就业困难人员、零就业家庭人员、重度残疾人等可再次按程序安置，期限重新计算，累计安置次数原则上不超过 2 次；岗位补贴标准参照当地最低工资标准。
+    sources: [src-public-welfare-post-fund-2023]
+    locator: 第十一条、第二十三条及相关补贴期限条款
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c8
+    priority: P0
+    claim: 事业单位新聘用工作人员应当面向社会公开招聘，国家政策性安置、按人事管理权限由上级任命、涉密岗位等人员除外；聘用合同期限一般不低于 3 年，初次就业且合同 3 年以上的试用期为 12 个月。
+    sources: [src-public-institution-regulation-2014]
+    locator: 第八条、第十二条、第十三条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 四川省城镇公益性岗位管理实行一人一岗，不得将安置人员借调到其他单位、不得安排到非公益性岗位、不得在公益性岗位之间混岗使用；公益性岗位劳动合同不适用劳动合同法关于无固定期限劳动合同以及支付经济补偿的规定。
+    sources: [src-public-welfare-post-sichuan]
+    locator: 第十六条、第十七条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review

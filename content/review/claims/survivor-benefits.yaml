@@ -1,0 +1,156 @@
+guide: survivor-benefits
+claims:
+- id: c1
+  priority: P0
+  claim: 参加企业职工基本养老保险的参保人员（含在职人员和退休人员）因病或非因工死亡的，其遗属可以领取丧葬补助金和抚恤金（合称遗属待遇），为一次性待遇，所需资金从企业职工基本养老保险统筹基金中列支。
+  sources:
+  - src-mohrss-survivor-benefits-2021
+  locator: 第二条、第三条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c2
+  priority: P0
+  claim: 丧葬补助金按参保人员死亡时本省上一年度城镇居民月人均可支配收入的 2 倍计算。
+  sources:
+  - src-mohrss-survivor-benefits-2021
+  locator: 第四条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c3
+  priority: P0
+  claim: 在职人员（含灵活就业等以个人身份参保人员）的抚恤金以死亡时本省上一年度城镇居民月人均可支配收入为基数，按缴费年限确定月数：不满 5 年 3 个月，满 5 年不满 10 年 6 个月，满 10 年不超过 15 年（含）9 个月，15 年以上每多 1 年增加 1 个月，30 年以上按 30 年算，最高 24 个月。
+  sources:
+  - src-mohrss-survivor-benefits-2021
+  locator: 第五条第一款
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c4
+  priority: P0
+  claim: 退休人员（含退职人员）按在职时缴费年限确定最高发放月数，每领取 1 年基本养老金减少 1 个月，发放月数最低为 9 个月。
+  sources:
+  - src-mohrss-survivor-benefits-2021
+  locator: 第五条第二款
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c5
+  priority: P0
+  claim: 累计缴费不足 5 年的，遗属待遇标准不得超过其个人缴费之和；灵活就业等以个人身份参保人员以记入个人账户部分计算。
+  sources:
+  - src-mohrss-survivor-benefits-2021
+  locator: 第六条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c6
+  priority: P0
+  claim: 在职参保人员死亡的，遗属待遇领取地为最后养老保险关系所在地；退休人员死亡的，领取地为其待遇领取地。
+  sources:
+  - src-mohrss-survivor-benefits-2021
+  locator: 第七条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c7
+  priority: P0
+  claim: 同时符合企业职工基本养老保险和城乡居民基本养老保险遗属待遇条件的，由遗属选择其中一种领取；已办理制度衔接并领取城乡居民基本养老保险待遇后死亡的，其遗属不再享受企业职工基本养老保险遗属待遇。
+  sources:
+  - src-mohrss-survivor-benefits-2021
+  locator: 第八条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c8
+  priority: P0
+  claim: 个人死亡的，基本养老保险个人账户余额可以继承。
+  sources:
+  - src-social-insurance-law
+  locator: 社会保险法第十四条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c9
+  priority: P0
+  claim: 参加基本养老保险的个人因病或非因工死亡的，其遗属可以领取丧葬补助金和抚恤金，所需资金从基本养老保险基金中支付。
+  sources:
+  - src-social-insurance-law
+  locator: 社会保险法第十七条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c10
+  priority: P0
+  claim: 职工死亡或者被宣告死亡的，其继承人、受遗赠人可以提取职工住房公积金账户内的存储余额；无继承人也无受遗赠人的，余额纳入住房公积金的增值收益。
+  sources:
+  - src-housing-fund-2026
+  locator: 第二十四条第三款
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c11
+  priority: P0
+  claim: 已故存款人在同一银行的账户限额统一提高至 5 万元人民币（不含未结利息），第一顺序继承人、公证遗嘱指定的继承人或受遗赠人可简化提取，无需公证；农村中小银行应于 2025-12-31 前落实。
+  sources:
+  - src-nfra-deceased-deposit-2024
+  locator: 第一条及18号文背景
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c12
+  priority: P0
+  claim: 已故存款人账户汇入丧葬费、抚恤金的，银行可以参照简化提取材料的要求为第一顺序继承人办理，丧葬费、抚恤金不计入 5 万元账户限额。
+  sources:
+  - src-nfra-deceased-deposit-2024
+  locator: 第五条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c13
+  priority: P0
+  claim: 已故存款人的第一顺序继承人基于合法、正当理由申请查询账户交易明细的，银行应提供已故存款人死亡后以及死亡前 6 个月内的账户交易明细，生前另有安排的除外。
+  sources:
+  - src-nfra-deceased-deposit-2024
+  locator: 第四条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c14
+  priority: P0
+  claim: 公民死亡，城市在葬前、农村在一个月以内，由户主、亲属、抚养人或邻居向户口登记机关申报死亡登记，注销户口；因意外事故致死或死因不明的，户主、发现人应立即报告当地公安派出所或乡、镇人民委员会。
+  sources:
+  - src-hukou-registration-1958
+  locator: 户口登记条例第八条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review

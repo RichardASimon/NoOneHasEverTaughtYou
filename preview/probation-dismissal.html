@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="试用期被辞退不是一句“不合适”就算。公司要拿出事先告知的录用条件、考核记录和不符证据，合法解除不付补偿，违法解除可要赔偿金或要求继续履行。从第一份工作到中年换岗跨阶段，补偿、程序和证据一次说清。">
+<title>试用期被辞退：补偿怎么算、公司要拿什么证据 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>试用期被辞退：补偿怎么算、公司要拿什么证据</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">工作与职业</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">试用期被辞退：补偿怎么算、公司要拿什么证据</h1>
+      <p class="lead">试用期被辞退不是一句“不合适”就算。公司要拿出事先告知的录用条件、考核记录和不符证据，合法解除不付补偿，违法解除可要赔偿金或要求继续履行。从第一份工作到中年换岗跨阶段，补偿、程序和证据一次说清。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>先要书面通知。口头说“不用来了”不算完，让公司出解除通知，写明理由和日期。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十一条、第五十条）</li>
+<li>再看理由落哪一条：是不符合录用条件，还是不能胜任、客观情况变化，还是经济性裁员。不同理由对应不同补偿。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十九条、第四十条、第四十一条）</li>
+<li>别急着签“协商一致”协议。先算清补偿、工资、社保和离职证明，再决定签不签。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第三十五条）</li>
+<li>把证据先固定：劳动合同、录用通知、岗位职责、考核表、聊天记录、考勤和工资流水。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第四十四条）</li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>试用期说不合适就能让人走——试用期内，只有出现第三十九条和第四十条第一项、第二项的情形才能解除，而且要向劳动者说明理由。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十一条）</p>
+<p>试用期辞退没有补偿——看理由。以“试用期间被证明不符合录用条件”解除，不付经济补偿。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十九条第一项、第四十六条）按第四十条第一项、第二项解除，要提前三十日书面通知或额外支付一个月工资，并支付经济补偿。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第四十条、第四十六条）</p>
+<p>公司说不符合就不符合——因用人单位作出的辞退、解除劳动合同等决定发生的争议，用人单位负举证责任。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第四十四条）单位拿不出事先告知的录用条件、考核标准和考核记录，就很难站住。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十九条第一项）</p>
+<p>只能拿半个月工资——经济补偿按工作年限算，不满六个月支付半个月工资。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第四十七条）单位违法解除的，按经济补偿标准的二倍支付赔偿金。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第八十七条）</p>
+<p>口头辞退不算数——口头也是解除意思表示，关键看单位有没有明确让你走、后续有没有停发工资和停缴社保。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第四十四条）员工要做的不是等，而是当天留痕、要求书面通知。</p>
+<p>签了协商一致就不能再要——解除协议无法定无效情形或欺诈、胁迫、乘人之危的，有效；有重大误解或显失公平的，可以请求撤销。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第三十五条）</p>
+<p>违法解除只能拿钱——违法解除后，劳动者要求继续履行的，单位应当继续履行；不要求或不能继续履行的，才付二倍赔偿金。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第四十八条）</p>
+<h2 id="section-3">适用边界</h2>
+<p>本文讲试用期内被解除劳动合同的合法性判断、补偿或赔偿计算和证据准备。试用期期限上限、试用期工资、社保登记，在《试用期》那一页。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十九条、第二十条）</p>
+<p>本文不替任何人算最终金额。补偿基数是多少、能不能协商、值不值得仲裁，要看你的工资结构、工作年限和当地口径。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第四十七条）</p>
+<h2 id="section-4">具体怎么做</h2>
+<p>第一步，核对试用期本身合不合法。合同三个月以上不满一年的试用期不超过一个月，一年以上不满三年的不超过二个月，三年以上或无固定期限的不超过六个月；只能约定一次。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十九条）</p>
+<p>第二步，要求写明解除理由和依据。看是第三十九条的哪一项，还是第四十条。理由含糊、只写“不合适”的，回去要求补正。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十一条、第三十九条）</p>
+<p>第三步，查有没有告知过录用条件。录用条件要在录用通知、岗位说明书、招聘页面或考核标准里事先明确，入职后才补的不算。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第四十四条）</p>
+<p>第四步，核对证据。单位说“不符合录用条件”，要看考核方式、评分记录、沟通记录、培训或调岗记录是否齐全。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第四十四条）</p>
+<p>第五步，算钱。合法按第三十九条解除的，无经济补偿，但要结清工资、办社保转移、出解除证明。按第四十条解除的，除了工资，还要按年限给经济补偿，并提前三十日通知或额外付一个月工资。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第四十条、第四十六条、第四十七条）</p>
+<p>第六步，认定违法解除时，选一条路。要求继续履行劳动合同；或者不要恢复，要求按经济补偿标准的二倍支付赔偿金。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第四十八条、第八十七条）</p>
+<p>第七步，走程序。先和单位书面沟通，再向当地劳动人事争议仲裁委员会申请仲裁；对裁决不服的，向法院起诉。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第一条、第三条）</p>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>情形</th>
+<th>怎么处理</th>
+</tr></thead><tbody>
+<tr>
+<td>公司说你“不符合录用条件”</td>
+<td>要求出示事先告知的录用条件和考核记录；拿不出可争违法解除</td>
+</tr>
+<tr>
+<td>公司说“不能胜任”</td>
+<td>第四十条第二项要求经过培训或调岗仍不能胜任，还要提前三十日通知或付代通知金</td>
+</tr>
+<tr>
+<td>公司说“业务调整、岗位取消”</td>
+<td>看是否属客观情况重大变化且协商变更未果，否则可能违法解除</td>
+</tr>
+<tr>
+<td>公司直接停发工资、停缴社保赶你走</td>
+<td>留痕并书面催告；争议中由单位举证解除决定</td>
+</tr>
+<tr>
+<td>想要继续上班</td>
+<td>第四十八条支持继续履行，但需在合理期限内提出并证明合同仍可履行</td>
+</tr>
+<tr>
+<td>只想要钱</td>
+<td>违法解除按二倍经济补偿主张赔偿金；合法按第四十条的按年限主张经济补偿</td>
+</tr>
+<tr>
+<td>被要求先签“自愿离职”</td>
+<td>签之前先问清是公司提出还是你提出，两者补偿不同</td>
+</tr>
+<tr>
+<td>公司不给解除证明</td>
+<td>第五十条要求出具证明并在十五日内办转移，不出可投诉</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">常见错版与谣言</h2>
+<ul>
+<li>"试用期公司说不合适就能让人走。" 试用期解除限第三十九条和第四十条第一、二项，且要说明理由。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>"试用期辞退都没有补偿。" 不符合录用条件解除无补偿；按第四十条解除要付经济补偿并提前通知或付代通知金。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>"公司说不符合，我得自己举证。" 辞退争议由用人单位负举证责任。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>"只能拿半个月工资。" 不满六个月是半个月经济补偿；违法解除按二倍赔偿金。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>"口头辞退不算数。" 口头也能构成解除，单位要对辞退决定举证。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>"签了协商一致就不能翻。" 重大误解或显失公平可请求撤销。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>"违法解除只能拿钱。" 劳动者可要求继续履行，单位应当继续履行。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-7">不要做什么</h2>
+<ul>
+<li>不要在没拿到证据前就删聊天记录、退工作群、交回工牌。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第四十四条）</li>
+<li>不要签写着“因个人原因离职”或“双方无争议”的表格，除非你已拿到应得款项。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第三十五条）</li>
+<li>不要不出勤硬扛。被口头辞退后，要么书面要求返岗，要么按程序主张权利，别把自己变成旷工。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十九条）</li>
+<li>不要接受“先办离职、下个月补发”的口头承诺。补偿在办结工作交接时支付，要写进协议并留凭证。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第五十条）</li>
+<li>不要以为仲裁要花钱。劳动争议仲裁不收费，不要因怕成本放弃主张。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（第五十三条）</li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>保存劳动合同、录用通知、试用期约定、岗位说明书和考核标准。</li>
+<li>保存工资条、银行流水、社保缴费记录、考勤记录。</li>
+<li>保存解除通知、辞退聊天记录、录音、邮件和会议通知。</li>
+<li>保存培训记录、调岗通知、绩效改进计划。</li>
+<li>离职时索要解除或终止劳动合同的证明；按实施条例，证明上只写合同期限、解除或终止日期、工作岗位、在本单位工作年限四项。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第二十四条）</li>
+</ul>
+<h2 id="section-9">去哪里求助</h2>
+<ul>
+<li>咨询与投诉：当地人力资源和社会保障局、12333 热线。</li>
+<li>仲裁：用人单位所在地或劳动合同履行地劳动人事争议仲裁委员会，仲裁不收费。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第三条）<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（第五十三条）</li>
+<li>工会：单位工会或地方总工会，可提供法律帮助。</li>
+<li>法律援助：经济困难可向当地法律援助中心申请。</li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<p>问：试用期被辞退，能要多少补偿？<br>答：按工作年限算，不满六个月是半个月工资的经济补偿；违法解除按经济补偿标准的二倍支付赔偿金。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第四十七条、第八十七条）</p>
+<p>问：公司说我不符合录用条件，怎么办？<br>答：让它出示事先告知的录用条件、考核依据和结果；辞退争议的举证责任在单位。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第四十四条）</p>
+<p>问：公司让我签离职申请，写“个人原因”，签不签？<br>答：签了会被当成本人提出解除，拿不到经济补偿。先看清内容，不同意就别签。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十七条、第四十六条）</p>
+<p>问：我可以要求回去上班吗？<br>答：可以，但要在争议处理中明确提出；单位违法解除、合同仍能履行的，应继续履行。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第四十八条）</p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中华人民共和国劳动合同法</span><span class="source-meta">巴音郭楞蒙古自治州人民政府（官方发布） · 现行官方文本</span><span class="source-meta">用于书面合同、试用期、解除与劳动争议等规则；只转述，不复制条文。</span><a class="source-url" href="https://www.xjbz.gov.cn/xjbz/c101545/201912/e89aadf6896f4e19b1a50e6babd0548a.shtml" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">中华人民共和国劳动合同法实施条例</span><span class="source-meta">国务院 · 2008-09-18</span><span class="source-meta">国务院令第535号。第二十四条限定解除、终止劳动合同证明只写四项：劳动合同期限、解除或终止日期、工作岗位、在本单位工作年限；未列入解除原因、绩效评价或争议情况。第十条非因本人原因从原用人单位被安排到新用人单位的，原单位工作年限合并计算为新单位工作年限；原单位已支付经济补偿的，新单位计算解除终止补偿年限时不再计算原单位年限。</span><a class="source-url" href="http://www.npc.gov.cn/npc/c2/c188/201905/t20190522_122802.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">最高人民法院关于审理劳动争议案件适用法律问题的解释（一）（法释〔2020〕26号）</span><span class="source-meta">最高人民法院 · 2020-12-29</span><span class="source-meta">2020-12-25 审判委员会第1825次会议通过，2020-12-29 公布，2021-01-01 施行。第35条 就解除或终止劳动合同办理手续、支付工资、加班费、经济补偿或赔偿金达成的协议，不违反法律行政法规强制性规定且无欺诈胁迫乘人之危的应认定有效，重大误解或显失公平可请求撤销；第44条 因用人单位作出的开除、除名、辞退、解除劳动合同、减少劳动报酬、计算工作年限等决定发生的劳动争议，用人单位负举证责任；第47条 建立工会的用人单位依劳动合同法第39条、第40条解除但未按第43条事先通知工会，劳动者请求违法解除赔偿金的应予支持，起诉前已补正的除外；第50条 经民主程序制定、不违反法律法规及政策、已向劳动者公示的规章制度可作为确定双方权利义务的依据，与合同约定不一致时劳动者请求优先适用合同约定的应予支持；第53条 开除、除名、辞退等处理确有错误的可判决撤销。只转述。</span><a class="source-url" href="https://www.court.gov.cn/fabu/xiangqing/282121.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">中华人民共和国劳动争议调解仲裁法</span><span class="source-meta">全国人民代表大会 · 2007-12-29</span><span class="source-meta">2007-12-29 通过、2008-05-01 施行。第二条六类受案范围；第五条协商、调解、仲裁、诉讼顺序；第六条举证责任与用人单位掌握证据不提供的后果；第二十一条管辖（履行地或单位所在地，分别申请由履行地管）；第二十六条仲裁公开进行，当事人协议不公开或涉国家秘密、商业秘密、个人隐私的除外；第二十七条时效一年及中断、中止、欠薪在劳动关系存续期间不受一年限制、终止后一年内提出；第二十九条五日内决定受理；第三十条五日内送达申请书副本、被申请人十日内答辩；第四十三条四十五日内结案、复杂可延十五日、逾期可起诉；第四十七条一裁终局两类（不超过当地月最低工资标准十二个月金额的报酬、工伤医疗费、经济补偿或赔偿金争议；执行国家劳动标准在工作时间、休息休假、社会保险方面的争议）；第四十八条劳动者不服终局裁决十五日内起诉；第四十九条用人单位三十日内向中院申请撤销六种情形；第五十条其他案件十五日内起诉；第五十一条申请执行；第五十二条事业单位聘用制人员适用；第五十三条仲裁不收费。</span><a class="source-url" href="http://npc.gov.cn/c2986/c4488/201905/t20190523_48437.html" rel="noopener noreferrer">官方原文</a></li></ol></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,410个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

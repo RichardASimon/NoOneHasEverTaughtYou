@@ -1,0 +1,16 @@
+guide: edu-vocational-school-selection
+claims:
+  - id: c1
+    priority: P0
+    claim: 陕西省教育厅、省人社厅2026年通知明确，该省未纳入当年具有招生资质中职学校名录的学校不得招生；该口径仅适用于陕西2026年，不能代替其他省份规定。
+    sources: [src-vocational-school-list-shaanxi-2026]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 2024年国家政策调整后，自2025年春季学期起，中职国家助学金平均标准为每生每年2300元，各地可在1200—3500元范围内确定具体标准，三年级覆盖对象有条件。
+    sources: [src-vocational-grants-2024]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

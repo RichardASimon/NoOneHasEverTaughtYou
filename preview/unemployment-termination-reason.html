@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="能不能领到失业金，先看系统里的停保原因和解除证明怎么写。跨求职到失业两阶段都用得上：哪些解除算非因本人意愿、单位填错怎么改、单位不配合找谁。">
+<title>停保原因写成个人辞职：失业金卡在哪，怎么改 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>停保原因写成个人辞职：失业金卡在哪，怎么改</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">去哪里求助</a>
+<a href="#section-7">常见错版与谣言</a>
+<a href="#section-8">不要做什么</a>
+<a href="#section-9">证据与记录</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">金钱与消费</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">停保原因写成个人辞职：失业金卡在哪，怎么改</h1>
+      <p class="lead">能不能领到失业金，先看系统里的停保原因和解除证明怎么写。跨求职到失业两阶段都用得上：哪些解除算非因本人意愿、单位填错怎么改、单位不配合找谁。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>离职签字前，盯住两处：解除证明怎么写，系统里的停保原因怎么填。两处对不上，卡住的是你。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li>对照六种情形，看自己算不算“非因本人意愿中断就业”。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li>发现单位填错，尽快让单位申请更正。三亚的口径是只有一次修改机会，一次就得填对。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li>单位不配合，别空耗：留好证据，找参保地经办机构、12333、劳动监察或劳动仲裁。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>失业金审核时，经办机构最先看的是两条记录：单位给你停保时勾的原因，还有单位给你的解除或终止证明。两处写“个人原因辞职”，申请多半会被驳回；写“双方协商一致”，还能往下走。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></p>
+<p>麻烦在于，签协议时没人告诉你这一格值几个月生活费。读者常碰到两种场面。一种是：谈好了补偿，离职证明写“协商一致”，系统里 HR 点了“个人原因”。另一种是：明明是被欠薪、不缴社保逼走的，协议上却写成了自愿离职。</p>
+<p>2020 年以后，申领环节少交一份材料：凭社保卡或身份证就能申领，经办机构通过内部比对核实用人单位已停缴，不得要求出具解除或终止证明。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup> 但系统里的停保原因还在，审核仍要判断是不是“非因本人意愿”。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></p>
+<p>那哪些算？人社部令第 13 号第十三条列了六种。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<ol>
+<li>依劳动合同法第四十四条第一项、第四项、第五项终止劳动合同。也就是合同期满，用人单位被依法宣告破产，被吊销营业执照、责令关闭、撤销或决定提前解散。</li>
+<li>用人单位依第三十九条、第四十条、第四十一条解除。分别对应员工过错性解除、无过失性解除和经济性裁员。</li>
+<li>用人单位依第三十六条向劳动者提出解除，并与劳动者协商一致。</li>
+<li>用人单位提出解除聘用合同，或者被用人单位辞退、除名、开除。</li>
+<li>劳动者本人依第三十八条解除劳动合同。比如单位未及时足额支付劳动报酬、未依法缴纳社会保险费，或者以暴力威胁、强令冒险作业危及人身安全。</li>
+<li>法律、法规、规章规定的其他情形。</li>
+</ol>
+<p>看这份清单，关键是三个细节：协商一致是谁先提的；被迫离开有没有写明理由并按第三十八条走；被迫解除时有没有留下书面通知。<sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></p>
+<h2 id="section-3">适用边界</h2>
+<ul>
+<li>讲城镇企业事业单位职工失业保险的领取资格。缴费满一年、非因本人意愿中断就业、已办失业登记并有求职要求，三个条件仍要同时满足。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup><sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>金额、领金月数、经办渠道按参保地执行；一次性领完还剩多少、能领多久，看另外那篇。</li>
+<li>停保原因怎么叫、更正交哪些材料，各地经办口径不同。文中材料清单来自三亚市人社局 2026 年工单答复，是地方示例，别当成全国统一表。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li>不讨论骗取失业金。挂靠参保、伪造离职证明骗领，会被追回并处罚。</li>
+<li>被单位辞退是否合法、补偿怎么算，属于解除合法性那一层，另有专篇。</li>
+</ul>
+<h2 id="section-4">具体怎么做</h2>
+<ol>
+<li><strong>签字前先把原因定下来。</strong> 协商解除的，在协议和解除证明上写明“由用人单位提出”；被迫走的，把欠薪、未缴社保等理由写进书面通知，送达时留痕。<sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup><sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>拿到解除证明，逐字看原因。</strong> 用人单位在解除或终止劳动合同时应出具证明。<sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></li>
+<li><strong>核对系统记录。</strong> 问 HR 停保原因填的什么，或用 12333 查。发现填错，马上请单位改。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li><strong>让单位提更正申请。</strong> 三亚的材料清单是：营业执照复印件、法人代表授权委托书、被授权人身份证复印件、错误填报离职原因的说明，再加能证明用人单位主动解除劳动关系的材料。到当地失业保险经办机构线下申请。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li><strong>你自己同步申领。</strong> 带社保卡或身份证，到参保地经办机构或线上申领；失业登记可以一起办。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li><strong>单位不配合，换路径。</strong> 先向参保地经办机构或 12333 反映。也可以向劳动保障监察投诉，或申请劳动仲裁确认解除原因。因单位拒不出具证明导致领不了待遇的，可主张赔偿。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup><sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>别自己把手脚捆住。</strong> 60 日不是拒发理由；但解除通知、聊天记录、工资流水、考勤这些证据要早留。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+</ol>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的离场方式</th>
+<th>算不算非因本人意愿</th>
+<th>依据</th>
+</tr></thead><tbody>
+<tr>
+<td>自己递辞职信</td>
+<td>不算</td>
+<td>六种情形不含个人原因辞职 <sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+</tr>
+<tr>
+<td>单位提出、协商一致</td>
+<td>算</td>
+<td>第十三条第三项 <sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+</tr>
+<tr>
+<td>协商一致，但没写谁提的</td>
+<td>说不清</td>
+<td>让协议写明单位提出 <sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+</tr>
+<tr>
+<td>被裁员、被辞退、被开除</td>
+<td>算</td>
+<td>第十三条第二、四项 <sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+</tr>
+<tr>
+<td>欠薪、不缴社保被迫走</td>
+<td>算</td>
+<td>第十三条第五项 <sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+</tr>
+<tr>
+<td>合同到期终止</td>
+<td>算</td>
+<td>第四十四条第一项 <sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+</tr>
+<tr>
+<td>单位破产、吊销、关闭</td>
+<td>算</td>
+<td>第四十四条第四、五项 <sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+</tr>
+<tr>
+<td>自己提的协商解除</td>
+<td>不算</td>
+<td>第三十六条要求单位提出 <sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">去哪里求助</h2>
+<ul>
+<li><strong>申领与审核</strong>：参保地公共就业服务机构或社会保险经办机构；线上入口和 12333。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li><strong>停保原因更正</strong>：当地失业保险经办机构，由用人单位提交申请。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li><strong>单位不配合</strong>：劳动保障监察投诉；劳动人事争议仲裁委员会。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>政策口径</strong>：12333 人社服务热线。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-7">常见错版与谣言</h2>
+<ul>
+<li><strong>“单位勾了个人原因辞职，就彻底没戏了。”</strong> 停保原因能改，由单位向经办机构提交材料申请；单位不配合，可申请劳动仲裁确认解除原因。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup><sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>“主动辞职一律领不到。”</strong> 个人辞职不在六种情形里；但被欠薪、被停社保等情形下依第三十八条解除的，属于非因本人意愿。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup><sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></li>
+<li><strong>“写协商一致就能领。”</strong> 得看谁提的：单位提的算，自己提的不算。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>“填错了自己去改就行。”</strong> 停保原因由单位申报，更正要单位申请和交材料。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li><strong>“没离职证明就申领不了。”</strong> 2020 年起凭社保卡或身份证就能申领，经办机构不得要求出具解除或终止证明。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li><strong>“过了 60 天就作废。”</strong> 通知写明不得以超过 60 日为由拒发。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li><strong>“单位不改只能认。”</strong> 拒不出具证明导致无法享受待遇的，单位要赔；还可走监察、仲裁和行政反映。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>“领过一次，年限就清零。”</strong> 再次失业缴费时间重新计算；当期不符合条件的，原缴费时间保留并累计。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+</ul>
+<h2 id="section-8">不要做什么</h2>
+<ul>
+<li>不要在没写清“谁提出”的解除协议上签字。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li>不要让 HR 把“单位提出协商解除”勾成“个人原因辞职”。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li>不要和单位口头约定“你配合我报个人原因，钱我另给”；停保记录和证明都留痕。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li>不要伪造证明、挂靠参保去骗领，查实要退回并受罚。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>不要只盯停保原因，忘了三条件里的缴费满一年和失业登记。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-9">证据与记录</h2>
+<ul>
+<li>解除或终止劳动合同的证明原件，注意原因一栏。<sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></li>
+<li>解除协议；单位提出解除的通知、会议记录或聊天记录。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li>被迫解除的书面通知及送达凭证；欠薪、停缴社保的记录。<sup class="citation"><a href="#source-7" aria-label="查看来源7">[7]</a></sup></li>
+<li>社保缴费记录、停保原因截图或 12333 答复记录。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li>单位更正停保原因的受理与结果记录；仲裁裁决或调解书。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<p><strong>单位说“写个人原因一样能领”，能信吗？</strong> 别信。申请按系统停保原因和解除证明审，写错了要单位申请更正，还可能只有一次机会。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></p>
+<p><strong>协商一致签了协议，后面还能补正吗？</strong> 先看协议有没有写“单位提出”；有争议可以申请劳动仲裁，由仲裁确认解除原因。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p><strong>单位已经注销、倒闭了怎么办？</strong> 持破产、吊销、关闭等材料申领；合同因第四十四条第四、五项终止，本身属于六种情形。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p><strong>领失业金期间医保谁交？</strong> 领金期间参加职工基本医疗保险，应缴费用从失业保险基金支付。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>领了几个月又找到工作，剩下的月份呢？</strong> 重新就业停止领取；再次失业时缴费时间重新计算，未领完的期限按条例合并，最长不超过 24 个月。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中华人民共和国社会保险法（2018年修正）</span><span class="source-meta">全国人民代表大会常务委员会 · 2018-12-29</span><span class="source-meta">第十条职工应当参加基本养老保险，无雇工个体工商户、非全日制从业人员及其他灵活就业人员可以参加、由个人缴费；第十六条达到法定退休年龄累计缴费满15年按月领取，不足15年可缴至满15年；第十九条个人跨统筹地区就业基本养老保险关系随本人转移、缴费年限累计计算、分段计算统一支付；第二十三条职工应当参加职工基本医疗保险、由用人单位和职工共同缴纳，无雇工个体工商户、非全日制从业人员及其他灵活就业人员可以个人缴费参加；第二十七条退休时累计缴费达到国家规定年限的，退休后不再缴纳基本医疗保险费；第二十八条符合基本医疗保险药品目录、诊疗项目、医疗服务设施标准以及急诊、抢救的医疗费用按规定从基金支付；第二十九条应由基金支付的部分由经办机构与医疗机构、药品经营单位直接结算，行政部门应建立异地就医医疗费用结算制度；第三十条四类费用不纳入基金支付（应从工伤保险基金支付、应由第三人负担、应由公共卫生负担、在境外就医），第三人负担部分第三人不支付或无法确定时基金先行支付并有权追偿；第三十二条基本医疗保险关系随本人转移、缴费年限累计计算；第五十二条失业保险关系随本人转移、缴费年限累计计算；另核第二十三条灵活就业人员可参加职工基本医疗保险、第四十八条领取失业保险金期间职工基本医保费从失业保险基金支付、第五十条用人单位十五日内告知名单且失业人员凭解除证明办理失业登记并凭登记证明申领失业金、失业保险金领取期限自办理失业登记之日起计算、第六十条用人单位自行申报按时足额缴费且职工部分由单位代扣代缴、第六十三条未按时足额缴纳的责令限期缴纳或补足及逾期查询账户划拨与申请法院扣押查封拍卖、第七十四条用人单位和个人可免费查询核对缴费与待遇记录、第八十二条任何组织或个人有权举报投诉且不属于本部门职责的书面通知并移交、第八十六条按日加收万分之五滞纳金且逾期可处欠缴数额一倍以上三倍以下罚款。只转述。</span><a class="source-url" href="http://www.npc.gov.cn/npc///c2/c30834/201905/t20190521_296659.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">失业保险条例（国务院令第258号）</span><span class="source-meta">国务院 · 1999-01-22</span><span class="source-meta">第六条单位按工资总额 2%、个人按本人工资 1% 缴费，农民合同制工人个人不缴；第十四条领取三条件（缴费满 1 年、非因本人意愿中断就业、已办失业登记并有求职要求）；第十五条停止领取七种情形；第十六条单位 7 日内备案、失业保险金自办理失业登记之日起计算、按月发放；第十七条累计缴费满 1 年不足 5 年最长 12 个月、满 5 年不足 10 年最长 18 个月、10 年以上最长 24 个月，再次失业合并计算不超过 24 个月；第十八条标准低于当地最低工资、高于城市低保，由省级政府确定；第二十一条农民合同制工人一次性生活补助。</span><a class="source-url" href="https://www.mohrss.gov.cn/wap/zc/fgwj/202011/t20201103_394936.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">失业保险金申领发放办法（劳动保障部令第8号，2019年修订）</span><span class="source-meta">劳动和社会保障部 · 2000-10-26</span><span class="source-meta">第四条&quot;非因本人意愿中断就业&quot;的五种情形（终止劳动合同、被单位解除、被开除除名辞退、依劳动法第三十二条第二三项解除、法律行政法规另有规定）；第五条单位 7 日内备案；第六条失业人员应在终止或解除劳动合同之日起 60 日内申领；第七条申领材料四项；第十四条经办机构受理后 10 日内审核认定，从办理失业登记之日起计发；第十五条缴费时间计算与合并规则；第十七条按月发放；第十八条期限届满提前一个月告知。</span><a class="source-url" href="https://www.mohrss.gov.cn/wap/zc/fgwj/202406/t20240618_520462.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">实施《中华人民共和国社会保险法》若干规定（人力资源和社会保障部令第13号）</span><span class="source-meta">人力资源和社会保障部 · 2011-06-29</span><span class="source-meta">2011-06-29 公布，2011-07-01 施行。第十三条 非因本人意愿中断就业包括六种情形：依劳动合同法第四十四条第一、四、五项终止劳动合同；用人单位依第三十九、四十、四十一条解除；用人单位依第三十六条向劳动者提出解除并协商一致；用人单位提出解除聘用合同或被辞退、除名、开除；劳动者依第三十八条解除；法律、法规、规章规定的其他情形。第十四条 领金后重新就业再次失业的缴费时间重新计算；当期不符合领金条件的，原有缴费时间保留，重新就业并参保后累计计算。第十九条 用人单位在终止或解除劳动合同时拒不向职工出具证明，导致职工无法享受社会保险待遇的，应依法承担赔偿责任。第二十条 用人单位未依法代扣代缴的，责令限期代缴，自欠缴之日起按日加收万分之五滞纳金，用人单位不得要求职工承担。第二十七条 职工与用人单位发生社会保险争议，可申请调解、仲裁、提起诉讼；也可要求社保行政部门或征收机构依法处理，对劳动关系有异议的查明后继续处理。只转述。</span><a class="source-url" href="https://www.mohrss.gov.cn/ghcws/GHCWSzhengcewenjian/201106/t20110629_83606.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">人力资源社会保障部办公厅关于进一步推进失业保险金“畅通领、安全办”的通知（人社厅发〔2020〕24号）</span><span class="source-meta">人力资源和社会保障部办公厅 · 2020-03-05</span><span class="source-meta">2020-03-05。失业人员在失业期间，可凭社会保障卡或身份证件到现场或通过网上申报方式，向参保地经办失业保险业务的公共就业服务机构或社会保险经办机构申领失业保险金，经办机构应当受理，按累计参保缴费时间核定领金期限，按申请之日当地标准按月发放。经办机构认定失业状态时，通过内部经办信息系统比对及信息共享、核实用人单位已停止缴费即可确认，不得要求提供终止或解除劳动关系证明、失业登记证明等材料。不得增加义务，不得附加或捆绑培训等条件，不得以超过 60 日申领期限为由拒发。不得要求转移档案；有视同缴费年限的可通过内部信息共享查明；不得将领金情况记入职工档案。申领时同步办理失业登记，一门一窗。以用人单位是否为其缴纳社保费作为是否重新就业的标准。单位办理增减员时应发放《失业保险金申领告知书》，并在终止或解除劳动关系时交给失业人员。领金期满仍未就业且距法定退休年龄不足 1 年的可续发至退休，自 2019 年 12 月起。只转述。</span><a class="source-url" href="https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/zcfg/gfxwj/shbx/202003/t20200306_361582.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-6"><span class="source-number">6</span><span class="source-title">关于咨询单位虚假申报失业中断原因人社部门可采取什么措施等工单答复（三亚市人力资源和社会保障局）</span><span class="source-meta">三亚市人力资源和社会保障局 · 2026-10-14</span><span class="source-meta">2026-10-14 工单答复：用人单位错误填报离职原因，有且只有一次修改机会；用人单位需提交企业营业执照复印件、企业法人代表授权委托书、被授权人身份证复印件、企业错误填报人员离职原因的说明（含真实性承诺并承担虚假承诺的法律责任）、其他证明用人单位主动解除劳动关系的相关材料，到当地失业保险金经办机构线下申请；可在三亚市人社局官网“便民服务—表格下载”获取“用人单位申请更改停保原因模板”与“解除劳动合同证明书”；社保停保原因由用人单位依据实际离职情况如实申报，咨询人对申报的离职原因有异议的，可依法向劳动仲裁部门申请仲裁。同一时期 2026-09-17、09-28、11-03 的同类工单答复所列材料清单一致，其中 11-03 答复另称如与单位存在劳动纠纷，可向劳动仲裁等职能部门咨询，通过法律途径主张相关失业待遇。只转述。</span><a class="source-url" href="https://hrss.sanya.gov.cn/rsjsite/tszx/wpdetailed.shtml?no=20261014122621" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-7"><span class="source-number">7</span><span class="source-title">中华人民共和国劳动合同法</span><span class="source-meta">巴音郭楞蒙古自治州人民政府（官方发布） · 现行官方文本</span><span class="source-meta">用于书面合同、试用期、解除与劳动争议等规则；只转述，不复制条文。</span><a class="source-url" href="https://www.xjbz.gov.cn/xjbz/c101545/201912/e89aadf6896f4e19b1a50e6babd0548a.shtml" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">本文为原创转述；停保原因更正材料与流程按参保地经办机构口径。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,271个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">去哪里求助</a>
+<a href="#section-7">常见错版与谣言</a>
+<a href="#section-8">不要做什么</a>
+<a href="#section-9">证据与记录</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

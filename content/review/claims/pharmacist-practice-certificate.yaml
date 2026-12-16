@@ -1,0 +1,82 @@
+guide: pharmacist-practice-certificate
+claims:
+  - id: c1
+    priority: P0
+    claim: 国家设置执业药师准入类职业资格制度，纳入国家职业资格目录；从事药品生产、经营、使用和其他需要提供药学服务的单位，应当按规定配备相应的执业药师。
+    sources: [src-pharmacist-qualification-2019, src-drug-administration-law-2019]
+    locator: 执业药师职业资格制度规定第二、四条；药品管理法第五十二、六十九条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 执业药师实行注册制度；取得《执业药师职业资格证书》者应当通过全国执业药师注册管理信息系统向所在地注册管理机构申请注册，经注册后方可从事相应的执业活动，未经注册者不得以执业药师身份执业。
+    sources: [src-pharmacist-qualification-2019]
+    locator: 第十一条、第十二条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 申请执业药师注册必须同时具备：取得《执业药师职业资格证书》；遵纪守法，遵守执业药师职业道德，无不良信息记录；身体健康，能坚持在执业药师岗位工作；经执业单位同意；按规定参加继续教育学习。
+    sources: [src-pharmacist-qualification-2019]
+    locator: 第十三条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 执业药师职业资格考试报名条件为：药学类、中药学类专业大专学历在药学或中药学岗位工作满4年，本科学历或学士学位满2年，第二学士学位、研究生班毕业或硕士学位满1年，博士学位可直接报考；相关专业相应学历或学位的人员工作年限相应增加1年。
+    sources: [src-cq-pharmacist-exam-2025]
+    locator: 重庆市2025年度执业药师职业资格考试报名通告（报考条件）
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 严禁《执业药师注册证》挂靠，持证人注册单位与实际工作单位不符的，由发证部门撤销《执业药师注册证》，3年内不予注册；构成犯罪的，移送相关部门依法追究刑事责任；买卖、租借注册证的单位依照相关法律法规给予处罚；挂靠等情形记入个人不良信息。
+    sources: [src-pharmacist-registration-2021]
+    locator: 第三十四条、第三十六条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P1
+    claim: 执业药师注册有效期为5年；变更执业地区、执业类别、执业范围、执业单位的，向拟执业地省级药品监督管理部门申请，7个工作日内作出决定；需要延续注册的，应在有效期满前30日提出，准予延续的自期满次日起重新计算5年。
+    sources: [src-pharmacist-registration-2021]
+    locator: 第十八条、第二十条、第二十一条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: 执业药师每年应参加不少于90学时的继续教育，每3学时为1学分，每年累计不少于30学分，专业科目学时一般不少于总学时的三分之二；非当年申请注册的应提供资格证书批准之日起第二年后的历年继续教育学分证明，取得资格证书超过5年申请注册的应至少提供近5年连续继续教育学分证明。
+    sources: [src-pharmacist-registration-2021]
+    locator: 第二十三条、第二十九条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 依法经过资格认定的药师或者其他药学技术人员负责药品零售企业的药品管理、处方审核和调配、合理用药指导等工作；以欺骗、贿赂等不正当手段取得《执业药师注册证》的，撤销注册证，3年内不予注册。
+    sources: [src-drug-administration-law-2019, src-pharmacist-registration-2021]
+    locator: 药品管理法第五十八条；执业药师注册管理办法第三十二条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="电工手里的证分三种：应急部门的特种作业操作证、住建部门的建筑电工证、人社备案机构的技能等级证。前两种管上岗准入，第三种证技能水平。2026年6月起特种作业证改为6年一换证，青年到中年跨岗位都用得上。">
+<title>电工证：三种证各管一摊，2026 年 6 月起换证规则也变了 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>电工证：三种证各管一摊，2026 年 6 月起换证规则也变了</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">工作与职业</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">电工证：三种证各管一摊，2026 年 6 月起换证规则也变了</h1>
+      <p class="lead">电工手里的证分三种：应急部门的特种作业操作证、住建部门的建筑电工证、人社备案机构的技能等级证。前两种管上岗准入，第三种证技能水平。2026年6月起特种作业证改为6年一换证，青年到中年跨岗位都用得上。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>看证上的字。写着"特种作业操作证"的是应急管理部门发的；写着"建筑施工特种作业操作资格证"的是住建部门发的；写着"职业技能等级证书"的是人社备案评价机构发的。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十五条）<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>查真伪。上应急管理部特种作业操作证查询平台核验，查不到的就要警惕假证。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li>对日期。应急特种作业证有效期 6 年，2026 年 6 月起改为到期换证；建筑电工证有效期 3 年，届满前 30 个工作日申请延期复核。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十三条、第二十七条）<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第十四条、第十七条）</li>
+<li>先弄清你要干的活属于哪类作业。房屋市政工程里的低压配电作业，归建筑施工类的建筑电工。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>"电工证就一种"——招聘时说的"电工证"，可能是应急的低压电工操作证，也可能是住建的建筑电工证，还可能是培训机构发的技能等级证。三种证的发证机关不同，管的事也不同。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>"高压证不能干低压"——以前官方有口径说高低压要分别取证。2026 年 6 月 1 日起施行的新《特种作业目录》把这一条改了：取得有效高压电工作业证书的人员，可以从事低压电工作业。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>"电工证三年一审"——那是原国家安全监管总局令第 30 号的规则。2026 年 6 月 1 日起施行的应急管理部令第 19 号，把证的有效期定为 6 年，复审改成到期换证。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十三条、第二十七条）</p>
+<p>"有电工等级证就能上岗"——2020 年底水平评价类技能人员职业资格退出国家职业资格目录，电工转成职业技能等级认定，由备案的用人单位或社会培训评价组织发证。它证明水平，不是上岗准入。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<h2 id="section-3">适用边界</h2>
+<ul>
+<li><strong>特种作业必须持证上岗。</strong> 生产经营单位的特种作业人员，要经专门的安全作业培训、取得相应资格后才能上岗。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（第三十条）无证上岗的，单位责令限期改正，处十万元以下罚款；逾期未改的，处十万元以上二十万元以下罚款。直接负责的主管人员和其他直接责任人员，处二万元以上五万元以下罚款。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（第九十七条）</li>
+<li><strong>电工作业分六项。</strong> 应急管理类的电工作业含高压、低压、电力电缆、继电保护、电气试验、防爆电气等操作项目。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>建筑电工只干房屋市政工程的低压配电。</strong> 指在房屋市政工程施工中从事低压配电系统的安装、检查、维修、拆除，适用于施工现场 220V/380V 三相四线制低压配电系统。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>建筑电工证另有规矩。</strong> 电子证照，全国有效 3 年。首次取证后，用人单位要安排不少于 6 个月实习操作，实习期内不得独立作业。违法违章实行记分，累积 12 分的不予延期。超过 60 周岁要每年体检。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第十三条、第十四条、第十七条、第二十二条、第二十四条、第三十四条）</li>
+<li><strong>证书要核验真伪。</strong> 单位未严格核查证书真实性、有效性，安排使用伪造或他人证书人员作业的，按无证上岗处罚。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第四十条）</li>
+<li><strong>两类证书怎么衔接还没定细则。</strong> 取得住建部门建筑施工特种作业操作证的人员，申请应急部门相应特种作业操作证的具体办法另行制定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十五条）</li>
+</ul>
+<h2 id="section-4">具体怎么做</h2>
+<ol>
+<li><strong>先分清岗位。</strong> 在工厂、物业、安装公司做电工作业，通常要应急管理部门的特种作业操作证。在房屋市政工地做低压配电安装维修拆除，要住建部门的建筑电工证。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>看报名条件。</strong> 应急特种作业要年满 18 周岁、不超过法定退休年龄，无妨碍作业的疾病和生理缺陷；有学历要求的岗位按目录执行。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第六条）</li>
+<li><strong>选正规培训与考试。</strong> 培训机构要书面报告培训条件并公示；考试点不得从事与所承担考试任务有关的培训活动。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第十一条、第十七条）</li>
+<li><strong>理论与实操都过。</strong> 安全技术考试分理论考试和实际操作考试，两项均合格才算通过。建筑电工考核同样分技术理论和操作技能。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十条）<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第九条）</li>
+<li><strong>取证后记好日期。</strong> 应急证 6 年有效，到期前 6 个月内完成理论培训和理论考试，届满前 60 日内申请换证。建筑电工证 3 年有效，届满前 30 个工作日申请延期。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十三条、第二十七条）<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第十四条、第十七条）</li>
+<li><strong>过期了尽快处理。</strong> 应急证失效未超过 1 年的按换证办，超过 1 年按首次取证办；失效期间不得作业。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十九条）</li>
+<li><strong>别外借、别买证。</strong> 特种作业人员不得出租、出借操作证，不得非法使用他人操作证。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十七条）</li>
+</ol>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的情况</th>
+<th>先做什么</th>
+<th>注意什么</th>
+</tr></thead><tbody>
+<tr>
+<td>考了低压电工证想接高压活</td>
+<td>重新报考高压电工作业</td>
+<td>新目录只放开了高压证从事低压作业</td>
+</tr>
+<tr>
+<td>持高压证，单位安排低压检修</td>
+<td>核对证书在有效期内</td>
+<td>2026 年 6 月 1 日起可从事低压作业</td>
+</tr>
+<tr>
+<td>只有电工职业技能等级证</td>
+<td>不能当上岗证用，去考特种作业操作证</td>
+<td>持等级证可免安全技术培训</td>
+</tr>
+<tr>
+<td>在建筑工地做电工</td>
+<td>查住建部门建筑电工证</td>
+<td>应急证与建筑电工证不能想当然互换</td>
+</tr>
+<tr>
+<td>证书快到期</td>
+<td>提前 6 个月安排理论培训与考试</td>
+<td>届满前 60 日内提交换证申请</td>
+</tr>
+<tr>
+<td>证书已经过期半年</td>
+<td>按换证办理，尽快申请</td>
+<td>过期期间不得从事特种作业</td>
+</tr>
+<tr>
+<td>证件在网上买的</td>
+<td>上官方平台查询，查不到立即停用</td>
+<td>使用伪造证件会移送公安处理</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">常见错版与谣言</h2>
+<ul>
+<li>"电工证就是电工证，考一张走遍天下。"——至少分应急特种作业操作证、住建建筑电工证、人社备案机构的技能等级证三类，前两类管上岗。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十五条）<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第三条）<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>"电工证三年一审，到期去复审就行。"——2026 年 6 月 1 日起应急管理部令第 19 号改为 6 年有效、到期换证，取消了原来的 3 年复审。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十三条、第二十七条）</li>
+<li>"拿高压电工证不能干低压的活。"——2026 年 6 月 1 日起施行的《特种作业目录》明确，有效高压电工作业证书可从事低压电工作业。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>"考个电工职业技能等级证就能上岗接活。"——技能等级证属水平评价，不是准入。但持合法有效等级证申请相应特种作业操作证，可免安全技术培训。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup> <sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第九条）</li>
+<li>"建筑电工证和应急的低压电工证是一回事。"——发证机关、适用工程范围、有效期都不同，互认办法另行制定。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第十四条）<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>"证过期了再说，补个复审就行。"——未按期换证的证书到期失效；失效未超过 1 年按换证、超过 1 年按首次取证，失效期间不得作业。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十九条）</li>
+<li>"把证借给工友挂个名没啥后果。"——不得出租、出借操作证；以欺骗、贿赂、作弊取得证书的撤销并 3 年内不得再申请。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十四条、第三十七条）</li>
+</ul>
+<h2 id="section-7">不要做什么</h2>
+<ul>
+<li>不要买假证。拿着假证上岗被查，单位按无证上岗罚，个人也要被处理，还可能移送公安。</li>
+<li>不要把证借给别的公司或工友。</li>
+<li>不要隐瞒疾病史或体检问题报名。</li>
+<li>不要在证书失效期间继续做特种作业。</li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>特种作业操作证（电子或实体）、建筑电工操作资格证</li>
+<li>培训学时证明、考试合格成绩</li>
+<li>体检报告或健康证明、无犯罪记录相关材料</li>
+<li>劳动合同、岗位安排、班次记录</li>
+<li>换证或延期申请记录、受理回执</li>
+</ul>
+<h2 id="section-9">去哪里求助</h2>
+<ul>
+<li>应急管理部特种作业操作证及安全生产知识和管理能力考核合格信息查询平台</li>
+<li>发证地应急管理部门或住建部门</li>
+<li>12350 安全生产举报投诉热线</li>
+<li>当地职业技能鉴定中心或人社部门</li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<ol>
+<li><strong>以前考的电工证还能用吗？</strong></li>
+</ol>
+<p>在有效期内的证书继续有效，期满按现行规定换证。应急证已经过期的，按失效是否超过 1 年分别走换证或首次取证。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第二十九条）</p>
+<ol>
+<li><strong>高压证能不能从事低压作业？</strong></li>
+</ol>
+<p>2026 年 6 月 1 日起可以。有效高压电工作业证书可从事低压电工作业。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<ol>
+<li><strong>有电工等级证就不用考操作证了吗？</strong></li>
+</ol>
+<p>不是。做特种作业必须取得特种作业操作证。但持合法有效的职业技能等级证书申请相应操作证，可免予安全技术培训。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第九条）</p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">特种作业人员安全技术培训考核管理规定（应急管理部令第19号）</span><span class="source-meta">应急管理部 · 2025-12-17</span><span class="source-meta">2025-12-12 部务会议修订通过，2025-12-17 公布，2026-06-01 施行。第四条特种作业人员须经专门安全技术培训并考核合格取得特种作业操作证后方可上岗；第六条条件为年满18周岁且不超过国家法定退休年龄、无器质性心脏病癫痫病等疾病、具备必要安全技术知识与技能；第九条已取得中职及以上学历毕业生申请相应特种作业操作证可免予安全技术培训，持合法有效职业技能等级证书申请相应特种作业操作证可免予安全技术培训；第二十三条操作证有效期6年、全国有效，实体证书和电子证书具有同等效力；第二十五条取得住建部门建筑施工特种作业操作证、市场监管部门特种设备作业人员证人员申请应急部门相应特种作业操作证办法另行制定；第二十七条换证应在有效期届满前6个月内完成安全技术理论培训和理论考试，并在届满前60日内提出申请；第二十八条因服兵役、出国等可申请延期换证，延期最长不超过2年，延期期间不得从事特种作业；第二十九条未换证的届满时失效，失效未超过1年按换证办理、超过1年按首次取证办理，失效期间不得作业；第三十四条以欺骗、贿赂、作弊等不正当手段取得操作证的撤销，自撤销之日起3年内不得再次申请；第三十五条注销情形；第三十七条任何单位和个人不得伪造、变造、买卖操作证，特种作业人员不得出租、出借操作证、不得非法使用他人操作证，单位不得安排使用伪造或他人操作证人员作业；第三十九条单位未建立健全特种作业人员管理档案的责令限期改正处2万元以下罚款，逾期处2万元以上5万元以下；第四十条单位使用未取得操作证人员上岗、未严格核查真实性有效性、安排使用伪造或他人操作证人员的，依安全生产法责令限期改正处10万元以下，逾期责令停产停业整顿并处10万元以上20万元以下、直接责任人处2万元以上5万元以下；第四十五条以欺骗、贿赂、作弊等取得操作证的除撤销外处5000元以上2万元以下罚款。只转述。</span><a class="source-url" href="https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">三部门联合修订出台《特种作业目录》（2026年6月1日起施行）</span><span class="source-meta">应急管理部、住房和城乡建设部、国家矿山安全监察局 · 2026-05-28</span><span class="source-meta">2026-05-28 中国建设报报道，三部门印发新修订《特种作业目录》，2026-06-01 施行。目录分应急管理类、建筑施工类两部分，共21个作业类别、81个操作项目。应急管理类11个作业类别62个操作项目，含电工作业、焊接与热切割作业、高处作业、涉氨制冷作业、煤矿安全作业、金属非金属矿山安全作业、石油天然气安全作业、冶金有色建材生产安全作业、危险化学品安全作业、烟花爆竹安全作业、有限空间安全作业。建筑施工类10个作业类别19个操作项目，含建筑电工、建筑架子工、建筑起重司索信号工、建筑起重机械司机、建筑起重机械安装拆卸工、登高设备操作工（吊篮、移动式升降工作平台）、场（厂）内专用机动车辆司机（叉车、装载机）、建筑焊工、建筑有限空间作业监护工、建筑桩机操作工。互通互认：取得有效高压电工作业证书的人员可以从事低压电工作业；取得有效电工作业、焊接与热切割作业证书的人员在从事本职工作时可以不再考取高处作业证书。只转述。</span><a class="source-url" href="https://www.mohurd.gov.cn/xinwen/gzdt/art/2026/art_65a2ad58e73c439e9d356dee10e858eb.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">建筑施工特种作业人员管理规定（住房城乡建设部令第60号）</span><span class="source-meta">住房和城乡建设部 · 2025-12-17</span><span class="source-meta">2025-12-17 住建部令第60号公布，2026-06-01 施行，同时废止建质〔2008〕75号。第三条建筑施工特种作业人员应经专门安全作业培训考核合格取得建筑施工特种作业操作资格证书方可上岗；第七条报名条件：年满18周岁、初中以上学历、经二级及以上医院体检合格且无器质性心脏病癫痫病等疾病、5年内不存在因违反建筑施工安全生产规定作业造成事故或受刑事处罚、在依法开展培训的机构完成安全作业培训；第十一条考核成绩有效期1年；第十三条资格证书实行电子证照；第十四条全国范围内有效，有效期3年；第十七条届满30个工作日前申请延期复核，符合条件延续3年，违法违章累积记分达到12分的不予延期，年龄超过60周岁未每年体检并提交报告的不予延期；第十九条证书不得伪造、涂改，不得倒卖、出租、出借或以其他形式非法转让；第二十二条首次取证人员正式上岗前用人单位应安排不少于6个月实习操作、不得独立作业；第二十四条60周岁以上每年体检1次；第三十一条未按期延期复核等应注销证书；第三十四条违法违章实行记分管理，记分周期与证书有效期一致，分数跨省累积；第三十五条用人单位使用未取得资格证书人员从事建筑施工特种作业，责令限期改正处10万元以下罚款，逾期未改责令停业整顿并处10万元以上20万元以下、直接负责的主管人员和其他直接责任人员处2万元以上5万元以下罚款；第三十七条以欺骗、贿赂、考核作弊等取得证书的撤销、通报批评、处1万元以上3万元以下罚款、3年内不得再次申请；第三十八条涂改、倒卖、出租、出借或以其他形式非法转让证书的警告并处1万元以上3万元以下罚款。只转述。</span><a class="source-url" href="https://www.mohurd.gov.cn/tsgb/gzk/art/2025/art_33002693.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">中华人民共和国安全生产法（2021年修正）</span><span class="source-meta">全国人民代表大会常务委员会 · 2021-06-10</span><span class="source-meta">2021-06-10 第三次修正。第二十四条矿山、金属冶炼、建筑施工、运输单位和危险物品生产、经营、储存、装卸单位应设置安全生产管理机构或配备专职安全生产管理人员；其他单位从业人员超过100人的应设置机构或配专职，100人以下的配专职或兼职。第二十五条安全生产管理机构及管理人员七项职责：拟订制度规程预案，组织或参与教育培训并如实记录，组织危险源辨识评估，组织或参与应急救援演练，检查安全生产状况及时排查隐患，制止和纠正违章指挥、强令冒险作业、违反操作规程，督促落实整改措施。第二十六条不得因安全生产管理人员依法履行职责而降低其工资、福利等待遇或解除劳动合同。第二十七条主要负责人和安全生产管理人员必须具备相应安全生产知识和管理能力，高危单位由主管部门考核合格且不得收费。第三十条特种作业人员必须经专门安全作业培训取得相应资格方可上岗。第九十四条主要负责人未履行职责责令限期改正处2万元以上5万元以下罚款，逾期处5万元以上10万元以下并责令停产停业整顿。第九十五条主要负责人未履职导致事故按上一年年收入40%、60%、80%、100%罚款。第九十六条其他负责人和安全生产管理人员未履职责令限期改正处1万元以上3万元以下罚款，导致事故的暂停或吊销其与安全生产有关的资格，并处上一年年收入20%以上50%以下罚款。第九十七条单位未按规定设机构配人员、高危单位负责人与安管人员未考核合格、特种作业人员未取得资格上岗等，责令限期改正处10万元以下罚款，逾期未改责令停产停业整顿并处10万元以上20万元以下，对直接负责的主管人员和其他直接责任人员处2万元以上5万元以下罚款。只转述。</span><a class="source-url" href="https://yjgl.hebei.gov.cn/portal/index/getPortalNewsDetails?id=ca3bbd5f-9130-4ad1-baed-3dca627f2384&amp;categoryid=77ea355e-d06a-4366-93e0-35018d6bc864" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">水平评价类技能人员职业资格退出职业资格目录有关政策的解读</span><span class="source-meta">人力资源社会保障部 · 2020-06-28</span><span class="source-meta">2020-06-28 发布。2019-12 国务院常务会议决定水平评价类技能人员职业资格全部退出国家职业资格目录，推行社会化职业技能等级认定；准入类继续实行职业资格目录管理，水平评价类按先立后破、一进一退原则，由公开遴选的社会培训评价组织和用人单位开展职业技能等级认定，退出国家职业资格目录，政府不再颁发职业技能等级证书。文引国办发〔2019〕39号关于推动技能人员水平评价类职业资格分批调整退出、2019 年底前建立完善职业技能等级制度的要求。只转述。</span><a class="source-url" href="https://www.mohrss.gov.cn/wap/xw/rsxw/202006/t20200628_377602.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-6"><span class="source-number">6</span><span class="source-title">应急管理部公布一批安全生产培训考试领域典型案例</span><span class="source-meta">应急管理部 · 2026-11-27</span><span class="source-meta">2026-11-27 发布。案例1山东滨州邹平某药业无证加氢，2026-03-11 检查，依安全生产法第三十条第一款、第九十七条第七项罚公司4.5万元。案例2福建厦门某光学公司使用伪造低压电工操作证，2025-11 检查，依原30号令对该公司警告并罚1.2万元，对持假证潘某警告并罚1200元并移送公安线索。案例3浙江丽水景宁某机车部件公司主要负责人未考核，2026-03-23 检查，罚3.3万元。案例4四川阿坝州考试点人员组织考试作弊，已逮捕/取保候审。只转述。</span><a class="source-url" href="https://www.mem.gov.cn/xw/yjglbgzdt/202611/t20261127_740812.shtml" rel="noopener noreferrer">官方原文</a></li></ol></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,391个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

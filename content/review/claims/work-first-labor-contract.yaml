@@ -1,0 +1,23 @@
+guide: work-first-labor-contract
+claims:
+  - id: c1
+    priority: P0
+    claim: 劳动关系自用工之日起建立；已用工但未同时订立书面劳动合同的，应在用工之日起一个月内订立。
+    sources: [src-labor-contract-law-xjbz]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 书面劳动合同应核对合同期限、工作内容和地点、工时休假、报酬、社会保险、劳动保护等必备条款。
+    sources: [src-labor-contract-law-xjbz]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 用人单位不得扣押劳动者身份证和其他证件，也不得要求提供担保或以其他名义收取财物。
+    sources: [src-labor-contract-law-xjbz]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

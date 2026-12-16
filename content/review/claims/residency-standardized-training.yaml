@@ -1,0 +1,157 @@
+guide: residency-standardized-training
+claims:
+- id: c1
+  priority: P0
+  claim: 国家建立健全住院医师规范化培训制度，保障培训期间待遇，严格过程管理与结业考核。
+  sources:
+  - src-physician-law-2021
+  locator: 《中华人民共和国医师法》第三十八条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c2
+  priority: P0
+  claim: 到 2020 年，所有新进入医疗岗位的本科及以上学历临床医师均接受住院医师规范化培训；培训主要模式为「5+3」，专科毕业生为「3+2」（专科 3 年加毕业后培训 2 年）。
+  sources:
+  - src-residency-guidance-2013
+  locator: 国卫科教发〔2013〕56号《关于建立住院医师规范化培训制度的指导意见》
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c3
+  priority: P0
+  claim: 住院医师规范化培训对象为拟从事临床医疗工作的高等院校医学类专业（临床、口腔、中医、中西医结合）本科及以上学历毕业生，或已取得执业医师资格并需接受培训的人员。
+  sources:
+  - src-residency-guidance-2013
+  - src-residency-management-2014
+  locator: 国卫科教发〔2013〕56号；国卫科教发〔2014〕49号第三条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c4
+  priority: P0
+  claim: 培训基地原则上设在三级甲等医院，由省级卫生健康行政部门认定；其他三级甲等医院、妇幼保健院、二级甲等医院和基层医疗卫生机构可作为协同单位。
+  sources:
+  - src-residency-management-2014
+  locator: 国卫科教发〔2014〕49号第九条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c5
+  priority: P0
+  claim: 培训年限一般为 3 年；已具有医学类相应专业学位研究生学历或已从事临床医疗工作的，由培训基地确定具体培训时间；未完成培训或考核不合格的可顺延，顺延一般不超过 3 年，顺延期间费用由个人承担。
+  sources:
+  - src-residency-management-2014
+  locator: 国卫科教发〔2014〕49号第二十五条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c6
+  priority: P0
+  claim: 过程考核合格和通过医师资格考试是参加结业考核的必备条件；结业考核包括理论考核和临床实践能力考核；考核合格发放统一制式的《住院医师规范化培训合格证书》。
+  sources:
+  - src-residency-management-2014
+  locator: 国卫科教发〔2014〕49号第二十八条、第三十条、第三十一条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c7
+  priority: P0
+  claim: 待遇安排：单位委派人员原人事（劳动）工资关系不变，委派单位、培训基地和培训对象三方签订委托培训协议，委派单位发放工资低于培训基地同等条件住院医师的部分由培训基地负责发放；面向社会招收的培训对象与培训基地签订培训协议，生活补助由培训基地发放，标准参照培训基地同等条件住院医师工资水平；专业学位研究生按研究生教育规定执行并享受生活补贴。
+  sources:
+  - src-residency-guidance-2013
+  locator: 国卫科教发〔2013〕56号
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c8
+  priority: P0
+  claim: 「两个同等对待」：面向社会招收的普通高校应届毕业生培训对象培训合格当年在医疗卫生机构就业的，在招聘、派遣、落户等方面按当年应届毕业生同等对待；经住培合格的本科学历临床医师，在人员招聘、职称晋升、岗位聘用、薪酬待遇等方面与临床医学、中医专业学位硕士研究生同等对待。
+  sources:
+  - src-medical-edu-reform-2020
+  locator: 国办发〔2020〕34号第（十六）项
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c9
+  priority: P0
+  claim: 面向社会招收的培训对象，培训基地依法与其签订劳动合同，到期终止、自主择业。
+  sources:
+  - src-medical-edu-reform-2020
+  locator: 国办发〔2020〕34号第（十六）项
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c10
+  priority: P0
+  claim: 执业注册衔接：培训前已取得医师资格的，将培训基地注册为执业地点，可不限执业范围；尚未取得资格的，在带教医师指导下从事临床诊疗，并可参加医师资格考试，取得资格后注明类别、不限执业范围；培训结束后按规定办理变更注册。
+  sources:
+  - src-residency-guidance-2013
+  locator: 国卫科教发〔2013〕56号
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c11
+  priority: P0
+  claim: 政策导向：住院医师规范化培训合格作为临床医学专业中级技术岗位聘用的条件之一；到基层医疗卫生机构工作的可提前 1 年参加全国卫生专业技术中级资格考试，同等条件优先聘用；培训期间到基层实践的时间计入晋升中高级职称前到基层累计服务时间；申请个体行医在同等条件下优先，并逐步作为必备条件。
+  sources:
+  - src-residency-guidance-2013
+  locator: 国卫科教发〔2013〕56号
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c12
+  priority: P1
+  claim: 把落实「两个同等对待」和签订劳动合同情况作为本地实施方案重要内容，作为培训基地评估核心指标和公立医院主要领导年度工作考核重要内容；严格出科考核，发挥年度业务水平测试和结业考核结果对基地的监测预警与管理评价作用；逐步停止中职农村医学专业招生。
+  sources:
+  - src-nhc-medical-edu-implement-2020
+  locator: 国卫办科教函〔2020〕883号
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c13
+  priority: P1
+  claim: 住院医师规范化培训结业理论考核通过率连续 2 年排名全国后 5% 的专业基地，调减招生规模。
+  sources:
+  - src-medical-edu-reform-2020
+  locator: 国办发〔2020〕34号第（十四）项
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c14
+  priority: P1
+  claim: 规培学员在规培基地所在地考点报名医师资格考试，由基地提供名单并标注规培类型。
+  sources:
+  - src-xingtai-physician-exam-2026
+  locator: 邢台市卫生健康委员会2026-01-28通知
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review

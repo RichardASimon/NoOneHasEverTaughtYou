@@ -1,0 +1,167 @@
+guide: disability-certificate-and-subsidies
+claims:
+- id: c1
+  priority: P0
+  claim: 残疾人是指在心理、生理、人体结构上，某种组织、功能丧失或者不正常，全部或部分丧失以正常方式从事某种活动能力的人；残疾人包括视力、听力、言语、肢体、智力、精神、多重及其他残疾，残疾标准由国务院规定。
+  sources:
+  - src-disability-protection-law-2008
+  locator: 残疾人保障法第二条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c2
+  priority: P0
+  claim: 各级人民政府对生活确有困难的残疾人给予生活、教育、住房和其他社会救助；对生活不能自理的残疾人，地方各级人民政府应当根据情况给予护理补贴。
+  sources:
+  - src-disability-protection-law-2008
+  locator: 残疾人保障法第四十八条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c3
+  priority: P0
+  claim: 残疾人证是认定残疾人及其残疾类别、残疾等级的合法凭证，评定标准为国家标准《残疾人残疾分类和分级》（GB/T26341-2010）；坚持申领自愿、属地管理。
+  sources:
+  - src-cdpf-disability-certificate-2017
+  locator: 第二条、第三条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c4
+  priority: P0
+  claim: 残疾人证核发程序为申请、受理、评定、审核批准、发放存档；申请需身份证、户口本和 3 张两寸白底彩照，申请智力、精神类残疾人证和未成年人申请须同时提供法定监护人证明材料。
+  sources:
+  - src-cdpf-disability-certificate-2017
+  locator: 第九条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c5
+  priority: P0
+  claim: 评定结论符合残疾标准的，应在申请人所在村（社区）公示 5 个工作日，未成年人的原则上不予公示；县级残联在 10 个工作日内审核完毕。
+  sources:
+  - src-cdpf-disability-certificate-2017
+  locator: 第九条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c6
+  priority: P0
+  claim: 办理残疾人证不收取工本费；指定机构评定费用及照片费原则上由申请人个人自理，有条件的地方财政补贴，对特殊困难申请人协调减免。
+  sources:
+  - src-cdpf-disability-certificate-2017
+  locator: 第十七条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c7
+  priority: P0
+  claim: 残疾人证有效期十年，期满可到批准残联免费换领并交回原证；遗失报告后声明作废可补发，编号加 B1、B2；污损可免费换领。
+  sources:
+  - src-cdpf-disability-certificate-2017
+  locator: 第十九条至第二十一条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c8
+  priority: P0
+  claim: 残疾状况变化不再符合标准或死亡的，发证残联应及时注销；残疾人证注销后一年内不得重新申请。
+  sources:
+  - src-cdpf-disability-certificate-2017
+  locator: 第二十四条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c9
+  priority: P0
+  claim: 对残疾评定结论有异议的，可在 10 个工作日内向市级残联申请重新评定；仍有异议可向省级残联申请，由省级残疾评定专家委员会评定，该结论为最终结论。
+  sources:
+  - src-cdpf-disability-certificate-2017
+  locator: 第二十五条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c10
+  priority: P0
+  claim: 批准残联定期审验核查并受理实名举报；持证人无正当理由拒不重新评定超过半年的，可实施强制注销。
+  sources:
+  - src-cdpf-disability-certificate-2017
+  locator: 第二十六条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c11
+  priority: P0
+  claim: 困难残疾人生活补贴对象为低保家庭中的残疾人，有条件地方逐步扩大到低收入残疾人及其他困难残疾人；重度残疾人护理补贴对象为残疾等级被评定为一级、二级且需要长期照护的重度残疾人，有条件地方可扩大到非重度智力、精神残疾人或其他残疾人。
+  sources:
+  - src-statecouncil-two-subsidies-2015
+  locator: 二（一）补贴对象
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c12
+  priority: P0
+  claim: 符合条件的残疾人可同时申领两项补贴；与老年、因公致残、离休等福利性生活补贴（津贴）、护理补贴（津贴）择高申领其中一类；享受孤儿基本生活保障政策的残疾儿童不享受困难残疾人生活补贴、可享受重度残疾人护理补贴；两项补贴不计入城乡最低生活保障家庭收入；领取工伤保险生活护理费、纳入特困人员供养保障的残疾人不享受两项补贴。
+  sources:
+  - src-statecouncil-two-subsidies-2015
+  locator: 二（四）政策衔接
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c13
+  priority: P0
+  claim: 2021-06-28 起，残疾人证新办、换领、迁移、挂失补办、注销、残疾类别/等级变更 6 项事项跨省通办，申请人可在经常居住地向县级残联申请，除当地要求材料外还应提交经常居住地有效居住证。
+  sources:
+  - src-cdpf-disability-card-crossprovince-2021
+  locator: 通知第一条及办理规范
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c14
+  priority: P0
+  claim: 两项补贴资格认定申请跨省通办：受理窗口录入系统并在 3 个工作日内推送至业务属地，业务属地在 10 个工作日内作出是否符合补贴条件的认定；补贴仍由原户籍地审核发放。
+  sources:
+  - src-mca-two-subsidies-2021
+  locator: 第5条、第7条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c15
+  priority: P1
+  claim: 公民离开常住户口所在地，到其他城市居住半年以上，符合有合法稳定就业、合法稳定住所、连续就读条件之一的，可以申领居住证。
+  sources:
+  - src-residence-permit-2015
+  locator: 居住证暂行条例第二条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review

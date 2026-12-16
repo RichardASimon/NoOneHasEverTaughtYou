@@ -1,0 +1,112 @@
+guide: tax-advisor-qualification
+claims:
+  - id: c1
+    priority: P0
+    claim: 国家设立税务师水平评价类职业资格制度，面向社会提供税务专业人员能力水平评价服务，纳入全国专业技术人员职业资格证书制度统一规划；通过考试并取得证书表明其已具备从事涉税专业服务的职业能力和水平。
+    sources: [src-tax-advisor-regulation-2015]
+    locator: 人社部发〔2015〕90号《税务师职业资格制度暂行规定》第三条、第五条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 税务师考试报名条件：经济学、法学、管理学学科门类大学本科及以上学历（学位），或其他学科门类本科学历并从事经济、法律相关工作满1年；经济学、法学、管理学专科学历从事相关工作满2年，其他学科门类专科学历从事相关工作满3年。
+    sources: [src-tax-advisor-regulation-2015, src-tax-advisor-exam-2026]
+    locator: 人社部发〔2015〕90号第十条；中国注册税务师协会公告〔2026〕第3号第一条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 税务师资格考试设税法（一）、税法（二）、涉税服务实务、涉税服务相关法律、财务与会计5个科目，每科考试时长2.5小时、满分140分；成绩实行5年一个周期滚动管理，须在连续5个考试年度内通过全部5科；免试部分科目人员须在连续4个考试年度内通过应试科目。
+    sources: [src-tax-advisor-regulation-2015, src-tax-advisor-exam-2026]
+    locator: 人社部发〔2015〕90号考试实施办法第三条、第四条、第六条；2026年度报名公告第七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 免试条件为已评聘经济、审计等高级专业技术职务并从事涉税工作满2年，可免《财务与会计》；已评聘法律高级专业技术职务并从事涉税工作满2年，可免《涉税服务相关法律》。
+    sources: [src-tax-advisor-regulation-2015, src-tax-advisor-exam-2026]
+    locator: 人社部发〔2015〕90号考试实施办法第六条；2026年度报名公告第四条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 2026年度税务师考试各科目合格标准为试卷满分（140分）的60%，即84分；报名时间2026-05-13至07-15，补报名08-13至08-24，考试时间2026-11-14、11-15，考试费每科93元。
+    sources: [src-tax-advisor-exam-2026]
+    locator: 中国注册税务师协会公告〔2026〕第3号第二、三、六、七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 涉税专业服务分为一般涉税专业服务和特定涉税专业服务；纳税申报代办、一般税务咨询、其他税务事项代办、其他税务代理为一般业务，专业税务顾问、税务合规计划、涉税鉴证、纳税情况审查为特定业务。从事涉税专业服务应当具有相应的税收专业知识和技能。
+    sources: [src-tax-service-measures-2025]
+    locator: 国家税务总局令第58号第七、八、九条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 专业税务顾问、税收策划、涉税鉴证、纳税情况审查等业务应当由具有税务师事务所、会计师事务所、律师事务所资质的涉税专业服务机构从事，相关文书应由税务师、注册会计师、律师签字并承担相应责任；涉税专业服务监管办法（试行）在58号令施行后暂不废止，规定不一致的以58号令为准。
+    sources: [src-tax-service-supervision-2017, src-beijing-tax-service-qa-2025]
+    locator: 国家税务总局公告2017年第13号第五条；国家税务总局北京市税务局2025-08-14在线访谈
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P0
+    claim: 税务机关对税务师事务所实施行政登记管理；未经行政登记不得使用税务师事务所名称、不能享有税务师事务所的合法权益；合伙人或股东由税务师、注册会计师、律师担任，税务师占比应高于50%；自取得营业执照之日起20个工作日内向省级税务机关提交登记材料。
+    sources: [src-tax-brokerage-registration-2017, src-tax-service-measures-2025]
+    locator: 国家税务总局公告2017年第31号第二、五、六条；国家税务总局令第58号第十条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 涉税专业服务机构及涉税服务人员实行实名制管理，机构首次提供服务前报送机构和人员基本信息；机构及人员取得信用码，信用分TSC5至TSC1五级；税务机关公示涉税专业服务机构名单，同时公示未经行政登记的税务师事务所名单、重点监管对象和涉税服务失信主体。
+    sources: [src-tax-service-measures-2025]
+    locator: 国家税务总局令第58号第十二、十三、十八、十九条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c10
+    priority: P1
+    claim: 涉税服务人员以个人名义提供涉税专业服务、不以真实身份办理业务、虚假涉税宣传或不当承诺承揽业务属违规情形；情节严重的可宣布税务师事务所行政登记证书无效、提请全国税务师行业协会取消税务师职业资格证书登记并收回证书；以不正当手段取得证书按专业技术人员资格考试违纪违规行为处理规定处理。
+    sources: [src-tax-service-measures-2025, src-tax-advisor-regulation-2015]
+    locator: 国家税务总局令第58号第三十一、三十二条；人社部发〔2015〕90号第十二条、第十八条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c11
+    priority: P1
+    claim: 中国注册税务师协会未指定、授权或委托任何培训机构及个人举办考前培训，并协助公安机关打击以保过、真题、查分、改分为幌子的违法犯罪活动；证书被取消登记不满5年者、禁考期未满者不得报名。
+    sources: [src-tax-advisor-exam-2026]
+    locator: 中国注册税务师协会公告〔2026〕第3号第一条、第九条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

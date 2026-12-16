@@ -1,0 +1,16 @@
+guide: health-mental-hotline-12356
+claims:
+  - id: c1
+    priority: P0
+    claim: 12356是全国统一心理援助热线，服务定位包括心理健康教育、心理咨询、心理疏导和心理危机干预。
+    sources: [src-mental-hotline-12356]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 部署要求到2025年5月1日0时前，各地原有心理援助热线与12356连接，实现一个号码接通；公开政策未承诺全国统一服务时段或绝对保密，具体接听和转介按属地公布执行。
+    sources: [src-mental-hotline-12356]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

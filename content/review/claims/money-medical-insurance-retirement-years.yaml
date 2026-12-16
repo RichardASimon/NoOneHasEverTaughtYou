@@ -1,0 +1,112 @@
+guide: money-medical-insurance-retirement-years
+claims:
+  - id: c1
+    priority: P0
+    claim: 参加职工基本医疗保险的个人，达到法定退休年龄时累计缴费达到国家规定年限的，退休后不再缴纳基本医疗保险费，按照国家规定享受基本医疗保险待遇；未达到国家规定年限的，可以缴费至国家规定年限。
+    sources: [src-social-insurance-law]
+    locator: 第三章第二十七条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 各统筹地区对退休人员享受医疗保险待遇的最低缴费年限都作了规定，一般为二十年至三十年不等。
+    sources: [src-hebei-medical-retirement-2025]
+    locator: 一、缴费年限相关政策第一段
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 国家规定年限既包括职工实际缴纳基本医疗保险费的年限，也包括职工参加基本医疗保险前的视同缴费年限。
+    sources: [src-hebei-medical-retirement-2025]
+    locator: 一、缴费年限相关政策
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 河北省参保职工达到法定退休年龄并办理退休手续后，基本医疗保险累计缴费年限（含视同与实际）男满三十年、女满二十五年，且在本统筹区最低实际缴纳基本医疗保险满十年，办理医疗保险退休手续后方可享受退休人员待遇。
+    sources: [src-hebei-medical-retirement-2025]
+    locator: 二、河北省工作开展情况（二）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 湖南省参保人员累计缴费年限（含视同缴费年限与实际缴费年限）不得低于男满三十年、女满二十五年，其中在本省范围内的实际缴费年限不得低于十年，自2023年1月1日起每年增加一年，五年内逐步达到十五年。
+    sources: [src-hunan-medical-retirement-2025]
+    locator: 二、湖南省关于职工医保缴费年限的规定（引湘政办发〔2022〕66号第二十六条）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 职工享受退休医保待遇须同时具备四个条件：达到国家法定正常退休年龄或领取基本养老金、达到本省最低实际缴费年限要求、累计缴费年限不低于男满三十年女满二十五年、办理职工医保在职转退休确认手续。
+    sources: [src-hunan-medical-retirement-2025]
+    locator: 三、关于实际缴费年限政策调整的说明
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 基本医疗保险缴费年限达不到累计缴费年限和本统筹区最低实际缴费年限的，可选择一次性补缴年限不足的医保费，或继续缴纳医保费至规定年限，缴费至规定年限后方可办理医疗保险退休手续。
+    sources: [src-hebei-medical-retirement-2025]
+    locator: 一、缴费年限相关政策
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 不足最低缴费年限的，以各地上一年度社会平均工资为基数按规定比例一次性补缴，或参照在职人员缴费标准继续缴费至最低年限。
+    sources: [src-hunan-medical-retirement-2025]
+    locator: 二、湖南省关于职工医保缴费年限的规定
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 灵活就业人员参保累计缴费年限或实际缴费年限不足的，以当前年度缴费基准值的百分之六十为基数，按用人单位缴费率一次性补缴职工医保费后，可办理职工医保退休人员待遇确认手续。
+    sources: [src-hunan-medical-retirement-2025]
+    locator: 三、关于实际缴费年限政策调整的说明
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c10
+    priority: P1
+    claim: 由于退休人员不缴纳基本医疗保险费，其个人账户资金从统筹基金划拨、医疗待遇由统筹基金支付，为做到统筹基金收支平衡，各统筹地区对退休人员最低缴费年限作了规定。
+    sources: [src-hebei-medical-retirement-2025]
+    locator: 一、缴费年限相关政策
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c11
+    priority: P1
+    claim: 国家层面没有明确具体的缴费年限，各省结合人口老龄化、基金运行情况等因素合理确定本省职工医保缴费年限要求。
+    sources: [src-hunan-medical-retirement-2025]
+    locator: 二、湖南省关于职工医保缴费年限的规定首句
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review

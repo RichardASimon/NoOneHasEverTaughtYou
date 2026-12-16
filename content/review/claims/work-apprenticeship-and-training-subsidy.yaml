@@ -1,0 +1,30 @@
+guide: work-apprenticeship-and-training-subsidy
+claims:
+  - id: c1
+    priority: P1
+    claim: 重庆2021年文件把签订一年以上劳动合同的技能岗位新招用、转岗人员作为企业新型学徒制主要对象，也兼顾在岗及劳务派遣、服务外包人员；该口径不能直接当作全国资格。
+    sources: [src-apprenticeship-chongqing]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 《就业补助资金管理办法》列出的职业培训补贴对象包括防止返贫监测对象、毕业年度高校毕业生、城乡未继续升学的应届初高中毕业生、农村转移就业劳动者、城镇登记失业人员、就业困难人员以及符合条件的企业职工。
+    sources: [src-employment-subsidy-measures-2024]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 该办法规定中央财政就业补助资金相关支出实施期限至2025年；2026年是否延续及如何执行必须查人社与财政部门新文件，不能写成现行全国统一标准。
+    sources: [src-employment-subsidy-measures-2024]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 同一项目就业补助资金补贴与失业保险补贴有重复的，个人和单位不可重复享受；职业培训补贴每人累计最多三次。
+    sources: [src-employment-subsidy-measures-2024]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

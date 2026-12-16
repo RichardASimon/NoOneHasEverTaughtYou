@@ -1,0 +1,62 @@
+guide: social-security-card
+claims:
+  - id: c1
+    priority: P0
+    claim: 社保卡有社会保障功能和金融功能两套：社保功能用于身份凭证、就医购药、自助查询；金融功能加载后可作普通银行借记卡使用，用于现金存取、转账、消费及待遇领取。
+    sources: [src-social-security-card-2026]
+    locator: 人社部社保卡功能说明
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 社保功能需启用，可通过社保卡服务机构网点、服务银行网点或“跨省通办”等线上渠道办理；金融功能需激活，须本人持有效身份证件和社保卡到卡面标明银行的柜台办理，同一银行全国网点均可。
+    sources: [src-social-security-card-2026]
+    locator: 人社部社保卡激活说明
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 只启用社保功能、未激活金融功能的，社保功能可以正常使用，社保卡银行账户无法使用。
+    sources: [src-social-security-card-2026]
+    locator: 人社部社保卡功能说明
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c4
+    priority: P1
+    claim: 社保卡有效期满前 60 日可申请换领，换领流程与新申领相同；金融功能过期不影响社会保障功能，实体社保卡过期不影响电子社保卡使用。
+    sources: [src-social-security-card-2026]
+    locator: 人社部社保卡换领说明
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c5
+    priority: P1
+    claim: 补换社保卡后需重新启用社保功能、激活金融功能；同行换卡原账户资金直接转至新卡需持卡人认证，换行需先转移或取出资金再注销原账户。
+    sources: [src-social-security-card-2026]
+    locator: 人社部社保卡补换说明
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c6
+    priority: P1
+    claim: 高龄、重病、伤残等行动不便人员，可按程序向社保卡服务银行申请上门服务或代理办理。
+    sources: [src-social-security-card-2026]
+    locator: 人社部社保卡激活说明
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review

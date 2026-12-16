@@ -1,0 +1,23 @@
+guide: health-pregnancy-checkup-benefits
+claims:
+  - id: c1
+    priority: P0
+    claim: 国家医保局2026年2月信息显示，全国已实现生育津贴按程序直接发放至个人，但资格、材料和到账时间仍可能因参保类型、缴费和属地政策不同。
+    sources: [src-fertility-allowance-nhsa-2026]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P1
+    claim: 亳州市将首次建册和产前检查安排在孕13周前，由居住地的乡镇卫生院、社区卫生服务中心和妇幼保健机构承担；这只是地方流程示例，不是全国统一截止线。
+    sources: [src-prenatal-care-bozhou]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c3
+    priority: P1
+    claim: 重庆高新区的孕前优生健康检查服务指南具体列明检查对象、项目和随访流程，但常住、生育政策和再次享受条件属于当地口径，不能直接套到全国。
+    sources: [src-prenatal-checkup-chongqing]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

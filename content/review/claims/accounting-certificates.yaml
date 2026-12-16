@@ -1,0 +1,102 @@
+guide: accounting-certificates
+claims:
+  - id: c1
+    priority: P0
+    claim: 会计人员应当具备从事会计工作所需要的专业能力；担任单位会计机构负责人的，应当具备会计师以上专业技术职务资格或者从事会计工作三年以上经历。
+    sources: [src-accounting-law-2024]
+    locator: 第三十六条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 因提供虚假财务会计报告，做假账，隐匿或者故意销毁会计凭证、会计账簿、财务会计报告，贪污，挪用公款，职务侵占等与会计职务有关的违法行为被依法追究刑事责任的人员，不得再从事会计工作；会计人员有相关违法行为且情节严重的，五年内不得从事会计工作。
+    sources: [src-accounting-law-2024]
+    locator: 第三十八条、第四十条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 2026年度初级会计资格考试报名除基本条件外，须具备高中毕业（含高中、中专、职高和技校）及以上学历；初级须在1个考试年度内通过全部2科，中级须在连续2个考试年度内通过3科，高级达到国家合格标准后3年内参加评审有效。
+    sources: [src-mof-accounting-exam-2026]
+    locator: 会考〔2025〕2号一、二
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 具有会计专业技术资格的人员应当自取得会计专业技术资格的次年开始参加继续教育；不具有资格但从事会计工作的人员应当自从事会计工作的次年开始参加继续教育；每年参加继续教育取得的学分不少于90学分，专业科目一般不少于总学分的三分之二，学分当年度有效，不得结转以后年度。
+    sources: [src-accounting-continuing-edu-2018]
+    locator: 财会〔2018〕10号第六条、第十二条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P1
+    claim: 继续教育管理部门应当加强对会计专业技术人员参加继续教育情况的考核与评价，并将考核、评价结果作为参加会计专业技术资格考试或评审、先进会计工作者评选、高端会计人才选拔等的依据之一，并纳入其信用信息档案。
+    sources: [src-accounting-continuing-edu-2018]
+    locator: 第二十一条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P1
+    claim: 地方财政部门答复明确，会计专业技术人员参加继续教育的学时当年度有效，不得结转、顺延下年度，年度学时年度完成、不可补学；报考中级会计资格考试资格审查时，相应年度继续教育学时须同时达到要求。
+    sources: [src-qinghai-accounting-continuing-qa-2025]
+    locator: 青海省财政厅厅长信箱答复（2025-11-25）
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 注册会计师是依法取得注册会计师证书并接受委托从事审计和会计咨询、会计服务业务的执业人员；注册会计师执行业务，应当加入会计师事务所。
+    sources: [src-cpa-law-2026]
+    locator: 第三条、第四条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P0
+    claim: 参加注册会计师全国统一考试成绩合格，并从事审计业务工作二年以上，可以向省、自治区、直辖市注册会计师协会申请注册；申请通过所在会计师事务所向事务所所在地省级注协提交；准予注册条件包括成绩合格或经依法认定、考核具有注册会计师资格并在中国境内从事审计业务工作2年以上。
+    sources: [src-cpa-law-2026, src-cpa-registration-service]
+    locator: 注册会计师法第十一条；财政部注册会计师注册实施规范
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 注册会计师注册后自行停止执行注册会计师业务满一年的，由准予注册的注册会计师协会注销或者撤销注册，收回注册会计师证书；注册会计师协会应当对注册会计师的任职资格和执业情况进行年度检查。
+    sources: [src-cpa-law-2026]
+    locator: 第十五条、第四十条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c10
+    priority: P1
+    claim: 2026年注册会计师全国统一考试专业阶段考试报名条件为具有完全民事行为能力，且具有高等专科以上学校毕业学历或者会计、相关专业中级以上技术职称；专业阶段单科合格成绩5年内有效，连续5个年度取得全部科目合格成绩颁发专业阶段合格证电子证书；中注协不举办或参与考前培训班，不委托任何机构培训。
+    sources: [src-cpa-exam-notice-2026]
+    locator: 重庆市2026年注会报名简章一、七、九
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

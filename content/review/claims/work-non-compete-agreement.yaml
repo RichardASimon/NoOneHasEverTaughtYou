@@ -1,0 +1,82 @@
+guide: work-non-compete-agreement
+claims:
+  - id: c1
+    priority: P0
+    claim: 竞业限制的人员限于用人单位的高级管理人员、高级技术人员和其他负有保密义务的人员；范围、地域、期限由双方约定，约定不得违反法律法规。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 第二十四条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 竞业限制期限从解除或终止劳动合同后起算，不得超过二年。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 第二十四条第二款
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 约定竞业限制但未约定经济补偿的，劳动者履行了竞业限制义务，可要求用人单位按劳动合同解除或终止前十二个月平均工资的30%按月支付经济补偿；该30%低于劳动合同履行地最低工资标准的，按最低工资标准支付。
+    sources: [src-labor-dispute-interpretation-2021]
+    locator: 第三十六条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 因用人单位原因导致三个月未支付经济补偿的，劳动者请求解除竞业限制约定的，人民法院应予支持。
+    sources: [src-labor-dispute-interpretation-2021]
+    locator: 第三十八条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c5
+    priority: P1
+    claim: 竞业限制期限内用人单位请求解除竞业限制协议的，人民法院应予支持；解除时劳动者请求用人单位额外支付三个月竞业限制经济补偿的，人民法院应予支持。
+    sources: [src-labor-dispute-interpretation-2021]
+    locator: 第三十九条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c6
+    priority: P1
+    claim: 劳动者违反竞业限制约定并支付违约金后，用人单位要求劳动者按照约定继续履行竞业限制义务的，人民法院应予支持。
+    sources: [src-labor-dispute-interpretation-2021]
+    locator: 第四十条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: 除劳动合同法第二十二条（服务期）和第二十三条（竞业限制）规定的情形外，用人单位不得与劳动者约定由劳动者承担违约金。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 第二十五条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 劳动者违反劳动合同中约定的保密义务或者竞业限制，给用人单位造成损失的，应当承担赔偿责任。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 第九十条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review

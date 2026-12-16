@@ -1,0 +1,30 @@
+guide: work-probation-and-social-insurance
+claims:
+  - id: c1
+    priority: P0
+    claim: 试用期包含在劳动合同期限内，同一用人单位与同一劳动者只能约定一次试用期。
+    sources: [src-labor-contract-law-xjbz]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 对《劳动合同法》调整的劳动关系，合同期限三个月以上不满一年、一年以上不满三年、三年以上固定期限或无固定期限的，试用期分别不超过一个月、二个月、六个月；不满三个月、以完成一定工作任务为期限及非全日制用工不得约定试用期。
+    sources: [src-labor-contract-law-xjbz]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 试用期工资不得低于本单位相同岗位最低档工资或者合同约定工资的百分之八十，并不得低于工作地最低工资标准。
+    sources: [src-labor-contract-law-xjbz]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 用人单位应自用工之日起三十日内为职工申请社会保险登记，登记、申报和缴费记录应分别核对。
+    sources: [src-social-insurance-law-hubei]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

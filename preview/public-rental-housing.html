@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="公租房面向住房困难的中低收入家庭、新就业无房职工和稳定就业的外来务工人员，要审核、公示、轮候、摇号，租金低于市场价。本文跨求职、成家到退休都用得上，写清条件、材料、优先对象、腾退和骗租后果。">
+<title>公租房不是交材料就能排上：谁能申请、怎么轮候、什么情况要腾退 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>公租房不是交材料就能排上：谁能申请、怎么轮候、什么情况要腾退</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">情形分支</a>
+<a href="#section-7">去哪里求助</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">居住与出行</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">公租房不是交材料就能排上：谁能申请、怎么轮候、什么情况要腾退</h1>
+      <p class="lead">公租房面向住房困难的中低收入家庭、新就业无房职工和稳定就业的外来务工人员，要审核、公示、轮候、摇号，租金低于市场价。本文跨求职、成家到退休都用得上，写清条件、材料、优先对象、腾退和骗租后果。</p>
+      <div class="byline"><span>编辑组</span><span>约9分钟</span><span>CN-mainland示例</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h1 id="section-1">公租房不是交材料就能排上：谁能申请、怎么轮候、什么情况要腾退</h1>
+<h2 id="section-2">先做这一步</h2>
+<ul>
+<li>先看自己属于哪一类：城镇中等偏下收入住房困难家庭、新就业无房职工，还是在城镇稳定就业的外来务工人员。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>查本地住房保障部门公布的准入条件和配租方案。具体条件由地方定，要报本级政府批准后再公布。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>备好住房、收入财产、就业社保三类证明；外来务工人员还要能证明稳定就业年限。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>低保家庭或分散供养的特困人员，记得同时问住房救助。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>别找中介买名额。公租房的出租、转租、出售经纪业务，经纪机构不得碰。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-3">你会遇到什么</h2>
+<p><strong>公租房是三类人的保障房。</strong> 它限定建设标准和租金水平，面向符合条件的城镇中等偏下收入住房困难家庭、新就业无房职工和在城镇稳定就业的外来务工人员。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 住房保障体系里，公租房与保障性租赁住房、共有产权住房并列为主体。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p><strong>申请有三个门槛，具体标准在地方手里。</strong> 一是在本地无住房或住房面积低于规定标准。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 二是收入、财产低于规定标准。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 三是外来务工人员在本地稳定就业达到规定年限。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 具体条件由直辖市和市县级住房保障部门确定，报本级政府批准后实施并公布。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>审核要走公示和轮候，不是看一眼就过。</strong> 材料齐全的，受理并出具书面凭证。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 材料不齐的，一次性书面告知要补的全部内容。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 符合条件的要公示，无异议或异议不成立的，登记为轮候对象并向社会公开。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 不符合的书面通知并说明理由。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>对审核结果不服可以复核。</strong> 向住房保障部门申请复核，部门要在 15 个工作日内书面告知复核结果。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>轮候期一般不超过 5 年。</strong> 登记为轮候对象后，在轮候期内安排住房。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 轮候期由地方合理确定、报批后公布，一般不超过 5 年。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>配租靠规则，不靠排队早晚。</strong> 房源确定后，住房保障部门制定配租方案并公布。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 方案写清房源位置、数量、户型、面积、租金标准、供应对象范围和意向登记时限。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 轮候对象按方案做意向登记，部门在 15 个工作日内复审。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 复审通过的，可以综合评分、随机摇号等方式确定配租对象和排序，办法、过程和结果要公开。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 配租对象和排序公示后，按排序选房。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>几类人可以优先。</strong> 复审通过的轮候对象中，享受国家定期抚恤补助的优抚对象、孤老病残人员等可以优先安排。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 优先对象的范围和办法由地方定并公布。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>租金低于同地段市场价，收入低的还能再减。</strong> 租金标准按略低于同地段住房市场租金水平确定，报本级政府批准后实施，公布并定期调整。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 承租人收入低于当地规定标准的，可以依有关规定申请租赁补贴或减免。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>租期和退出的规则写得很清楚。</strong> 租赁期限一般不超过 5 年。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 签合同前，出租方要把涉及承租人责任的条款和应当退回的情形讲明白。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 合同签订后 30 日内报住房保障部门备案。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>五种行为要退回。</strong> 转借、转租或擅自调换。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 改变用途。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 破坏或擅自装修拒不恢复原状。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 在房内搞违法活动。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 无正当理由连续 6 个月以上闲置。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 出现任一种应当退回，拒不退回的，部门可依法申请法院强制执行。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>还有几种情况也要腾退。</strong> 累计 6 个月以上拖欠租金的应当腾退。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 续租审核不符合条件的要腾退。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 租赁期内买了房、受了赠、继承了住房的也要腾退。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 承租或承购其他保障性住房的同样要腾退，出租方要安排合理搬迁期。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>骗租的代价不小。</strong> 隐瞒情况、提供虚假材料的，不予受理、给予警告并记入档案。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 以欺骗等不正当手段登记为轮候对象或承租的，处 1000 元以下罚款、记入档案。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 已登记的取消登记，已承租的责令限期退回并按市场价补缴租金，5 年内不得再次申请。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 转借等五类行为，还要按市场价补缴租金、处 1000 元以下罚款，有违法所得的处违法所得 3 倍以下但不超过 3 万元罚款，同样 5 年内不得再申请。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>低保和特困家庭可以走住房救助。</strong> 国家对住房困难的最低生活保障家庭、分散供养的特困人员给予住房救助。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 方式包括配租公共租赁住房、发放住房租赁补贴、农村危房改造。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 城镇家庭经审核公示后，由住房保障部门优先给予保障。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<h2 id="section-4">适用边界</h2>
+<ul>
+<li>本文讲政府主导的公共租赁住房和住房救助。保障性租赁住房是另一套，面向新市民、青年人，另有专篇。</li>
+<li>轮候期、租金水平、收入财产线、优先对象范围由地方定，本文不给具体数字，只给规则。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>公租房不能出售，也不能借、不能转租。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 中介不得做公租房的出租、转租、出售经纪业务。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>省级住房城乡建设部门可以制定实施细则。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 具体到某一套房、某一次配租，以当地公告为准。</li>
+<li>住房困难标准和救助标准由县级以上地方政府确定、公布。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-5">具体怎么做</h2>
+<ol>
+<li><strong>确认自己的类别和本地门槛。</strong> 查本地住房保障部门公布的准入条件和配租方案，核对住房、收入财产、就业三项。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>备齐材料。</strong> 身份证、户口或居住信息、住房情况证明、收入财产证明、劳动合同或社保记录。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>提交申请并签授权。</strong> 对材料真实性负责，并书面同意住房保障部门核实申报信息。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>拿受理凭证。</strong> 材料齐全的，部门应出具书面凭证；不齐的，一次性书面告知要补的全部材料。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>等审核公示。</strong> 符合条件的公示，无异议后登记为轮候对象；不符合的书面通知说明理由。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>对结果有异议就申请复核。</strong> 部门在 15 个工作日内书面告知复核结果。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>盯配租方案和意向登记。</strong> 复审 15 个工作日，之后综合评分或摇号、公示、选房。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>签合同前看清三件事。</strong> 租期、租金和调整方式、退回情形；签完 30 日内备案。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>想换房走互换，不私下转租。</strong> 因就业、子女就学等需要调换的，经出租方同意，承租人之间可以互换。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>到期前 3 个月申请续租。</strong> 没按规定申请的，期满应当腾退。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>低保或特困家庭同时问住房救助。</strong> 走住房救助的审核和公示，可以优先给予保障。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ol>
+<h2 id="section-6">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的情况</th>
+<th>找谁</th>
+<th>结果</th>
+</tr></thead><tbody>
+<tr>
+<td>刚毕业在本地工作、无房</td>
+<td>本地住房保障部门</td>
+<td>新就业无房职工可以申请，具体条件看本地公告<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>外地来打工、缴了几年社保</td>
+<td>本地住房保障部门</td>
+<td>稳定就业达到规定年限可以申请<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>审核没通过</td>
+<td>住房保障部门</td>
+<td>要书面理由，可申请复核，15 个工作日内书面答复<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>轮候排了很久没房</td>
+<td>住房保障部门</td>
+<td>看配租方案和轮候期，轮候期一般不超过 5 年<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>收入低交不起租金</td>
+<td>住房保障部门</td>
+<td>可依规定申请租赁补贴或减免<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>工作调动想换房</td>
+<td>出租方同意后</td>
+<td>承租人之间可以互换<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>低保家庭住房困难</td>
+<td>乡镇（街道）或住房保障部门</td>
+<td>住房救助经审核公示后优先保障<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>收到腾退通知</td>
+<td>住房保障部门</td>
+<td>问清依据；拒不退回可被申请法院强制执行<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+</tbody></table></div>
+<h2 id="section-7">去哪里求助</h2>
+<ul>
+<li><strong>市县住房保障（住房城乡建设）部门</strong>：申请受理、审核、配租、复核、腾退。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>乡镇（街道）或社区窗口</strong>：住房救助申请的受理和转办。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>县级民政部门</strong>：住房救助的家庭收入财产审核，低保、特困身份确认。</li>
+<li><strong>12345 政务服务热线</strong>：问本地准入条件、轮候期和配租方案。</li>
+<li><strong>法律途径</strong>：对住房保障部门的处理不服，可以申请行政复议或提起行政诉讼。</li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>申请材料清单、受理凭证、一次性补正告知书。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>收入财产证明、住房情况证明、劳动合同与社保缴费记录。</li>
+<li>审核公示的截图或照片、轮候登记结果。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>配租方案、意向登记记录、摇号或评分结果公示。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>租赁合同、备案凭证、租金缴纳记录。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>续租申请、腾退通知、复核答复等书面文件。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-9">常见错版与谣言</h2>
+<ul>
+<li><strong>“公租房交上材料就能排上，先到先得。”</strong> 要审核、公示，无异议才登记为轮候对象；配租按综合评分或摇号确定排序并公开。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>“公租房只给本地户籍，外地打工的不能申请。”</strong> 面向城镇中等偏下收入住房困难家庭、新就业无房职工和在城镇稳定就业的外来务工人员，达到当地规定就业年限就可以申请。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>“公租房租金政府想涨就涨。”</strong> 租金按略低于同地段市场租金水平确定，批准后公布并定期调整；收入低于当地标准还可申请补贴或减免。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>“住进去就一直住，不用管期限。”</strong> 租赁期限一般不超过 5 年，期满前 3 个月要申请续租，不符合条件的应当腾退。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>“公租房可以借给亲戚，也能转租赚差价。”</strong> 转借、转租、擅自调换都应当退回，按市场价补缴租金、记入档案、可罚款，5 年内不得再申请。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>“房子空半年没关系。”</strong> 无正当理由连续 6 个月以上闲置应当退回；累计 6 个月以上拖欠租金也要腾退。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>“找中介交钱能拿到公租房名额。”</strong> 房地产经纪机构和人员不得做公租房出租、转租、出售经纪业务；骗租的 5 年内不得再申请。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>“低保户申请公租房没什么优先。”</strong> 住房救助可以配租公租房，城镇家庭经审核公示后由住房保障部门优先给予保障。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">公共租赁住房管理办法（住房和城乡建设部令第11号）</span><span class="source-meta">住房和城乡建设部 · 2012-05-28</span><span class="source-meta">住房和城乡建设部令第 11 号，2012-05-28 发布，2012-07-15 施行。第三条 公共租赁住房是限定建设标准和租金水平，面向符合规定条件的城镇中等偏下收入住房困难家庭、新就业无房职工和在城镇稳定就业的外来务工人员出租的保障性住房；第七条 三项申请条件：在本地无住房或者住房面积低于规定标准，收入、财产低于规定标准，申请人为外来务工人员的在本地稳定就业达到规定年限，具体条件由直辖市和市、县级住房保障部门根据本地实际确定，报本级人民政府批准后实施并向社会公布；第八条 申请人对材料真实性负责、书面同意核实申报信息，材料齐全的受理并出具书面凭证，不齐的一次性书面告知需要补正的全部材料；第九条 审核并公示，无异议或异议不成立的登记为轮候对象并向社会公开，不符合的书面通知并说明理由，对审核结果有异议可申请复核，15 个工作日内书面告知复核结果；第十条 在轮候期内安排住房，轮候期由地方合理确定并公布，一般不超过 5 年；第十二条 配租方案公布后意向登记，15 个工作日内复审；第十三条 可采取综合评分、随机摇号等方式确定配租对象与排序，办法过程和结果向社会公开；第十四条 配租对象与排序公示；第十五条 享受国家定期抚恤补助的优抚对象、孤老病残人员等可优先安排；第十六条 签订书面租赁合同，签前须说明涉及承租人责任的条款和应当退回的情形；第十七条 合同内容，签订后 30 日内报住房保障部门备案；第十八条 租赁期限一般不超过 5 年；第十九条 租金标准按略低于同地段住房市场租金水平确定，报本级人民政府批准后实施，向社会公布并定期调整；第二十一条 承租人收入低于当地规定标准的，可以依照有关规定申请租赁补贴或者减免；第二十三条 因就业、子女就学等原因需要调换的，经出租方同意，承租人之间可以互换；第二十六条 承租人不得擅自装修；第二十七条 应当退回的五种情形：转借、转租或者擅自调换，改变用途，破坏或者擅自装修拒不恢复原状，在房内从事违法活动，无正当理由连续 6 个月以上闲置；承租人拒不退回的责令限期退回，逾期可申请人民法院强制执行；第二十八条 住房保障部门监督检查，所有权人及运营单位巡查；第二十九条 累计 6 个月以上拖欠租金的应当腾退；第三十条 租赁期满需要续租的，应在期满 3 个月前提出申请，未申请的期满应当腾退；第三十一条 续租审核不符合条件、租赁期内通过购买受赠继承等方式获得其他住房、承租或承购其他保障性住房的，应当腾退，出租方应安排合理搬迁期；第三十二条 房地产经纪机构及其经纪人员不得提供公共租赁住房出租、转租、出售等经纪业务；第三十五条 隐瞒情况或提供虚假材料申请的不予受理、给予警告并记入档案，以欺骗等不正当手段登记为轮候对象或承租的处 1000 元以下罚款、记入档案，取消登记或责令限期退回并按市场价补缴租金，自退回之日起 5 年内不得再次申请；第三十六条 有转借转租等五类行为的，责令按市场价补缴租金、记入档案、处 1000 元以下罚款，有违法所得的处违法所得 3 倍以下但不超过 3 万元罚款，5 年内不得再次申请；第三十八条 省级住房城乡建设部门可制定实施细则；第三十九条 2012-07-15 施行。只转述。</span><a class="source-url" href="https://www.mohurd.gov.cn/tsgb/wjk/art/2023/art_227374670.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">社会救助暂行办法（国务院令第649号，2019年修订）</span><span class="source-meta">国务院 · 2014-02-21</span><span class="source-meta">2014-02-21 国务院令第649号公布，2014-05-01 施行，2019-03-02 修订。第九条 最低生活保障条件（共同生活家庭成员人均收入低于当地低保标准且财产状况符合规定）；第十条 低保标准由省级或设区市级政府确定公布并适时调整；第十一条 申请程序（向户籍地乡镇、街道书面申请，入户调查、邻里访问、信函索证、群众评议、信息核查，公示，县级民政审批）；第十二条 按差额按月发放；第十三条 家庭状况变化及时告知、定期核查、增发减发停发并书面说明理由；第十四条 特困人员供养范围（无劳动能力、无生活来源且无法定赡养抚养扶养义务人或其无履行义务能力的老年人、残疾人、未满 16 周岁未成年人）；第十五条 供养内容（基本生活条件、照料、疾病治疗、丧葬事宜）；第十六条 申请与审批；第十八条 终止供养并公示；第十九条 集中供养或分散供养，本人可自行选择；第四十五条 有劳动能力未就业成员无正当理由连续 3 次拒绝介绍工作，减发或停发本人低保金；第四十七条 临时救助情形（火灾、交通事故等意外、突发重大疾病导致基本生活暂时严重困难，或必需支出突然增加超出承受能力的低保家庭，其他特殊困难家庭）；第四十八条 申请、审核、公示、审批，金额较小可委托乡镇审批，紧急情况可简化；第六十五条 不服可申请行政复议或提起行政诉讼；第六十八条 骗取社会救助资金物资服务的，停止救助、责令退回，可处非法获取款额或物资价值 1 倍以上 3 倍以下罚款，构成违反治安管理行为的依法给予治安管理处罚。第三十三条至第三十六条 教育救助：义务教育阶段就学的最低生活保障家庭成员、特困供养人员给予教育救助，高中阶段（含中等职业教育）、普通高等教育阶段就学的以及不能入学接受义务教育的残疾儿童根据实际情况给予适当教育救助，方式包括减免费用、发放助学金、给予生活补助、安排勤工助学，标准由省级政府定，向就读学校申请。第三十七条至第四十一条 住房救助：对符合规定标准的住房困难的最低生活保障家庭、分散供养的特困人员给予住房救助，通过配租公共租赁住房、发放住房租赁补贴、农村危房改造等方式实施，住房困难标准和救助标准由县级以上地方政府确定公布；城镇家庭申请由乡镇（街道）或直接向县级住房保障部门提出，经县级民政部门审核家庭收入、财产状况和住房保障部门审核住房状况并公示后，由住房保障部门优先给予保障；农村家庭按县级以上政府有关规定执行。只转述。</span><a class="source-url" href="https://www.gov.cn/gongbao/content/2019/content_5468952.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">国务院办公厅关于加快发展保障性租赁住房的意见（国办发〔2021〕22号）</span><span class="source-meta">国务院办公厅 · 2021-06-24</span><span class="source-meta">国办发〔2021〕22号，2021-06-24 成文，2021-07-02 公布。住房保障体系以公租房、保障性租赁住房和共有产权住房为主体；保障性租赁住房主要解决符合条件的新市民、青年人等群体的住房困难问题，以建筑面积不超过 70 平方米的小户型为主，租金低于同地段同品质市场租赁住房租金，准入和退出的具体条件、小户型的具体面积由城市人民政府按照保基本的原则合理确定；坚持谁投资、谁所有，由政府给予土地、财税、金融等政策支持，引导多主体投资、多渠道供给，主要利用集体经营性建设用地、企事业单位自有闲置土地、产业园区配套用地和存量闲置房屋建设，适当利用新供应国有建设用地建设，支持专业化规模化住房租赁企业建设和运营管理；城市人民政府对本地区发展保障性租赁住房负主体责任，省级人民政府负总责；严格监督管理：保障性租赁住房不得上市销售或变相销售，严禁以保障性租赁住房为名违规经营或骗取优惠政策；支持政策：利用集体经营性建设用地建设、企事业单位自有土地变更用途不补缴土地价款、产业园区配套用地面积占比上限由 7% 提高到 15%，保障性租赁住房用地可出让、租赁或划拨；利用非居住存量土地和房屋建设的可由市县联合审查建设方案、出具保障性租赁住房项目认定书；中央对符合规定的建设任务予以补助；取得项目认定书后比照适用住房租赁增值税、房产税等税收优惠，用水用电用气价格按居民标准执行；加强金融支持。只转述。</span><a class="source-url" href="https://www.gov.cn/zhengce/content/2021-07/02/content_5622027.htm" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">本文为原创转述，准入门槛、租金、轮候期、优先对象以当地住房保障部门公告和答复为准。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,800个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">情形分支</a>
+<a href="#section-7">去哪里求助</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

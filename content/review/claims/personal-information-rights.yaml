@@ -1,0 +1,30 @@
+guide: personal-information-rights
+claims:
+  - id: c1
+    priority: P0
+    claim: 个人信息处理应限于实现目的的最小范围；个人依法享有知情决定、查阅复制、更正补充和符合条件的删除权利，处理者拒绝时说明理由。
+    sources: [src-pipl, src-civil-code-spc]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 未满14周岁未成年人的个人信息属于敏感个人信息，应取得监护人同意并制定专门规则。
+    sources: [src-pipl]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 删除权有法定保存期限和技术上难以实现等例外；账户注销不当然等于历史数据已经删除。
+    sources: [src-pipl]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c4
+    priority: P1
+    claim: App监管通报可反映规则未公开、强制索权、收集使用列明不全和注销障碍等问题，但通报不等同最终处罚。
+    sources: [src-app-privacy-cac-2026]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

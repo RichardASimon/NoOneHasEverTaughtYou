@@ -1,0 +1,82 @@
+guide: bride-price-return
+claims:
+  - id: c1
+    priority: P0
+    claim: 禁止借婚姻索取财物；一方以彩礼为名借婚姻索取财物，另一方要求返还的，人民法院应予支持。
+    sources: [src-civil-code-full, src-bride-price-interpretation-2024]
+    locator: 民法典第一千零四十二条；彩礼规定第二条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 当事人请求返还按照习俗给付的彩礼的，查明属于双方未办理结婚登记手续、双方办理结婚登记手续但确未共同生活、婚前给付并导致给付人生活困难三种情形的，人民法院应予支持；适用后两项应当以双方离婚为条件。
+    sources: [src-marriage-family-interp1-2020]
+    locator: 第五条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 已办理结婚登记且共同生活，离婚时一方请求返还彩礼的，人民法院一般不予支持；但共同生活时间较短且彩礼数额过高的，可以根据彩礼实际使用及嫁妆情况，综合考虑彩礼数额、共同生活及孕育情况、双方过错等事实，结合当地习俗，确定是否返还以及返还的具体比例。认定彩礼数额是否过高应综合考虑给付方所在地居民人均可支配收入、给付方家庭经济情况及当地习俗。
+    sources: [src-bride-price-interpretation-2024]
+    locator: 第五条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 未办理结婚登记但已共同生活，一方请求返还彩礼的，人民法院应当根据彩礼实际使用及嫁妆情况，综合考虑共同生活及孕育情况、双方过错等事实，结合当地习俗，确定是否返还以及返还的具体比例。
+    sources: [src-bride-price-interpretation-2024]
+    locator: 第六条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 彩礼范围根据一方给付财物的目的，综合考虑双方当地习俗、给付的时间和方式、财物价值、给付人及接收人等事实认定；节日、生日等有特殊纪念意义时点给付的价值不大的礼物礼金，为表达或增进感情的日常消费性支出，其他价值不大的财物，不属于彩礼。
+    sources: [src-bride-price-interpretation-2024]
+    locator: 第三条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P1
+    claim: 婚约财产纠纷中，婚约一方及其实际给付彩礼的父母可以作为共同原告，婚约另一方及其实际接收彩礼的父母可以作为共同被告；离婚纠纷中，一方提出返还彩礼诉讼请求的，当事人仍为夫妻双方。
+    sources: [src-bride-price-interpretation-2024]
+    locator: 第四条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: 本规定自2024年2月1日起施行；施行后尚未审结的一审、二审案件适用本规定，施行前已经终审、施行后申请再审或按审判监督程序决定再审的案件不适用。
+    sources: [src-bride-price-interpretation-2024]
+    locator: 第七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 第二批涉彩礼纠纷典型案例中：赵某与孙某登记结婚、彩礼8.6万元，孙某近4年内另有两次婚姻并分别收彩礼8万元、18万元，法院认定以彩礼为名借婚姻索取财物，判返还全部8.6万元；王某与李某恋爱期间，李某以房租、首饰、生活消费等索取12万余元且称给够钱才领证，被判返还全部；吴某与刘某未登记未共同生活、彩礼22.8万元，因吴某隐瞒不能生育的重大疾病存在过错，经调解返还20万元；婚介机构收17万元闪婚服务费，判返还15万元。
+    sources: [src-spc-bride-price-cases-2025]
+    locator: 案例一、案例二、案例三、案例四
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

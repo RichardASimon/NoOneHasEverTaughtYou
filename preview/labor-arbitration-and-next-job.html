@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="从成年后的第一份工作到中年离职，仲裁的时效、管辖和一裁终局都要先算清。本文也回答：申请仲裁会不会被下家查到、离职证明能不能写这件事，什么时候才真的留下公开记录。">
+<title>劳动仲裁怎么打，记录会不会跟到下一份工作 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>劳动仲裁怎么打，记录会不会跟到下一份工作</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">记录会不会跟到下一份工作</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">证据与记录</a>
+<a href="#section-8">情形分支</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">工作与职业</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">劳动仲裁怎么打，记录会不会跟到下一份工作</h1>
+      <p class="lead">从成年后的第一份工作到中年离职，仲裁的时效、管辖和一裁终局都要先算清。本文也回答：申请仲裁会不会被下家查到、离职证明能不能写这件事，什么时候才真的留下公开记录。</p>
+      <div class="byline"><span>编辑组</span><span>约10分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>先算时效。一般争议一年，从你知道或应当知道权利被侵害那天起算。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>欠薪另有算法：劳动关系还在，就不受这一年限制；关系终止的，从终止那天起一年内提出。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>选对仲裁委。劳动合同履行地或单位所在地都能申请，两边都提的归履行地管。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>把请求写成能执行的样子：要多少钱、要恢复什么、要不要补缴，别只写"依法处理"。</li>
+<li>决定之前先想清楚：这是一条 45 天起步的路。免费，但你要请假、要举证、要等。</li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p><strong>第一道坎是时效，它不等人。</strong> 一年听着宽裕，起算点却常比你以为的早。被辞退的人以为是拿到离职证明那天，实际可能是收到通知那天。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 这一年能被中断：向单位主张过权利、向有关部门求助过、对方答应过履行，时效就重新算。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 但没人提醒你，也没人替你记账。</p>
+<p><strong>第二道坎是时间。</strong> 仲裁委收到申请五日内决定受不受理，受理后五日内把副本送给单位，单位有十日答辩。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 开庭后要在受理之日起四十五日内结案，案情复杂经批准可延十五日。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 加起来，做好两个月的准备。</p>
+<p><strong>第三道坎是一裁终局，很多人不知道自己正好落在里面。</strong> 两类案件裁决一作出就生效。第一类是钱：追索劳动报酬、工伤医疗费、经济补偿或赔偿金，金额不超过当地月最低工资标准十二个月。第二类是标准：因执行国家劳动标准，在工作时间、休息休假、社会保险方面发生的争议。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 这就是[[term:final-award]]。</p>
+<p>这条规则对双方不对称，很少被讲。劳动者不服，十五日内可以起诉。用人单位不服，不能起诉，只能三十日内向中院申请撤销，理由还被限定在六种之内。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 所以小额案件和社保工时类案件，往往到仲裁就结束了。</p>
+<p><strong>第四道坎是举证。</strong> 谁主张谁举证；但与争议有关的证据由单位掌握管理的，单位应当提供，不提供就承担不利后果。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 考勤、工资表、规章制度、解除依据都在单位手里。你要做的，是把"这份东西存在、且由单位保管"说到庭上能认可。</p>
+<h2 id="section-3">适用边界</h2>
+<p>适用的是六类劳动争议：</p>
+<ul>
+<li>确认劳动关系；</li>
+<li>合同的订立、履行、变更、解除和终止；</li>
+<li>除名、辞退、辞职、离职；</li>
+<li>工时、休息休假、社保福利、培训与劳动保护；</li>
+<li>报酬、工伤医疗费、经济补偿与赔偿金；</li>
+<li>法律法规规定的其他争议。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<p>事业单位聘用制人员与本单位发生争议，也走这套程序。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>不适用的：纯行政投诉找劳动保障监察，公积金找公积金中心，需要先认定工伤的按那条顺序走。仲裁不收费，但律师费、鉴定费和请假损失不在免费范围。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<h2 id="section-4">具体怎么做</h2>
+<ol>
+<li><strong>固定劳动关系</strong>。合同、工牌、工作群、工资流水、社保记录，能凑几样凑几样。没合同的，先想清楚怎么证明你在给谁干活。</li>
+<li><strong>算清请求</strong>。工资、加班费、经济补偿、未休年假，各写算法和依据。请求越具体，裁决越好执行。</li>
+<li><strong>核对时效起算点</strong>。写下"知道权利被侵害"的日期，标出中间主张过权利的节点，这些决定时效是否重算。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>选管辖、问材料</strong>。打电话给履行地仲裁委，问申请书格式、证据份数、要不要线上预登记。各地清单不同，别照网上模板准备。</li>
+<li><strong>递交申请</strong>。书面申请，按被申请人人数交副本，写清请求、事实理由、证据和来源。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 五日内会收到受理或不予受理的通知。</li>
+<li><strong>准备开庭</strong>。证据按"证明什么"分组，做一页时间线。单位答辩里否认的事实，就是你庭上要重点举证的部分。</li>
+<li><strong>看裁决类型</strong>。裁决书写请求、事实、理由、结果和日期。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 先判断属不属于终局裁决，这决定下一步走不走法院。</li>
+<li><strong>不服或不履行</strong>。你不服，十五日内起诉；对方不履行生效裁决，向法院申请执行。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ol>
+<h2 id="section-5">记录会不会跟到下一份工作</h2>
+<p>这是最多人私下问、公开资料最少的一段。分四层说，一层比一层重。</p>
+<p><strong>第一层：仲裁阶段，没有公开查询入口。</strong> 仲裁委的裁决书没有面向社会公开的统一平台。《最高人民法院关于人民法院在互联网公布裁判文书的规定》第二条，把中国裁判文书网定位为"全国法院公布裁判文书的统一平台"；仲裁委不是法院，不在这个范围里。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 下家在公开渠道检索"某某申请过仲裁"，基本查不到。</p>
+<p>但别把两件事混成一句。法律要求仲裁公开进行，当事人协议不公开、或涉及国家秘密、商业秘密、个人隐私的除外。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 这里的"公开"指开庭可以旁听，不等于裁决书上网。"仲裁记录全网可查"的传言，就是这么来的。</p>
+<p><strong>第二层：进了法院，判决可能上网。</strong> 民事判决书属于应当在中国裁判文书网公布的文书类型。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 不上网的有四类：涉及国家秘密、未成年人犯罪、以调解方式结案、离婚或涉未成年子女抚养监护。劳动争议不在其中，所以打到法院并形成生效判决，理论上可被检索。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>能否真被搜到，还取决于文书是否实际公布、有没有做隐名处理，<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 这部分不由你控制。准确的说法是"存在公开可能"，既不是"一定查到"，也不是"一定查不到"。</p>
+<p><strong>第三层：失信被执行人才是真正的公开记录。</strong> 单位不履行、你申请强制执行之后，才可能出现失信名单。前提是出现下列情形之一：有履行能力而拒不履行，伪造证据或暴力抗拒执行，隐匿、转移财产，违反财产报告制度，违反限制消费令。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup> 名单通过最高人民法院的名单库统一向社会公布，还向政府部门、金融监管机构、金融机构和行业协会通报，用于招投标、融资信贷、资质认定等环节的惩戒。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<p>被依法列为失信联合惩戒对象的，不得录用为公务员。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup> 这是硬门槛，但它与你申不申请仲裁无关，与你赢了裁决却不履行有关。依法维权本身，不在任何一条不得录用的情形里。</p>
+<p><strong>第四层：真正会传播的是人。</strong> 行业圈子、前同事、HR 之间的口头打听，比任何平台都快。这一段没法条可引，也断不了根，只能降低影响：请求聚焦在钱和手续上，不在庭上评价前东家；离职手续办干净，别把矛盾留到背景调查那一轮。</p>
+<h2 id="section-6">常见错版与谣言</h2>
+<ul>
+<li><strong>"申请过劳动仲裁，下家一查就知道。"</strong> 仲裁委的裁决书没有面向社会公开的统一平台。《最高人民法院关于人民法院在互联网公布裁判文书的规定》第二条把中国裁判文书网定位为"全国法院公布裁判文书的统一平台"，仲裁委不是法院，不在这条线上。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 会留下公开痕迹的是另一种情况：进了法院、判决上网，或者走到强制执行后被列入失信名单。</li>
+<li><strong>"仲裁过的人不能考公务员。"</strong> 《公务员法》第二十六条列了五类不得录用的情形：因犯罪受过刑事处罚、被开除党籍、被开除公职、被依法列为失信联合惩戒对象、法律规定的其他情形。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup> 依法申请仲裁不在其中，一项都不占。</li>
+<li><strong>"离职证明上会写你申请过仲裁。"</strong> 法定只写四项：合同期限、解除或终止日期、工作岗位、在本单位工作年限。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 人社部劳动关系司的答复确认，内容符合这几项的文书才可认定为解除或终止劳动合同的证明。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 多出"该员工申请过仲裁""不服从管理"之类，属超出法定范围，可以要求重开。</li>
+</ul>
+<p>两件常被弄反的事，顺便说清。<strong>背景调查要你单独同意</strong>：单位或背调公司把你的信息提供给第三方，属向其他个人信息处理者提供，应当告知接收方名称、联系方式、目的、方式和信息种类，并取得你的单独同意。<sup class="citation"><a href="#source-8" aria-label="查看来源8">[8]</a></sup> 你可以看授权范围，也可以对超范围部分拒绝，代价要认：拒绝可能丢 offer。<strong>失信名单的记录会过期</strong>：一般二年，情节严重可延长一至三年，履行完毕、执行完毕、和解并履行完毕等情形应当在三个工作日内删除。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup> 这比任何"修复中介"都实在。</p>
+<h2 id="section-7">证据与记录</h2>
+<p>按"证明什么"分组存：劳动关系（合同、工牌、工作邮件、社保记录）、金额（工资流水、工资条、考勤、加班审批）、解除过程（通知、聊天记录、合法取得的录音）、主张过权利的痕迹（书面催告、投诉回执、邮件）。</p>
+<p>申请书、受理通知、开庭通知、裁决书、送达回证留原件或清晰照片。裁决生效后对方不履行，保存催告记录和法院执行立案材料。全流程不伪造、不篡改、不删改聊天记录；对外提交先脱敏。</p>
+<h2 id="section-8">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>如果你的情况是……</th>
+<th>先做什么</th>
+<th>注意什么</th>
+</tr></thead><tbody>
+<tr>
+<td>刚被辞退，没拿到书面通知</td>
+<td>先要书面解除通知，或留好口头通知的证据</td>
+<td>时效起算点可能不是你以为的那天<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>欠薪且还在职</td>
+<td>可以直接申请，不受一年时效限制</td>
+<td>关系一旦终止，就从终止日起算一年<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>金额不大，怕麻烦</td>
+<td>先对照当地月最低工资十二个月这条线</td>
+<td>落在终局范围里，单位不能起诉只能申请撤销<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>单位在异地注册</td>
+<td>比较履行地与单位所在地哪个更方便</td>
+<td>两边都提的，由履行地管辖<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>关键证据在单位手里</td>
+<td>申请书里写明该证据由单位掌握</td>
+<td>单位不提供要承担不利后果<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>怕影响下一份工作</td>
+<td>先确认这案会不会进法院、会不会涉执行</td>
+<td>仲裁裁决书本身没有公开平台<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></td>
+</tr>
+<tr>
+<td>离职证明写了不利内容</td>
+<td>要求按法定四项重开，原证明留好</td>
+<td>超范围表述可提异议并依法申请仲裁<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>单位不履行生效裁决</td>
+<td>向法院申请强制执行</td>
+<td>进入执行后才可能触及失信名单<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></td>
+</tr>
+<tr>
+<td>想考公或进事业单位</td>
+<td>对照不得录用的五类情形自查</td>
+<td>依法仲裁不属于其中任何一类<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></td>
+</tr>
+</tbody></table></div>
+<h2 id="section-9">去哪里求助</h2>
+<ul>
+<li><strong>政策与流程咨询</strong>：12333，问属地仲裁委地址、材料清单、线上申请入口。</li>
+<li><strong>法律援助</strong>：12348，问是否符合援助条件、请求怎么写、要不要请律师。</li>
+<li><strong>工会</strong>：单位或地区总工会，可帮协商、调解、代写材料。</li>
+<li><strong>仲裁委</strong>：履行地或单位所在地的劳动争议仲裁委员会，受理、开庭、送达都在这里。</li>
+<li><strong>法院</strong>：不服裁决起诉、申请执行、对终局裁决申请撤销，都在法院办。</li>
+<li><strong>个人信息问题</strong>：背景调查超范围、信息被违规提供，可向网信部门或12377反映。<sup class="citation"><a href="#source-8" aria-label="查看来源8">[8]</a></sup></li>
+</ul><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中华人民共和国劳动争议调解仲裁法</span><span class="source-meta">全国人民代表大会 · 2007-12-29</span><span class="source-meta">2007-12-29 通过、2008-05-01 施行。第二条六类受案范围；第五条协商、调解、仲裁、诉讼顺序；第六条举证责任与用人单位掌握证据不提供的后果；第二十一条管辖（履行地或单位所在地，分别申请由履行地管）；第二十六条仲裁公开进行，当事人协议不公开或涉国家秘密、商业秘密、个人隐私的除外；第二十七条时效一年及中断、中止、欠薪在劳动关系存续期间不受一年限制、终止后一年内提出；第二十九条五日内决定受理；第三十条五日内送达申请书副本、被申请人十日内答辩；第四十三条四十五日内结案、复杂可延十五日、逾期可起诉；第四十七条一裁终局两类（不超过当地月最低工资标准十二个月金额的报酬、工伤医疗费、经济补偿或赔偿金争议；执行国家劳动标准在工作时间、休息休假、社会保险方面的争议）；第四十八条劳动者不服终局裁决十五日内起诉；第四十九条用人单位三十日内向中院申请撤销六种情形；第五十条其他案件十五日内起诉；第五十一条申请执行；第五十二条事业单位聘用制人员适用；第五十三条仲裁不收费。</span><a class="source-url" href="http://npc.gov.cn/c2986/c4488/201905/t20190523_48437.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">中华人民共和国劳动合同法实施条例</span><span class="source-meta">国务院 · 2008-09-18</span><span class="source-meta">国务院令第535号。第二十四条限定解除、终止劳动合同证明只写四项：劳动合同期限、解除或终止日期、工作岗位、在本单位工作年限；未列入解除原因、绩效评价或争议情况。第十条非因本人原因从原用人单位被安排到新用人单位的，原单位工作年限合并计算为新单位工作年限；原单位已支付经济补偿的，新单位计算解除终止补偿年限时不再计算原单位年限。</span><a class="source-url" href="http://www.npc.gov.cn/npc/c2/c188/201905/t20190522_122802.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">劳动关系司答网民关于咨询《解除劳动合同通知书》是否可以认定为《离职证明》的来信</span><span class="source-meta">人力资源和社会保障部劳动关系司 · 2022-09-27</span><span class="source-meta">答复明确用人单位出具文书内容符合《劳动合同法》第五十条与《实施条例》第二十四条要求的，可认定为解除或终止劳动合同的证明；对证明内容有异议可依法申请仲裁、提起诉讼。用于说明离职证明内容范围由法定四项限定。</span><a class="source-url" href="https://www.mohrss.gov.cn/SYrlzyhshbzb/zxhd/buzhangxinxiang/huiyingxuandeng/202209/t20220927_487819.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">最高人民法院关于人民法院在互联网公布裁判文书的规定</span><span class="source-meta">最高人民法院 · 2016-08-29</span><span class="source-meta">法释〔2016〕19号，2016-10-01 施行。第二条中国裁判文书网是全国法院公布裁判文书的统一平台（只覆盖法院，不含劳动争议仲裁委员会）；第三条应公布的十类文书含民事判决书；第四条四类不上网情形为国家秘密、未成年人犯罪、调解结案或确认人民调解协议、离婚或涉未成年子女抚养监护，另有兜底；第六条不上网的要公布案号、法院、日期与理由；第七条生效后七个工作日内公布；第八条隐名处理范围。</span><a class="source-url" href="http://gongbao.court.gov.cn/Details/415f49dd8baaa04b479d57af9616ef.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">最高人民法院关于公布失信被执行人名单信息的若干规定（2017年修正）</span><span class="source-meta">最高人民法院 · 2017-02-28</span><span class="source-meta">法释〔2017〕7号，2017-05-01 施行。第一条六类纳入失信名单情形（有履行能力拒不履行、伪造证据或暴力抗拒执行、虚假诉讼虚假仲裁或隐匿转移财产规避执行、违反财产报告制度、违反限制消费令、无正当理由拒不履行执行和解协议）；第六条公布信息含姓名、性别、年龄、身份证号码、义务与履行情况、失信具体情形、执行案号；第七条名单库统一向社会公布；第八条向政府、金融监管、金融机构、行业协会通报并在政府采购、招投标、融资信贷、资质认定等方面惩戒，并向征信机构通报；第二条纳入期限二年、可延长一至三年；第十条七类删除情形。</span><a class="source-url" href="https://www.court.gov.cn/fabu/xiangqing/37182.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-6"><span class="source-number">6</span><span class="source-title">中华人民共和国公务员法（国家公务员局考录专题公布文本）</span><span class="source-meta">国家公务员局 · 现行官方文本</span><span class="source-meta">第二十六条五类人员不得录用为公务员：因犯罪受过刑事处罚、被开除中国共产党党籍、被开除公职、被依法列为失信联合惩戒对象、法律规定的其他情形。用于说明公职录用考察的硬门槛不含民事或劳动争议裁决本身。</span><a class="source-url" href="http://bm.scs.gov.cn/pp/gkweb/core/web/ui/business/article/articledetail.html?ArticleId=8a81f3236dbf43a4016dc3c277e60002" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-7"><span class="source-number">7</span><span class="source-title">中华人民共和国劳动合同法</span><span class="source-meta">巴音郭楞蒙古自治州人民政府（官方发布） · 现行官方文本</span><span class="source-meta">用于书面合同、试用期、解除与劳动争议等规则；只转述，不复制条文。</span><a class="source-url" href="https://www.xjbz.gov.cn/xjbz/c101545/201912/e89aadf6896f4e19b1a50e6babd0548a.shtml" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-8"><span class="source-number">8</span><span class="source-title">中华人民共和国个人信息保护法</span><span class="source-meta">国家互联网信息办公室 · 现行官方文本</span><span class="source-meta">2021-11-01施行；用于知情、决定、查阅复制、更正补充、删除和投诉起诉权利。</span><a class="source-url" href="https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">本文为原创转述。具体请求能否支持、时效是否已过、裁决是否属终局范围，以仲裁委和法院认定为准。本文不评价任何一方的对错，也不承诺结果。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约3,071个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">记录会不会跟到下一份工作</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">证据与记录</a>
+<a href="#section-8">情形分支</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

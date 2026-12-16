@@ -1,0 +1,92 @@
+guide: background-check-and-employment-gap
+claims:
+  - id: c1
+    priority: P0
+    claim: 符合取得个人同意、为订立履行合同或实施人力资源管理所必需等情形之一的，个人信息处理者方可处理个人信息；向其他个人信息处理者提供个人信息的，应当告知接收方名称、联系方式、处理目的、处理方式和个人信息种类，并取得单独同意。
+    sources: [src-pipl]
+    locator: 第十三条、第二十三条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 基于个人同意处理个人信息的，同意应当由个人在充分知情的前提下自愿、明确作出；处理目的、处理方式和处理的个人信息种类发生变更的，应当重新取得同意；个人有权撤回同意，处理者应当提供便捷的撤回方式。
+    sources: [src-pipl]
+    locator: 第十四条、第十五条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 敏感个人信息包括生物识别、宗教信仰、特定身份、医疗健康、金融账户、行踪轨迹等信息以及不满十四周岁未成年人的个人信息；处理敏感个人信息应当取得单独同意，并具有特定的目的和充分的必要性、采取严格保护措施。
+    sources: [src-pipl]
+    locator: 第二十八条、第二十九条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 用人单位招用劳动者时，有权了解劳动者与劳动合同直接相关的基本情况，劳动者应当如实说明；以欺诈手段使对方在违背真实意思的情况下订立劳动合同的，劳动合同无效，用人单位可以解除劳动合同。
+    sources: [src-labor-contract-law-xjbz]
+    locator: 第八条、第二十六条第一款第一项、第三十九条第五项
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 用人单位在招录过程中不得进一步询问或者调查女性求职者的婚育情况，不得将妊娠测试作为入职体检项目，不得将限制结婚、生育作为录用条件。
+    sources: [src-women-rights-law-2022]
+    locator: 第四十三条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 用人单位招用人员不得实施就业歧视，不得以是传染病病原携带者为由拒绝录用，但经医学鉴定在治愈前或排除嫌疑前不得从事法定禁止的易使传染病扩散工作的除外；实施就业歧视的，劳动者可以向人民法院提起诉讼。
+    sources: [src-employment-promotion-law-2008]
+    locator: 第二十六条、第三十条、第六十二条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 人力资源服务机构从事网络招聘服务收集、使用用户个人信息应遵守个人信息保护规定；不得泄露、篡改、毁损或者非法出售、非法向他人提供所收集的公民身份号码、年龄、性别、住址、联系方式等个人信息，并应对信息保护情况每年至少自查一次、建立投诉举报制度。
+    sources: [src-mohrss-network-recruitment-2021]
+    locator: 第二十一条、第二十三条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 用人单位在招聘中不得询问妇女婚育情况，不得将妊娠测试作为入职体检项目，不得将限制生育作为录用条件；违反的责令改正，拒不改正处一万元以上五万元以下罚款。
+    sources: [src-mohrss-nine-dept-hiring-2019, src-women-rights-law-2022]
+    locator: 通知第二条、第三条；妇女权益保障法第八十三条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 个人有权查阅、复制其个人信息，发现不准确或不完整的有权请求更正、补充；处理目的已实现、撤回同意等情形下有权请求删除；个人可以就违法处理个人信息活动向履行个人信息保护职责的部门投诉、举报。
+    sources: [src-pipl]
+    locator: 第四十五条、第四十六条、第四十七条、第六十五条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

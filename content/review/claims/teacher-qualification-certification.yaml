@@ -1,0 +1,92 @@
+guide: teacher-qualification-certification
+claims:
+  - id: c1
+    priority: P0
+    claim: 笔试单科成绩有效期为2年；笔试和面试均合格者取得教师资格考试合格证明，合格证明有效期为3年，是申请认定教师资格的必备条件。
+    sources: [src-teacher-exam-registration-2013]
+    locator: 中小学教师资格考试暂行办法第十八条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 教师资格认定由本人提出申请，每年春季、秋季各受理一次；应提交认定申请表、身份证明、学历证书或考试合格证明、指定医院体格检查证明、思想品德及有无犯罪记录鉴定；符合条件的在受理期限终止之日起30日内颁发证书，不符合的30日内通知本人。
+    sources: [src-teacher-qualification-regulation-1995]
+    locator: 第十四条、第十五条、第十六条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 弄虚作假、骗取教师资格或品行不良、侮辱学生影响恶劣的，由县级以上人民政府教育行政部门撤销其教师资格，自撤销之日起5年内不得重新申请认定；参加教师资格考试有作弊行为的，考试成绩作废，3年内不得再次参加考试。
+    sources: [src-teacher-qualification-regulation-1995]
+    locator: 第十九条、第二十条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 国家实行教师资格制度；取得幼儿园、小学、初中、高中、中职、高校教师资格分别要求幼师、中师、大专、本科、本科、研究生或本科毕业学历；受剥夺政治权利或故意犯罪受有期徒刑以上刑事处罚的不能取得教师资格，已经取得的丧失教师资格。
+    sources: [src-teacher-law-2009]
+    locator: 第十条、第十一条、第十四条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 中小学教师资格实行5年一周期定期注册，注册不合格或逾期不注册的不得从事教育教学工作；注册对象为公办普通中小学、中等职业学校和幼儿园在编在岗教师，省级教育行政部门可将依法举办的民办同级学校教师纳入；初次聘用教师试用期满考核合格之日起60日内申请首次注册；注册合格须年度考核合格以上、每个注册期完成不少于360个培训学时或等量学分；有效期满前60日内申请下一次注册。
+    sources: [src-teacher-exam-registration-2013]
+    locator: 中小学教师资格定期注册暂行办法第二条、第四条、第七条、第八条、第十一条、第十三条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P1
+    claim: 注册有效期内未完成培训学时、中止教育教学一学期以上（经批准的进修、培训、学术交流、病休、产假等除外）、一个注册周期内任何一年年度考核不合格的应暂缓注册；违反师德影响恶劣、连续两年以上年度考核不合格、依法被撤销或丧失资格的注册不合格；无故逾期不申请定期注册按注册不合格处理。
+    sources: [src-teacher-exam-registration-2013]
+    locator: 中小学教师资格定期注册暂行办法第九条、第十条、第二十三条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 不属于定期注册对象的教师资格证书持有人以及高等学校教师不参加定期注册，其教师资格证书按目前政策仍长期有效，仍可使用依法取得的教师资格证书应聘相应教育教学岗位；今后从事中小学教育教学工作后按任教学校要求执行定期注册制度。
+    sources: [src-jszg-registration-scope]
+    locator: 需要定期注册的人员范围（常见问题27）
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 中小学校拟聘教职员工入职前查询性侵违法犯罪信息和已纳入教师资格限制库的丧失、撤销教师资格信息；拟聘教师有丧失教师资格信息或处于撤销资格期限内的不得聘为从事教育教学工作的教师，并书面告知不聘用理由和申请复查权利，异议应在收到告知15日内书面提出。
+    sources: [src-moe-staff-access-check-2023]
+    locator: 查询要求、结果使用、异议处理
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 教师资格认定普通话条件由地方公告细化：达到二级乙等及以上，申请幼儿园、语文学科和对外汉语教师资格须二级甲等及以上，语音类须一级乙等及以上；作出认定结论前经准入查询发现性侵违法犯罪信息的不予认定；退役军人服役前1年内取得考试合格证明的，凭入伍通知书、退役证书有效期可延长2年。
+    sources: [src-yulin-teacher-cert-2026]
+    locator: 认定条件第三项、第四项、第五项及无犯罪记录及准入查询
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

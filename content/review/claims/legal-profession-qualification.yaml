@@ -1,0 +1,92 @@
+guide: legal-profession-qualification
+claims:
+  - id: c1
+    priority: P0
+    claim: 初任法官、初任检察官，申请律师执业、公证员执业和初次担任法律类仲裁员，以及行政机关中初次从事行政处罚决定审核、行政复议、行政裁决、法律顾问的公务员，应当通过国家统一法律职业资格考试，取得法律职业资格。
+    sources: [src-legal-exam-measures-2018]
+    locator: 第二条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 报名条件为具有中华人民共和国国籍、拥护宪法并享有选举权和被选举权、具有良好的政治业务素质和道德品行、具有完全民事行为能力，以及具备全日制普通高等学校法学类本科学历并获得学士及以上学位，或全日制普通高等学校非法学类本科及以上学历并获得法律硕士、法学硕士及以上学位，或全日制普通高等学校非法学类本科及以上学历并获得相应学位且从事法律工作满三年。
+    sources: [src-legal-exam-measures-2018]
+    locator: 第九条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 因故意犯罪受过刑事处罚、曾被开除公职或者曾被吊销律师执业证书或公证员执业证书、被吊销法律职业资格证书、处于禁考处理期限未满或终身禁考、因严重失信被确定为失信联合惩戒对象、其他被终身禁止从事法律职业的人员，不得报名参加考试。
+    sources: [src-legal-exam-measures-2018]
+    locator: 第十条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 实施办法实施前已取得学籍（考籍）或者已取得相应学历的高等学校法学类本科及以上学历毕业生，或者高等学校非法学类本科及以上学历毕业生并具有法律专业知识的，可以报名参加国家统一法律职业资格考试。
+    sources: [src-legal-exam-measures-2018, src-hebei-legal-exam-2026]
+    locator: 实施办法第二十二条；河北省司法厅2026年法考通告
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P1
+    claim: 从事法律工作主要指从事国家或地方的立法工作，审判、检察工作，公安、国家安全、司法行政工作，律师工作，法学教学和研究工作，党的政法委员会以及政府部门中的法制工作等；法律工作年限起算时间为取得非法学类本科及以上学历和学位后正式入职报到或劳动合同约定的生效时间，截止时间可延长至2026年8月31日。
+    sources: [src-hebei-legal-exam-2026]
+    locator: 河北省司法厅2026年法考通告（报名条件及有关政策）
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 司法部根据情形颁发法律职业资格证书：符合实施办法第九条、第二十二条条件且成绩达到全国统一合格分数线的颁发A类；符合第二十三条条件、申请享受放宽政策且达到全国统一合格分数线的颁发B类；符合第九条、第二十二条、第二十三条条件、申请享受放宽政策且达到放宽条件地区合格分数线的颁发C类。
+    sources: [src-legal-qualification-measures-2021, src-moj-legal-qualification-qa-2021]
+    locator: 法律职业资格管理办法第十二条；司法部答记者问
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: A类法律职业资格证书在全国范围内有效，B类、C类的适用范围由国家统一法律职业资格考试协调委员会确定；B类人员在获得实施办法第九条规定的专业学历条件后全国有效；C类人员重新参加考试达到全国统一合格分数线的可申请授予A类或B类并交回原证。
+    sources: [src-legal-qualification-measures-2021, src-moj-legal-qualification-qa-2021]
+    locator: 第十四条、第十五条；司法部答记者问
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 法律职业资格证书采用纸质证书和电子证书形式，两者具有同等法律效力；遗失、损毁纸质证书的，可向设区的市级司法行政机关申请办理法律职业资格证明书，与法律职业资格证书具有同等法律效力；取得法律职业资格人员不得涂改、倒卖、出租、出借和转让证书。
+    sources: [src-legal-qualification-measures-2021]
+    locator: 第十六条至第十八条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 2020年12月1日发布、2021年1月1日施行的《法律职业资格管理办法》取消了原《法律职业资格证书管理办法》关于年度备案和变更备案的规定，持证人员无需办理年度备案，不备案不影响申请律师执业或从事相关法律职业。
+    sources: [src-qinghai-legal-qualification-no-filing-2021, src-legal-qualification-measures-2021]
+    locator: 12348青海法网引司法部答复；法律职业资格管理办法第二十八条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

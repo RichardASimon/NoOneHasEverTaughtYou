@@ -1,0 +1,82 @@
+guide: money-medical-account-family-sharing
+claims:
+  - id: c1
+    priority: P0
+    claim: 在职职工个人账户由个人缴纳的基本医疗保险费计入，计入标准原则上控制在本人参保缴费基数的百分之二，单位缴纳的基本医疗保险费全部计入统筹基金。
+    sources: [src-outpatient-coinsurance-2021]
+    locator: 二（四）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c2
+    priority: P1
+    claim: 退休人员个人账户原则上由统筹基金按定额划入，划入额度逐步调整到统筹地区实施改革当年基本养老金平均水平的百分之二左右。
+    sources: [src-outpatient-coinsurance-2021]
+    locator: 二（四）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 个人账户可用于支付参保人员本人及其配偶、父母、子女在定点医疗机构就医发生的由个人负担的医疗费用，以及在定点零售药店购买药品、医疗器械、医用耗材发生的由个人负担的费用。
+    sources: [src-outpatient-coinsurance-2021]
+    locator: 二（五）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 职工医保个人账户共济范围扩展到近亲属，从此前的配偶、父母、子女拓展到兄弟姐妹、祖父母、外祖父母、孙子女、外孙子女，并探索跨省个账家庭共济。
+    sources: [src-medical-insurance-longterm-2024]
+    locator: 二（二）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 个人账户不得用于公共卫生费用、体育健身或养生保健消费等不属于基本医疗保险保障范围的支出。
+    sources: [src-outpatient-coinsurance-2021]
+    locator: 二（五）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c6
+    priority: P1
+    claim: 支持职工医保个人账户用于支付参保人员近亲属参加居民医保的个人缴费，以及已参保近亲属在定点医药机构就医购药发生的个人自付费用。
+    sources: [src-medical-insurance-longterm-2024]
+    locator: 二（二）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 符合条件的近亲属可以使用职工医保个人账户的资金共济，但医保凭证不能共用。将本人医疗保障凭证交由他人冒名使用的，责令改正、造成损失责令退回，属参保人员的暂停医疗费用联网结算三个月至十二个月。
+    sources: [src-nhsa-card-lending-case-2024, src-medical-fund-regulation-2021]
+    locator: 官方案例解析末段、条例第四十一条第一款第一项
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c8
+    priority: P0
+    claim: 参保人员应当持本人医疗保障凭证就医购药并主动出示接受查验，妥善保管凭证防止他人冒名使用；因特殊原因委托他人代为购药的，应提供委托人和受托人的身份证明。
+    sources: [src-medical-fund-regulation-2021]
+    locator: 第十七条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review

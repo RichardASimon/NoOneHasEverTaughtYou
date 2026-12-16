@@ -1,0 +1,23 @@
+guide: health-long-term-care-application
+claims:
+  - id: c1
+    priority: P0
+    claim: 长期护理保险待遇享受要经过失能等级评估；申请可由本人或家属向医保窗口、线上渠道提出，材料审核后进入评估，再商定服务方式和护理计划。
+    sources: [src-ltci-press-2026]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P1
+    claim: 长期护理保险主要支付规定的护理服务费用，原则上不直接发放现金。
+    sources: [src-ltci-press-2026]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 重庆2026年实施细则把评估分为准入、定期、动态和异议复评，规定失能状态原则上持续6个月以上、经申请通过评估认定，定期评估目前每24个月一次；2027年起待遇对象和生效节点另有规定，这些均仅适用重庆。
+    sources: [src-ltci-chongqing-rules-2026]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

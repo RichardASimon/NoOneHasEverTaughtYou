@@ -1,0 +1,16 @@
+guide: health-senior-falls-medication
+claims:
+  - id: c1
+    priority: P0
+    claim: 2026年开始的老年合理用药促进行动鼓励二级及以上医疗机构开设药学门诊，提供用药评估、咨询、教育和方案调整建议，并支持整理用药清单和开展多重用药评估。
+    sources: [src-rational-medication-2026]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P1
+    claim: 湖南省卫健委老年失能预防信息把跌倒风险评估、居家环境安全、科学用药和功能康复列为重点，并提醒高龄、新近出院或功能下降的老人接受老年综合评估。
+    sources: [src-senior-falls-hunan]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

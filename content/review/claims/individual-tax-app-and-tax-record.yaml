@@ -1,0 +1,134 @@
+guide: individual-tax-app-and-tax-record
+claims:
+- id: c1
+  priority: P0
+  claim: 个人所得税法将工资薪金、劳务报酬、稿酬、特许权使用费四项列为综合所得，居民个人按纳税年度合并计算；居民个人综合所得以每一纳税年度收入额减除费用六万元以及专项扣除、专项附加扣除和依法确定的其他扣除后的余额为应纳税所得额。
+  sources:
+  - src-individual-income-tax-law-2018
+  locator: 《中华人民共和国个人所得税法》第二条、第六条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c2
+  priority: P0
+  claim: 个人所得税以所得人为纳税人、以支付所得的单位或者个人为扣缴义务人；扣缴义务人应办理全员全额扣缴申报，并向纳税人提供其个人所得和已扣缴税款等信息；居民个人综合所得按年计算、由扣缴义务人按月或按次预扣预缴，需汇算清缴的在次年三月一日至六月三十日内办理。
+  sources:
+  - src-individual-income-tax-law-2018
+  locator: 《中华人民共和国个人所得税法》第九条、第十条、第十一条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c3
+  priority: P0
+  claim: 2019 年 1 月 1 日起，税款所属期 2019 年 1 月 1 日（含）以后的个税缴（退）税情况证明，税务机关不再开《税收完税证明》（文书式），调整为《纳税记录》；2018 年 12 月 31 日（含）以前继续开完税证明。
+  sources:
+  - src-tax-record-notice-2018
+  locator: 国家税务总局公告2018年第55号第一条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c4
+  priority: P0
+  claim: 纳税人 2019 年 1 月 1 日以后取得应税所得并由扣缴义务人办理全员全额扣缴申报，或按规定自行申报的，不论是否实际缴纳税款，均可以申请开具《纳税记录》。
+  sources:
+  - src-tax-record-notice-2018
+  locator: 国家税务总局公告2018年第55号第二条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c5
+  priority: P0
+  claim: 纳税人可通过电子税务局、手机 APP 申请开具《纳税记录》，也可到办税服务厅申请；可委托他人持委托人及受托人有效身份证件原件、委托人书面授权资料到办税服务厅代开。
+  sources:
+  - src-tax-record-notice-2018
+  locator: 国家税务总局公告2018年第55号第三条、第四条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c6
+  priority: P0
+  claim: 纳税人对《纳税记录》有异议的，可向记录中列明的税务机关申请核实；税务机关提供验证服务，支持通过电子税务局、手机 APP 等方式验证。
+  sources:
+  - src-tax-record-notice-2018
+  locator: 国家税务总局公告2018年第55号第五条、第六条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c7
+  priority: P0
+  claim: 2020 年 1 月 1 日起个人所得税 APP 开放收入纳税明细查询，可查全国范围内申报所属期 2019 年起的已申报收入，涵盖工资薪金、劳务报酬、稿酬、特许权使用费四项综合所得；明细可查看所得项目、申报日期及税款所属期、收入及应补（退）税额、扣缴义务人、主管税务机关，并可就不实申报信息提出异议申诉。
+  sources:
+  - src-guangxi-tax-income-detail-2020
+  locator: 国家税务总局广西壮族自治区税务局：个税APP可以查询2019年度个人收入纳税明细（2020-01-09）
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c8
+  priority: P0
+  claim: 发现任职受雇信息、收入纳税明细、办税权限与实际不符，可发起异议申诉，分「被任职」「被财务（办税权限）」「被收入」三类；离职时间与申诉时间间隔不超过 2 个月、被申诉单位变更名称、被申诉单位是代发工资并申报的劳务派遣方，三种情形可能属正常，建议先与扣缴单位核实。
+  sources:
+  - src-shanghai-tax-objection-appeal-2025
+  locator: 国家税务总局上海市税务局：个人所得税异议申诉（2025-04-15）
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c9
+  priority: P0
+  claim: 申诉须按真实情况选择「从未在职」或「曾经在职」，曾经在职须填写离职日期，补充说明至少 5 个字符，随意选择将被视为申诉不实；收入明细中「目前在职」类型的金额不符不能提交申诉，应向扣缴单位核实。
+  sources:
+  - src-shanghai-tax-objection-appeal-2025
+  locator: 国家税务总局上海市税务局：个人所得税异议申诉（纳税人版）
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c10
+  priority: P0
+  claim: 「曾经在职」申诉推送扣缴单位处理，单位反馈属实即成功，反馈不属实转主管税务机关调查核实；「从未在职」申诉直接推送主管税务机关；申诉成功后任职信息不再显示该单位、收入记录不计入年度汇算总收入、不实办税权限解除；不成功可申请异议申诉复核，未办结可撤销。
+  sources:
+  - src-shanghai-tax-objection-appeal-2025
+  locator: 国家税务总局上海市税务局：个人所得税异议申诉（纳税人版）
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c11
+  priority: P1
+  claim: 2019 年 11 月 1 日个人所得税 WEB 端开放申报记录查询相关功能，2020 年 1 月 1 日 APP 开放收入纳税明细查询。
+  sources:
+  - src-guangxi-tax-income-detail-2020
+  locator: 国家税务总局广西壮族自治区税务局（2020-01-09）
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review
+- id: c12
+  priority: P1
+  claim: 年度汇算时间为取得所得的次年三月一日至六月三十日；有扣缴义务人的综合所得由扣缴义务人按月或按次预扣预缴。
+  sources:
+  - src-individual-income-tax-law-2018
+  locator: 《中华人民共和国个人所得税法》第十一条
+  opened_at: '2026-12-16'
+  verification: verified-external
+  checked_by: editorial
+  checked_at: '2026-12-16'
+  status: pending-professional-review

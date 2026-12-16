@@ -1,0 +1,102 @@
+guide: teacher-post-establishment
+claims:
+  - id: c1
+    priority: P0
+    claim: 事业单位新聘用人员除国家政策性安置、按干部人事管理权限由上级任命及涉密岗位等确需使用其他方法选拔任用外，都要面向社会公开招聘；公开招聘应按制定计划、发布信息、受理申请与资格审查、考试考核、体检、确定拟聘人员、公示招聘结果、签订聘用合同办理聘用手续的程序进行。
+    sources: [src-public-institution-regulation-2014, src-public-institution-recruit-rules-2005]
+    locator: 国务院令第652号第八条；人事部令第6号第二条、第十一条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 事业单位聘用合同期限一般不低于3年；初次就业的工作人员与事业单位订立的聘用合同期限3年以上的，试用期为12个月；试用期满合格的予以正式聘用，不合格的取消聘用，试用期包括在聘用合同期限内。
+    sources: [src-public-institution-regulation-2014, src-public-institution-recruit-rules-2005]
+    locator: 国务院令第652号第十二条、第十三条；人事部令第6号第二十六条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 对拟聘人员应在适当范围进行公示，公示期一般为7至15日；用人单位应考核应聘人员思想政治表现、道德品质、业务能力、工作实绩并复查资格条件；违规聘用的受聘人员一经查实应解除聘用合同、予以清退。
+    sources: [src-public-institution-recruit-rules-2005]
+    locator: 人事部令第6号第二十一条、第二十三条、第三十一条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 中央编办、教育部、财政部2014年11月印发关于统一城乡中小学教职工编制标准的通知，高中教职工与学生比为1:12.5、初中为1:13.5、小学为1:19，村小、教学点按教职工与学生比和教职工与班级比相结合核定；县级教育部门在核定编制总额内统筹分配各校编制。公办幼儿园教师编制按管理层级由机构编制部门核定。
+    sources: [src-moe-teacher-staffing-2014]
+    locator: 教育部对十三届全国人大一次会议第5643号建议的答复（中央编办发〔2014〕72号）
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 中发〔2018〕4号要求创新和规范中小学教师编制配备，在现有编制总量内统筹考虑、合理核定教职工编制，盘活事业编制存量，优化编制结构，向教师队伍倾斜；创新编制管理，加大教职工编制统筹配置和跨区域调整力度，省级统筹、市域调剂、以县为主，动态调配；严禁挤占、挪用、截留编制和有编不补。
+    sources: [src-teacher-team-reform-2018]
+    locator: 中发〔2018〕4号第14条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 中发〔2018〕4号提出实行义务教育教师“县管校聘”，实行教师聘期制、校长任期制；新入职教师必须取得教师资格；将到乡村学校、薄弱学校任教1年以上作为申报高级教师职称和特级教师的必要条件；实行定期注册制度，建立完善教师退出机制；确保中小学教师平均工资收入水平不低于或高于当地公务员平均工资收入水平。
+    sources: [src-teacher-team-reform-2018]
+    locator: 中发〔2018〕4号第15、16、17、21条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 教师〔2014〕4号提出全面推进义务教育教师队伍“县管校聘”管理改革，使教师由“学校人”变为“系统人”；县级教育行政部门会同有关部门制定岗位结构比例标准、公开招聘和聘用管理办法、培养培训计划、业绩考核和工资待遇方案；学校依法与教师签订聘用合同，负责教师使用和日常管理；交流轮岗人员范围为义务教育阶段公办学校在编在岗教师。
+    sources: [src-moe-county-managed-teacher-2014]
+    locator: 教师〔2014〕4号第二、五部分
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P0
+    claim: 2026年中小学幼儿园教师公开招聘通知要求招聘与中小学教职工编制动态调整、幼儿园编制保障统筹研究；招聘年龄一般为38周岁（含）以下，博士研究生、退役军人及符合艰苦边远地区倾斜政策的急需紧缺人才可放宽至40周岁或再作适当放宽；把入职前准入查询作为必要环节；县（市、区）招聘方案按《事业单位公开招聘人员暂行规定》报地市人社部门备案。
+    sources: [src-moe-teacher-recruit-2026]
+    locator: 人社部办公厅、教育部办公厅关于做好2026年中小学幼儿园教师公开招聘工作的通知第一、二、五部分
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c9
+    priority: P0
+    claim: 中小学校拟聘用教职员工入职前应查询性侵违法犯罪信息和已纳入教师资格限制库的丧失、撤销教师资格信息；有性侵等情形的不得录用，有丧失教师资格信息或处于撤销资格期限内的不得聘为从事教育教学工作的教师。
+    sources: [src-moe-staff-access-check-2023]
+    locator: 教师函〔2023〕1号
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c10
+    priority: P1
+    claim: 国家实行教师资格制度，取得教师资格应当具备相应学历或者经国家教师资格考试合格、有教育教学能力、经认定合格；学校和其他教育机构应当逐步实行教师聘任制，由学校和教师签订聘任合同。
+    sources: [src-teacher-law-2009]
+    locator: 中华人民共和国教师法第十条、第十七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

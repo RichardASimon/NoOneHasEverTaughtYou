@@ -1,0 +1,126 @@
+- id: prenatal
+  title: 备孕与孕期
+  age_min: -9
+  age_max: 0
+  one_line: 从孕前检查到分娩准备，把医学判断交给正规医疗机构。
+  tasks: [孕前检查, 孕期保健, 产检安排, 分娩与产后准备]
+  key_questions: [叶酸和用药怎么问医生, 产检多久做一次, 哪些信号需要尽快就医]
+  checklist: prenatal-care
+  order: 1
+- id: infant
+  title: 婴儿
+  age_min: 0
+  age_max: 1
+  one_line: 喂养、睡眠安全、疫苗、发育里程碑和就医红线。
+  tasks: [喂养, 睡眠安全, 预防接种, 发育观察]
+  key_questions: [母乳或配方奶怎么安排, 怎样安全睡眠, 哪些情况需要就医]
+  checklist: infant-first-year
+  order: 2
+- id: toddler
+  title: 幼儿
+  age_min: 1
+  age_max: 3
+  one_line: 自主进食、如厕、语言、走路、托育和屏幕管理。
+  tasks: [自主进食, 如厕训练, 语言运动发育, 托育选择]
+  key_questions: [孩子还不会说话要不要检查, 托育机构怎么核验, 屏幕怎么管]
+  checklist: toddler-care
+  order: 3
+- id: preschool
+  title: 学龄前
+  age_min: 3
+  age_max: 6
+  one_line: 入园适应、社交规则、视力龋齿和幼小衔接。
+  tasks: [入园适应, 同伴交往, 健康检查, 入学准备]
+  key_questions: [分离焦虑怎么处理, 要不要提前学小学内容, 视力和牙齿怎么查]
+  checklist: preschool-transition
+  order: 4
+- id: primary
+  title: 小学
+  age_min: 6
+  age_max: 12
+  one_line: 从被照顾到自己管理，重点是习惯、视力、睡眠和求助。
+  tasks: [建立学习习惯, 管理睡眠, 检查视力脊柱, 学会求助]
+  key_questions: [孩子睡够了吗, 近视了怎么办, 被同学欺负要不要找老师]
+  checklist: school-start
+  order: 5
+- id: middle
+  title: 初中
+  age_min: 12
+  age_max: 15
+  one_line: 青春期、中考、学科分化、情绪和同伴关系。
+  tasks: [青春期教育, 中考准备, 情绪识别, 同伴边界]
+  key_questions: [中考分流怎么了解, 情绪低落多久要求助, 如何面对同伴压力]
+  checklist: middle-school-years
+  order: 6
+- id: high
+  title: 高中
+  age_min: 15
+  age_max: 18
+  one_line: 高中学习、选科、高考、志愿、睡眠和心理健康。
+  tasks: [选科与学业规划, 高考报名, 志愿信息核验, 睡眠管理]
+  key_questions: [选科前要查什么, 志愿信息从哪里核验, 压力大到失眠怎么办]
+  checklist: high-school-years
+  order: 7
+- id: college
+  title: 大学
+  age_min: 18
+  age_max: 22
+  one_line: 入学、资助、专业、社团、实习兼职、租房和防诈。
+  tasks: [完成报到注册, 了解资助, 管理财务, 规划实习]
+  key_questions: [学费不够怎么办, 兼职和实习有什么区别, 第一次租房怎么避坑]
+  checklist: college-start
+  order: 8
+- id: early-career
+  title: 职场起步
+  age_min: 22
+  age_max: 30
+  one_line: 合同、工资社保、个税、租房、档案和职场沟通。
+  tasks: [签订劳动合同, 核对工资社保, 安排居住, 保存工作记录]
+  key_questions: [试用期要注意什么, 社保断缴怎么办, 押金不退怎么处理]
+  checklist: first-job
+  order: 9
+- id: building
+  title: 成家立业
+  age_min: 30
+  age_max: 40
+  one_line: 婚育、购房、育儿、职业发展和父母健康。
+  tasks: [家庭财务安排, 婚育准备, 住房决策, 照护父母]
+  key_questions: [购房前要核验什么, 产假和生育津贴怎么问, 如何分担育儿]
+  checklist: family-building
+  order: 10
+- id: midlife
+  title: 中年
+  age_min: 40
+  age_max: 60
+  one_line: 慢病筛查、职业转型、子女青春期和父母养老。
+  tasks: [健康筛查, 职业评估, 家庭照护分工, 养老金规划]
+  key_questions: [体检项目怎么选, 父母失能怎么办, 职业转型如何降低风险]
+  checklist: midlife-checkup
+  order: 11
+- id: retirement
+  title: 退休
+  age_min: 60
+  age_max: 75
+  one_line: 退休办理、养老金、医保、运动、防跌倒和防诈。
+  tasks: [办理退休, 核对待遇, 维持运动社交, 管理用药]
+  key_questions: [退休手续怎么办, 养老金怎么查, 跌倒后如何评估]
+  checklist: retirement-checklist
+  order: 12
+- id: senior
+  title: 高龄
+  age_min: 75
+  age_max: 90
+  one_line: 功能维护、认知、多重用药、居家改造和照护。
+  tasks: [评估失能风险, 管理用药, 改造居家环境, 选择照护服务]
+  key_questions: [长护险怎么申请, 多重用药怎么核对, 居家怎样防跌倒]
+  checklist: senior-care
+  order: 13
+- id: longevity
+  title: 长寿
+  age_min: 90
+  age_max: 121
+  one_line: 舒适照护、尊严、疼痛管理、家庭沟通和遗产。
+  tasks: [尊重本人意愿, 舒适照护, 预立照护安排, 遗产沟通]
+  key_questions: [如何尊重老人选择, 安宁疗护去哪里问, 遗嘱怎么安排]
+  checklist: end-of-life-planning
+  order: 14

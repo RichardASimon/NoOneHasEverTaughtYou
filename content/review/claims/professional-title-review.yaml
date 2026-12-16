@@ -1,0 +1,52 @@
+guide: professional-title-review
+claims:
+  - id: c1
+    priority: P0
+    claim: 职称评审适用于企事业单位、社会团体、个体经济组织和自由职业者；申报人应为在职专业技术人才，离退休人员不得申报。
+    sources: [src-title-review-2019]
+    locator: 第二条、第十三条
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 申报人一般按职称层级逐级申报；重大贡献、海外高层次、急需紧缺和基层边远人员有相应例外或放宽。
+    sources: [src-title-review-2019]
+    locator: 第十四条
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 单位审核后应在内部公示不少于 5 个工作日；评委会须核准备案，备案有效期不超过 3 年。
+    sources: [src-title-review-2019]
+    locator: 第十六条、第八条
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 出席评审会议的专家不少于评委会人数的三分之二；同意票达到出席专家总数三分之二以上即为通过，结果公示不少于 5 个工作日。
+    sources: [src-title-review-2019]
+    locator: 第十九条、第二十条、第二十六条
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 跨区域、跨单位流动时职称按权限重新评审或确认；提供虚假材料取得职称的，撤销职称并记入诚信档案库 3 年。
+    sources: [src-title-review-2019]
+    locator: 第二十九条、第三十九条
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review

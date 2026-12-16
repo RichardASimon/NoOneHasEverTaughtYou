@@ -1,0 +1,82 @@
+guide: graduate-settlement-and-collective-hukou
+claims:
+  - id: c1
+    priority: P0
+    claim: 公民迁出本户口管辖区，由本人或者户主在迁出前向户口登记机关申报迁出登记，领取迁移证件，注销户口；公民迁移从到达迁入地的时候起，城市在三日以内、农村在十日以内，由本人或者户主持迁移证件申报迁入登记，缴销迁移证件。
+    sources: [src-hukou-registration-1958]
+    locator: 第十条第一款、第十三条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 2023 年户口迁移政策全面放开放宽，城区常住人口 300 万以下城市落户限制基本取消，300 万以上城市落户条件有序放宽；全国范围已实现户口迁移、开具户籍类证明、首次申领居民身份证、申领临时居民身份证跨省通办。
+    sources: [src-mps-hukou-reform-2024]
+    locator: 通稿第一至第二段
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 跨省通办户口迁移包括工作调动、大中专院校录取学生、大中专学生毕业、夫妻投靠、父母投靠子女 5 项，申请人向迁入地公安机关提出申请并提交材料，由迁入地和迁出地协同办理，实现迁入地一站式办理。
+    sources: [src-mps-hukou-reform-2024]
+    locator: 通稿第三段及各地落实说明
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 天津规定普通高校全日制大专及以上学历的外省市户籍应届毕业生，自毕业证书签发之日起按自然日计算不超过两年，可凭户口迁移申请书、身份证、户口迁移证或户口簿、学历认证报告及毕业证申请落户，材料齐全的 5 个工作日内开具准予迁入证明或登记户口通知书。
+    sources: [src-hukou-graduate-tianjin]
+    locator: 办理流程与申请材料
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c5
+    priority: P0
+    claim: 广州规定博士研究生学历或博士学位 50 周岁以下、硕士研究生学历或硕士学位 45 周岁以下、全日制本科并有学士学位 40 周岁以下，在本市用人单位接收可迁入；择业期从毕业（学位）证书落款日期起算，硕士本科 2 年、博士 5 年。
+    sources: [src-hukou-graduate-guangzhou]
+    locator: 一、办理条件
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 广州入户地址按顺序登记：本人或直系亲属有产权并供其居住的住宅房屋；政府或用人单位拥有产权供其居住的住宅房屋；用人单位集体户或人力资源市场集体户；就业协议或社保缴纳单位注册地所属公共集体户。
+    sources: [src-hukou-graduate-guangzhou]
+    locator: 二、需审核的材料及入户地址顺序第（一）至（四）项
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 安徽泾县规定大中专院校毕业生毕业时间在 2 年以内、在拟迁入地无合法稳定住所、选择落户集体户的，可凭居民户口簿或户口迁移证、毕业证书、人才市场同意落户介绍信（落人才市场集体户的提供）到派出所窗口办理，当场办结、免费。
+    sources: [src-hukou-graduate-anhui]
+    locator: 申报材料、办理时限与收费标准
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 天津规定单位未设立集体户的，可以申请在单位注册地所在区人才集体户落户，由单位申报并提交就业（实习）协议、营业执照副本复印件、单位同意落户声明等材料。
+    sources: [src-hukou-graduate-tianjin]
+    locator: 申请材料第 5 项
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review

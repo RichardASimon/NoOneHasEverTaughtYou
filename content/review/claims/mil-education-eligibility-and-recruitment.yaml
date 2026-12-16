@@ -1,0 +1,23 @@
+guide: mil-education-eligibility-and-recruitment
+claims:
+  - id: c1
+    priority: P0
+    claim: 中国征兵网报名流程要求填写学历、学业情况、学校名称和所学专业等信息，账号注册说明指向学信网实名账号。
+    sources: [src-conscription-application]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 应征报名填报的“在读、毕业”状态及学校信息应与学校教务记录一致，不能将在读填成毕业或混用学校简称与变更前名称。
+    sources: [src-conscription-application]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c3
+    priority: P1
+    claim: 本次核验的福建高校学生资助页面仅说明服兵役高校学生资助标准，并未规定中专毕业生应征资格，不能据此补足应征资格判断。
+    sources: [src-military-student-benefits-fujian]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

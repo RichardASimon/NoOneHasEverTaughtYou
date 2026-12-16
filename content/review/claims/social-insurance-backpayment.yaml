@@ -1,0 +1,134 @@
+guide: social-insurance-backpayment
+claims:
+- id: c1
+  priority: P0
+  claim: 用人单位应当自行申报、按时足额缴纳社会保险费，非因不可抗力等法定事由不得缓缴、减免；职工应当缴纳的社会保险费由用人单位代扣代缴，用人单位应当按月将缴纳社会保险费的明细情况告知本人。
+  sources:
+  - src-social-insurance-law
+  locator: 第六十条第一款
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c2
+  priority: P0
+  claim: 用人单位未按时足额缴纳社会保险费的，由征收机构责令限期缴纳或者补足，并自欠缴之日起按日加收万分之五的滞纳金；逾期仍不缴纳的，处欠缴数额一倍以上三倍以下的罚款。
+  sources:
+  - src-social-insurance-law
+  locator: 第六十三条、第八十六条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c3
+  priority: P0
+  claim: 用人单位逾期仍未缴纳或者补足社会保险费的，征收机构可以向银行和其他金融机构查询其存款账户，并可申请划拨社会保险费；未足额缴纳且未提供担保的，可以申请人民法院扣押、查封、拍卖其财产抵缴。
+  sources:
+  - src-social-insurance-law
+  locator: 第六十三条第二款、第三款
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c4
+  priority: P0
+  claim: 用人单位未依法代扣代缴职工应缴部分的，由征收机构责令限期代缴，并自欠缴之日起按日加收万分之五的滞纳金；用人单位不得要求职工承担滞纳金。
+  sources:
+  - src-social-insurance-impl-2011
+  locator: 第二十条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c5
+  priority: P0
+  claim: 参加职工基本养老保险的个人达到法定退休年龄时累计缴费不足十五年的，可以延长缴费至满十五年；社会保险法实施前参保、延长缴费五年后仍不足十五年的，可以一次性缴费至满十五年。
+  sources:
+  - src-social-insurance-impl-2011
+  locator: 第二条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c6
+  priority: P0
+  claim: 2011 年 7 月 1 日后对用人单位未按时足额缴纳社会保险费的处理按社会保险法和本规定执行；2011 年 7 月 1 日前发生的欠缴行为按国家和地方人民政府有关规定执行。
+  sources:
+  - src-social-insurance-impl-2011
+  locator: 第二十九条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c7
+  priority: P0
+  claim: 各地不得违反国家规定采取一次性缴费的方式将超过法定退休年龄等不符合条件人员纳入职工基本养老保险范围；对城镇个体工商户和灵活就业人员不得以事后追补缴费的方式增加缴费年限。
+  sources:
+  - src-mohrss-pension-fund-2016-132
+  locator: 人社部发〔2016〕132号（载于建议答复）
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c8
+  priority: P0
+  claim: 对符合国家规定补缴养老保险费的，应按社会保险法规定缴纳滞纳金。
+  sources:
+  - src-mohrss-pension-fund-2016-132
+  locator: 人社部发〔2016〕132号（载于建议答复）
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c9
+  priority: P0
+  claim: 职工与所在用人单位发生社会保险争议的，可申请调解、仲裁、提起诉讼；职工认为用人单位未按时足额缴纳社会保险费的，也可要求社会保险行政部门或征收机构依法处理；单位对劳动关系提出异议的，行政部门查明事实后继续处理。
+  sources:
+  - src-social-insurance-impl-2011
+  locator: 第二十七条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c10
+  priority: P0
+  claim: 转移接续前中断缴费 3 个月（含）以内的可以补缴，补缴后不设待遇享受等待期、缴费当月享受待遇、中断期间待遇可追溯；中断 3 个月以上按各统筹地区规定，等待期原则上不超过 6 个月。
+  sources:
+  - src-medical-insurance-transfer-2021
+  locator: 第十一条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c11
+  priority: P1
+  claim: 用人单位未按规定申报应当缴纳的社会保险费数额的，按照该单位上月缴费额的 110% 确定应当缴纳数额；缴费单位补办申报手续后，由征收机构按照规定结算。
+  sources:
+  - src-social-insurance-law
+  locator: 第六十二条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c12
+  priority: P1
+  claim: 用人单位应当自用工之日起三十日内为其职工向社会保险经办机构申请办理社会保险登记；未办理社会保险登记的，由社会保险经办机构核定其应当缴纳的社会保险费。
+  sources:
+  - src-social-insurance-law
+  locator: 第五十八条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review

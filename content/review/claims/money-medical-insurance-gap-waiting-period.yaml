@@ -1,0 +1,92 @@
+guide: money-medical-insurance-gap-waiting-period
+claims:
+  - id: c1
+    priority: P0
+    claim: 自2025年起，除新生儿等特殊群体外，对未在居民医保集中参保期内参保或未连续参保的人员，设置参保后固定待遇等待期三个月。
+    sources: [src-medical-insurance-longterm-2024]
+    locator: 二（三）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 未连续参保的，每多断保一年，在固定待遇等待期基础上增加变动待遇等待期一个月；参保人员可通过缴费修复变动待遇等待期，每多缴纳一年可减少一个月变动待遇等待期。
+    sources: [src-medical-insurance-longterm-2024]
+    locator: 二（三）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 连续断缴四年及以上的，修复后固定待遇等待期和变动待遇等待期之和原则上不少于六个月。
+    sources: [src-medical-insurance-longterm-2024]
+    locator: 二（三）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 待遇等待期内发生的医疗费用医保不予报销；缴费修复的缴费标准参照当年参保地的个人缴费标准。
+    sources: [src-medical-insurance-longterm-2024]
+    locator: 二（三）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c5
+    priority: P1
+    claim: 对连续参加居民医保满四年的参保人员，之后每连续参保一年可适当提高大病保险最高支付限额；对当年基金零报销的参保人员，次年可提高大病保险最高支付限额。
+    sources: [src-medical-insurance-longterm-2024]
+    locator: 二（三）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c6
+    priority: P1
+    claim: 连续参保激励和零报销激励原则上每次提高限额均不低于一千元，累计提高总额不超过所在统筹地区大病保险原封顶线的百分之二十。
+    sources: [src-medical-insurance-longterm-2024]
+    locator: 二（三）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c7
+    priority: P1
+    claim: 断保之后再次参保的，连续参保年数重新计算；居民发生大病报销并使用奖励额度后，前期积累的零报销激励额度清零。
+    sources: [src-medical-insurance-longterm-2024]
+    locator: 二（三）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 参保长效机制的政策均从2024年缴费参加2025年基本医保算起，不受此前参保缴费情况的影响；上述等待期和激励的具体标准由各省份根据实际确定。
+    sources: [src-medical-insurance-longterm-2024]
+    locator: 政策问答及二（三）
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 参加职工基本医疗保险的个人，达到法定退休年龄时累计缴费达到国家规定年限的，退休后不再缴纳基本医疗保险费，按规定享受基本医疗保险待遇；未达到国家规定年限的，可以缴费至国家规定年限。
+    sources: [src-social-insurance-law]
+    locator: 第二十七条
+    opened_at: 2026-12-14
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-14
+    status: pending-professional-review

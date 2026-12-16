@@ -1,0 +1,30 @@
+guide: health-youth-myopia
+claims:
+  - id: c1
+    priority: P0
+    claim: 学校筛查提示视力下降只是进一步检查的信号，不等于已经完成医学诊断；家长发现凑近看物、眯眼等异常或筛查发现视力变差时，应及时到医疗机构做眼科检查，是否近视需结合散瞳验光等医学检查判断。
+    sources: [src-myopia-core-2023]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 国家卫健委建议儿童青少年每天日间户外活动不少于2小时，或每周累计14小时，阴天也有意义。
+    sources: [src-myopia-core-2023]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c3
+    priority: P1
+    claim: 连续近距离用眼约20分钟，应远眺约6米至少20秒；幼儿和小学生每天睡眠不少于10小时，初中生不少于9小时，高中生不少于8小时。
+    sources: [src-myopia-core-2023]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review
+  - id: c4
+    priority: P1
+    claim: 已高度近视的学生至少每半年到医疗机构做一次全面眼健康随访；出现黑影遮挡、闪光感、视物变形或视力骤降时应及时就医。
+    sources: [src-myopia-core-2023, src-myopia-height-2026]
+    checked_by: editorial
+    checked_at: 2026-11-29
+    status: pending-professional-review

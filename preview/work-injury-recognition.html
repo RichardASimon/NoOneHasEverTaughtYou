@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="工伤认定有两个钟表：单位 30 日内申请，单位不动，你或家人有 1 年。本文跨 18 至 60 岁，说清哪些情形算工伤、48 小时怎么算、上下班途中哪一段算、材料与时限错过的后果。">
+<title>工伤认定：单位 30 日，你只有 1 年 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>工伤认定：单位 30 日，你只有 1 年</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">哪些情形算工伤</a>
+<a href="#section-6">48 小时与三种视同情形</a>
+<a href="#section-7">两个时限：30 日与 1 年</a>
+<a href="#section-8">具体怎么做</a>
+<a href="#section-9">情形分支</a>
+<a href="#section-10">待遇的骨架</a>
+<a href="#section-11">去哪里求助</a>
+<a href="#section-12">常见错版与谣言</a>
+<a href="#section-13">不要做什么</a>
+<a href="#section-14">证据与记录</a>
+<a href="#section-15">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">法律与权利</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">工伤认定：单位 30 日，你只有 1 年</h1>
+      <p class="lead">工伤认定有两个钟表：单位 30 日内申请，单位不动，你或家人有 1 年。本文跨 18 至 60 岁，说清哪些情形算工伤、48 小时怎么算、上下班途中哪一段算、材料与时限错过的后果。</p>
+      <div class="byline"><span>编辑组</span><span>约9分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h1 id="section-1">工伤认定：单位 30 日，你只有 1 年</h1>
+<h2 id="section-2">先做这一步</h2>
+<p>出事当天，先做三件事，顺序别乱。</p>
+<ol>
+<li><strong>先治伤，别先谈责任。</strong> 治疗工伤应在签订服务协议的医疗机构就医，情况紧急可以先到就近医疗机构急救。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>盯住单位有没有在 30 日内申请。</strong> 单位应当自事故伤害发生之日起 30 日内，向统筹地区社会保险行政部门提出工伤认定申请。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>当天把现场写下来。</strong> 谁在场、几点几分、做什么工作、伤在哪，越早越准。</li>
+</ol>
+<h2 id="section-3">你会遇到什么</h2>
+<p>工伤认定这件事，很多人是在住院第三周才第一次听说。听说的时候，30 日往往已经过去一半。</p>
+<p>它之所以没人主动教你，是因为流程的第一棒在单位手里。单位申请，你不必跑；单位不申请，法律把第二棒交给你，但只给你 1 年。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>这一年不是从你出院算，是从事故伤害发生之日起算。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>另一处容易踩空的是举证。职工或者其近亲属认为是工伤，用人单位不认为是工伤的，由用人单位承担举证责任。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 这一条对你是保护，但你得先把申请递进去，举证责任才轮到对方。</p>
+<p>《工伤认定办法》把这条写得更死：单位拒不举证的，社会保险行政部门可以根据你提供的证据或者调查取得的证据，依法作出工伤认定决定。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 换句话说，它不举证，不是拖着，而是把认定所需的事实依据交回给你和调查。</p>
+<h2 id="section-4">适用边界</h2>
+<p>本文讲各类企业和有雇工的个体工商户等用人单位的职工，因工作遭受事故伤害或者患职业病的认定规则。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>不涉及公务员和参照公务员法管理的事业单位、社会团体工作人员的工伤费用办法，那由国务院社会保险行政部门会同财政部门另行规定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>不涉及职业病诊断本身。职业病诊断和诊断争议的鉴定，依《职业病防治法》执行。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<h2 id="section-5">哪些情形算工伤</h2>
+<p>条例列了七种应当认定为工伤的情形。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<ol>
+<li>在工作时间和工作场所内，因工作原因受到事故伤害。</li>
+<li>工作时间前后在工作场所内，从事与工作有关的预备性或者收尾性工作受到事故伤害。</li>
+<li>在工作时间和工作场所内，因履行工作职责受到暴力等意外伤害。</li>
+<li>患职业病。</li>
+<li>因工外出期间，由于工作原因受到伤害或者发生事故下落不明。</li>
+<li>在上下班途中，受到非本人主要责任的交通事故，或者城市轨道交通、客运轮渡、火车事故伤害。</li>
+</ol>
+<p>第 6 项要拆开看。"上下班途中"限定在合理时间与合理路线；事故类型限于交通事故和城市轨道交通、客运轮渡、火车事故；责任限定为"非本人主要责任"。三个条件缺一，就落不进这一项。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<h2 id="section-6">48 小时与三种视同情形</h2>
+<p>有三种情形不叫"认定"，叫"视同工伤"。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<ul>
+<li>在工作时间和工作岗位，突发疾病死亡，或者在 48 小时之内经抢救无效死亡。</li>
+<li>在抢险救灾等维护国家利益、公共利益活动中受到伤害。</li>
+<li>职工原在军队服役，因战、因公负伤致残，已取得革命伤残军人证，到用人单位后旧伤复发。</li>
+</ul>
+<p>第一种是争议最多的一条。它要求"工作时间和工作岗位"突发，且死亡结果落在 48 小时内。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>另外三种情形不得认定为工伤，也不得视同：故意犯罪；醉酒或者吸毒；自残或者自杀。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<h2 id="section-7">两个时限：30 日与 1 年</h2>
+<p>这是全篇最该记住的两个数字。</p>
+<p><strong>单位的那一棒是 30 日。</strong> 自事故伤害发生之日或者被诊断、鉴定为职业病之日起 30 日内提出申请；遇特殊情况，经报社会保险行政部门同意，时限可以适当延长。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>你的那一棒是 1 年。</strong> 单位没按前款规定申请的，工伤职工或者其近亲属、工会组织，可以在 1 年内直接向用人单位所在地统筹地区社会保险行政部门提出申请。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>单位拖过 30 日会怎样？条例写得很直：单位未在规定时限内提交申请，在此期间发生的符合条例规定的工伤待遇等有关费用，由该用人单位负担。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>这条常被理解成"单位赔"，它的实际意思更窄：这 30 日之后、申请之前产生的费用，基金不管，单位出。所以拖得越久，单位越疼，你越要催。</p>
+<h2 id="section-8">具体怎么做</h2>
+<ol>
+<li><strong>固定劳动关系证据。</strong> 劳动合同、工资流水、工牌、考勤、工作群记录。申请材料第一项是工伤认定申请表，第二项就是与用人单位存在劳动关系（包括事实劳动关系）的证明材料。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>准备医疗材料。</strong> 医疗诊断证明，或者职业病诊断证明书、职业病诊断鉴定书。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>递交申请。</strong> 向用人单位所在地统筹地区社会保险行政部门提出。省级部门管辖的事项，按属地原则由设区的市级部门办理。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>材料不齐会被一次性告知。</strong> 申请人提供材料不完整的，部门应当一次性书面告知需要补正的全部材料；按要求补正后应当受理。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 收到全部补正材料后，应在 15 日内作出受理或者不予受理的决定。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>等决定。</strong> 受理之日起 60 日内作出决定；事实清楚、权利义务明确的，15 日内作出。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 决定作出之日起 20 日内送达，并抄送社会保险经办机构。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>伤情稳定后做劳动能力鉴定。</strong> 经治疗伤情相对稳定后存在残疾、影响劳动能力的，应当进行鉴定；由用人单位、工伤职工或其近亲属向设区的市级劳动能力鉴定委员会提出。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>不服鉴定结论，15 日内申请再次鉴定。</strong> 向省级劳动能力鉴定委员会提出，省级结论为最终结论。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ol>
+<h2 id="section-9">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的情况</th>
+<th>关键动作</th>
+<th>依据</th>
+</tr></thead><tbody>
+<tr>
+<td>单位不申请、也拖着</td>
+<td>自己或近亲属、工会 1 年内直接申请</td>
+<td><sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>单位不认为是工伤</td>
+<td>递申请，举证责任在单位</td>
+<td><sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>单位不认可工伤，也不来举证</td>
+<td>照常交申请，等部门依你的证据认定</td>
+<td><sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>上下班路上被车撞</td>
+<td>拿交警责任认定，确认非本人主要责任</td>
+<td><sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>岗位突发疾病</td>
+<td>核对是否 48 小时内抢救无效死亡</td>
+<td><sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+</tbody></table></div>
+<h2 id="section-10">待遇的骨架</h2>
+<p>认定只是门票，钱在后面。</p>
+<p>治疗工伤的医疗费用和康复费用、住院伙食补助费、到统筹地区外就医的交通食宿费、辅助器具费、生活护理费，由工伤保险基金支付。一次性伤残补助金、伤残津贴、一次性医疗补助金、因工死亡的丧葬补助金与供养亲属抚恤金、劳动能力鉴定费，也由基金支付。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>治疗工伤期间的工资福利、五六级伤残津贴、一次性伤残就业补助金，由用人单位支付。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>停工留薪期内，原工资福利待遇不变，由所在单位按月支付。停工留薪期一般不超过 12 个月；伤情严重或情况特殊，经设区的市级劳动能力鉴定委员会确认可以延长，但不得超过 12 个月。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>因工死亡的，一次性工亡补助金标准为上一年度全国城镇居民人均可支配收入的 20 倍。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<h2 id="section-11">去哪里求助</h2>
+<ul>
+<li><strong>工伤认定申请</strong>：用人单位所在地设区的市级社会保险行政部门（人社部门工伤科/窗口）。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>劳动能力鉴定</strong>：设区的市级劳动能力鉴定委员会，一般设在人社部门。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>政策口径与投诉</strong>：12333 人社服务热线；单位不申请的，也可找工会组织代为提出。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>职业病诊断争议</strong>：按《职业病防治法》规定申请鉴定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-12">常见错版与谣言</h2>
+<ul>
+<li><strong>"只要是在单位受的伤，就一定算工伤。"</strong> 认定要看工作时间、工作场所、工作原因三要素。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 故意犯罪、醉酒或吸毒、自残或自杀，都不得认定为工伤。</li>
+<li><strong>"单位不报，我就没法认定了。"</strong> 单位应在三十日内申请；单位不申请，你或近亲属、工会组织可以在一年内直接申请。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 单位逾期期间发生的费用，由单位负担。</li>
+<li><strong>"单位不承认是工伤，又不去举证，我就只能干等。"</strong> 单位不认为是工伤的由单位举证；拒不举证的，部门可以依你提供的证据或调查取得的证据作出认定决定。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>"工伤先走医保报销，剩下的再说。"</strong> 应由工伤保险基金支付的费用，不属于基本医保支付范围。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 国家医保局 2025 年 12 月通报的案例里，一名参保人在工作中坠落受伤、已获公司赔偿，却在《外伤无第三方责任承诺书》里隐瞒受伤经过，用医保报销，被核查发现。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 这一步走错，后面的工伤待遇也会受影响。</li>
+</ul>
+<h2 id="section-13">不要做什么</h2>
+<ul>
+<li>不要等伤好了再想认定。1 年从事故发生之日起算，不从出院算。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>不要自己先认"我违规操作所以不算工伤"。除故意犯罪、醉酒吸毒、自残自杀三种情形，违章操作本身不排除工伤认定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>不要在单位口头承诺"我们全包"后就不留证据。单位未参保的，待遇由单位支付，届时没有认定决定书，主张会落空。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>不要错过再次鉴定的 15 日。收到市级鉴定结论之日起 15 日内提出，过期市级结论生效。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-14">证据与记录</h2>
+<ul>
+<li>工伤认定申请表，及劳动关系证明材料（合同、工资流水、考勤、工牌）。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>医疗诊断证明、病历、急诊记录、职业病诊断证明书。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>事故现场照片、监控调取记录、在场同事的联系方式。</li>
+<li>上下班途中的事故，交警事故责任认定书。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>单位申请的回执，或你自己递交的受理回执与补正告知书。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>工伤认定决定书、劳动能力鉴定结论书，各留原件。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-15">常见问题</h2>
+<p><strong>48 小时从什么时候开始算？</strong> 条例的表述是"在工作时间和工作岗位，突发疾病死亡或者在 48 小时之内经抢救无效死亡"，起算点是突发疾病之时。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>上下班顺路买菜出事算不算？</strong> 条例只写"上下班途中"，是否属于合理路线由认定机关结合事实判断。你能做的是拿到事故责任认定。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>单位没缴工伤保险，认定还有意义吗？</strong> 有。认定决定是向单位主张待遇的前提，单位未参保时按条例规定的项目和标准支付。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p><strong>对认定结论不服怎么办？</strong> 申请工伤认定的职工、近亲属或单位，对不予受理决定或认定结论不服的，可以依法申请行政复议，也可以提起行政诉讼。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>单位一直不去举证，会怎样？</strong> 由单位承担举证责任。拒不举证的，部门可以依据你提供的证据或调查取得的证据，依法作出工伤认定决定。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">工伤保险条例（国务院令第586号修订）</span><span class="source-meta">国务院 · 2010-12-20</span><span class="source-meta">第十四条应当认定工伤七种情形（工作时间工作场所因工作原因、预备收尾性工作、履行工作职责受暴力伤害、患职业病、因工外出下落不明、上下班途中非本人主要责任的交通事故或城市轨道交通客运轮渡火车事故、其他）；第十五条视同工伤三种情形（工作岗位突发疾病死亡或 48 小时内抢救无效死亡、抢险救灾、退役军人旧伤复发）；第十六条不得认定的三种情形（故意犯罪、醉酒或吸毒、自残或自杀）；第十七条单位 30 日内申请、职工或近亲属工会 1 年内申请、单位逾期期间费用由单位负担；第十八条申请材料三项；第二十条受理后 60 日内作出决定、事实清楚的 15 日内；第二十一条至第二十六条劳动能力鉴定与 15 日内再次鉴定申请；第三十三条停工留薪期一般不超 12 个月、可延长不超 12 个月；第三十七条七至十级待遇；第三十九条一次性工亡补助金为上一年度全国城镇居民人均可支配收入的 20 倍；第六十二条未参保单位按条例项目和标准支付。</span><a class="source-url" href="https://www.gov.cn/zwgk/2010-12/24/content_1772115.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">工伤认定办法（人力资源和社会保障部令第8号）</span><span class="source-meta">人力资源和社会保障部 · 2010-12-31</span><span class="source-meta">2010-12-31 公布，2011-01-01 施行。第五条 单位未在规定时限内提出申请的，受伤害职工或近亲属、工会组织可在事故伤害发生之日或被诊断、鉴定为职业病之日起 1 年内直接提出申请；社会保险行政部门收到全部补正材料后，应在 15 日内作出受理或不予受理的决定。第十七条 职工或近亲属认为是工伤、用人单位不认为是工伤的，由用人单位承担举证责任；用人单位拒不举证的，社会保险行政部门可以根据受伤害职工提供的证据或者调查取得的证据，依法作出工伤认定决定。第十八条 自受理之日起 60 日内作出认定决定。第二十二条 决定作出之日起 20 日内送达并抄送社会保险经办机构。第二十三条 不服不予受理决定或认定决定的，可申请行政复议或提起行政诉讼。只转述。</span><a class="source-url" href="https://www.gov.cn/zhengce/2022-08/31/content_5711327.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">中华人民共和国社会保险法（2018年修正）</span><span class="source-meta">全国人民代表大会常务委员会 · 2018-12-29</span><span class="source-meta">第十条职工应当参加基本养老保险，无雇工个体工商户、非全日制从业人员及其他灵活就业人员可以参加、由个人缴费；第十六条达到法定退休年龄累计缴费满15年按月领取，不足15年可缴至满15年；第十九条个人跨统筹地区就业基本养老保险关系随本人转移、缴费年限累计计算、分段计算统一支付；第二十三条职工应当参加职工基本医疗保险、由用人单位和职工共同缴纳，无雇工个体工商户、非全日制从业人员及其他灵活就业人员可以个人缴费参加；第二十七条退休时累计缴费达到国家规定年限的，退休后不再缴纳基本医疗保险费；第二十八条符合基本医疗保险药品目录、诊疗项目、医疗服务设施标准以及急诊、抢救的医疗费用按规定从基金支付；第二十九条应由基金支付的部分由经办机构与医疗机构、药品经营单位直接结算，行政部门应建立异地就医医疗费用结算制度；第三十条四类费用不纳入基金支付（应从工伤保险基金支付、应由第三人负担、应由公共卫生负担、在境外就医），第三人负担部分第三人不支付或无法确定时基金先行支付并有权追偿；第三十二条基本医疗保险关系随本人转移、缴费年限累计计算；第五十二条失业保险关系随本人转移、缴费年限累计计算；另核第二十三条灵活就业人员可参加职工基本医疗保险、第四十八条领取失业保险金期间职工基本医保费从失业保险基金支付、第五十条用人单位十五日内告知名单且失业人员凭解除证明办理失业登记并凭登记证明申领失业金、失业保险金领取期限自办理失业登记之日起计算、第六十条用人单位自行申报按时足额缴费且职工部分由单位代扣代缴、第六十三条未按时足额缴纳的责令限期缴纳或补足及逾期查询账户划拨与申请法院扣押查封拍卖、第七十四条用人单位和个人可免费查询核对缴费与待遇记录、第八十二条任何组织或个人有权举报投诉且不属于本部门职责的书面通知并移交、第八十六条按日加收万分之五滞纳金且逾期可处欠缴数额一倍以上三倍以下罚款。只转述。</span><a class="source-url" href="http://www.npc.gov.cn/npc///c2/c30834/201905/t20190521_296659.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">国家医保局发布个人骗取医保基金典型案例（第四期）</span><span class="source-meta">央视网（转载国家医疗保障局） · 2025-12-01</span><span class="source-meta">央视网消息，国家医保局第四期 5 起个人骗保案例。案例一秦皇岛关某收集社保卡 70 余张，以代购药名义在 21 家机构开具司美格鲁肽骗取基金 12 万余元后邮寄倒卖，已移送起诉并同步移送纪检监察（关某为公职人员）。案例二芜湖肖某隐瞒实际用药量多开药品邮寄出售，骗 51950.91 元，判诈骗罪有期徒刑 3 年缓刑 3 年、罚金 2 万元、全额退赔。案例三郑州张某在工作中意外坠落受伤并已获公司赔偿，却在《外伤无第三方责任承诺书》中隐瞒受伤经过，先后以医保报销，被核查发现。用于说明冒名就医、超量开药倒卖、工伤费用转医保报销三类行为的定性。</span><a class="source-url" href="https://news.cctv.com/2025/12/01/ARTICGQADi5cvaXWTCcPRyIO251201.shtml" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">两个时限、48 小时、上下班途中的三个限定条件均取自条例原文；本文为原创转述，具体认定结论由社会保险行政部门作出。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约3,013个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">哪些情形算工伤</a>
+<a href="#section-6">48 小时与三种视同情形</a>
+<a href="#section-7">两个时限：30 日与 1 年</a>
+<a href="#section-8">具体怎么做</a>
+<a href="#section-9">情形分支</a>
+<a href="#section-10">待遇的骨架</a>
+<a href="#section-11">去哪里求助</a>
+<a href="#section-12">常见错版与谣言</a>
+<a href="#section-13">不要做什么</a>
+<a href="#section-14">证据与记录</a>
+<a href="#section-15">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

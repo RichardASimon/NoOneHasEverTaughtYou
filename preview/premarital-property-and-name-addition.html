@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="青年到中年，谈婚论嫁到离婚分割都用得上。婚前房不会因结婚年限自动变共同财产，婚后加名也不等于一人一半；谁出资、共同生活多久、有没有孩子，都会改变补偿数额。">
+<title>婚前房加名：加了名不等于一人一半 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>婚前房加名：加了名不等于一人一半</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">证据与记录</a>
+<a href="#section-7">情形分支</a>
+<a href="#section-8">去哪里求助</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">成家立业</span><span class="chip">关系、性与家庭</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">婚前房加名：加了名不等于一人一半</h1>
+      <p class="lead">青年到中年，谈婚论嫁到离婚分割都用得上。婚前房不会因结婚年限自动变共同财产，婚后加名也不等于一人一半；谁出资、共同生活多久、有没有孩子，都会改变补偿数额。</p>
+      <div class="byline"><span>编辑组</span><span>约9分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h1 id="section-1">婚前房加名：加了名不等于一人一半</h1>
+<h2 id="section-2">先做这一步</h2>
+<ul>
+<li>先分清房子是婚前买的还是婚后买的、全款还是贷款、登记在谁名下。这三种情况走三套规则。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>找出首付凭证、贷款合同、还款流水和不动产登记信息。分割时看的是证据，不是谁嗓门大。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>婚前想约定归属的，白纸黑字写下来，双方签字。夫妻财产约定应当采用书面形式。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>准备加名的，先想清楚加的是共同共有还是按份共有，登记前还有反悔窗口。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-3">你会遇到什么</h2>
+<p>婚前财产不是一句“我的”就能说清，也不是结了婚、过了年限就自动变成两个人的。</p>
+<p>民法典把一方的婚前财产列为个人财产。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 司法解释接着说：这类个人财产不因婚姻关系的延续而转化为夫妻共同财产，但当事人另有约定的除外。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 流传很广的“结婚满八年自动变共同财产”，在现代法律里没有这条规则。</p>
+<p>婚前财产在婚后产生的收益，要分开看。孳息和自然增值还是个人财产，其他收益认定为夫妻共同财产。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>真正改变房子归属的，是处分行为。婚前房加上配偶名字，属于对个人财产的处分，房屋登记为共同共有后，离婚时要作为共同财产分割。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>但共同财产不等于五五分。已加名登记的，如果婚姻关系存续时间较短且给予方无重大过错，法院可以判房屋归给予方所有。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 然后结合给予目的、共同生活及孕育子女情况、离婚过错、家庭贡献、房屋市场价格，定要不要补偿、补多少。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>最高法 2025 年 1 月的典型案例把这个规则落到了数上。一套 600 万元的房子，男方婚前购买、婚后加名，婚姻存续十余年。法院判房屋归男方，酌定补偿女方 120 万元。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 不是一人 300 万。</p>
+<p>加名的时间点很关键。变更登记之前，赠与方可以按民法典第六百五十八条撤销赠与。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 变更登记之后，只有欺诈、胁迫、严重侵害给予方或其近亲属合法权益、不履行扶养义务等情形，才能请求撤销。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>父母出钱的情况另算。一方父母全额出资购房，赠与合同明确只赠自己子女的按约定；没有约定或约定不明的，离婚时可判房屋归出资人子女一方，再定补偿。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 典型案例里，男方父母全款买房、婚后把房子登记到小两口名下，婚姻存续时间较短、未生育，30 万元的房子判归男方，补偿女方 7 万元。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>婚前一方付首付、婚后共同还贷的，房子也不当然变成两人的。房屋登记在首付方名下的，法院可判房屋归登记一方，尚未归还的贷款是其个人债务。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 共同还贷的款项和对应增值，由登记一方补偿另一方。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>税上反而宽松。婚姻关系存续期间夫妻之间变更土地、房屋权属，免征契税。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup> 夫妻因离婚分割共同财产发生权属变更，同样免征契税。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></p>
+<h2 id="section-4">适用边界</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>情形</th>
+<th>房子怎么处理</th>
+<th>依据</th>
+</tr></thead><tbody>
+<tr>
+<td>婚前全款，登记在出资方名下</td>
+<td>个人财产，不因结婚年限转化。</td>
+<td>民法典第 1063 条；解释一第 31 条<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>婚前房婚后加名</td>
+<td>属共同财产，但可判归给予方并补偿。</td>
+<td>解释二第 5 条<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>婚前首付、婚后共同还贷</td>
+<td>可判归登记一方，补偿还贷及增值部分。</td>
+<td>解释一第 78 条<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>一方父母全款、无只赠子女约定</td>
+<td>可判归出资人子女一方并补偿对方。</td>
+<td>解释二第 8 条<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>父母部分出资或双方父母出资</td>
+<td>出资来源和比例为基础，判归一方并合理补偿。</td>
+<td>解释二第 8 条<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>离婚分割共同房产</td>
+<td>协议不成，按照顾子女、女方和无过错方权益判。</td>
+<td>民法典第 1087 条<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+</tbody></table></div>
+<h2 id="section-5">具体怎么做</h2>
+<ol>
+<li><strong>把出资证据找齐。</strong> 首付转账记录、购房合同、贷款合同、还款流水、装修和税费发票。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>打不动产登记查询单。</strong> 看清登记时间、共有方式、有没有抵押、有没有按份份额。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>想加名的，先定共有方式。</strong> 共同共有还是按份共有，差别落在分割时的举证和比例上。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>加名前把话说明白。</strong> 登记前赠与方可撤销；对方要求继续履行的，按民法典第六百五十八条处理。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>想锁定归属的，写书面约定。</strong> 写明哪套房、归谁、各自份额，双方签字。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>准备离婚协商的，列清三项数。</strong> 房屋市值、未还贷款、婚后共同还贷额。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>谈不拢再起诉。</strong> 请求归一方所有并补偿对方，法院按第 1087 条的原则判。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>协议离婚后反悔的。</strong> 未发现订立时存在欺诈、胁迫等情形的，法院会驳回。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ol>
+<h2 id="section-6">证据与记录</h2>
+<ul>
+<li>购房合同、付款凭证、银行转账记录，证明谁出资、出资多少。</li>
+<li>不动产权证书或登记信息查询单，证明取得时间和共有方式。</li>
+<li>婚前财产公证书、夫妻财产约定书。</li>
+<li>贷款合同、还款流水、提前还款凭证。</li>
+<li>装修合同、家具家电发票，证明对房屋和家庭的投入。</li>
+<li>共同生活与生育的证明：居住记录、子女出生证明。</li>
+<li>双方微信、短信、通话录音中关于加名和归属的表述。</li>
+</ul>
+<h2 id="section-7">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>如果情况是……</th>
+<th>先做什么</th>
+<th>注意什么</th>
+</tr></thead><tbody>
+<tr>
+<td>婚前房想加对方名字</td>
+<td>弄清登记前可撤销规则<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+<td>登记后一般不能随意撤销<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>对方要求加名换结婚</td>
+<td>先谈书面约定</td>
+<td>约定须以书面形式作出<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>父母出钱买房</td>
+<td>保留父母出资流水和赠与约定</td>
+<td>明确只赠自己子女要写下来<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>婚前首付、婚后共同还贷</td>
+<td>算出还贷本息和增值<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+<td>房子可判归登记一方</td>
+</tr>
+<tr>
+<td>婚姻只存续很短</td>
+<td>记下共同生活时间与有无子女<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+<td>短婚且给予方无重大过错，可判归给予方</td>
+</tr>
+<tr>
+<td>想把房子约定给子女</td>
+<td>另立书面协议</td>
+<td>离婚协议里给子女的财产另行处理</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-8">去哪里求助</h2>
+<ul>
+<li><strong>不动产登记中心</strong>：查登记信息、共有方式、加名所需材料。</li>
+<li><strong>公证处</strong>：婚前财产协议、夫妻财产约定、赠与合同公证。</li>
+<li><strong>婚姻登记机关</strong>：协议离婚与离婚协议，含财产处理条款。</li>
+<li><strong>人民法院诉讼服务中心</strong>：离婚分割、婚约财产纠纷立案。</li>
+<li><strong>12348 公共法律服务热线</strong>：财产约定、起诉材料、法律援助咨询。</li>
+<li><strong>当地妇联维权热线 12338</strong>：涉及妇女财产权益的咨询与转介。</li>
+</ul>
+<h2 id="section-9">常见错版与谣言</h2>
+<ul>
+<li><strong>“结婚满八年，对方的婚前房就自动变成共同财产。”</strong> 婚前财产是个人财产，不因婚姻关系延续而转化，另有约定除外。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第 1063 条）<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第 31 条）</li>
+<li><strong>“加了名，离婚就一人一半。”</strong> 婚姻存续较短且给予方无重大过错的，可判归给予方并补偿；600 万元房屋的案例只补偿了 120 万元。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第 5 条）<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（案例一）</li>
+<li><strong>“加名前随时能反悔。”</strong> 变更登记前可撤销，登记后只有欺诈、胁迫、严重侵害等情形才支持撤销。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第 32 条）<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第 5 条第 3 款）</li>
+<li><strong>“父母出全款、写了小两口名字，离婚就平均分。”</strong> 无只赠子女约定的，可判归出资人子女并补偿；30 万元房屋的案例补偿了 7 万元。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第 8 条）<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（案例二）</li>
+<li><strong>“婚前首付、婚后一起还贷，房子就是两人的。”</strong> 可判归登记一方，未还贷款是其个人债务，共同还贷及增值部分补偿对方。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第 78 条）</li>
+<li><strong>“婚后加名要交契税，离婚分房也要交。”</strong> 婚内夫妻之间变更权属免征契税，离婚分割共同财产发生权属变更也免征。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup>（第 6 条第 4 项）<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup>（第 1 条）</li>
+<li><strong>“口头说好房子归谁就算数。”</strong> 夫妻财产约定应当采用书面形式。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第 1065 条）</li>
+</ul><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中华人民共和国民法典</span><span class="source-meta">国家统计局（转载国家法律法规数据库文本） · 2020-05-28</span><span class="source-meta">2021-01-01 施行。物权编第二百七十一条业主专有部分所有权与共有部分共有和共同管理权；第二百七十八条业主共同决定九项事项，须专有部分面积和人数各三分之二以上业主参与表决；筹集维修资金、改建重建、改变共有部分用途或利用共有部分经营（第六至八项）须参与表决面积和人数各四分之三以上同意，使用维修资金等其他事项为参与表决的双过半；第二百八十一条维修资金属业主共有，经业主共同决定可用于电梯屋顶外墙无障碍设施等共有部分维修更新改造，筹集使用情况应定期公布，紧急情况下业主大会或业主委员会可依法申请使用；第二百八十四条业主可自行管理或委托物业服务企业；合同编第五百八十六条定金担保、数额不得超过主合同标的额 20%、超过部分不产生定金效力；第五百八十七条定金罚则（给付方违约无权请求返还、收受方违约双倍返还）；婚姻家庭编第一千零七十六条协议离婚应签书面协议并亲自申请；第一千零七十七条三十日冷静期内任何一方可撤回、期满后三十日内双方应亲自申请发证、未申请视为撤回；第一千零七十八条查明自愿并已协商一致予以登记；继承编第一千一百二十三条法定继承与遗嘱继承遗赠扶养协议的顺位；第一千一百二十七条法定继承顺序（第一顺序配偶子女父母，第二顺序兄弟姐妹祖父母外祖父母）；第一千一百二十九条尽主要赡养义务的丧偶儿媳女婿为第一顺序继承人；第一千一百三十条同一顺序一般均等及照顾多分少分规则；第一千一百四十一条必留份；第一千一百四十五条遗产管理人产生顺序；第一千一百五十五条胎儿预留份；第一千一百五十九条分割遗产应清偿税款债务并为双无继承人保留必要遗产；第一千一百六十一条以所得遗产实际价值为限清偿。网页发布日期为 2025-03-12，不是法律施行日期。</span><a class="source-url" href="https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">最高人民法院关于适用《中华人民共和国民法典》婚姻家庭编的解释（一）（法释〔2020〕22号）</span><span class="source-meta">最高人民法院 · 2020-12-29</span><span class="source-meta">2020-12-25 审判委员会第1825次会议通过，2021-01-01 施行。第五条彩礼返还三种情形（未办理结婚登记；已登记但确未共同生活；婚前给付并导致给付人生活困难；后两项以离婚为条件）。第二十五条婚姻关系存续期间实际取得或应当取得的住房补贴、住房公积金及基本养老金等属共同财产。第二十六条一方个人财产婚后收益除孳息和自然增值外为共同财产。第二十九条婚前父母为双方购置房屋出资为对自己子女个人的赠与（明确表示赠与双方除外）；婚后父母出资依照约定，无约定按第一千零六十二条第一款第四项。第三十一条第一千零六十三条个人财产不因婚姻关系延续转化为夫妻共同财产（另有约定除外）。第三十二条婚前或婚内约定将一方房产赠与另一方或共有，变更登记前撤销赠与按第六百五十八条处理。第七十八条婚前签不动产买卖合同、个人财产付首付并贷款、婚后共同还贷、登记于首付方名下，离婚协议处理；不能达成协议的可判归登记一方，未还贷款为个人债务，共同还贷款项及对应增值由登记一方按第一千零八十七条第一款原则补偿另一方。第八十条离婚时一方尚未退休不符合领取养老金条件的，另一方请求分割基本养老金不支持；婚内以共同财产缴纳的养老保险费，个人实际缴纳部分及利息可作共同财产分割。只转述。</span><a class="source-url" href="https://www.court.gov.cn/fabu/xiangqing/282071.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">最高人民法院关于适用《中华人民共和国民法典》婚姻家庭编的解释（二）（法释〔2025〕1号）</span><span class="source-meta">最高人民法院 · 2025-01-15</span><span class="source-meta">2024-11-25 审判委员会第1933次会议通过，2025-02-01 施行。第五条：约定将一方所有房屋转移登记至另一方或双方名下，离婚时尚未转移登记的，法院结合给予目的、婚姻关系存续时间、共同生活及孕育共同子女情况、离婚过错、家庭贡献、房屋市场价格等判决归属并确定补偿；已转移登记的，如婚姻关系存续时间较短且给予方无重大过错，可判房屋归给予方所有并确定补偿；给予方有证据证明另一方存在欺诈、胁迫、严重侵害给予方或其近亲属合法权益、对给予方有扶养义务而不履行等情形，请求撤销的支持。第六条婚内直播打赏明显超出一般消费水平可认定挥霍。第七条违反忠实义务将共同财产赠与他人无效。第八条父母出资购房：一方父母全额出资、约定只赠自己子女的按约定，无约定或约定不明的可判归出资人子女一方并确定补偿；一方父母部分出资或双方父母出资、无明确约定的，以出资来源及比例为基础判决归属并合理补偿。只转述。</span><a class="source-url" href="https://www.court.gov.cn/zixun/xiangqing/452771.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">涉婚姻家庭纠纷典型案例（最高人民法院 2025-01-15 发布）</span><span class="source-meta">最高人民法院 · 2025-01-15</span><span class="source-meta">与法释〔2025〕1号同日发布四个案例。案例一崔某某与陈某某离婚纠纷案：2009-01 登记结婚，2009-02 男方将婚前房屋加名至双方名下，2020 年分居离婚；房屋市场价值600万元，法院认定加名系对个人财产处分、房屋为共同财产，考虑婚姻存续十余年、男方负担较多家庭开销、女方对产权取得无贡献，判房屋归男方并酌定补偿120万元（未上诉生效）。案例二年范某某与许某某：2019-12 男方父母全款购房，2020-05 结婚，2021-08 父母将房屋登记至双方名下，未生育，2024 离婚；房屋价值30万元，法院判归许某某并酌定补偿7万元。案例四：违反忠实义务赠与第三人无效、全额返还。用于“加名不等于一人一半”的真实案例。</span><a class="source-url" href="https://www.court.gov.cn/zixun/xiangqing/452761.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">中华人民共和国契税法</span><span class="source-meta">全国人民代表大会常务委员会 · 2020-08-11</span><span class="source-meta">2020-08-11 通过，2021-09-01 施行。第一条承受土地房屋权属的单位和个人为纳税人；第二条转移包括房屋买卖、赠与、互换等；第三条税率3%至5%；第六条免征契税情形第（四）项：婚姻关系存续期间夫妻之间变更土地、房屋权属；第（五）项法定继承人通过继承承受。</span><a class="source-url" href="http://www.npc.gov.cn/c2/c30834/202008/t20200811_307161.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-6"><span class="source-number">6</span><span class="source-title">财政部 税务总局关于契税法实施后有关优惠政策衔接问题的公告（财政部 税务总局公告2021年第29号）</span><span class="source-meta">财政部、税务总局 · 2021-08-27</span><span class="source-meta">2021-08-27 发布，自2021-09-01 执行。第一条：夫妻因离婚分割共同财产发生土地、房屋权属变更的，免征契税。用于区分婚内加名（契税法第六条第四项）与离婚析产（本公告第一条）。</span><a class="source-url" href="https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202082/content.html" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">典型案例中的补偿数额是个案裁量结果，不是统一比例。本文为原创转述。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,141个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">证据与记录</a>
+<a href="#section-7">情形分支</a>
+<a href="#section-8">去哪里求助</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

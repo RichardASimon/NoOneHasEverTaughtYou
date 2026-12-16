@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="毕业求职那一年用得上：三方协议属于民事合同，不建立劳动关系，违约金条款一般有效但可请求按实际损失酌减；报到后另签劳动合同，违约金只剩两种法定情形。">
+<title>三方协议违约金：它不是劳动合同，签之前先算清这笔钱 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>三方协议违约金：它不是劳动合同，签之前先算清这笔钱</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">大学</span><span class="chip">工作与职业</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">三方协议违约金：它不是劳动合同，签之前先算清这笔钱</h1>
+      <p class="lead">毕业求职那一年用得上：三方协议属于民事合同，不建立劳动关系，违约金条款一般有效但可请求按实际损失酌减；报到后另签劳动合同，违约金只剩两种法定情形。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span><span>CN-mainland示例</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>先看清手里那份是什么。抬头写《全国普通高等学校毕业生就业协议书》的，是三方协议，不是劳动合同。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>找到两处关键条款：违约金数额与违约情形，以及单位违约（拒收、改条件）怎么算。</li>
+<li>把 offer、面试记录、薪资确认、签约现场照片留齐。以后谈解约，这些都是筹码。</li>
+<li>没想清楚前别签空白协议，也别口头答应"违约金你不用担心"。</li>
+<li>真要解约，按顺序来：书面告知单位、拿到解约函、回学校就业中心改派，别玩消失。</li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>签约会常常开在宣讲会后十分钟。桌上摊着打印好的协议，旁边一句"今天不签，明天名额就没了"。</p>
+<p>三方协议到底是什么。法院的表述很稳定：它属于民事合同，不是劳动合同，签了也不建立劳动关系。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>所以它的规则跟上班之后那套不一样。协议里的违约金条款，只要不违反禁止性规定、是真实意思，一般有效。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>这跟很多人以为的"违约金只能两种"正好相反。那条限制，管的是入职之后的劳动合同。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第二十五条）</p>
+<h2 id="section-3">适用边界</h2>
+<ul>
+<li>三方协议约定的是就业安排：报到时间地点、岗位、档案户口去向，以及违约责任。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>报到并开始用工，劳动关系才建立。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第七条）</li>
+<li>报到后要另签书面劳动合同。用工超过一个月不满一年没签的，单位要按月付二倍工资。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第十条、第八十二条）</li>
+<li>进入劳动关系后，只有服务期和竞业限制两种情形可以约定由劳动者承担违约金。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第二十二条、第二十三条、第二十五条）</li>
+<li>违约金定得过分高于损失，可请求法院或仲裁机构适当减少。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第五百八十五条）</li>
+<li>考上研究生或公务员，按协议条款通常属于终止情形，不算违约。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>协议版本、改派流程各省各校不同，签字前问学校就业中心。</li>
+</ul>
+<h2 id="section-4">具体怎么做</h2>
+<ol>
+<li><strong>认清文本，再签字。</strong> 三方协议不是劳动合同，别把它当"入职保障"。报到后那份劳动合同才决定工资、岗位、社保。</li>
+<li><strong>把违约金写进可谈的范围。</strong> 金额与单位的直接损失挂钩，例如校园招聘成本、岗位空缺损失，别留一个整数吓人的数字。</li>
+<li><strong>争取写清免责条款。</strong> 升学、考公、参军、体检不合格这几项，最好在协议里写明终止且不担违约责任。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>留证据。</strong> Offer 原件、薪资确认邮件、宣讲会承诺、签约通知的聊天记录，全部截屏保存。</li>
+<li><strong>解约按流程走。</strong> 书面通知单位，写清原因与时间；按约定协商违约金；拿到解约函后立即回学校就业中心办理改派。</li>
+<li><strong>单位违约一样索赔。</strong> 书面发函要求履行或赔偿，保存求职成本凭证。叶某案索赔 9000 元，法院以实际损失为基础酌定 5000 元。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>被告了别躲。</strong> 应诉并请求法院按实际损失酌减违约金。刘某已付 8000 元后起诉要求返还，因未举证违约金过高而败诉；反过来说，举证"过高"是关键。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+</ol>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的情况</th>
+<th>先做什么</th>
+<th>注意什么</th>
+</tr></thead><tbody>
+<tr>
+<td>拿了 offer，还没毕业</td>
+<td>签三方，盯住报到时间与岗位</td>
+<td>报到后还要签书面劳动合同</td>
+</tr>
+<tr>
+<td>想毁约去另一家</td>
+<td>先看违约金与免责条款</td>
+<td>公司说"随便走"不作数，要书面解约函</td>
+</tr>
+<tr>
+<td>单位拒收或改条件</td>
+<td>书面发函，保存求职成本凭证</td>
+<td>可要求赔偿，法院按实际损失酌定</td>
+</tr>
+<tr>
+<td>考上研究生或公务员</td>
+<td>按协议终止条款办手续</td>
+<td>有的协议写明终止，有的写成违约，要磨清楚</td>
+</tr>
+<tr>
+<td>报到后单位不签合同</td>
+<td>一个月内催签，保留工资条与考勤</td>
+<td>超过一个月可主张二倍工资</td>
+</tr>
+<tr>
+<td>三方写了"入职后仍要赔"</td>
+<td>核对是否属服务期或竞业限制</td>
+<td>其他名目的入职后违约金，与法律相抵</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">常见错版与谣言</h2>
+<ul>
+<li>"三方协议签了，公司得马上给我交社保。"——就业协议不建立劳动关系，劳动关系自用工之日起算。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（法律性质部分）<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第七条）</li>
+<li>"三方协议违约金不受限制，写多少赔多少。"——过分高于损失的可请求减少。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第五百八十五条）</li>
+<li>"单位毁约我没办法。"——单位单方解除构成违约，要赔实际损失。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>"签了三方，入职后公司还能照这个数扣钱。"——劳动关系里只有服务期、竞业限制两种违约金。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第二十五条）</li>
+<li>"有三方了就不用签劳动合同。"——报到后仍要签书面合同，超过一个月不签要给二倍工资。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup>（第八十二条）</li>
+<li>"违约金谈不下来只能认。"——可协商，进入诉讼可请求按实际损失酌减。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第五百八十五条）</li>
+<li>"升学、考公也算违约要赔钱。"——研究生或公务员录取后协议一般终止，具体看条款。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+</ul>
+<h2 id="section-7">不要做什么</h2>
+<ul>
+<li>不要签空白协议或"违约金待定"的协议。</li>
+<li>不要相信"违约金我们不计较"的口头承诺。</li>
+<li>不要不打招呼就不去报到，这可能构成违约。</li>
+<li>不要让同学代签，也不要由父母代签。</li>
+<li>不要在解约后把解约函原件只留给单位。</li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>三方协议原件（含补充条款）、学校签约记录。</li>
+<li>Offer 邮件、薪资与岗位确认、宣讲会承诺截图。</li>
+<li>与单位 HR 的聊天记录、通话录音（标明日期）。</li>
+<li>违约金支付凭证、解约函、改派材料。</li>
+<li>求职成本的票据：交通、体检、违约金、放弃的录用通知。</li>
+<li>学校就业中心的办理回执与日期。</li>
+</ul>
+<h2 id="section-9">去哪里求助</h2>
+<ul>
+<li>学校就业指导中心：协议版本、解约与改派流程。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>12333 人社服务热线：落户、档案、就业手续咨询。</li>
+<li>法律援助中心 12348；工会法律援助 12351。</li>
+<li>被起诉的，应诉并提交实际损失与约定过高的证据。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<ol>
+<li><strong>三方协议和劳动合同能同时存在吗？</strong></li>
+</ol>
+<p>可以。三者顺序是：签三方定去向，报到用工，再签书面劳动合同。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<ol>
+<li><strong>违约金写 2 万，我毁约只赔 2000 行吗？</strong></li>
+</ol>
+<p>约定一般有效，但可以协商，也可以请学校参与调解；进诉讼可请求按实际损失酌减。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第五百八十五条）</p>
+<ol>
+<li><strong>单位拖着不给解约函怎么办？</strong></li>
+</ol>
+<p>书面催告并保留邮寄凭证，同时联系学校就业中心说明情况，按学校流程办理。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中华人民共和国民法典</span><span class="source-meta">国家统计局（转载国家法律法规数据库文本） · 2020-05-28</span><span class="source-meta">2021-01-01 施行。物权编第二百七十一条业主专有部分所有权与共有部分共有和共同管理权；第二百七十八条业主共同决定九项事项，须专有部分面积和人数各三分之二以上业主参与表决；筹集维修资金、改建重建、改变共有部分用途或利用共有部分经营（第六至八项）须参与表决面积和人数各四分之三以上同意，使用维修资金等其他事项为参与表决的双过半；第二百八十一条维修资金属业主共有，经业主共同决定可用于电梯屋顶外墙无障碍设施等共有部分维修更新改造，筹集使用情况应定期公布，紧急情况下业主大会或业主委员会可依法申请使用；第二百八十四条业主可自行管理或委托物业服务企业；合同编第五百八十六条定金担保、数额不得超过主合同标的额 20%、超过部分不产生定金效力；第五百八十七条定金罚则（给付方违约无权请求返还、收受方违约双倍返还）；婚姻家庭编第一千零七十六条协议离婚应签书面协议并亲自申请；第一千零七十七条三十日冷静期内任何一方可撤回、期满后三十日内双方应亲自申请发证、未申请视为撤回；第一千零七十八条查明自愿并已协商一致予以登记；继承编第一千一百二十三条法定继承与遗嘱继承遗赠扶养协议的顺位；第一千一百二十七条法定继承顺序（第一顺序配偶子女父母，第二顺序兄弟姐妹祖父母外祖父母）；第一千一百二十九条尽主要赡养义务的丧偶儿媳女婿为第一顺序继承人；第一千一百三十条同一顺序一般均等及照顾多分少分规则；第一千一百四十一条必留份；第一千一百四十五条遗产管理人产生顺序；第一千一百五十五条胎儿预留份；第一千一百五十九条分割遗产应清偿税款债务并为双无继承人保留必要遗产；第一千一百六十一条以所得遗产实际价值为限清偿。网页发布日期为 2025-03-12，不是法律施行日期。</span><a class="source-url" href="https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">中华人民共和国劳动合同法</span><span class="source-meta">巴音郭楞蒙古自治州人民政府（官方发布） · 现行官方文本</span><span class="source-meta">用于书面合同、试用期、解除与劳动争议等规则；只转述，不复制条文。</span><a class="source-url" href="https://www.xjbz.gov.cn/xjbz/c101545/201912/e89aadf6896f4e19b1a50e6babd0548a.shtml" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">单方解除就业协议，要承担违约责任吗？（江西省赣州市中级人民法院）</span><span class="source-meta">江西省赣州市中级人民法院 · 2024-06-16</span><span class="source-meta">2024-06-16 发布。案例一：刘某与 A 学校及毕业院校签就业协议，约定单方违约付 8000 元，刘某解约后已付 8000 元又起诉要求返还，法院认为违约金条款不违反禁止性规定、系真实意思，刘某未举证违约金过高，驳回诉请。案例二：叶某、B 公司及学校签就业协议，两个月后 B 公司以经营和架构变化解约，叶某索赔 9000 元，法院以实际损失为基础、综合合同履行情况等酌定赔偿 5000 元。文中认定就业协议本质上属于民事合同，不属于劳动合同，签订就业协议不建立劳动关系；涉及民法典第五百零九条第一款、第五百七十七条、第五百八十三条、第五百八十五条第一款；附就业协议书与劳动合同在签订时间、主体、内容、终止事由上的对照表。只转述。</span><a class="source-url" href="https://gzzy.jxfy.gov.cn/article/detail/2024/06/id/8001668.shtml" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">试用期须含在劳动合同期限内 公益律师直播“带法”为求职学子撑起劳动权益“守护伞”（江西省人力资源和社会保障厅转载新法治报）</span><span class="source-meta">江西省人力资源和社会保障厅 · 2026-06-16</span><span class="source-meta">2026-06-16 发布，江西省人社厅劳动关系处与律师直播问答整理。要点：三方协议又称就业协议书，不属于劳动关系，不由劳动法律法规调整，而由民法典调整，举例小明签约后报到两个月辞职需按协议支付 5000 元违约金；大四在校生按三方协议约定入职不是劳动关系，以就业为目的实习符合劳动关系三要素可认定劳动关系；试用期须含在合同期限内、期限与次数法定、工资双达标；除服务期与竞业限制两类法定情形外用人单位不得要求劳动者承担违约金；竞业限制期限一般不超过 2 年、离职后按月付补偿，月补偿一般不低于离职前 12 个月平均工资的 30% 且不低于履行地最低工资；维权热线 12333、12348、12351。只转述。</span><a class="source-url" href="https://rst.jiangxi.gov.cn/jxsrlzyhshbzt/col/col47809/content/content_2069981464899526656.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">关于高校毕业生就业问题专答</span><span class="source-meta">芜湖市人力资源和社会保障局 · 2025-07-29</span><span class="source-meta">主管机关原文，用于三方就业协议与劳动合同的法律性质区别，以及签三方后仍需签书面劳动合同；协议样式和学校流程按属地核验。</span><a class="source-url" href="https://rsj.wuhu.gov.cn/ztzl/rsfy/8836383.html" rel="noopener noreferrer">官方原文</a></li></ol></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约1,764个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="2025 年起居民医保有了待遇等待期：固定 3 个月，断得越久等得越久，等待期内不报。本文跨 18 至 120 岁，把固定与变动、修复规则、连续参保激励和职工医保的区别分开算清。">
+<title>医保断缴之后：等待期怎么算，什么时候能报销 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>医保断缴之后：等待期怎么算，什么时候能报销</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">情形分支</a>
+<a href="#section-7">去哪里求助</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">金钱与消费</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">医保断缴之后：等待期怎么算，什么时候能报销</h1>
+      <p class="lead">2025 年起居民医保有了待遇等待期：固定 3 个月，断得越久等得越久，等待期内不报。本文跨 18 至 120 岁，把固定与变动、修复规则、连续参保激励和职工医保的区别分开算清。</p>
+      <div class="byline"><span>编辑组</span><span>约7分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h1 id="section-1">医保断缴之后：等待期怎么算，什么时候能报销</h1>
+<h2 id="section-2">先做这一步</h2>
+<ul>
+<li>先确认断的是哪种医保。2025 年起这套待遇等待期规则，明文针对城乡居民医保。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>居民医保没在集中参保期缴费，或者断过再参保：固定等待期 3 个月。</li>
+<li>断得越久等得越久。没连续参保的，每多断保 1 年，在 3 个月基础上再加 1 个月变动等待期。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>等待期内发生的医疗费用，医保不予报销。这是等待期的全部意义。</li>
+</ul>
+<h2 id="section-3">你会遇到什么</h2>
+<p>过去有个漏洞：平时不缴，生病那年再缴，缴完就用。2024 年 8 月国办发 38 号文把这个口子收紧了，理由写在解读里——不设约束，对连续参保的人不公平。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>规则由两个数相加，先记住这个结构：</p>
+<p><strong>第一个数是固定的 3 个月。</strong> 除新生儿等特殊群体外，没在集中参保期参保，或没连续参保，参保后都要等 3 个月。这个数不能修、不能减、不能免。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>第二个数是变动的，按断保年数算。</strong> 每多断 1 年，加 1 个月。断 1 年等 4 个月。断 3 年等 6 个月。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>变动那一部分可以花钱修。</strong> 每多缴 1 年费用，减少 1 个月变动等待期，缴费标准参照当年参保地的个人缴费标准。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 注意，能修的只有变动部分，固定 3 个月修不了。</p>
+<p><strong>还有一个下限。</strong> 连续断缴 4 年及以上的，修复以后固定与变动之和原则上不少于 6 个月。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 这一条最容易被算漏，下面用三个例子走一遍。</p>
+<div class="table-scroll"><table><thead><tr>
+<th>情形</th>
+<th>不修复</th>
+<th>多缴 1 年</th>
+<th>多缴 3 年</th>
+</tr></thead><tbody>
+<tr>
+<td>断 1 年</td>
+<td>4 个月</td>
+<td>3 个月</td>
+<td>3 个月</td>
+</tr>
+<tr>
+<td>断 3 年</td>
+<td>6 个月</td>
+<td>5 个月</td>
+<td>3 个月</td>
+</tr>
+<tr>
+<td>断 5 年</td>
+<td>8 个月</td>
+<td>7 个月</td>
+<td>5 个月，但受 6 个月下限约束</td>
+</tr>
+</tbody></table></div>
+<p>第三行是关键：断 5 年，按算式修到 5 个月，但已经触发"连续断缴 4 年及以上"的兜底，实际仍按 6 个月执行。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>反过来还有一笔奖励。连续参加居民医保满 4 年的，之后每连续参保 1 年，可以提高大病保险最高支付限额；当年基金零报销的，次年也能提高。两项每次提高原则上不低于 1000 元，累计不超过所在统筹地区大病保险原封顶线的 20%。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 断保后再参保，连续参保年数从零重新计算。</p>
+<h2 id="section-4">适用边界</h2>
+<p><strong>这套规则针对居民医保。</strong> 职工医保断缴怎么处理，由各统筹地区规定，不能把上面的算法直接搬过去。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 职工医保断缴后是限期补缴恢复、还是重新计算连续缴费时间、期限是几个月，必须问参保地。本文不给一个全国通行的天数，因为不存在。</p>
+<p>新生儿等特殊群体不适用这条规则。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>断缴影响的不只是等待期。职工医保参保人达到法定退休年龄时，累计缴费达到国家规定年限的，退休后不再缴纳基本医疗保险费；没达到的，可以缴费至规定年限。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 断缴会减少累计年限，这笔账要单独算。</p>
+<p>本文不讨论报销比例、起付线和目录范围。那些是待遇水平问题，与等待期是两件事。</p>
+<h2 id="section-5">具体怎么做</h2>
+<ol>
+<li><strong>查状态。</strong> 在国家医保服务平台 APP 查参保状态、缴费记录和最近一次缴费年度，确认是断缴还是根本没参。</li>
+<li><strong>算总月数。</strong> 固定 3 个月，加断保年数，得出不修复时的等待期。断 4 年以上的，直接按 6 个月起算。</li>
+<li><strong>决定修不修。</strong> 用多缴 1 年保费换少等 1 个月，值不值得看你近期有没有确定要做的检查或手术。有明确就医计划的，多缴往往划算。</li>
+<li><strong>在集中参保期缴费。</strong> 居民医保按年缴，集中参保期由各地公布，多数在年底前缴下一年度。错过就要面对等待期。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>记住起算点。</strong> 等待期从参保缴费之后起算，不是从生病那天倒推。缴费凭证上的日期就是你的起点。</li>
+<li><strong>安排等待期内的就医。</strong> 等待期内的费用要自付。能推到生效后的非紧急治疗，和医生商量时间；急症该看就看，别为了报销拖病情。</li>
+<li><strong>职工医保断缴单独问。</strong> 打参保地电话，问补缴期限、能不能补、补了待遇从哪天恢复。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>每年对一次账。</strong> 缴费记录、参保状态、连续参保年数，一年核一次。激励额度是按年累积的，断一年就清零重算。</li>
+</ol>
+<h2 id="section-6">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>如果你的情况是……</th>
+<th>先做什么</th>
+<th>注意什么</th>
+</tr></thead><tbody>
+<tr>
+<td>换工作，职工医保断了两月</td>
+<td>问参保地补缴期限</td>
+<td>职工医保规则属地，别套居民医保算法<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>自由职业，居民医保忘了缴</td>
+<td>立即补缴，算等待期</td>
+<td>固定 3 个月起，断几年加几个月<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>已断 5 年，想马上做手术</td>
+<td>先算修复后仍至少 6 个月</td>
+<td>兜底条款会推翻你的算式<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>孩子刚出生要参保</td>
+<td>问新生儿参保政策</td>
+<td>属特殊群体，规则不同<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>连续缴了 6 年，没住过院</td>
+<td>查大病保险额度是否已提高</td>
+<td>连续参保与零报销两项激励可叠加<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>去年断缴，今年补上</td>
+<td>连续参保年数重新计算</td>
+<td>之前的年份不接续<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>快退休，缴费年限不够</td>
+<td>问能否缴至规定年限</td>
+<td>退休后免缴的前提是年限达标<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+<tr>
+<td>单位说给补缴社保</td>
+<td>核实补缴月份和到账时间</td>
+<td>补缴不等于待遇立即恢复</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-7">去哪里求助</h2>
+<ul>
+<li><strong>参保地医保经办机构</strong>：等待期起算、修复缴费、职工医保补缴期限，都问这里。</li>
+<li><strong>国家医保服务平台 APP</strong>：查参保状态、缴费记录、大病保险额度。</li>
+<li><strong>税务或社区代收渠道</strong>：居民医保缴费入口，以当地公布为准。</li>
+<li><strong>单位人事</strong>：在职职工断缴多因漏缴，先让人事核实并补缴。</li>
+<li><strong>医保服务热线</strong>：多地已开通 12393，也可拨 12345 转医保。</li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<p>保存每年缴费凭证或电子回单、参保状态截图、补缴受理回执、待遇生效日期通知。职工医保的，保留劳动合同、工资条和社保缴费明细，单位漏缴时这些是要求补缴的依据。</p>
+<p>等待期内发生费用的，保留发票和费用清单，日后核对是否确实落在等待期内。</p>
+<h2 id="section-9">常见错版与谣言</h2>
+<ul>
+<li><strong>"断缴了补上就能马上报销。"</strong> 2025 年起有两段等待期：固定三个月，加上按断保年数算的变动期，每多断一年加一个月。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 变动部分可以多缴费修复，固定三个月修不了，等待期内的费用不报。</li>
+<li><strong>"断缴一次，之前缴的年限全清零。"</strong> 清零的不是缴费记录，是连续参保年数和已积累的激励额度。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 断保后再参保，连续年数从头算，大病保险的奖励额度也跟着重来。</li>
+</ul><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">国务院办公厅关于健全基本医疗保险参保长效机制的指导意见</span><span class="source-meta">国务院办公厅 · 2024-08-01</span><span class="source-meta">国办发〔2024〕38号。二（二）职工医保个人账户可用于支付参保人员近亲属参加居民医保的个人缴费及已参保近亲属在定点医药机构就医购药的个人自付费用，共济范围由配偶父母子女扩至近亲属；放开放宽参保户籍限制，推动外地户籍中小学生、学龄前儿童在常住地参加居民医保；二（三）自2025年起对断保人员再参保可降低大病保险最高支付限额，连续参加居民医保满4年后每连续参保1年可提高限额、当年零报销次年可提高限额，每次提高原则上不低于1000元、累计不超过所在统筹地区大病保险原封顶线20%，断保后再参保连续参保年数重新计算；自2025年起除新生儿等特殊群体外，未在集中参保期参保或未连续参保的设置固定待遇等待期3个月，未连续参保的每多断保1年增加变动等待期1个月，可缴费修复（每多缴1年减1个月），连续断缴4年及以上修复后两项之和原则上不少于6个月，等待期内费用不予报销，缴费参照当年参保地个人缴费标准，具体标准由各省份确定；政策自2024年缴费参加2025年基本医保起算。</span><a class="source-url" href="https://www.gov.cn/zhengce/content/202408/content_6965741.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">中华人民共和国社会保险法（2018年修正）</span><span class="source-meta">全国人民代表大会常务委员会 · 2018-12-29</span><span class="source-meta">第十条职工应当参加基本养老保险，无雇工个体工商户、非全日制从业人员及其他灵活就业人员可以参加、由个人缴费；第十六条达到法定退休年龄累计缴费满15年按月领取，不足15年可缴至满15年；第十九条个人跨统筹地区就业基本养老保险关系随本人转移、缴费年限累计计算、分段计算统一支付；第二十三条职工应当参加职工基本医疗保险、由用人单位和职工共同缴纳，无雇工个体工商户、非全日制从业人员及其他灵活就业人员可以个人缴费参加；第二十七条退休时累计缴费达到国家规定年限的，退休后不再缴纳基本医疗保险费；第二十八条符合基本医疗保险药品目录、诊疗项目、医疗服务设施标准以及急诊、抢救的医疗费用按规定从基金支付；第二十九条应由基金支付的部分由经办机构与医疗机构、药品经营单位直接结算，行政部门应建立异地就医医疗费用结算制度；第三十条四类费用不纳入基金支付（应从工伤保险基金支付、应由第三人负担、应由公共卫生负担、在境外就医），第三人负担部分第三人不支付或无法确定时基金先行支付并有权追偿；第三十二条基本医疗保险关系随本人转移、缴费年限累计计算；第五十二条失业保险关系随本人转移、缴费年限累计计算；另核第二十三条灵活就业人员可参加职工基本医疗保险、第四十八条领取失业保险金期间职工基本医保费从失业保险基金支付、第五十条用人单位十五日内告知名单且失业人员凭解除证明办理失业登记并凭登记证明申领失业金、失业保险金领取期限自办理失业登记之日起计算、第六十条用人单位自行申报按时足额缴费且职工部分由单位代扣代缴、第六十三条未按时足额缴纳的责令限期缴纳或补足及逾期查询账户划拨与申请法院扣押查封拍卖、第七十四条用人单位和个人可免费查询核对缴费与待遇记录、第八十二条任何组织或个人有权举报投诉且不属于本部门职责的书面通知并移交、第八十六条按日加收万分之五滞纳金且逾期可处欠缴数额一倍以上三倍以下罚款。只转述。</span><a class="source-url" href="http://www.npc.gov.cn/npc///c2/c30834/201905/t20190521_296659.html" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">本文为原创转述。等待期具体标准、集中参保期和职工医保补缴规则由各省份与统筹地区确定，以当地现行文件为准。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约1,824个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">具体怎么做</a>
+<a href="#section-6">情形分支</a>
+<a href="#section-7">去哪里求助</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">常见错版与谣言</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

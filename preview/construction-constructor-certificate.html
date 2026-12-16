@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="一级、二级建造师都是先考试拿资格证，再注册才能以注册建造师名义执业，注册证3年一延续。挂靠会被撤销注册、3年内不得再申请，满65周岁不予注册，从入行到中年跨阶段都用得上。">
+<title>建造师：考下证不等于能当项目经理，挂靠会被撤销注册 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>建造师：考下证不等于能当项目经理，挂靠会被撤销注册</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">职场起步</span><span class="chip">工作与职业</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">建造师：考下证不等于能当项目经理，挂靠会被撤销注册</h1>
+      <p class="lead">一级、二级建造师都是先考试拿资格证，再注册才能以注册建造师名义执业，注册证3年一延续。挂靠会被撤销注册、3年内不得再申请，满65周岁不予注册，从入行到中年跨阶段都用得上。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>先分清你要考一级还是二级建造师，两者的报名起点不一样。</li>
+<li>核对毕业专业是否在专业对照表里，再看学历和施工管理工作年限。</li>
+<li>已经拿证的人，查注册证书到期日和本注册周期的继续教育学时。</li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>建造师是执业资格，不是一张上岗胸牌。建筑法第十四条规定，从事建筑活动的专业技术人员要依法取得相应执业资格证书，并在证书许可的范围内从事建筑活动。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>证书分两级。一级注册建造师由国务院住房城乡建设主管部门审批；二级由省级住房城乡建设主管部门受理审批，审批结果报国务院住建部门备案。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>考过试拿到的是资格证书。要执业，还得受聘于一个相关单位并申请注册，取得注册证书和执业印章。没有注册证书和执业印章的，不得担任大中型建设工程项目的施工单位项目负责人，也不能以注册建造师的名义从事活动。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>注册证有期限。注册证书和执业印章有效期 3 年，届满前 30 日申请延续，延续后还是 3 年。取得资格证书后 3 年内要提出初始注册申请，逾期要补继续教育。每个注册有效期内的继续教育，必修课和选修课各 60 学时。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<h2 id="section-3">适用边界</h2>
+<p>本文讲一级、二级建造师的报名衔接、注册、延续和执业边界。注册建造师分十个专业，各专业的工程规模标准和执业范围另有规定。二级建造师的报名条件、社保审核和考试安排由各省确定，以本省当年考务通知为准。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></p>
+<h2 id="section-4">具体怎么做</h2>
+<p>第一步，对报名条件。一级建造师自 2022 年起按新年限执行。工程类或工程经济类大专学历，从事施工管理工作满 4 年。工学门类、管理科学与工程类本科学历满 3 年。硕士学位满 2 年，博士学位满 1 年。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p>
+<p>二级建造师的门槛起点更低。以 2026 年广州考区为例，具备工程类或工程经济类中等专科以上学历，并从事建设工程项目施工管理工作满 2 年即可报名。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup> 各省对非工程类专业、工作年限的放宽口径不同，报名前看本省通知。</p>
+<p>第二步，考过之后办注册。初始注册要提交注册申请表、资格证书、学历证书和身份证明、聘用劳动合同等材料。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 一级建造师通过聘用单位向省级住建部门提交材料，省级部门 5 日内报国务院住建部门审批；二级由省级住建部门受理审批。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>第三步，盯住期限。注册有效期届满 30 日前申请延续。变更执业单位的，要先与原单位解除劳动关系，再办理变更注册，变更后仍延续原注册有效期。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>第四步，避开不予注册的情形。申请在两个以上单位注册、未达到继续教育要求、被吊销注册证书不满 2 年、年龄超过 65 周岁等，都不予注册。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>情形</th>
+<th>怎么处理</th>
+</tr></thead><tbody>
+<tr>
+<td>刚考过，还没找到单位</td>
+<td>先别急着注册。资格证书不因未注册作废，但初始注册最好在签发之日起 3 年内办，逾期要补继续教育</td>
+</tr>
+<tr>
+<td>换工作到另一家施工企业</td>
+<td>与原单位解除劳动关系，办变更注册；变更后沿用原有效期，不用重新考试</td>
+</tr>
+<tr>
+<td>注册证到期忘了延续</td>
+<td>期满未延续，注册证书和执业印章失效；重新具备条件后可重新申请注册</td>
+</tr>
+<tr>
+<td>想多接项目多挂一家</td>
+<td>申请在两个以上单位注册的不予注册；同时在两个以上单位执业属禁止行为，会被警告、责令改正并罚款</td>
+</tr>
+<tr>
+<td>证书被中介借去用</td>
+<td>注册单位与社保、公积金缴存单位不一致会被比对出来；违规挂证撤销注册，3 年内不得再申请</td>
+</tr>
+<tr>
+<td>满 65 周岁</td>
+<td>不予注册；已注册的满 65 周岁，证书和执业印章失效</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">常见错版与谣言</h2>
+<ul>
+<li>"考下一建证就能当项目经理、签字盖章了。" 资格证只是前提。取得资格证书后要受聘于相关单位并注册，拿到注册证书和执业印章，才能担任施工单位项目负责人。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>"建造师证挂到别的公司，一年能收几万块。" 2024 年住建部、人社部专项治理把注册单位与实际工作单位不一致、出租出借证书列为查处对象，并比对社保缴费和公积金缴存信息。违规者撤销注册许可，3 年内不得再次申请注册。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup> 住建部 2025 年 9 月一份撤销决定书就写明，某人在油田公司工作，证书却注册在另一家安装公司，被撤销注册并 3 年内不得再申请。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li>"注册证终身有效，不用延续。" 有效期 3 年，届满前 30 日申请延续；期满未延续，证书和印章失效。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>"证考下来什么时候注册都行。" 初始注册应当在资格证书签发之日起 3 年内提出，逾期要符合继续教育要求。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>"二建和一建一样，都要大专起步。" 一建起点是大专；二建起点是工程类或工程经济类中专以上学历，工作满 2 年，具体看本省通知。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>"可以同时在两家公司注册，多挂一家多一份钱。" 申请在两个以上单位注册的不予注册；同时在两个以上单位受聘或者执业，属于禁止行为。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>"干到退休都能注册。" 年龄超过 65 周岁不予注册；已注册的满 65 周岁注册证书失效。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-7">不要做什么</h2>
+<ul>
+<li>不要把证书交给中介挂靠，也不要把社保挂到非实际工作单位。专项治理明确把这类行为纳入查处范围。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>不要用虚假材料申请注册。提供虚假材料申请注册的，1 年内不得再次申请；以欺骗、贿赂手段取得注册的，撤销注册并 3 年内不得再申请。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>不要同时在两个及以上项目担任施工单位项目负责人。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>不要以为换了单位不办变更也能继续执业。未办理变更注册而继续执业，会责令限期改正，逾期可罚款。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>资格考试报名表、成绩单、资格证书。</li>
+<li>劳动合同、社保缴费记录、住房公积金缴存记录。</li>
+<li>注册证书、执业印章、继续教育合格证明。</li>
+<li>注册、变更、延续的受理回执和审批结果截图。</li>
+</ul>
+<h2 id="section-9">去哪里求助</h2>
+<ul>
+<li>注册审批和投诉：省级住房城乡建设主管部门政务服务窗口。</li>
+<li>一级建造师注册结果和撤销公告：住房和城乡建设部官网。</li>
+<li>挂证线索举报：当地住建部门、人社部门公布的投诉举报渠道。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<p>问：考完试不注册，成绩会作废吗？<br>答：资格证书不因未注册作废。但超过 3 年申请初始注册，要符合本专业继续教育要求。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>问：证书被单位扣押怎么办？<br>答：注册证书和执业印章由注册建造师本人保管、使用；单位扣押可向注册机关反映。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>问：二级建造师能在别的省用吗？<br>答：二级建造师由省级住建部门审批，注册和执业按注册地规定执行。跨省执业前，先确认当地是否认可。</p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中华人民共和国建筑法（2019年修正）</span><span class="source-meta">全国人民代表大会常务委员会 · 2019-04-23</span><span class="source-meta">1997-11-01 通过，2011、2019 两次修正。第十二、十三条从事业单位条件与资质等级；第十四条从事建筑活动的专业技术人员应当依法取得相应执业资格证书，并在执业资格证书许可的范围内从事建筑活动；第二十六条禁止超越资质等级承揽工程，禁止以任何形式用其他企业名义承揽工程、允许他人使用本企业资质证书营业执照；第二十八条禁止转包；第二十九条分包规则。只转述。</span><a class="source-url" href="http://www.npc.gov.cn/c2/c30834/201906/t20190608_298044.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">注册建造师管理规定（2016年修正）</span><span class="source-meta">住房和城乡建设部 · 2006-12-28</span><span class="source-meta">2006-12-28 建设部令第153号发布，2016-09-13 住建部令第32号修正。第三条注册建造师定义，未取得注册证书和执业印章不得担任大中型项目施工单位项目负责人；第五条分一级、二级；第六条初始注册条件；第十条注册证书与执业印章有效期3年；第十一条初始注册自资格证书签发之日起3年内提出，逾期需继续教育；第十二条届满30日前申请延续，延续有效期3年；第十三条变更执业单位应解除劳动关系并办理变更，变更后仍延续原有效期；第十五条不予注册十一种情形（含申请在两个以上单位注册、年龄超过65周岁、被吊销注册证书不满2年）；第十六条证书失效情形；第十七条注销；第二十一条不得同时在两个及以上项目担任施工单位项目负责人；第二十三条每一注册有效期继续教育必修课、选修课各60学时；第二十六条禁止行为（允许他人以本人名义执业、同时在两个以上单位受聘执业、出租出借转让资格证书注册证书执业印章等）；第三十三条虚假材料申请注册1年内不得再次申请；第三十四条欺骗贿赂取得注册撤销、3年内不得再次申请并罚款；第三十五条未取得注册证书担任项目负责人或冒名执业警告、责令停止、1万元以上3万元以下罚款；第三十七条有第二十六条行为警告、责令改正、1万元以下或违法所得3倍以下且不超过3万元罚款。只转述。</span><a class="source-url" href="https://www.mohurd.gov.cn/gongkai/zhengce/gzk/art/2022/art_17337_763849.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">关于开展工程建设领域专业技术人员违规“挂证”行为专项治理的通知（建办市函〔2024〕283号）</span><span class="source-meta">住房和城乡建设部办公厅、人力资源社会保障部办公厅 · 2024-07-31</span><span class="source-meta">2024-07-31 印发。治理对象为勘察设计注册工程师、注册建筑师、建造师、监理工程师、造价工程师等专业技术人员注册单位与实际工作单位不一致、出租出借注册执业资格证书等行为；自查自纠 2024年8月至10月，排查处理 2024年11月至2025年2月；结合社保缴费、住房公积金缴存信息全面比对，重点核查注册单位与社保缴纳、住房公积金缴存单位不一致；对违规挂证人员撤销注册许可、3年内不得再次申请注册，对违规使用挂证人员的单位公开并纳入资质动态核查，对违规中介依法查处。只转述。</span><a class="source-url" href="https://www.gov.cn/zhengce/zhengceku/202408/content_6967580.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">关于做好2022年度一级建造师职业资格考试报名等相关工作的通知</span><span class="source-meta">贵州省住房和城乡建设厅 · 2022-09-21</span><span class="source-meta">2022-09-21 发布。按人社部发〔2022〕8号，自2022年起一级建造师工作年限：工程类或工程经济类大专学历满4年；工学门类、管理科学与工程类本科学历满3年；硕士学位满2年；博士学位满1年；考全科须在连续2个考试年度内通过4个科目；免二科须持有2003-12-31前建设部颁发的一级项目经理资质证书及高级职称或大专以上学历施工管理满20年；增报专业须已取得一建资格证书。只转述。</span><a class="source-url" href="https://zfcxjst.guizhou.gov.cn/zxfw/zyzgks/tz/202209/t20220921_90000269.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">2026年度二级建造师执业资格考试报考热点问答</span><span class="source-meta">广州市人力资源和社会保障局 · 2026-03-16</span><span class="source-meta">2026-03-16。2026年度二级建造师考试于5月30日至31日举行，专业工程管理与实务分建筑工程、公路工程、矿业工程、机电工程、市政公用工程、水利水电工程6个专业；报考条件按人发〔2002〕111号等：具备工程类或工程经济类中等专科以上学历并从事建设工程项目施工管理工作满2年；取得二级项目经理资质及以上证书并符合条件可免试建设工程施工管理；免试与增项按本省规定；报名信息填报2026-03-16至03-26。只转述。</span><a class="source-url" href="https://rsj.gz.gov.cn/ywzt/rcgz/rsks/bmtz/content/post_10727129.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-6"><span class="source-number">6</span><span class="source-title">住房和城乡建设部撤销行政许可决定书（建督撤字〔2025〕42号）</span><span class="source-meta">住房和城乡建设部 · 2025-09-19</span><span class="source-meta">2025-09-19。经调查核实，某人在中国石油天然气股份有限公司长庆油田分公司工作期间，违规将一级建造师执业资格证书注册在庆阳华鑫安装工程有限公司，存在以欺骗等不正当手段取得注册证书的行为；依据行政许可法第六十九条、第七十九条和注册建造师管理规定第三十四条，撤销一级建造师注册，自撤销注册之日起3年内不得再次申请一级建造师注册。因已注销，作出3年内不予受理的处理决定。只转述，不写姓名。</span><a class="source-url" href="https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2025/art_3c567d9950f443ee86ceedde379dea6a.html" rel="noopener noreferrer">官方原文</a></li></ol></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,018个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

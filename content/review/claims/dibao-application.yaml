@@ -1,0 +1,200 @@
+guide: dibao-application
+claims:
+- id: c1
+  priority: P0
+  claim: 国家对共同生活的家庭成员人均收入低于当地最低生活保障标准，且符合当地最低生活保障家庭财产状况规定的家庭，给予最低生活保障。
+  sources:
+  - src-statecouncil-social-assistance-2014
+  locator: 社会救助暂行办法第九条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c2
+  priority: P0
+  claim: 最低生活保障标准由省级或设区的市级人民政府确定、公布，并根据当地经济社会发展水平和物价变动情况适时调整。
+  sources:
+  - src-statecouncil-social-assistance-2014
+  locator: 第十条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c3
+  priority: P0
+  claim: 对批准获得最低生活保障的家庭，按共同生活的家庭成员人均收入低于当地最低生活保障标准的差额，按月发给最低生活保障金。
+  sources:
+  - src-statecouncil-social-assistance-2014
+  locator: 第十二条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c4
+  priority: P0
+  claim: 最低生活保障家庭的人口、收入、财产状况发生变化的应及时告知；民政部门及乡镇（街道）应定期核查，并及时决定增发、减发或停发，决定停发的应书面说明理由。
+  sources:
+  - src-statecouncil-social-assistance-2014
+  locator: 第十三条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c5
+  priority: P0
+  claim: 有劳动能力但未就业的最低生活保障家庭成员，无正当理由连续 3 次拒绝接受介绍的与其健康状况、劳动能力相适应的工作的，县级人民政府民政部门应决定减发或停发其本人的最低生活保障金。
+  sources:
+  - src-statecouncil-social-assistance-2014
+  locator: 第四十五条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c6
+  priority: P0
+  claim: 采取虚报、隐瞒、伪造等手段骗取社会救助资金、物资或者服务的，由有关部门决定停止社会救助，责令退回非法获取的救助资金、物资，可以处非法获取的救助款额或者物资价值 1 倍以上 3 倍以下的罚款。
+  sources:
+  - src-statecouncil-social-assistance-2014
+  locator: 第六十八条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c7
+  priority: P0
+  claim: 申请最低生活保障以家庭为单位，由申请家庭确定一名共同生活的家庭成员作为申请人，向户籍所在地乡镇人民政府（街道办事处）提出书面申请；实施网上申请受理的地方可通过互联网提出申请。
+  sources:
+  - src-mca-dibao-review-2021
+  locator: 最低生活保障审核确认办法第四条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c8
+  priority: P0
+  claim: 共同生活的家庭成员申请有困难的，可委托村（居）民委员会或他人代为提出申请；乡镇（街道）、村（居）委会发现困难家庭可能符合条件但未申请的，应主动告知。
+  sources:
+  - src-mca-dibao-review-2021
+  locator: 第六条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c9
+  priority: P0
+  claim: 共同生活的家庭成员包括配偶、未成年子女、已成年但不能独立生活的子女（含在校接受全日制本科及以下学历教育的子女）、其他具有法定赡养扶养抚养义务关系并长期共同居住的人员；连续三年以上脱离家庭独立生活的宗教教职人员、服刑强戒或宣告失踪人员不计入。
+  sources:
+  - src-mca-dibao-review-2021
+  locator: 第七条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c10
+  priority: P0
+  claim: 低保边缘家庭中持证的一、二级重度残疾人和三级智力、三级精神残疾人，患当地认定重特大疾病的人员，脱离家庭在宗教场所居住三年以上的困难宗教教职人员等，可单独提出申请；低保边缘家庭一般指人均收入低于当地低保标准 1.5 倍且财产合规的家庭。
+  sources:
+  - src-mca-dibao-review-2021
+  locator: 第八条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c11
+  priority: P0
+  claim: 家庭收入包括工资性收入、经营净收入、财产净收入、转移净收入；国家规定的优待抚恤金、计划生育奖励与扶助金、奖学金、见义勇为等奖励性补助，政府发放的各类社会救助款物，“十四五”期间中央确定的城乡居民基本养老保险基础养老金等不计入；因残疾、患重病增加的刚性支出和必要就业成本可适当扣减。
+  sources:
+  - src-mca-dibao-review-2021
+  locator: 第十三条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c12
+  priority: P0
+  claim: 家庭财产包括银行存款、证券、基金、商业保险、债权、互联网金融资产以及车辆，不动产包括房屋、林木等定着物；维持家庭生产生活的必需财产可在认定时豁免。
+  sources:
+  - src-mca-dibao-review-2021
+  locator: 第十四条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c13
+  priority: P0
+  claim: 乡镇（街道）应自受理之日起 3 个工作日内启动家庭经济状况调查；入户调查每组调查人员不得少于 2 人；县级民政部门可在收到核对提请后 3 个工作日内启动信息核对，依法依规查询户籍、纳税、社保、不动产、市场主体、公积金、车船、银行存款、商业保险、证券、互联网金融资产等信息。
+  sources:
+  - src-mca-dibao-review-2021
+  locator: 第十五条至第十七条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c14
+  priority: P0
+  claim: 乡镇（街道）提出初审意见并在申请家庭所在村（社区）公示，公示期为 7 天；县级民政部门收到材料后 10 个工作日内提出审核确认意见；审核确认应自受理之日起 30 个工作日内完成，特殊情况可延长至 45 个工作日。
+  sources:
+  - src-mca-dibao-review-2021
+  locator: 第十九条、第二十条、第二十二条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c15
+  priority: P0
+  claim: 符合条件的从作出确认同意决定之日下月起发放最低生活保障金，不符合条件的应在作出决定 3 个工作日内书面告知申请人并说明理由；低保金可按差额或分档计算，原则上按月社会化发放。
+  sources:
+  - src-mca-dibao-review-2021
+  locator: 第二十一条、第二十三条、第二十五条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c16
+  priority: P0
+  claim: 乡镇（街道）应定期核查：对短期内经济状况变化不大的家庭每年核查一次，对收入来源不固定、家庭成员有劳动能力的每半年核查一次；增发、减发、停发应符合法定事由和程序，减发停发的应告知并说明理由。
+  sources:
+  - src-mca-dibao-review-2021
+  locator: 第三十一条、第三十二条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c17
+  priority: P1
+  claim: 对就业后家庭人均收入超过当地最低生活保障标准的家庭，县级民政部门可给予一定时间的渐退期。
+  sources:
+  - src-mca-dibao-review-2021
+  locator: 第三十三条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review
+- id: c18
+  priority: P0
+  claim: 申请或已获得最低生活保障的家庭成员对民政部门作出的具体行政行为不服的，可以依法申请行政复议或提起行政诉讼。
+  sources:
+  - src-mca-dibao-review-2021
+  locator: 第三十八条
+  opened_at: 2026-12-16
+  verification: verified-external
+  checked_by: editorial
+  checked_at: 2026-12-16
+  status: pending-professional-review

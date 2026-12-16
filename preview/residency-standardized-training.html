@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="住院医师规范化培训是临床医师的必经阶段，本科走三年加三年，专科走三年加两年。培训期间签协议或劳动合同，有工资或生活补助；过程和结业考核都合格才发合格证书。从毕业到独立行医跨阶段，待遇与出路一次说清。">
+<title>住院医师规范化培训：几年、拿什么证、待遇怎么算 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>住院医师规范化培训：几年、拿什么证、待遇怎么算</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">大学</span><span class="chip">工作与职业</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">住院医师规范化培训：几年、拿什么证、待遇怎么算</h1>
+      <p class="lead">住院医师规范化培训是临床医师的必经阶段，本科走三年加三年，专科走三年加两年。培训期间签协议或劳动合同，有工资或生活补助；过程和结业考核都合格才发合格证书。从毕业到独立行医跨阶段，待遇与出路一次说清。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h2 id="section-1">先做这一步</h2>
+<ul>
+<li>先确认自己属于哪类培训对象。拟从事临床医疗工作的医学类本科及以上毕业生，以及已经取得执业医师资格需要接受培训的人。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>再看学历对应的时间。本科及以上走「5+3」模式。专科毕业走「3+2」模式。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>报名只走省级卫生健康部门和培训基地公布的招收渠道，别找中介。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第十九、二十一条）</li>
+<li>决定前问清三件事：签的是培训协议还是劳动合同，补助或工资怎么发，结业考核没通过怎么办。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（第十六项）<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第二十五、二十八条）</li>
+</ul>
+<h2 id="section-2">你会遇到什么</h2>
+<p>规培就是走形式，跟着转一圈就发证——培训基地原则上要是三级甲等医院，还要经省级卫生健康行政部门认定。培训分过程考核和结业考核。过程考核合格、并且通过医师资格考试，才能参加结业考核。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第九、二十八条）</p>
+<p>规培期间算学生，没有工资——单位委派的人，原人事和工资关系不变，委派单位发的工资低于基地同等条件住院医师的部分，由培训基地补足。面向社会招收的人，与基地签培训协议或劳动合同，生活费由基地发给。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>规培合格就自动升主治——培训合格证书是临床医学专业中级技术岗位聘用的条件之一，不是自动晋升。到基层工作的，可以提前一年参加全国卫生专业技术中级资格考试，同等条件优先聘用。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>住培合格就等于拿了专硕学位——政策说的是「两个同等对待」。面向社会招收的普通高校应届毕业生，培训合格当年就业时，在招聘、派遣、落户上按应届毕业生同等对待。经住培合格的本科学历临床医师，在招聘、职称晋升、岗位聘用、薪酬待遇上，与临床医学、中医专业学位硕士研究生同等对待。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（第十六项）</p>
+<p>规培必须待满三年——培训年限一般是三年。已经有医学类相应专业学位研究生学历，或者已经从事临床医疗工作的人，具体时间由培训基地定。没完成或者考核不合格的可以顺延，顺延一般不超过三年，顺延期间的费用自己承担。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第二十五条）</p>
+<p>规培期间不能考执业医师——能考。规培学员在培训基地所在地的考点报名，基地提供名单，并标注是专硕规培还是社会规培。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></p>
+<p>规培只招本科以上——专科毕业生走「3+2」模式，三年专科毕业后接受两年住院医师规范化培训。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<h2 id="section-3">适用边界</h2>
+<p>本文讲住院医师规范化培训本身：谁要参加、几年、怎么考核、拿什么证、待遇如何安排、结束后怎么衔接职称与执业。执业注册怎么办、执业范围怎么记，在《医师执业注册》一页。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十八条）</p>
+<p>医师法和国务院文件把这项制度确定为长期安排，不是一次性的试点。国家建立健全住院医师规范化培训制度，保障培训期间待遇，严格过程管理与结业考核。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup>（第三十八条）</p>
+<h2 id="section-4">具体怎么做</h2>
+<p>第一步，判断自己要不要培训。到二〇二〇年，所有新进入医疗岗位的本科及以上学历临床医师，都要接受住院医师规范化培训。已经取得执业医师资格、需要培训的，也属于招募对象。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>第二步，看模式。本科及以上是「5+3」，五年医学类专业教育加三年住院医师规范化培训。专科是「3+2」，三年专科加两年毕业后培训。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>第三步，找基地。培训基地原则上设在三级甲等医院，由省级卫生健康行政部门认定。其他三级甲等医院、妇幼保健院、二级甲等医院和基层医疗卫生机构，可以作为协同单位。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第九条）</p>
+<p>第四步，走正规招收。省级卫生健康行政部门公布招收信息，基地审核材料、组织招收考核，公开公平、择优录取、双向选择。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第十九、二十一、二十条）</p>
+<p>第五步，签协议。单位委派的人，由委派单位、培训基地和本人三方签委托培训协议。面向社会招收的人，与基地签培训协议；二〇二〇年起要求基地依法与其签订劳动合同，到期终止、自主择业。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第二十条）<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup>（第十六项）</p>
+<p>第六步，把执业注册办好。已经取得医师资格的，把培训基地登记为执业地点，可以不限执业范围。还没取得资格的，在带教人员指导下从事临床诊疗，可以参加医师资格考试；取得资格后注明类别，不限执业范围。培训结束后按规定办理变更。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>第七步，盯住出科和结业。严格出科考核，年度业务水平测试和结业考核结果会拿来做基地监测预警和管理评价。结业考核分理论考核和临床实践能力考核，合格后发统一制式的培训合格证书。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup> <sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第三十、三十一条）</p>
+<h2 id="section-5">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>情形</th>
+<th>怎么处理</th>
+</tr></thead><tbody>
+<tr>
+<td>单位委派在岗医师</td>
+<td>三方签委托培训协议，原人事工资关系不变，差额由基地补足</td>
+</tr>
+<tr>
+<td>面向社会招收的应届生</td>
+<td>与基地签劳动合同，培训合格当年就业按应届毕业生同等对待</td>
+</tr>
+<tr>
+<td>已取得执业医师资格</td>
+<td>以培训基地为执业注册地点，可不限执业范围，培训结束办变更</td>
+</tr>
+<tr>
+<td>还没取得医师资格</td>
+<td>在带教人员指导下诊疗，同时报名参加医师资格考试</td>
+</tr>
+<tr>
+<td>专科毕业生</td>
+<td>走「3+2」，专科三年加毕业后培训两年</td>
+</tr>
+<tr>
+<td>已在读临床医学专硕</td>
+<td>按研究生教育规定执行，并按规定享受生活补贴</td>
+</tr>
+<tr>
+<td>考核不合格或未完成</td>
+<td>可顺延，一般不超过三年，顺延期间费用个人承担</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-6">常见错版与谣言</h2>
+<ul>
+<li>"规培就是走形式，轮转签到满三年、基地盖个章就行。" 基地原则上要是三级甲等医院并经省级认定；过程考核合格并通过医师资格考试，才能参加结业考核。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>"规培期间算学生，没有工资也没有社保。" 单位委派者原工资关系不变、差额由基地补足；面向社会招收者按同等条件住院医师水平发补助，2020年起要求基地签劳动合同。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup><sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li>"规培合格就自动升主治医师。" 培训合格证书是中级技术岗位聘用的条件之一，不是自动晋升；到基层的可提前一年参加中级资格考试。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>"住培合格就等于拿到临床医学专业硕士学位。" 政策说的是「两个同等对待」，在招聘、职称晋升、岗位聘用、薪酬待遇上同等对待，学历不变。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li>"规培必须满三年，不能缩短也不能延长。" 年限一般三年，已有相应学历或临床经历者由基地确定时间；未完成或不合格可顺延，一般不超过三年，费用自担。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>"规培期间不能报名医师资格考试。" 在培训基地所在地考点报名，由基地提供名单并标注规培类型。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></li>
+<li>"规培只招本科以上，专科没资格。" 专科走「3+2」模式，专科毕业后接受两年住院医师规范化培训。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-7">不要做什么</h2>
+<ul>
+<li>不要为了省事找机构代报名或挂靠基地。基地要经省级认定，招收信息由省级公布。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第九、十九条）</li>
+<li>不要在没有医师资格时独立接诊。未取得资格期间要在带教人员指导下从事临床诊疗。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>不要把「两个同等对待」当成学历。它是招聘、派遣、落户、职称、薪酬上的同等对待。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li>不要拖到临近结业才准备结业考核。过程考核合格和通过医师资格考试是参加结业考核的前提。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第二十八条）</li>
+</ul>
+<h2 id="section-8">证据与记录</h2>
+<ul>
+<li>保存三方委托培训协议或与基地签订的劳动合同、培训协议。</li>
+<li>保存每月工资或生活补助发放记录、社会保险缴纳记录。</li>
+<li>保存轮转出科考核记录、年度业务水平测试成绩和结业考核成绩。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup></li>
+<li>保存《住院医师规范化培训合格证书》，以及执业注册变更的审核材料。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第三十一、三十条）</li>
+</ul>
+<h2 id="section-9">去哪里求助</h2>
+<ul>
+<li>制度与政策文件：国家卫生健康委网站、国务院文件库。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li>基地认定与招收：省级卫生健康行政部门、省级住培管理平台。</li>
+<li>待遇与合同争议：培训基地人事部门、当地劳动保障监察机构、工会。</li>
+<li>结业考核与证书：培训基地住培管理部门、省级卫生健康行政部门。</li>
+</ul>
+<h2 id="section-10">常见问题</h2>
+<p>问：规培期间能报名医师资格考试吗？<br>答：可以。规培学员在培训基地所在地考点报名，由基地提供名单并标注规培类型。<sup class="citation"><a href="#source-6" aria-label="查看来源6">[6]</a></sup></p>
+<p>问：规培期间执业注册怎么办？<br>答：已取得医师资格的，以培训基地为执业地点、可不限执业范围；未取得资格的在带教人员指导下诊疗，取得资格后注明类别、不限执业范围。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>问：规培没通过怎么办？<br>答：可按规定顺延，一般不超过三年，顺延期间费用个人承担。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup>（第二十五条）</p>
+<p>问：规培合格对找工作、晋升有什么用？<br>答：合格证书作为临床医学专业中级技术岗位聘用条件之一；到基层可提前一年参加中级资格考试，同等条件优先聘用；本科住院医师与专硕同等对待。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup><sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">中华人民共和国医师法</span><span class="source-meta">全国人民代表大会常务委员会 · 2021-08-20</span><span class="source-meta">2021-08-20 通过，2022-03-01 施行，同时废止执业医师法。第八条国家实行医师资格考试制度，分执业医师资格考试和执业助理医师资格考试；第九条执业医师报考条件（本科以上学历在执业医师指导下实践满一年；专科学历取得执业助理医师执业证书后在医疗卫生机构执业满二年）；第十条执业助理医师报考条件（专科以上学历在执业医师指导下实践满一年）；第十一条中医师承或确有专长考核；第十二条资格证书；第十三条执业注册（受理后20个工作日内准予注册，未注册取得医师执业证书不得从事医师执业活动）；第十四条按注册的执业地点、执业类别、执业范围执业；第十五条两个以上机构定期执业应确定一个主执业机构；第十六条不予注册五种情形；第十七条注销注册六种情形；第十八条变更注册（参加规范化培训、进修、对口支援、会诊等可不办理变更）；第二十条个体行医须执业医师注册后在医疗卫生机构中执业满五年；第三十四条执业助理医师应在执业医师指导下按照注册的执业类别、执业范围执业，在乡、民族乡、镇和村医疗卫生机构以及艰苦边远地区县级医疗卫生机构中执业的执业助理医师可独立从事一般执业活动；第三十八条国家建立健全住院医师规范化培训制度，保障培训期间待遇，严格培训过程管理和结业考核；第四十一条定向培养、委托培训签订协议约定待遇、服务年限、违约责任；第五十七条超范围执业罚则；第五十九条非医师行医罚则。只转述。</span><a class="source-url" href="http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313104.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">国家卫生计生委等7部门关于建立住院医师规范化培训制度的指导意见（国卫科教发〔2013〕56号）</span><span class="source-meta">国家卫生计生委、中央编办、国家发展改革委、教育部、财政部、人力资源社会保障部、国家中医药管理局 · 2013-12-31</span><span class="source-meta">2013-12-31。住院医师规范化培训是医学专业毕业生完成医学院校教育后，以住院医师身份在认定的培训基地接受以提高临床能力为主的系统性、规范化培训；到2020年基本建立制度，所有新进医疗岗位的本科及以上学历临床医师均接受培训。招收对象为拟从事临床医疗工作的高等院校医学类专业（临床医学类、口腔医学类、中医学类、中西医结合类）本科及以上学历毕业生，或已从事临床医疗工作并取得执业医师资格证书需要培训的人员。5+3是主要模式（5年本科+3年住院医师规范化培训）；专科毕业生参加2年毕业后培训（3+2）。基地原则上设在三级甲等医院，其他符合条件的医院作为补充。培训招收主要通过招收考试，招收单位委派人员和社会人员。考核分过程考核和结业考核，合格者颁发统一制式《住院医师规范化培训合格证书》。待遇：单位委派培训对象培训期间原人事（劳动）、工资关系不变，委派单位、培训基地和培训对象三方签委托培训协议，委派单位工资低于培训基地同等条件住院医师的部分由基地发放；面向社会招收的培训对象与基地签培训协议，生活补助由基地发放，标准参照基地同等条件住院医师工资水平；研究生身份执行国家研究生教育规定，基地可发适当生活补贴。学位衔接：取得规培合格证书并符合国家学位要求的临床医师可授予医学硕士专业学位；专硕按规培标准培训考核合格可取得规培合格证书。执业注册：培训前已取得执业医师资格证的应将培训基地注册为执业地点、可不限执业范围；尚未取得资格的可按《执业医师法》参加医师资格考试，取得资格后执业证书注明类别、可不限执业范围并填写规培信息；培训结束后办理变更注册。政策引导：取得规培合格证书作为临床医学专业中级技术岗位聘用条件之一；规培合格到基层工作可提前1年参加全国卫生专业技术中级资格考试，同等条件优先聘用；培训对象到基层实践锻炼时间可计入晋升中高级职称前到基层累计服务年限；申请个体行医优先并逐步将规培合格作为必备条件。只转述。</span><a class="source-url" href="https://www.nhc.gov.cn/wjw/c100175/201401/f30492c1678b41fe961dba55e5909364.shtml" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">住院医师规范化培训管理办法（试行）（国卫科教发〔2014〕49号）</span><span class="source-meta">国家卫生计生委 · 2014-08-22</span><span class="source-meta">2014-08-22 印发。第三条培训对象：（一）拟从事临床医疗工作的高等院校医学类相应专业本科及以上学历毕业生；（二）已从事临床医疗工作并获得执业医师资格需要培训的人员；（三）其他需要接受培训的人员。第九条培训基地基本条件：三级甲等医院、达到基地认定标准、经省级卫生计生行政部门认定合格；可将其他三级医院、妇幼保健院、二级甲等医院及基层医疗卫生机构、专业公共卫生机构作为协同单位。第十九条省级部门公布培训基地、招收计划、报名条件、程序、结果。第二十条单位委派培训对象由基地、委派单位和培训对象三方签委托培训协议；面向社会招收的培训对象与基地签培训协议。第二十一条基地审核材料并组织招收考核，公开公平、择优录取、双向选择。第二十五条培训年限一般为3年；已具有医学类相应专业学位研究生学历的人员和已从事临床医疗工作的医师参加培训，由基地根据临床经历和诊疗能力确定具体时间及内容；未按要求完成培训或考核不合格者培训时间可顺延，一般不超过3年，顺延期间费用个人承担。第二十八条考核包括过程考核和结业考核，以过程考核为重点；过程考核合格和通过医师资格考试是参加结业考核的必备条件；申请结业考核须基地初审合格并报省级部门核准。第三十条结业考核包括理论考核和临床实践能力考核。第三十一条通过结业考核的培训对象颁发统一制式《住院医师规范化培训合格证书》。只转述。</span><a class="source-url" href="https://www.gov.cn/gongbao/content/2015/content_2806023.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">国务院办公厅关于加快医学教育创新发展的指导意见（国办发〔2020〕34号）</span><span class="source-meta">国务院办公厅 · 2020-09-17</span><span class="source-meta">2020-09-17。第（十四）项：将医师资格和护士执业资格考试通过率作为评价医学人才培养质量的重要内容，对资格考试通过率连续3年低于50%的高校予以减招；将住培结业考核通过率、年度业务水平测试结果作为住培基地质量评估核心指标，对住培结业理论考核通过率连续2年排名全国后5%位次的专业基地予以减招。第（十六）项：对面向社会招收的培训对象，住培基地依法与其签订劳动合同，明确培训期间双方权利义务，劳动合同到期后依法终止，培训对象自主择业；面向社会招收的普通高校应届毕业生培训对象培训合格当年在医疗卫生机构就业的，在招聘、派遣、落户等方面按当年应届毕业生同等对待；对经住培合格的本科临床医师，在人员招聘、职称晋升、岗位聘用、薪酬待遇等方面与临床医学、中医专业学位硕士研究生同等对待（两个同等对待）。只转述。</span><a class="source-url" href="https://www.gov.cn/zhengce/content/2020-09/23/content_5546373.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">国家卫生健康委办公厅关于认真贯彻落实国务院办公厅加快医学教育创新发展指导意见的通知（国卫办科教函〔2020〕883号）</span><span class="source-meta">国家卫生健康委办公厅 · 2020-10-27</span><span class="source-meta">2020-10-27。要求把落实“两个同等对待”和签订劳动合同情况作为本地实施方案重要内容，并作为对住培基地评估的核心指标和公立医院主要领导年度工作考核重要内容；严格出科考核，发挥年度业务水平测试和结业考核结果对培训基地的监测预警和管理评价作用；逐步停止中职农村医学专业招生；将医师资格考试和护士资格考试通过情况反馈高校，推动将考试通过率作为评价院校医学人才培养质量重要内容。只转述。</span><a class="source-url" href="https://www.nhc.gov.cn/wjw/c100175/202010/b6041c6b088b42b88b0231faa0415a04.shtml" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-6"><span class="source-number">6</span><span class="source-title">邢台市卫生健康委员会关于2026年医师资格考试报名审核工作的通知</span><span class="source-meta">邢台市卫生健康委员会 · 2026-01-28</span><span class="source-meta">2026-01-28 发布。网上报名2026-01-29 10时至02-11 24时（国家医学考试网），现场审核2026-02-27至03-12；符合《医师资格考试报名资格规定（2014版）》均可报名；提供虚假材料按《医师资格考试违纪违规处理规定（2014版）》和刑法修正案（九）处理；报考执业医师须按取得执业助理医师执业证书时间计算连续工作时间，专科学历须2024-08-20（含）前注册、中专学历须2021-08-20（含）前注册方可报考2026年考试，助理执业期间有变更记录导致注册时间不满足报考年限的需提交首次执业注册证明；乡村全科执业助理医师须在乡镇卫生院或村卫生室工作满一年且考核合格并符合2014版规定临床和中医类别学历要求，取得资格后在学历、专业、注册年限等符合规定条件下可报考临床或中医类别执业医师；《试用期考核合格证明》仅考试当年有效；助理申报执业医师须提交《执业助理医师报考执业医师执业期满考核证明》，涉及多个单位须每单位一份并附医疗机构执业许可证副本、带教老师执业证书复印件；规培学员在规培基地所在地考点报名，基地提供名单并在试用期考核合格证明标注XX级专硕规培或XX级社会规培；2003年（含）以后毕业的中专学历须提交省级教育行政部门学历认证报告。只转述。</span><a class="source-url" href="https://wsjkw.xingtai.gov.cn/content.php?id=8972" rel="noopener noreferrer">官方原文</a></li></ol></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,617个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-1">先做这一步</a>
+<a href="#section-2">你会遇到什么</a>
+<a href="#section-3">适用边界</a>
+<a href="#section-4">具体怎么做</a>
+<a href="#section-5">情形分支</a>
+<a href="#section-6">常见错版与谣言</a>
+<a href="#section-7">不要做什么</a>
+<a href="#section-8">证据与记录</a>
+<a href="#section-9">去哪里求助</a>
+<a href="#section-10">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>

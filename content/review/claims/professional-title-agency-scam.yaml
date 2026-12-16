@@ -1,0 +1,92 @@
+guide: professional-title-agency-scam
+claims:
+  - id: c1
+    priority: P0
+    claim: 申报职称评审的人员应当为本单位在职的专业技术人才，离退休人员不得申报；事业单位工作人员受到记过以上处分的，在受处分期间不得申报；申报人一般应当按照职称层级逐级申报。
+    sources: [src-title-review-regulation-40]
+    locator: 第十三条、第十四条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 申报人所在工作单位应当对申报材料进行审核，并在单位内部进行公示，公示期不少于5个工作日；职称评审委员会组建单位对评审结果进行公示，公示期不少于5个工作日；申报人对评审结果不服的，可以按照有关规定申请复查、进行投诉。
+    sources: [src-title-review-regulation-40]
+    locator: 第十六条、第二十六条、第二十七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 申报人通过提供虚假材料、剽窃他人作品和学术成果或者通过其他不正当手段取得职称的，由人力资源社会保障行政部门或者职称评审委员会组建单位撤销其职称，并记入职称评审诚信档案库，纳入全国信用信息共享平台，记录期限为3年。
+    sources: [src-title-review-regulation-40]
+    locator: 第三十九条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 职称评审实行申报诚信承诺制度，申报人承诺不实的，3年内不得申报评审职称；申报人存在虚假承诺、伪造信息、提供虚假材料、论文造假代写、剽窃他人作品或学术成果等违规行为的，记入诚信档案库，记录期限3年；通过违规行为取得的职称，一经核实即予撤销。
+    sources: [src-title-review-supervision-2024]
+    locator: 人社部发〔2024〕56号第五条、第十七条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c5
+    priority: P1
+    claim: 存在严重失信行为的，纳入职称申报评审失信黑名单；各地人社部门会同公安、网信、市场监管等部门查处有关中介等社会机构开设虚假网站、进行虚假宣传、设置合同陷阱、假冒职称评审、制作贩卖假证等违法违规行为。
+    sources: [src-title-review-supervision-2024]
+    locator: 第十五条、第二十一条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c6
+    priority: P0
+    claim: 全国职称评审信息查询平台面向各地人社部门、用人单位及个人提供跨地区职称信息核验查询服务，可通过www.12333.gov.cn网页、手机12333客户端、人社部门户网站、人力资源和社会保障部微信公众号等渠道登录使用。
+    sources: [src-mohrss-title-query-2021]
+    locator: 人社部开通全国职称评审信息查询平台公告
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c7
+    priority: P0
+    claim: 人社部门提示职称代评包过是骗局；报道案例中河南王先生付1万多元购买中级经济师职称评审服务，对方称考试、论文、专利申请一价全包、证书在当地人社局可查，最后说办不了且不退费；多地人社部门声明从未与任何第三方代理机构或个人合作或委托其代办、咨询职称评审。
+    sources: [src-mohrss-title-scam-2024]
+    locator: 人社部网站转载新华社2024-11-14报道
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c8
+    priority: P1
+    claim: 有的中介机构制作虚假职称证书和虚假查询网站；职称评审要求减少学历、奖项、论文等限制性条件，不等于不需要提供业绩贡献直评，也不等于无需通过资格考试即可办证。
+    sources: [src-mohrss-title-scam-2024]
+    locator: 人社部网站转载新华社2024-11-14报道
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review
+  - id: c9
+    priority: P1
+    claim: 非公有制经济组织的专业技术人才申报职称评审，可以由所在工作单位或者人事代理机构等履行审核、公示、推荐等程序；自由职业者申报职称评审，可以由人事代理机构等履行审核、公示、推荐等程序；不具备职称评审委员会组建条件的地区和单位，可以委托经核准备案的职称评审委员会代为评审。
+    sources: [src-title-review-regulation-40]
+    locator: 第十七条、第二十八条
+    opened_at: 2026-12-16
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-16
+    status: pending-professional-review

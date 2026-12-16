@@ -1,0 +1,52 @@
+guide: social-insurance-agency-scam
+claims:
+  - id: c1
+    priority: P0
+    claim: 用人单位应当自用工之日起三十日内为其职工向社会保险经办机构申请办理社会保险登记。
+    sources: [src-social-insurance-law]
+    locator: 第七章第五十八条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 无雇工的个体工商户、未在用人单位参加基本养老保险的非全日制从业人员以及其他灵活就业人员，可以参加基本养老保险，由个人缴纳基本养老保险费；同上人员可以参加职工基本医疗保险，由个人缴费。
+    sources: [src-social-insurance-law]
+    locator: 第十条第二款、第二十三条第二款
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 参加基本养老保险的个人，达到法定退休年龄时累计缴费不足十五年的，可以缴费至满十五年，按月领取基本养老金。
+    sources: [src-social-insurance-law]
+    locator: 第十六条第二款
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c4
+    priority: P0
+    claim: 以欺诈、伪造证明材料或者其他手段骗取社会保险待遇的，由社会保险行政部门责令退回骗取的社会保险金，处骗取金额二倍以上五倍以下的罚款。
+    sources: [src-social-insurance-law]
+    locator: 第八十八条
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review
+  - id: c5
+    priority: P1
+    claim: 央视《焦点访谈》2025-12-19 报道广州违规补缴社保骗局：受骗市民支付约16万元代办补缴；已有21名参保人违规补缴时段缴费记录被清退；一名中介人员因诈骗罪被判刑三年；广州人社部门称只能补缴真实劳动关系期间应缴未缴时段，达到法定退休年龄后延缴可直接到经办窗口办理。
+    sources: [src-cctv-social-insurance-scam-2025]
+    locator: 节目正文
+    opened_at: 2026-12-15
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-15
+    status: pending-professional-review

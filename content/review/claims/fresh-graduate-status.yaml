@@ -1,0 +1,42 @@
+guide: fresh-graduate-status
+claims:
+  - id: c1
+    priority: P0
+    claim: 国家统一招生的普通高校毕业生，离校时和在二年择业期内未落实工作单位，户口、档案、组织关系仍保留在原校或指定机构的，可按应届高校毕业生对待。
+    sources: [src-civil-servant-guide-2027]
+    locator: 报考指南第一章“关于报考条件”第 3 问
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c2
+    priority: P0
+    claim: 择业期内曾签订三方协议或劳动合同、户口档案组织关系发生转移、已经就业或有过就业经历的，不能报考“限应届高校毕业生”职位（海关系统执行口径）。
+    sources: [src-customs-fresh-graduate-2027]
+    locator: 说明第三条
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c3
+    priority: P0
+    claim: 部分省份将应届生认定放宽至离校 2 年内未就业，部分延长至 3 年，并明确工作经历和缴纳社保不再作为否定项。
+    sources: [src-ncss-fresh-graduate-policy]
+    locator: 正文“各省调整应届生身份范围”
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review
+  - id: c4
+    priority: P1
+    claim: 国考择业期为国家规定的二年，与部分省份放宽后的 2 至 3 年不同，报名时须以目标公告为准。
+    sources: [src-civil-servant-guide-2027, src-ncss-fresh-graduate-policy]
+    locator: 报考指南第 3 问；教育部就业网政策页
+    opened_at: 2026-12-13
+    verification: verified-external
+    checked_by: editorial
+    checked_at: 2026-12-13
+    status: pending-professional-review

@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="产假有多少天，全国规则和本省奖励假是两笔账。生育津贴也不按你的工资算，按单位上年度职工月平均工资算。本文跨 23 至 45 岁，说清休假天数、津贴标准、谁去申领。">
+<title>生育津贴：按单位平均工资算的那笔钱 · 没人教的东西</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fffefb;
+  --canvas: #f4f5f2;
+  --ink: #172b3a;
+  --muted: #64737d;
+  --line: #dfe4e3;
+  --accent: #166b74;
+  --accent-soft: #e7f2f1;
+  --warm: #9a5b20;
+  --warm-soft: #fbf1e4;
+  --shadow: 0 18px 55px rgba(23, 43, 58, .12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e2a34c; outline-offset: 3px; }
+.site-header { position: sticky; top: 0; z-index: 20; height: 68px; border-bottom: 1px solid var(--line); background: rgba(255, 254, 251, .96); backdrop-filter: blur(14px); }
+.header-inner { max-width: 1400px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .04em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 9px; background: var(--ink); color: white; font-family: Georgia, serif; font-size: 19px; }
+.breadcrumb { display: flex; gap: 9px; color: var(--muted); font-size: 13px; min-width: 0; }
+.breadcrumb span:last-child { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 13px; font-weight: 650; }
+.button:hover { border-color: #aebfbe; background: #f7faf8; }
+.button.primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.button.primary:hover { background: #115c64; }
+.button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.layout { max-width: 1400px; margin: auto; padding: 34px 32px 80px; display: grid; grid-template-columns: 230px minmax(0, 820px) 190px; justify-content: center; gap: 44px; }
+.sidebar { position: sticky; top: 102px; align-self: start; max-height: calc(100vh - 126px); overflow: auto; }
+.sidebar-label { margin: 0 0 15px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.toc { display: grid; gap: 3px; }
+.toc a { display: block; padding: 7px 10px; border-left: 2px solid transparent; color: var(--muted); font-size: 13px; line-height: 1.55; text-decoration: none; }
+.toc a:hover, .toc a.active { border-left-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.review-mini { margin-top: 28px; padding: 15px; border: 1px solid #eadac4; border-radius: 12px; background: var(--warm-soft); font-size: 12px; color: #73502f; }
+.review-mini strong { display: block; margin-bottom: 5px; color: var(--warm); }
+main { min-width: 0; }
+.hero { padding: 8px 0 30px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 3px 9px; border-radius: 6px; background: #e9eeec; color: #4c5d64; font-size: 11px; font-weight: 650; }
+.chip.status { background: var(--warm-soft); color: var(--warm); }
+h1 { max-width: 760px; margin: 0 0 18px; font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.32; letter-spacing: -.035em; }
+.lead { margin: 0; color: #53636d; font-size: 17px; line-height: 1.9; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 21px; color: var(--muted); font-size: 12px; }
+.article { padding-top: 12px; font-size: 17px; line-height: 1.95; }
+.article > h2 { margin: 52px 0 20px; padding-top: 14px; border-top: 1px solid var(--line); font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 27px; line-height: 1.45; letter-spacing: -.02em; }
+.article > h2:first-child { margin-top: 22px; border-top: 0; }
+.article h3 { margin: 34px 0 14px; font-size: 19px; line-height: 1.6; }
+.article p { margin: 0 0 18px; }
+.article ul, .article ol { margin: 0 0 22px; padding-left: 1.45em; }
+.article li { margin: 8px 0; padding-left: .25em; }
+.article li::marker { color: var(--accent); font-weight: 700; }
+.article strong { font-weight: 750; color: #112a38; }
+code { padding: 2px 6px; border: 1px solid #dce4e0; border-radius: 5px; background: #f1f5f2; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .84em; }
+.table-scroll { margin: 22px 0 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
+th, td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: #edf3f0; color: #344d56; font-weight: 750; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #fafbf8; }
+.citation { margin-left: 2px; font-size: .65em; vertical-align: super; line-height: 0; }
+.citation a { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 750; }
+.source-list { list-style: none; padding: 0; }
+.source-list > li { position: relative; margin: 0 0 14px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; font-size: 13px; line-height: 1.75; scroll-margin-top: 96px; }
+.source-list > li:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.source-number { display: inline-grid; place-items: center; width: 23px; height: 23px; margin-right: 8px; border-radius: 7px; background: var(--accent); color: white; font-size: 12px; font-weight: 750; }
+.source-title { font-weight: 750; color: var(--ink); }
+.source-meta { display: block; margin-top: 6px; color: var(--muted); }
+.source-url { overflow-wrap: anywhere; }
+.review-callout { margin-top: 42px; padding: 22px 24px; border: 1px solid #eadac4; border-radius: 14px; background: var(--warm-soft); font-size: 13px; color: #73502f; }
+.review-callout strong { display: block; margin-bottom: 5px; color: var(--warm); font-size: 14px; }
+.article-end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; text-align: center; }
+.right-rail { position: sticky; top: 102px; align-self: start; color: var(--muted); font-size: 12px; }
+.right-rail dl { display: grid; gap: 16px; margin: 0; }
+.right-rail dt { margin-bottom: 3px; color: #879198; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.right-rail dd { margin: 0; color: #455861; line-height: 1.65; }
+.mobile-tools { display: none; }
+dialog { width: min(820px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(16, 34, 45, .44); backdrop-filter: blur(3px); }
+.dialog-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 26px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.dialog-header h2 { margin: 0; font-size: 20px; }
+.close-button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; font-size: 22px; line-height: 1; }
+.dialog-body { padding: 0 26px 28px; }
+.tabs { display: flex; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tab { min-height: 36px; padding: 6px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 650; }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-panel { padding-top: 20px; }
+.tab-panel[hidden] { display: none; }
+.meta-list { margin: 0; }
+.meta-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 13px 0; border-bottom: 1px solid #edf0ed; font-size: 13px; line-height: 1.75; }
+.meta-row dt { color: var(--muted); }
+.meta-row dd { margin: 0; }
+.claim-card { margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: #fafbf8; }
+.claim-top { display: flex; align-items: center; gap: 7px; font-size: 11px; }
+.claim-id { font-weight: 800; }
+.priority { padding: 1px 6px; border-radius: 4px; background: #e9eeec; color: #4c5d64; }
+.pending { margin-left: auto; color: var(--warm); }
+.claim-card p { margin: 10px 0; font-size: 14px; }
+.claim-sources { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.toc-dialog { width: min(390px, calc(100vw - 32px)); }
+.toc-dialog .dialog-body { padding-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 210px minmax(0, 800px); gap: 38px; }
+  .right-rail { display: none; }
+}
+@media (max-width: 860px) {
+  .site-header { height: 60px; }
+  .header-inner { padding: 0 18px; gap: 12px; }
+  .breadcrumb { display: none; }
+  .button .optional-label { display: none; }
+  .layout { display: block; padding: 0 0 56px; }
+  .sidebar { display: none; }
+  .hero { margin: 0 20px; padding: 34px 0 26px; }
+  h1 { font-size: 34px; }
+  .lead { font-size: 16px; }
+  .mobile-tools { position: sticky; top: 60px; z-index: 15; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 20px; border-bottom: 1px solid var(--line); background: rgba(244, 245, 242, .96); backdrop-filter: blur(12px); }
+  .mobile-tools .button { min-height: 34px; background: transparent; }
+  .reading-label { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .article { padding: 14px 22px 0; font-size: 16px; line-height: 1.95; }
+  .article > h2 { margin-top: 44px; font-size: 25px; }
+  .article h3 { font-size: 18px; }
+  .review-callout { margin-right: 22px; margin-left: 22px; }
+  .article-end { margin-right: 22px; margin-left: 22px; }
+  .source-list > li { padding: 15px; }
+  .meta-row { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 14px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .header-actions { gap: 7px; }
+  .header-actions .button { width: 36px; min-height: 36px; padding: 0; }
+  .header-actions .print-button { display: none; }
+  h1 { font-size: 30px; }
+  .hero { margin: 0 18px; }
+  .article { padding-right: 18px; padding-left: 18px; }
+  .dialog-header { padding: 18px; }
+  .dialog-body { padding: 0 18px 22px; }
+  .tabs { gap: 2px; }
+  .tab { padding: 6px 9px; }
+  .meta-row { display: block; }
+  .meta-row dd { margin-top: 3px; }
+  th, td { min-width: 110px; padding: 11px 13px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  :root { --ink: #000; --muted: #444; --line: #bbb; }
+  body { background: white; font-size: 11pt; }
+  .site-header, .sidebar, .right-rail, .mobile-tools, .review-callout, .article-end, .citation { display: none !important; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 25pt; }
+  .lead { font-size: 11pt; }
+  .article { padding: 0; font-size: 10.5pt; }
+  .article > h2 { margin-top: 24px; font-size: 17pt; break-after: avoid; }
+  .article h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll { overflow: visible; break-inside: avoid; }
+  table { font-size: 9pt; }
+  .source-list > li { break-inside: avoid; background: white; }
+  .source-url::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  dialog { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#article-title" aria-label="没人教的东西，返回正文开头"><span class="brand-mark">没</span>没人教的东西</a>
+    <nav class="breadcrumb" aria-label="当前位置"><span>日常生活</span><span aria-hidden="true">/</span><span>生育津贴：按单位平均工资算的那笔钱</span></nav>
+    <div class="header-actions">
+      <button class="button print-button" type="button" onclick="window.print()" aria-label="打印或另存为PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M17 11h.01"/></svg><span class="optional-label">打印 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="文章目录">
+    <p class="sidebar-label">本文目录</p>
+    <nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">产假怎么算</a>
+<a href="#section-6">津贴怎么算、谁付</a>
+<a href="#section-7">孕期的几条硬规则</a>
+<a href="#section-8">具体怎么做</a>
+<a href="#section-9">情形分支</a>
+<a href="#section-10">去哪里求助</a>
+<a href="#section-11">常见错版与谣言</a>
+<a href="#section-12">不要做什么</a>
+<a href="#section-13">证据与记录</a>
+<a href="#section-14">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav>
+  </aside>
+  <main>
+    <section class="hero" aria-labelledby="article-title">
+      <div class="eyebrow"><span class="chip">成家立业</span><span class="chip">工作与职业</span><span class="chip">核心指南</span></div>
+      <h1 id="article-title">生育津贴：按单位平均工资算的那笔钱</h1>
+      <p class="lead">产假有多少天，全国规则和本省奖励假是两笔账。生育津贴也不按你的工资算，按单位上年度职工月平均工资算。本文跨 23 至 45 岁，说清休假天数、津贴标准、谁去申领。</p>
+      <div class="byline"><span>编辑组</span><span>约8分钟</span><span>山东省示例</span></div>
+    </section>
+    <nav class="mobile-tools" aria-label="阅读工具"><button class="button" id="open-toc" type="button">目录</button><span class="reading-label">正文阅读模式</span></nav>
+    <article class="article"><h1 id="section-1">生育津贴：按单位平均工资算的那笔钱</h1>
+<h2 id="section-2">先做这一步</h2>
+<ul>
+<li>先算清两个数：国家规定的 98 天，加上本省奖励假。两个数相加才是你的产假。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>再问人事一句："津贴是按我的工资算，还是按单位平均工资算？"答案在法条里。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>确认单位有没有给你缴生育保险。没缴，津贴由单位按产假前工资付。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 缴了，2026 年起津贴按程序直接发到你个人。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+</ul>
+<h2 id="section-3">你会遇到什么</h2>
+<p>产假天数这件事，很多人只记住了一个数字：98 天。</p>
+<p>98 天是国家规定的底线，来自《女职工劳动保护特别规定》第七条。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 除此之外，各省的人口与计划生育条例还设了奖励假。以山东为例，符合规定生育的，女职工在国家规定产假之外增加六十日，合计 158 天。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>两个数字不在同一部法里。这就是它被藏起来的地方：单位人事按本省条例算，网上搜到的文章按国家规定写，两边都对，加起来才是你的实际天数。</p>
+<p>津贴更绕一层。它的计算基数不是你的工资，是用人单位上年度职工月平均工资。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 这意味着同一间办公室里，工资高于平均的人拿得比工资少，低于平均的人拿得比工资多。</p>
+<p>这句话通常只在发津贴那天才被提起。</p>
+<h2 id="section-4">适用边界</h2>
+<p>本文讲女职工生育的产假天数、生育津贴标准与支付主体，以及生育医疗费用的范围。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>奖励假、陪产假、育儿假只在山东举例，其他省份按本省人口与计划生育条例执行，天数差异较大。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>不涉及产前检查的医学项目、生育并发症的诊疗，也不涉及灵活就业人员参加生育保险的地方试点政策。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<h2 id="section-5">产假怎么算</h2>
+<p>国家规定的部分是这样：<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<ol>
+<li>生育享受 98 天产假，其中产前可以休假 15 天。</li>
+<li>难产的，增加 15 天。</li>
+<li>生育多胞胎的，每多生育 1 个婴儿，增加 15 天。</li>
+<li>怀孕未满 4 个月流产的，享受 15 天产假。</li>
+<li>怀孕满 4 个月流产的，享受 42 天产假。</li>
+</ol>
+<p>地方奖励假在此基础上叠加。山东的口径是增加 60 日，配偶享受不少于 15 日陪产假，三周岁以下婴幼儿父母各享受每年累计不少于 10 日育儿假；陪产假、育儿假和增加的产假期间，工资照发、福利待遇不变。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p>所以山东顺产一胎的产假是 98 加 60，共 158 天。难产再加 15 天，多胞胎每多一个再加 15 天。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<h2 id="section-6">津贴怎么算、谁付</h2>
+<p>生育津贴按职工所在用人单位上年度职工月平均工资计发。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>支付主体分两种。已经参加生育保险的，按用人单位上年度职工月平均工资的标准，由生育保险基金支付；未参加生育保险的，按女职工产假前工资的标准，由用人单位支付。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>生育医疗费用同样分两种：参加生育保险的，按生育保险规定的项目和标准由基金支付；未参加的，由用人单位支付。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p>生育医疗费用包括三项：生育的医疗费用；计划生育的医疗费用；法律、法规规定的其他项目费用。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></p>
+<p>发放渠道这几年换过一次。2026 年 2 月，国家医保局宣布全国范围内已实现生育津贴按程序直接发放至个人，不再必须经单位转手。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 到账时间仍看参保地。</p>
+<p>还有一条常被忽略：职工未就业配偶，按照国家规定享受生育医疗费用待遇。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup> 注意范围，是医疗费用，不含生育津贴。</p>
+<h2 id="section-7">孕期的几条硬规则</h2>
+<ul>
+<li>用人单位不得因女职工怀孕、生育、哺乳降低其工资、予以辞退、与其解除劳动或者聘用合同。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>孕期不能适应原劳动的，用人单位应根据医疗机构证明减轻劳动量或安排其他能够适应的劳动。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>怀孕 7 个月以上，不得延长劳动时间或者安排夜班劳动，并应在劳动时间内安排一定休息时间。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>怀孕女职工在劳动时间内进行产前检查，所需时间计入劳动时间。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>哺乳未满 1 周岁婴儿的，不得延长劳动时间或安排夜班；每天安排 1 小时哺乳时间，多胞胎每多哺乳 1 个婴儿每天增加 1 小时。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-8">具体怎么做</h2>
+<ol>
+<li><strong>算总天数。</strong> 98 天打底，加本省奖励假，再加难产与多胞胎的增量。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>确认参保状态。</strong> 单位是否缴了生育保险，决定津贴由基金付还是单位付。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>核对计发基数。</strong> 要求人事出示单位上年度职工月平均工资的口径，与津贴核定单对照。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>准备材料。</strong> 身份证、结婚证、出生医学证明、生育登记材料、医疗费用票据，按参保地清单提交。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>按参保地渠道申领。</strong> 2026 年起津贴直接发放至个人，多数地区可在医保服务平台线上办理。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup></li>
+<li><strong>核对到账。</strong> 津贴到账后与核定单比对；差额部分按当地规定与单位结算。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ol>
+<h2 id="section-9">情形分支</h2>
+<div class="table-scroll"><table><thead><tr>
+<th>你的情况</th>
+<th>产假与津贴</th>
+<th>依据</th>
+</tr></thead><tbody>
+<tr>
+<td>顺产一胎（山东）</td>
+<td>98 加 60，共 158 天</td>
+<td><sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></td>
+</tr>
+<tr>
+<td>难产</td>
+<td>国家部分加 15 天</td>
+<td><sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>多胞胎</td>
+<td>每多 1 个婴儿加 15 天</td>
+<td><sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>怀孕未满 4 个月流产</td>
+<td>15 天</td>
+<td><sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>怀孕满 4 个月流产</td>
+<td>42 天</td>
+<td><sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>单位未缴生育保险</td>
+<td>津贴按产假前工资由单位付</td>
+<td><sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></td>
+</tr>
+<tr>
+<td>配偶未就业</td>
+<td>可享受生育医疗费用待遇，不含津贴</td>
+<td><sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></td>
+</tr>
+</tbody></table></div>
+<h2 id="section-10">去哪里求助</h2>
+<ul>
+<li><strong>津贴申领与核定</strong>：参保地医保经办机构、医保服务平台。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li><strong>产假天数争议</strong>：当地人社部门劳动监察、12333。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>被降薪或辞退</strong>：劳动人事争议仲裁委员会申请仲裁。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li><strong>孕期保健与产前检查</strong>：当地妇幼保健机构。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-11">常见错版与谣言</h2>
+<ul>
+<li><strong>"产假全国统一九十八天。"</strong> 九十八天是国家规定的底线。《女职工劳动保护特别规定》另写难产加十五天、多胞胎每多一个加十五天。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup> 各省还有奖励假，比如山东把产假增加到一百五十八天，但这只是山东的口径，不能往全国推。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li><strong>"生育津贴由单位先垫再发。"</strong> 国家医保局已明确全国实现生育津贴直接发放至个人。<sup class="citation"><a href="#source-4" aria-label="查看来源4">[4]</a></sup> 渠道和时间按参保地经办规定，问 12393 或当地医保 App 最快。</li>
+<li><strong>"津贴按我自己的工资算。"</strong> 按用人单位上年度职工月平均工资计发。<sup class="citation"><a href="#source-5" aria-label="查看来源5">[5]</a></sup> 工资高于单位平均数的差额怎么补，看当地规定。</li>
+</ul>
+<h2 id="section-12">不要做什么</h2>
+<ul>
+<li>不要只按 98 天请假。漏掉本省奖励假，等于白丢一两个月的假。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></li>
+<li>不要以为津贴等于工资。基数是单位上年度职工月平均工资。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>不要接受"怀孕就调岗降薪"。法律明文禁止因怀孕、生育、哺乳降低工资或解除合同。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>不要把产前检查算成事假。产检时间计入劳动时间。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>不要等单位口头承诺。津贴核定单、到账记录都要留。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+</ul>
+<h2 id="section-13">证据与记录</h2>
+<ul>
+<li>生育津贴核定单，注明计发基数与天数。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>出生医学证明、生育登记材料。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>产假审批单、请假记录、工资发放流水。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+<li>医疗费用票据与费用清单。<sup class="citation"><a href="#source-2" aria-label="查看来源2">[2]</a></sup></li>
+<li>与人事沟通的书面记录，尤其是基数口径的答复。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></li>
+</ul>
+<h2 id="section-14">常见问题</h2>
+<p><strong>产假到底是 98 天还是 158 天？</strong> 98 天是国家规定，158 天是山东的 98 加 60。你所在省份看本省条例。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p><strong>津贴比工资少，差额谁补？</strong> 国家层面规定的是津贴计发标准；差额如何处理按当地规定和劳动合同约定，先向参保地医保部门与单位问清。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>男方有假吗？</strong> 山东规定配偶享受不少于 15 日陪产假，期间工资照发。其他省份天数看本省条例。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p>
+<p><strong>没缴生育保险还能报吗？</strong> 能。由用人单位按产假前工资标准支付津贴，并按生育保险项目和标准支付医疗费用。<sup class="citation"><a href="#source-1" aria-label="查看来源1">[1]</a></sup></p>
+<p><strong>育儿假是强制的吗？</strong> 山东条例规定三周岁以下婴幼儿父母各享受每年累计不少于 10 日，属法定义务。<sup class="citation"><a href="#source-3" aria-label="查看来源3">[3]</a></sup></p><h2 id="section-sources">来源与核验</h2><ol class="source-list"><li id="source-1"><span class="source-number">1</span><span class="source-title">女职工劳动保护特别规定（国务院令第619号）</span><span class="source-meta">国务院 · 2012-04-28</span><span class="source-meta">第五条不得因怀孕生育哺乳降低工资、辞退或解除合同；第六条孕期不能适应原劳动应减轻劳动量，怀孕 7 个月以上不得延长劳动时间或安排夜班，产前检查时间计入劳动时间；第七条生育享受 98 天产假、产前可休 15 天，难产增加 15 天，多胞胎每多 1 个婴儿增加 15 天，怀孕未满 4 个月流产 15 天、满 4 个月流产 42 天；第八条生育津贴已参保按用人单位上年度职工月平均工资由生育保险基金支付、未参保按产假前工资由单位支付；第九条哺乳未满 1 周岁婴儿每天 1 小时哺乳时间、多胞胎每多 1 个增加 1 小时。</span><a class="source-url" href="https://www.gov.cn/zhengce/2012-05/07/content_2602602.htm" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-2"><span class="source-number">2</span><span class="source-title">中华人民共和国社会保险法（2018年修正）</span><span class="source-meta">全国人民代表大会常务委员会 · 2018-12-29</span><span class="source-meta">第十条职工应当参加基本养老保险，无雇工个体工商户、非全日制从业人员及其他灵活就业人员可以参加、由个人缴费；第十六条达到法定退休年龄累计缴费满15年按月领取，不足15年可缴至满15年；第十九条个人跨统筹地区就业基本养老保险关系随本人转移、缴费年限累计计算、分段计算统一支付；第二十三条职工应当参加职工基本医疗保险、由用人单位和职工共同缴纳，无雇工个体工商户、非全日制从业人员及其他灵活就业人员可以个人缴费参加；第二十七条退休时累计缴费达到国家规定年限的，退休后不再缴纳基本医疗保险费；第二十八条符合基本医疗保险药品目录、诊疗项目、医疗服务设施标准以及急诊、抢救的医疗费用按规定从基金支付；第二十九条应由基金支付的部分由经办机构与医疗机构、药品经营单位直接结算，行政部门应建立异地就医医疗费用结算制度；第三十条四类费用不纳入基金支付（应从工伤保险基金支付、应由第三人负担、应由公共卫生负担、在境外就医），第三人负担部分第三人不支付或无法确定时基金先行支付并有权追偿；第三十二条基本医疗保险关系随本人转移、缴费年限累计计算；第五十二条失业保险关系随本人转移、缴费年限累计计算；另核第二十三条灵活就业人员可参加职工基本医疗保险、第四十八条领取失业保险金期间职工基本医保费从失业保险基金支付、第五十条用人单位十五日内告知名单且失业人员凭解除证明办理失业登记并凭登记证明申领失业金、失业保险金领取期限自办理失业登记之日起计算、第六十条用人单位自行申报按时足额缴费且职工部分由单位代扣代缴、第六十三条未按时足额缴纳的责令限期缴纳或补足及逾期查询账户划拨与申请法院扣押查封拍卖、第七十四条用人单位和个人可免费查询核对缴费与待遇记录、第八十二条任何组织或个人有权举报投诉且不属于本部门职责的书面通知并移交、第八十六条按日加收万分之五滞纳金且逾期可处欠缴数额一倍以上三倍以下罚款。只转述。</span><a class="source-url" href="http://www.npc.gov.cn/npc///c2/c30834/201905/t20190521_296659.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-3"><span class="source-number">3</span><span class="source-title">山东省人口与计划生育条例（2025年修正）</span><span class="source-meta">山东省人民代表大会常务委员会 · 2025-01-18</span><span class="source-meta">经济南市政府门户网站转述第二十六条：符合规定生育子女的夫妻，除国家规定产假外女职工增加六十日产假（合计 158 天），配偶享受不少于十五日陪产假，三周岁以下婴幼儿父母各享受每年累计不少于十日育儿假；陪产假、育儿假和增加的产假期间工资照发、福利待遇不变。仅作省级奖励假示例，不外推全国，其他省份天数看本省条例。</span><a class="source-url" href="https://www.jinan.gov.cn/col/col118356/art/2026/art_294f88b7131b454bb39c378754d1549d.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-4"><span class="source-number">4</span><span class="source-title">全国实现生育津贴直接发放至个人</span><span class="source-meta">国家医疗保障局 · 2026-02-06</span><span class="source-meta">用于津贴发放渠道；申领条件、天数、金额和到账时间按参保地政策。</span><a class="source-url" href="https://www.nhsa.gov.cn/art/2026/2/6/art_14_19607.html" rel="noopener noreferrer">官方原文</a></li>
+<li id="source-5"><span class="source-number">5</span><span class="source-title">生育津贴怎么领、能领多少？</span><span class="source-meta">国家医疗保障局 · 2025-08-09</span><span class="source-meta">文中江西示例的连续缴费月数、天数和报销比例不得全国泛化。</span><a class="source-url" href="https://www.nhsa.gov.cn/art/2025/8/9/art_14_17534.html" rel="noopener noreferrer">官方原文</a></li></ol><p class="verification-note">国家规定与省级奖励假分别标注来源，未把山东天数写成全国规则；本文为原创转述。
+</p></article>
+    <footer class="article-end">没人教的东西 · 生活常识手册 · 内容原创转述</footer>
+  </main>
+  <aside class="right-rail" aria-label="稿件概况">
+    <dl><div><dt>内容深度</dt><dd>核心指南<br>约2,172个汉字</dd></div></dl>
+  </aside>
+</div>
+<dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title">
+  <div class="dialog-header"><h2 id="toc-title">本文目录</h2><button class="close-button" type="button" data-close-dialog aria-label="关闭目录">×</button></div>
+  <div class="dialog-body"><nav class="toc"><a href="#section-2">先做这一步</a>
+<a href="#section-3">你会遇到什么</a>
+<a href="#section-4">适用边界</a>
+<a href="#section-5">产假怎么算</a>
+<a href="#section-6">津贴怎么算、谁付</a>
+<a href="#section-7">孕期的几条硬规则</a>
+<a href="#section-8">具体怎么做</a>
+<a href="#section-9">情形分支</a>
+<a href="#section-10">去哪里求助</a>
+<a href="#section-11">常见错版与谣言</a>
+<a href="#section-12">不要做什么</a>
+<a href="#section-13">证据与记录</a>
+<a href="#section-14">常见问题</a>
+<a href="#section-sources">来源与核验</a></nav></div>
+</dialog>
+<script>
+const tocDialog = document.querySelector('#toc-dialog');
+document.querySelector('#open-toc').addEventListener('click', () => tocDialog.showModal());
+document.querySelectorAll('dialog').forEach(dialog => {
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+});
+const tocLinks = [...document.querySelectorAll('.toc a[href^="#section-"]')];
+const headings = tocLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+  if (!visible.length) return;
+  tocLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + visible[0].target.id));
+}, { rootMargin: '-90px 0px -68% 0px', threshold: 0 });
+headings.forEach(heading => observer.observe(heading));
+
+document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+document.querySelectorAll('.toc a').forEach(link => link.addEventListener('click', () => { if (link.closest('dialog')) link.closest('dialog').close(); }));
+</script>
+</body>
+</html>
